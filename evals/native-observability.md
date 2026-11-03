@@ -58,3 +58,25 @@ Check whether the complete skill body, excluding frontmatter and host framing,
 matches the pinned source; then inspect separate reference reads. Preserve a
 failure or missing body rather than assuming tool success means full exposure.
 Do not retry this control or change runtime wording to obtain a preferred edit.
+
+## Offline trace auditor
+
+[`audit_claude_trace.py`](../scripts/audit_claude_trace.py) reads an explicitly
+supplied JSONL file and the runtime at `--source-ref`. It runs no model, sends no
+requests, and changes no files. Pass `--plugin-root` when the observed POSIX
+installation path differs from this checkout. Use `--skill sopa-review` for
+that entry point. See `--help` for the arguments.
+
+The report separates registered versions, parsed commands, successful invocation
+results, complete body expansions, and completed reads. A successful `Skill`
+result alone is insufficient. An expansion must follow the successful intended
+invocation, have the expected host framing, and contain the full source body;
+ordinary replayed input is excluded. Read matching removes only line-number/tab
+prefixes and outer whitespace. Partial or failed reads do not count as matches.
+
+This supports the observed Claude message framing, not every past/future client
+or a cryptographic authenticity check of the supplied trace. Missing expansion
+is reported as not observed. It does not determine which references this task
+required, prove internal model attention, or grade editorial quality. The report
+omits prompt/document bodies and outside paths; inspect metadata before sharing.
+It is not a privacy scanner, and raw traces must remain outside this repository.

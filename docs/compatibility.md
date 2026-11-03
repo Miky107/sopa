@@ -86,3 +86,10 @@ has restrictions on hook packages. A skills-only distribution remains the baseli
 The repository marketplace does not imply publication in a universal public
 directory, hook trust, or live editorial evaluation. Native installer checks are
 recorded in [validation](validation.md).
+
+For Claude evaluations, separate plugin discovery, parsed invocation, exposed
+instructions, completed reference reads, and actual behavior. A direct command
+can load a skill without a model-originated `Skill` call. The
+[native observability protocol](../evals/native-observability.md) and its offline
+trace auditor record what the client actually exposed without treating a
+successful process or an attractive response as proof of every step.
