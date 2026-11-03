@@ -63,3 +63,19 @@ Readership/career plots are conjectural; reviewer percentages and authorship
 advice are practitioner positions. Do not convert these into measured probabilities
 or authorship rules. Criticism of unfinished-task endings does not justify hiding
 limitations or banning future-work sections.
+
+## Planning prose without inventing completed work
+
+[Jason Eisner, Write the Paper First](https://www.cs.jhu.edu/~jason/advice/write-the-paper-first.html)
+is a JHU-hosted 2010 practice essay. Sections on time allocation, discussion,
+planning, and document organization were read. It recommends early exposition,
+experimental designs, and empty labeled tables/graphs as concrete working
+material, while emphasizing honesty and revision after experiments.
+
+This supports drafting to discover what remains to be established, not inventing
+results or retrofitting a supposedly pre-specified hypothesis. Its acceptance,
+citation, reviewer, and sleep-related claims are opinions/anecdotes, not measured
+effects here. Deferring experiments to a later manuscript version must not
+override the actual venue's evidential requirements. A clear story cannot establish
+an unsupported result. Its writing-first order and picture prescription remain
+options. No linked recording, original experiment, or cited anecdote was verified.

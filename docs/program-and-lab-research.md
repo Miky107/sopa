@@ -1,6 +1,6 @@
 # Program, track, and lab differences in application writing
 
-Accessed 3 November 2026 UTC. This source pass expands European and Asian
+Accessed 3 November 2026 UTC. These sources expand European, Asian, and North American
 coverage, including named PIs and research institutes. It is not a ranking,
 exhaustive global census, current vacancy directory, or admissions-outcome study.
 Requirements are dated source examples, not hardcoded rules in the plugin.
@@ -31,7 +31,42 @@ is not a verified offer or a promise that a reader can still apply.
 | [Juho Kim, joining KIXLAB](https://juhokim.com/join) | PhD/MS requirements and Spring 2027 MS steps | The first-stage enquiry seeks interests, experience, and problems rather than concrete paper ideas; a later presentation asks for a potential idea. Degree/track and department admission are distinct from lab matching. Its dated October 2026 steps are already past at this access date. Do not impose an advanced proposal on the initial enquiry or transplant the lab's prior-experience preferences to all KAIST programs. |
 | [KAIST DICE Lab recruitment](https://dice.kaist.ac.kr/recruit) | Focused topics and internship/master's instructions | Materials, length, language, and contact timing differ by position and applicant category. Publications are helpful but not necessary in its master's section; a presentation applies only to invited interviewees. The page mixes a past October 2026 deadline, a completed internship round, and general recruiting text. Preserve those states rather than treating the whole page as one currently open call. |
 
+## Further prompt and format contrasts
+
+Additional sources inspected on the same date. General pages without an explicit
+cycle do not establish a complete current application, and professional LLM
+instructions below do not govern doctoral applicants.
+
+| Source and inspected scope | Consequential difference | Boundary |
+| --- | --- | --- |
+| [Duke Graduate School SOP](https://gradschool.duke.edu/admissions/application-instructions/statement-purpose/), complete short instructions | Asks purposes, interests, field-specific strengths and weaknesses, research influence, and reasons for Duke; specifies one to two single-spaced pages. | Do not remove a requested honest limitation for a uniformly promotional voice or invent a weakness. This is not a universal confession paragraph, word equivalent, or full program checklist. |
+| [Duke preparation guide](https://gradschool.duke.edu/admissions/how-choose-right-graduate-school/how-prepare-strong-graduate-school-application/), statement and preparation sections | Prioritizes what experience taught and how it prepares the applicant over detailed activity description; discourages grandiosity and form essays. | Selective explanation is compatible with concrete evidence. Its suggested timelines, GRE/interview discussion, and general admissions advice are not current requirements for every program. |
+| [Edinburgh Business School](https://www.business-school.ed.ac.uk/msc/msc-by-research/apply/research-proposal-guidelines), complete proposal section | On an MScR-titled page, distinguishes 1000–1500-word proposals for named integrated-study/MScR tracks from 3000–5000 words for other named PhDs; excludes references/appendices. | Route by the named track, not the URL title. A personal statement cannot replace the required proposal; the plan can evolve. |
+| [Edinburgh GeoSciences](https://geosciences.ed.ac.uk/study/degrees/research-degrees/application-information/research-proposal), complete short guidance | Applicant-designed PhD proposals have a four-page ceiling, MScR two; references are included and limited to one page. Sets A4, margins, and font requirements. | This July 2024 page explicitly defers to scholarship-specific formats. Do not transfer Business School exclusions or apply this to every advertised project. |
+| [Duke Law LLM](https://law.duke.edu/internat/llm/appinformation/), personal-statement and scholarship-request sections | Requires a 2–5-page statement and applicant-originated ideas/expression across all drafts without generative-AI assistance; distinguishes human proofreading/general feedback. Admission and scholarship consideration are separate. | This does not establish the Graduate School's AI policy or permit AI rewriting under the proofreading exception. No applicant text was drafted, signed, or submitted. |
+
+The [Edinburgh proposal guide](https://www.business-school.ed.ac.uk/sites/default/files/2024-05/howtowriteproposal2024_0.pdf)
+was read in selected sections on pages 3–11; pages 5 and 10 were rendered to
+check the policy passage and separate body text from student quotations. It
+connects methods to questions, relevant training needs, and concrete beneficiaries.
+A lay summary may address a different decision maker from the expert panel.
+Its school-template priority and original-work/AI discussion do not provide a
+complete current operation-specific policy: it explicitly asks readers to check
+evolving guidance. The filename's year is not proof of current policy. Do not
+adopt its reader-age analogy as a universal audience definition, testimonials as
+outcome evidence, or unsupported rejection-frequency claims as statistics.
+
+The existing runtime already handles these distinctions. These sources add
+counterexamples and scope, without new institution-specific switches or an
+assumption that a more detailed or more promotional essay is always stronger.
+
 ## Access limits and excluded leads
+
+- Imperial Materials and Bioengineering public-page fetches returned 403. Indexed
+  snippets were leads, not verified department requirements.
+- Edinburgh's central proposal page and Informatics application page returned
+  403. The accessible Business School/GeoSciences pages and PDF do not verify
+  either inaccessible page or every scholarship's current specification.
 
 - The January 2025 MolPlant guide returned 410. The current landing page supplied
   a different November 2025 guide; inspection of that file does not recover the old
