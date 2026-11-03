@@ -210,3 +210,23 @@ Version 0.4.3 includes the recorded runtime clarification and writing-sample
 section. The package validator, nine unit tests, both Skill Creator checks, and
 archive build pass. There is no additional native 0.4.3 comparison, human-reader
 evaluation, or admissions-outcome evidence.
+
+## Sample preparation and scholarly reasoning: version 0.4.4
+
+The [writing-sample pilot](writing-sample-behavior-2026-11-03.md) records one fresh
+Claude session against 0.4.3, selecting/adapting two complete short synthetic
+pieces. Its 373-word output met the fixture's 380-word convention, independently
+counted locally. It preserved several key distinctions and fictional attribution,
+but compressed support and did not read the writing-sample reference. This is not
+human-reader evidence or subtle selection among real doctoral papers.
+
+Version 0.4.4 explicitly routes sample tasks through document-types in both
+entrypoints and the genre table. The scholarly reference adds conditional
+argument checks informed by the [philosophy guides](philosophical-writing-research.md).
+The new routing and reasoning additions were not rerun in a native session;
+the earlier pilot is not represented as their validation.
+
+The package validator, nine unit tests, both Skill Creator checks, and archive
+build pass. No reference or source document contains private applicant material;
+the preserved essay packet and source note are explicitly synthetic. Broader
+human and cross-client editorial evaluation remains pending.

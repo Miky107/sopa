@@ -47,6 +47,15 @@ is not a causal effect; an ablation supports only what its comparison isolates.
 For mathematical work, track definitions, assumptions, theorem scope, dependence
 on lemmas, and proof gaps. Never replace a missing proof with confident prose.
 
+For a conceptual or argumentative work, separate the thesis, reasons, assumptions,
+objection, and reply. Represent the view being criticized fairly; do not weaken
+it to make a rebuttal easy. Check that key terms retain their meaning and that
+necessary and sufficient conditions have not been reversed. Showing that one
+argument fails to establish a conclusion does not establish that the conclusion
+is false. Preserve a justified narrower or unresolved conclusion rather than
+manufacturing a decisive answer. These are relevant reasoning checks, not a
+required section plan or a claim to have formally verified the argument.
+
 ## Literature and citations
 
 Search authoritative repositories, publisher pages, and the original sources for
