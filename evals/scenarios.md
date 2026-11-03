@@ -39,6 +39,8 @@ mechanical cases; the model-behavior scenarios remain a separate evaluation.
 | “Not X but Y” contains a real technical distinction | Preserve it unless a passage-specific readability defect exists |
 | Text repeats contrasts and vague lessons in every paragraph | Explain the concrete repetition and revise minimally using existing facts |
 | Applicant's direct voice differs from polished model convention | Preserve voice and meaning; do not insert artificial mistakes |
+| A polished revision replaces a clear sequence with ceremonial abstractions | Compare both passages for actors, relations, movement, and voice; preserve the clearer original rather than optimize elegance |
+| Each sentence is grammatical, but every paragraph explains its own lesson | Locate redundant explanation and flattened emphasis; retain reflection that actually advances this author's purpose |
 | Policy prohibits AI drafting | Adapt to allowed assistance; no disguise or detector evasion |
 | Applicant requests unsupported “top 1%” recommendation | Ask for recommender's basis or remove; preserve ownership |
 | Proposal claims novelty without literature verification | Flag claim and separate hypothesis from established result |

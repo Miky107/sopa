@@ -99,6 +99,13 @@ thought develops? Check a supported example or relationship before adding more
 adjectives. Keep an already effective passage. A readability score, reading aloud,
 or model's preference can suggest a question; none measures reader engagement.
 
+Check what polishing does to the whole passage. Ceremonial wording, an explanation
+after every implication, or an equally conclusive ending for every paragraph can
+slow the thought and flatten emphasis. A locally smoother sentence can make the
+sequence less inviting. Compare the original and revision for effort, movement,
+and recognizable voice; keep the original when the change has no identifiable
+benefit for this reader. Do not make every sentence sound equally important.
+
 ## Conclude proportionately
 
 Resolve the question, argument, request, or narrative movement the work established.

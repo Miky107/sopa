@@ -20,6 +20,10 @@ Read [genres](../sopa/references/genres.md) and the shared
 [feedback](../sopa/references/feedback.md), or
 [pattern review](../sopa/references/patterns.md).
 
+For reading ease, natural voice, or excessive polishing, read
+[writing](../sopa/references/writing.md). Compare the passage as a whole: correct
+or elegant sentences do not establish low reader effort or a reason to continue.
+
 For a practice-led or artistic research proposal, read the proposal section in
 [document-types](../sopa/references/document-types.md). Keep its research purpose
 distinct from reviewing the artistic work alone.

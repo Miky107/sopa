@@ -372,3 +372,16 @@ three installed-runtime read commands are recorded. Both temporary installations
 were removed. The ambiguous HSS word range was presented too categorically; that
 limitation is retained. This is not a complete requirements or policy audit.
 No runtime change accompanied this source/retrieval pass.
+
+## Whole-passage ease: version 0.4.10
+
+The writing guide now explicitly compares the continuous original and revision,
+including excessive explanation, flattened emphasis, and ceremonial replacements.
+The review skill routes naturalness/over-polishing requests to that guide. This
+clarifies the existing distinction between correctness, effort, and interest; it
+does not identify authorship or prescribe errors, casual language, or sentence
+length variation. The added scenario rows are designed checks, not passed trials.
+
+The package validator, nine unit tests, both Skill Creator validations, and all
+three distribution builds pass. These checks establish package integrity, not
+a human preference for the resulting prose.

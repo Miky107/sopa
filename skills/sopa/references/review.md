@@ -112,8 +112,10 @@ establish why a document worked or make every construction a model to imitate.
 Check the proposed wording as well as the diagnosis. Read each repair in its
 sentence: does it preserve the referent and relationship, remain grammatical,
 and actually reduce the reader's effort? A stack of accurate descriptive glosses
-can still be awkward. Do not attach a nominally optional tightening unless the
-change has an identifiable benefit; leave an effective sentence unchanged.
+can still be awkward. Compare the continuous passage as well as isolated repairs:
+extra explanation or uniformly emphatic wording can make a revision harder to
+follow. Do not attach a nominally optional tightening unless the change has an
+identifiable benefit; leave effective wording unchanged.
 
 ## Revision and readiness
 
