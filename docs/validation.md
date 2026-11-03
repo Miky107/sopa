@@ -411,3 +411,8 @@ The new scenario rows are designed cases, not observed passes.
 The package validator, nine unit tests, both Skill Creator validations, and all
 three distribution builds pass. These checks cover package integrity and
 isolation, not factual editing behavior or an authenticated application's limits.
+
+A first 0.4.11 repeat of the same ease packet retained the disputed team-level
+interpretation. This prompted a specific distinction between learning a lesson
+and diagnosing an outcome's cause. Both snapshots retain version 0.4.11 while
+this unpublished release is developed; run records identify exact commits.

@@ -133,6 +133,10 @@ evidence or agreed factual brief; a sequence of events alone does not supply it.
 Keep directly entailed clarifications. Put an unconfirmed interpretation outside
 clean copy as a question or proposal when consequential to the task. Adding an
 uncertainty marker does not itself supply evidence for a new explanation.
+An author's stated lesson or aspiration does not by itself identify the cause of
+an outcome. Do not turn that reflection into a causal diagnosis. Attributing an
+explanation to the author or team also asserts something about their beliefs;
+labeling it their interpretation does not remove the need for support.
 
 For repetitive or AI-like patterns, consult [patterns.md](patterns.md). Inspect
 what a pattern does in context; do not optimize for passing authorship detectors.
