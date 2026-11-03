@@ -137,6 +137,12 @@ option into a requirement for smoother wording. Interpret verbs in context;
 there is no universal replacement table for modals. If the intended force is
 unclear, preserve the wording or raise the consequential ambiguity.
 
+Resolve problems identified in your own proposed wording before returning clean
+copy. If a change adds an unsupported condition or stronger claim, restore the
+supported scope in the text itself. A caveat after the revision does not repair
+it. Keep consequential unconfirmed alternatives outside clean copy, and offer
+them only when useful to the requested work.
+
 In factual revisions, inspect information introduced while making wording more
 explicit. A plausible cause, motive, or procedural choice needs support from the
 evidence or agreed factual brief; a sequence of events alone does not supply it.
