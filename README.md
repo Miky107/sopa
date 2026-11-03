@@ -180,6 +180,11 @@ observed evidence, the purpose of the reference, and target-specific authorship 
 planning guidance with publicly annotated fellowship examples, including the
 difference between a promised artifact and the question it helps answer.
 
+[Writing-sample guidance](docs/writing-sample-research.md) addresses selection,
+excerpts, scholarly reasoning, and authorship. The
+[readiness follow-up](docs/readiness-behavior-2026-11-03.md) records remaining
+calibration failures alongside the behavior the model handled appropriately.
+
 ---
 
 <div align="center">

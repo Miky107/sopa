@@ -190,3 +190,23 @@ statements, while retaining a concern about calling pending access a feasibility
 blocker. Supplied constraints cue some responses. It is not independent
 replication, a full-matrix execution, or proof that the latest protocol improves
 human reading or funding outcomes.
+
+## Writing samples and contextual readiness: version 0.4.3
+
+The [writing-sample review](writing-sample-research.md) adds directly inspected
+course/department instructions and historically scoped philosophy advice. Runtime
+guidance separates selection, sustained reasoning, excerpts, coauthorship,
+assistance, and submission requirements without institutional switches.
+
+The [readiness follow-up](readiness-behavior-2026-11-03.md) records a baseline and
+candidate against 0.4.2 with the exact candidate patch, plus an adaptive third
+session. Explicit-stage distinctions were already present in the baseline.
+Unsupported claims about resolving a denial by a deadline persisted; the candidate
+also lost a supplied stage fact. The unknown-stage case avoided treating pending
+permission as a failed requirement. These observations establish neither causal
+improvement nor reliable calibration. Writing-sample behavior remains untested.
+
+Version 0.4.3 includes the recorded runtime clarification and writing-sample
+section. The package validator, nine unit tests, both Skill Creator checks, and
+archive build pass. There is no additional native 0.4.3 comparison, human-reader
+evaluation, or admissions-outcome evidence.

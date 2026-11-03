@@ -33,6 +33,36 @@ the applicant wants to discuss. Show relevance without repeating the research
 SOP. Do not pressure someone to disclose trauma, identity, financial hardship, or
 health details to create a memorable story. Never fabricate adversity.
 
+## Academic writing samples
+
+A sample demonstrates the applicant's actual scholarly work; it is not another
+statement of motivation or a proposal for future research. Check the course's
+requested kind of work, topic/language, number of pieces, length and counting
+rules, excerpt permissions, coauthorship, revision window, and assistance policy.
+Do not assume publication, a top grade, or exact topic match is mandatory.
+
+Select from work the author actually owns and is permitted to submit. Assess the
+relevant capability: a sustained argument, interpretation, source analysis, proof,
+or other discipline-appropriate reasoning. A title, technical vocabulary, or
+polished surface alone does not demonstrate that capability. Do not concatenate
+unrelated short pieces where a sustained piece is required, or replace substantive
+reasoning with autobiographical fit claims. Use [academic-writing.md](academic-writing.md)
+for scholarly support and [audience.md](audience.md) for reader prerequisites.
+
+For a permitted excerpt, retain enough context and reasoning for the selected
+argument to be assessable. Add a factual context note where required or useful;
+repair dangling section/figure references and keep the citations needed to check
+its claims. Do not include an entire longer work just to explain the extract or
+misrepresent what was removed. Preserve attribution and clearly identify the
+author's contribution when coauthored work is allowed. Do not recast another
+person's argument as the applicant's own.
+
+Check editing and translation permissions before substantive revisions. Keep the
+original identifiable and review meaning changes; permitted polishing must not
+fabricate the intellectual work the sample is meant to demonstrate. A portfolio
+or multiple-sample request may have different selection and context rules; follow
+that actual brief instead of transferring an essay template.
+
 ## Recommendation materials
 
 Establish whether the user is the applicant or recommender and what operation

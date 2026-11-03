@@ -82,6 +82,16 @@ from a possible reader interpretation and a preference. Preserve valid disagreem
 - Minor: localized comprehension, correctness, or presentation issue.
 - Suggestion: optional alternative with no established defect.
 
+For a proposed blocker, identify the affected decision or next step, the condition
+it requires, when that condition must hold, and the evidence that it is unmet.
+Pending access, approval, or verification can be a material dependency without
+being a failed submission requirement. If stage or deadline is unknown, state
+what cannot yet be assessed rather than inventing an immediate gate. Distinguish
+“unmet now” from “cannot be resolved by the deadline”; the latter needs additional
+evidence. A false claim that permission is secured is a separate factual defect,
+even when the underlying permission might later be obtained. Review the risk
+without promising an exception, extension, or successful alternative.
+
 Calibrate severity to a demonstrated effect on this task. Confidence that a
 detail is absent is not confidence that its absence is a defect. More metrics,
 methods, background, or target detail could improve many passages, but that alone
