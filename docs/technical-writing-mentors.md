@@ -45,3 +45,21 @@ references. This source pass does not add another mandatory template or change
 the installed version. A useful next check is whether an actual reviewer pass
 distinguishes an invalid generalization from a correct, modest theoretical result.
 No human engagement or scientific-validation claim follows from the comparison.
+
+## Textbook example: clarity still requires a meaning check
+
+[Torralba, Isola, and Freeman, Foundations of Computer Vision, chapter 53](https://visionbook.mit.edu/how_to_write_papers.html)
+includes an author/student paragraph rewritten for concision. Relevant HTML was
+read; the original study and figures were not inspected. This is pedagogy, not
+a historical reviewer–revision pair or reader experiment.
+
+Section 53.3.1 labels its shortening meaning-preserving. Yet the visible rewrite
+makes the retained region specific and changes the locality explanation. Those
+details might have support elsewhere; the pair alone cannot verify them. Check
+new reasons and procedural details even in an authoritative example, without
+declaring the underlying method wrong.
+
+Readership/career plots are conjectural; reviewer percentages and authorship
+advice are practitioner positions. Do not convert these into measured probabilities
+or authorship rules. Criticism of unfinished-task endings does not justify hiding
+limitations or banning future-work sections.
