@@ -150,3 +150,19 @@ The package validator, nine unit tests, both Skill Creator checks, and archive
 build pass for 0.4.0. These are distribution/instruction-structure checks. No
 human comprehension or engagement experiment, full-course/book completion,
 universal pattern inventory, or acceptance-outcome validation is claimed.
+
+## Recommendation guidance and audience observations: version 0.4.1
+
+The [audience pilot](audience-behavior-2026-11-03.md) now records two fresh Claude
+sessions against 0.4.0: six related requests together, with an adapted A06, and
+a separate first-reader request. It observed reference reads and several useful
+scope decisions, alongside awkward repaired wording and an unnecessary optional
+edit. These mixed results are not human-reader measurements or full-matrix proof.
+
+The [recommendation source review](recommendation-writing-research.md) adds
+official form/letter distinctions, operation-specific authorship and translation
+rules, two named faculty perspectives, and MIT's paired letters/critiques.
+Runtime guidance remains institution-agnostic. The review protocol now asks for
+a benefit and meaning/grammar check on proposed repairs. Neither subsequent
+change has a new native-behavior comparison. Package validation, nine tests, both
+Skill Creator checks, and distribution build pass for 0.4.1.

@@ -98,6 +98,12 @@ restriction, corrected positioning, and presentation changes. For comparative
 examples use [revision-evidence.md](revision-evidence.md); success alone does not
 establish why a document worked or make every construction a model to imitate.
 
+Check the proposed wording as well as the diagnosis. Read each repair in its
+sentence: does it preserve the referent and relationship, remain grammatical,
+and actually reduce the reader's effort? A stack of accurate descriptive glosses
+can still be awkward. Do not attach a nominally optional tightening unless the
+change has an identifiable benefit; leave an effective sentence unchanged.
+
 ## Revision and readiness
 
 Use draft / revision-needed / ready-for-author-review. Readiness requires the

@@ -171,6 +171,11 @@ courses, writers, and lectures to conditional editing checks. The
 from private project context; a technically correct passage should also be easy
 for its intended reader to follow.
 
+The [audience pilot](docs/audience-behavior-2026-11-03.md) records both useful
+decisions and remaining overediting problems. The
+[recommendation review](docs/recommendation-writing-research.md) distinguishes
+observed evidence, the purpose of the reference, and target-specific authorship rules.
+
 ---
 
 <div align="center">

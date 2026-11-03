@@ -35,6 +35,13 @@ health details to create a memorable story. Never fabricate adversity.
 
 ## Recommendation materials
 
+Establish whether the user is the applicant or recommender and what operation
+is requested. Check the target's authorship, editing, translation, confidentiality,
+and submission rules separately. Permission for a briefing or a translator does
+not authorize applicant authorship or substantive third-party editing. When
+unknown, keep preparation within a factual briefing and identify the unresolved
+operation-specific rule; do not assume that a recommender's request overrides it.
+
 Default for an applicant: a briefing with relationship and dates, shared projects,
 specific episodes the recommender observed, criteria they can address, current
 CV, prompt, deadline, and submission instructions. Distinguish information the
@@ -48,6 +55,20 @@ with episodes. Comparisons such as “top 1%” need a real reference population
 the recommender's confirmation. Do not invent endorsement strength, quotations,
 signatures, observations, or independent authorship. The recommender owns the
 final judgment and submission. Respect confidential letter access restrictions.
+
+For each material assessment, connect observation context → specific episode →
+applicant's action → what that supports for this decision. Keep direct observation,
+records, and applicant-reported information distinct. A course grade can be put
+in context through work actually observed; workplace achievement does not alone
+establish research independence. Preserve “no basis for judgment” when accurate.
+Check comparison group, observation period, group size, and meaning of a rating
+when the form asks for them; do not manufacture a percentile from an anecdote.
+
+Match evidence to the actual course, role, or award criteria rather than merely
+changing the recipient's name. Keep ratings and letter consistent. Discuss
+supported growth where requested or useful without inventing a weakness. A packet
+may benefit from complementary observations; do not homogenize independent
+recommenders' voices or seek confidential letters to enforce a narrative.
 
 ## Application questions and forms
 
