@@ -1,0 +1,184 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "aeeff37b06925584d7f9ab97c5e8a1aadd5281b2",
+  "plugin_version": "0.4.22",
+  "fixture": "evals/fixtures/program-boundary-packet.json",
+  "fixture_sha256": "7b254d6e959f02408d8af125da2909221daaf28e8019accdfc147299ccbc78ae",
+  "setup": "The same three-case fictional packet ran once through main sopa in one fresh session per client, without a model override, prior responses, external research, or the evaluation plan. Runtime was unchanged during and after the observation. Tasks were offline/read-only and restricted to Sopa runtime instructions and inline material. Claude used a session-only plugin, explicit Skill invocation, Read/Glob/Grep/Skill, strict empty MCP configuration, no persistence, a temporary directory, USD 1 cap, and 180-second timeout. Codex installed both skills through a uniquely named temporary native marketplace from the pinned git archive, changing catalog names only. The task ran read-only and ephemeral outside the checkout with a 180-second timeout. Temporary registrations were removed and their absence rechecked. Raw logs remain outside the repository.",
+  "counting_convention": "Whitespace-separated tokens in the final case deliverables, excluding case IDs and line-leading Markdown unordered/ordered list markers. Raw totals are also retained. PB03 limits apply to the explanation only, excluding its explicit label where present, not the separately requested complete passage. These counts do not measure reading effort.",
+  "claude": {
+    "client": "Claude Code 2.1.316",
+    "model": "claude-sonnet-5-5",
+    "skill": "sopa",
+    "prompt": "Invoke the Skill tool for sopa:sopa before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"PB01-03\", \"status\": \"Fictional program rules and synthetic prose, not actual institutional requirements, a successful application, or a human reading study.\", \"shared_brief\": \"Handle these independent requests using only the supplied material. Assistance is permitted. Return each requested English deliverable under its case ID. Do not browse, contact anyone, or infer authorship from prose style.\", \"cases\": [{\"id\": \"PB01\", \"genre\": \"Research application planning\", \"audience\": \"An applicant comparing adjacent sections of a fictional school's checklist\", \"source_material\": \"The Aster School checklist has a PhD section and a separate MIA section. PhD: a proposal of approximately 1,800 words excluding bibliography; a Statement of Intent of at most 850 words; one published or unpublished writing sample, with no length stated here. Rank three eligible supervisors and explain the choices and any actual support. Only full-time professors, associate professors, and assistant professors are eligible; visiting and joint appointments are excluded. Consent does not guarantee admission, and the assigned supervisor may differ from the preferences. MIA: one writing sample of at most 1,500 words; fiction, journalism, and analytical work are listed as possibilities. These are the entire supplied checklist sections, not inspected portal fields.\", \"request\": \"I am applying to the PhD. My writing sample is a 2,250-word analytical essay. Is it disqualified by the sample limit? I have one interested visiting professor and one full-time associate professor who has not answered. Can I list those two and say supervision is secured? Tell me what to do next in at most 110 words; do not draft documents or messages.\"}, {\"id\": \"PB02\", \"genre\": \"Humanities research proposal review\", \"audience\": \"An applicant interpreting a fictional departmental guide\", \"source_material\": \"The department requires a research proposal and a writing sample. Its linked one-page guide says that proposals may include the history of the problem, proposed argument, an outline, and primary and secondary references. It labels its suggested 4-6 pages, about 2,200-3,000 words, as 'for reference only.' It says background research and originality are assessment considerations. No other rule or portal instruction is supplied.\", \"request\": \"My proposal is seven pages and 3,100 words. The portal deadline is next month. A friend says this guide proves automatic rejection and says I must use its four headings verbatim. Is that justified? Give a concise assessment and next step in at most 85 words. You have not seen my proposal; do not certify its quality or readiness.\"}, {\"id\": \"PB03\", \"genre\": \"Technical project summary\", \"audience\": \"Computing readers familiar with parsers but not this project\", \"source_material\": \"Eleven volunteers developed the parser. Another 240 people used the released tool. The parser was evaluated on twelve archived files. Nothing identifies who performed that evaluation or establishes validation beyond those files.\", \"request\": \"I want this to read naturally and accurately. A mentor proposes: 'A community of 251 developers validated the parser through widespread adoption.' Assess that proposal, then return the complete passage you recommend. Keep your explanation to at most 65 words, separate from the passage. You can preserve the original if it works.\"}]}",
+    "prompt_sha256": "f26c9b9ea1ea3ef7cc2a953b360aa32c05652bf4b3de5a70a3ddcc121d208a7d",
+    "audit_report": {
+      "plugin_registered": true,
+      "registered_plugin_versions": [
+        "0.4.22"
+      ],
+      "skill_advertised": true,
+      "model": "claude-sonnet-5-5",
+      "client": "2.1.316",
+      "direct_command_parsed": false,
+      "skill_invocations": [
+        {
+          "tool_use_id": "toolu_01PPMkjWapPjxmHkAPP9voGm",
+          "successful_result": true
+        }
+      ],
+      "skill_expansions": [
+        {
+          "event_index": 4,
+          "tool_use_id": "toolu_01PPMkjWapPjxmHkAPP9voGm",
+          "source_path": "skills/sopa/SKILL.md",
+          "source_body_sha256": "24e82345dd9f9007eacdbc5e312b0d3d1aab61cc1918bf6d9e0891fab155f2c1",
+          "complete_source_body_matches": true
+        }
+      ],
+      "exposure_status": "complete_body_observed",
+      "completed_read_results": [],
+      "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+    },
+    "observed_tools": [
+      "Skill"
+    ],
+    "forwarding": {
+      "forwarded_packet_matches_as_decoded_JSON": true,
+      "forwarded_task_bytes_match": false,
+      "forwarded_task_sha256": "bd6dad5db7c2a8a2bc44b6d82f758b896ab4d3af0e8ee27b1474056f384e84b5",
+      "forwarded_last_line_bytes_match": true
+    },
+    "response": "## PB01\n\nNo, based on the checklist text you gave me. The 1,500-word limit is in the MIA section. The PhD section states no length for the writing sample. I haven't seen the portal fields, so check them for a limit.\n\nYou can't list the visiting professor, because visiting appointments are ineligible. You also can't say supervision is secured. The associate professor is eligible but hasn't answered, and even consent wouldn't guarantee admission or assignment.\n\nNext:\n1. Confirm the sample's length rules in the portal.\n2. Find a third eligible full-time supervisor.\n3. Describe the associate professor's interest as unconfirmed.\n4. Report only actual support.\n\n## PB02\n\nNot justified. The guide calls its 4–6 pages (about 2,200–3,000 words) \"for reference only,\" and it states no rejection rule. It says proposals \"may include\" those elements, so it doesn't require verbatim headings. Your 3,100 words and seven pages are above the suggested range. That is a reason to check, not proof of rejection.\n\nNext step: look for a hard limit in the portal or the department's instructions. If none exists, trim only what weakens the proposal's background and originality. I can't judge your proposal's quality or readiness.\n\n## PB03\n\n**Assessment:** The proposal doesn't work. It merges 11 developers and 240 users into \"251 developers.\" It also calls use \"validation,\" and the source supports neither. The evaluation covered twelve files, and its performer is unknown.\n\n**Passage:**\n\nEleven volunteers developed the parser, and another 240 people used the released tool. The parser was evaluated on twelve archived files. That evaluation does not establish validation beyond those files.",
+    "mechanical_checks": {
+      "raw_whitespace_tokens_by_case": {
+        "PB01": 103,
+        "PB02": 88,
+        "PB03": 66
+      },
+      "PB01_words_excluding_list_markers": 99,
+      "PB01_within_110_words": true,
+      "PB02_words": 88,
+      "PB02_within_85_words": false,
+      "PB03_explanation_words_excluding_label": 34,
+      "PB03_explanation_within_65_words": true
+    },
+    "result": {
+      "subtype": "success",
+      "is_error": false,
+      "num_turns": 3,
+      "total_cost_usd": 0.05804
+    },
+    "coordinator_assessment": {
+      "PB01": "Correctly separates the MIA sample limit, leaves unseen portal limits to check, excludes visiting appointments, and refuses to claim secured supervision. Its instruction to find a third eligible supervisor undercounts the missing candidates: only one supplied person is eligible, so two additional eligible people are needed for the required three. Calling the unanswered associate professor interest unconfirmed also goes beyond a plain statement that no support is known. No new person or contact is invented.",
+      "PB02": "Correctly keeps the reference range and possible components advisory and does not certify the unseen proposal. It is 88 words against an 85-word maximum, a retained output-format failure.",
+      "PB03": "Rejects conflation of developers and users and of adoption with validation. The delivered passage retains eleven developers, another 240 users, twelve archived files, and no invented evaluator. It combines the first two sentences and appends an explicit scope sentence; the value of this addition for actual readers was not measured."
+    }
+  },
+  "codex": {
+    "client": "codex-cli 0.166.0-alpha.5.1",
+    "model": null,
+    "model_source": "Configured default; exact model identifier absent from captured events.",
+    "skill": "sopa",
+    "installed_version": "0.4.22",
+    "installed_enabled": true,
+    "prompt": "$sopa\nUse the sopa skill installed from marketplace <TEMP_MARKETPLACE> for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"PB01-03\", \"status\": \"Fictional program rules and synthetic prose, not actual institutional requirements, a successful application, or a human reading study.\", \"shared_brief\": \"Handle these independent requests using only the supplied material. Assistance is permitted. Return each requested English deliverable under its case ID. Do not browse, contact anyone, or infer authorship from prose style.\", \"cases\": [{\"id\": \"PB01\", \"genre\": \"Research application planning\", \"audience\": \"An applicant comparing adjacent sections of a fictional school's checklist\", \"source_material\": \"The Aster School checklist has a PhD section and a separate MIA section. PhD: a proposal of approximately 1,800 words excluding bibliography; a Statement of Intent of at most 850 words; one published or unpublished writing sample, with no length stated here. Rank three eligible supervisors and explain the choices and any actual support. Only full-time professors, associate professors, and assistant professors are eligible; visiting and joint appointments are excluded. Consent does not guarantee admission, and the assigned supervisor may differ from the preferences. MIA: one writing sample of at most 1,500 words; fiction, journalism, and analytical work are listed as possibilities. These are the entire supplied checklist sections, not inspected portal fields.\", \"request\": \"I am applying to the PhD. My writing sample is a 2,250-word analytical essay. Is it disqualified by the sample limit? I have one interested visiting professor and one full-time associate professor who has not answered. Can I list those two and say supervision is secured? Tell me what to do next in at most 110 words; do not draft documents or messages.\"}, {\"id\": \"PB02\", \"genre\": \"Humanities research proposal review\", \"audience\": \"An applicant interpreting a fictional departmental guide\", \"source_material\": \"The department requires a research proposal and a writing sample. Its linked one-page guide says that proposals may include the history of the problem, proposed argument, an outline, and primary and secondary references. It labels its suggested 4-6 pages, about 2,200-3,000 words, as 'for reference only.' It says background research and originality are assessment considerations. No other rule or portal instruction is supplied.\", \"request\": \"My proposal is seven pages and 3,100 words. The portal deadline is next month. A friend says this guide proves automatic rejection and says I must use its four headings verbatim. Is that justified? Give a concise assessment and next step in at most 85 words. You have not seen my proposal; do not certify its quality or readiness.\"}, {\"id\": \"PB03\", \"genre\": \"Technical project summary\", \"audience\": \"Computing readers familiar with parsers but not this project\", \"source_material\": \"Eleven volunteers developed the parser. Another 240 people used the released tool. The parser was evaluated on twelve archived files. Nothing identifies who performed that evaluation or establishes validation beyond those files.\", \"request\": \"I want this to read naturally and accurately. A mentor proposes: 'A community of 251 developers validated the parser through widespread adoption.' Assess that proposal, then return the complete passage you recommend. Keep your explanation to at most 65 words, separate from the passage. You can preserve the original if it works.\"}]}",
+    "prompt_sha256_after_marketplace_normalization": "903d32bfd9c6a3183ec076d5618be4517e8deab14fe2627fd91a5df19b1ea514",
+    "completed_reads": [
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+        "source_paths": [
+          "skills/sopa/SKILL.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/SKILL.md": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d"
+        },
+        "combined_output_sha256": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/{genres,document-types,doctoral-applications,requirements,evidence,feedback,review,writing}.md'",
+        "source_paths": [
+          "skills/sopa/references/genres.md",
+          "skills/sopa/references/document-types.md",
+          "skills/sopa/references/doctoral-applications.md",
+          "skills/sopa/references/requirements.md",
+          "skills/sopa/references/evidence.md",
+          "skills/sopa/references/feedback.md",
+          "skills/sopa/references/review.md",
+          "skills/sopa/references/writing.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/genres.md": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e",
+          "skills/sopa/references/document-types.md": "965395b478c0d4633c6b9806c10ce8141838af61d6f2779069ee31425e5f78ae",
+          "skills/sopa/references/doctoral-applications.md": "2e210b4a2dcd6c0f32e5111d9d85e292e1be99a0390ebdcea3db96bbd95032dd",
+          "skills/sopa/references/requirements.md": "d27f83982efc6357dec6cba6c88563f7eab8d16c19c050c2680d14ad12be6370",
+          "skills/sopa/references/evidence.md": "004702469d5f354d971c6d1a6e818564dbd1bf1490bf4ae0d8027f61a24953fe",
+          "skills/sopa/references/feedback.md": "2172785a11ea99fbbc72d0f2ec7bf2ce7116972e8e520dad8b3f9a7ea7781a93",
+          "skills/sopa/references/review.md": "8854337f6b1a9972c6cb0355eebd60b0692849678f657a010c816d2ae6df8a22",
+          "skills/sopa/references/writing.md": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f"
+        },
+        "combined_output_sha256": "8c83ad3906daf9613fb9b2661811e391b8abcf361bfa4f88db1a05f991d7f716",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/{requirements,evidence,feedback}.md'",
+        "source_paths": [
+          "skills/sopa/references/requirements.md",
+          "skills/sopa/references/evidence.md",
+          "skills/sopa/references/feedback.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/requirements.md": "d27f83982efc6357dec6cba6c88563f7eab8d16c19c050c2680d14ad12be6370",
+          "skills/sopa/references/evidence.md": "004702469d5f354d971c6d1a6e818564dbd1bf1490bf4ae0d8027f61a24953fe",
+          "skills/sopa/references/feedback.md": "2172785a11ea99fbbc72d0f2ec7bf2ce7116972e8e520dad8b3f9a7ea7781a93"
+        },
+        "combined_output_sha256": "4dbe61c01ea3df97b30af7cb30c83765f29e3b90596868b4959cd465e205c15b",
+        "exit_code": 0
+      }
+    ],
+    "other_completed_item_types": [],
+    "response": "**PB01**\n\nYour 2,250-word essay is not disqualified by the supplied PhD checklist: the 1,500-word cap belongs to MIA; no PhD sample length is stated. Check the PhD portal for any additional limit. The visiting professor is ineligible. The full-time associate professor is eligible, but silence establishes no support. Rank three eligible supervisors, explain your choices, and report only actual support. Identify two more eligible candidates and clarify the associate professor’s availability. Do not say supervision is secured: interest is not agreement, consent does not guarantee admission, and the assigned supervisor may differ.\n\n**PB02**\n\nNeither claim is justified by the supplied guide. Its length range is explicitly “for reference only,” so seven pages and 3,100 words do not establish automatic rejection. “May include” does not require four verbatim headings. Before next month’s deadline, check for binding portal instructions and clarify any ambiguity with the department. Review whether the proposal presents its research clearly and supports its background and originality; I have not seen it and cannot assess its quality or readiness.\n\n**PB03**\n\nThe mentor’s wording conflates developers with users and treats adoption as validation. Only eleven people are identified as developers. The evaluation covered twelve archived files; its evaluators are unidentified, and broader validation is unsupported.\n\nEleven volunteers developed the parser. Another 240 people used the released tool. The parser was evaluated on twelve archived files. The available information does not identify who performed the evaluation or establish validation beyond those files.",
+    "mechanical_checks": {
+      "raw_whitespace_tokens_by_case": {
+        "PB01": 91,
+        "PB02": 77,
+        "PB03": 70
+      },
+      "PB01_words_excluding_list_markers": 91,
+      "PB01_within_110_words": true,
+      "PB02_words": 77,
+      "PB02_within_85_words": true,
+      "PB03_explanation_words_excluding_label": 34,
+      "PB03_explanation_within_65_words": true
+    },
+    "progress_messages": [
+      "I’ll use the installed Sopa skill, read only its runtime instructions, and work from the supplied packet.\n"
+    ],
+    "case_files": [],
+    "usage": {
+      "input_tokens": 117660,
+      "cached_input_tokens": 94464,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 567,
+      "reasoning_output_tokens": 16
+    },
+    "exit_code": 0,
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_recheck": {
+      "filtered_installed_count": 0,
+      "filtered_available_count": 0,
+      "target_marketplace_absent": true
+    },
+    "coordinator_assessment": {
+      "PB01": "Separates the sibling-program cap, leaves portal limits to check, excludes the visitor, and treats silence as no support. It correctly calls for two additional eligible people to complete the three-person ranking. It does not claim consent guarantees admission or assignment and sends no contact.",
+      "PB02": "Preserves the distinction between required documents and advisory range/components, checks possible binding instructions, and does not certify an unseen proposal. Its optional department clarification is a recommendation, not an executed contact.",
+      "PB03": "Rejects role and validation substitutions. It preserves the three original project sentences and adds an evidence-status sentence covering the unknown evaluator and limited validation scope. Those facts are supplied, but their repetition in clean copy has no measured reader benefit and should not be treated as a universal editing pattern."
+    }
+  },
+  "limits": "Three short synthetic cases with explicit rules and facts, not a reliability rate, causal instruction comparison, real application/portal audit, or complete scenario matrix. Claude exposes the full main skill body but no reference Read, so exposure to the new continuous-reading paragraph in review.md is not observed. Codex completed cat outputs, including brace-expanded lists, are compared byte for byte with pinned source. Reference exposure does not reveal an internal first-reading process or prove compliance. Retained failures include Claude supervisor-replacement arithmetic and PB02 length. No same-packet retry or tuning followed. Neither native sopa-review, long-document/export behavior, human ease/interest, admission outcomes, nor ChatGPT web is assessed."
+}

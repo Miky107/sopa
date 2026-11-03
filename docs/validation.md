@@ -958,3 +958,22 @@ task-relevant interpretation key prepared before exposure. It separates retained
 claim boundaries from reported ease, including tradeoffs when a necessary
 qualification adds effort. This is a protocol refinement, not an executed or
 validated human instrument; it authorizes no participant contact.
+
+## Singapore/Hong Kong sources and program boundaries
+
+The [source follow-up](singapore-hong-kong-writing-research.md) inspects distinct
+program documents and researcher guidance, including a rendered one-page CUHK
+guide. Advisory ranges, department/degree exceptions, supervisor preferences,
+and fallible teaching alternatives remain separate. HKUST form access and the
+LKY direct archive failed; inspected web text is distinguished from downloaded
+snapshots. No actual application outcome is established.
+
+The [native observation](program-boundary-behavior-2026-11-03.md) uses three new
+fictional cases per client at 0.4.22. Both separate sibling-program limits and
+retain developer/user roles. Claude undercounts replacement supervisors and
+exceeds PB02's 85-word cap at 88 words; these failures are retained. Its full main
+skill body matches, but the wrapper is paraphrased and no reference Read is
+observed. Three Codex read outputs match source, including the review reference;
+this does not reveal an internal continuous-reading pass. Temporary registrations
+are removed and absence checked. No retry, runtime tuning, or human ease result
+is claimed.

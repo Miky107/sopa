@@ -156,7 +156,8 @@ The shared [doctoral](../skills/sopa/references/doctoral-applications.md),
 [writing](../skills/sopa/references/writing.md) references already carry these
 principles. The separate [synthetic packet](../evals/fixtures/program-boundary-packet.json)
 exercises route boundaries, advisory limits, and meaning-preserving editing;
-its evaluation plan is not an executed result or evidence of human reading ease.
+the [native observation](program-boundary-behavior-2026-11-03.md) records actual
+outputs and retained failures separately. Neither establishes human reading ease.
 
 ## Access and evidence limits
 
