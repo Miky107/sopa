@@ -29,6 +29,16 @@ format and file size, references and submission ownership, funding conditions,
 evaluation criteria, AI/translation/editing policies, and allowed supplements.
 Record absence of a policy as unknown, not as permission or a prohibition.
 
+Record anonymity and identity rules per document and review stage. A named CV,
+administrative cover, or portal field can coexist with an anonymous proposal.
+Distinguish the applicant's identity from required supervisor names and cited
+authors. Follow the actual treatment of self-citations; do not erase attribution
+or required names under a blanket anonymity rule. Inspect direct and indirect
+identity cues, filenames, properties, comments, and tracked revisions when tools
+permit. Mark uninspected artifact checks pending; clean visible text alone does
+not establish an anonymous export. Preserve an internal evidence/ownership record
+outside reviewer-facing copy where persistence is authorized.
+
 For form fields, distinguish words, character units, and bytes. Record
 whether spaces, line breaks, citations, and labels count. A rough word equivalent
 does not replace a byte limit. When measuring bytes locally, name the encoding

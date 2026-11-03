@@ -125,6 +125,14 @@ actual call. They do not require a doctoral admission route, one type of evidenc
 or a finished protocol. Keep project outputs distinct from the knowledge or
 practical outcome they are meant to support.
 
+For practice-led or artistic research, establish the route's actual creative and
+written components. Explain what the making investigates and how selected
+creative choices, documentation, or reflection relate to the question and
+proposed contribution. A plot synopsis or portfolio inventory alone may leave
+that relation unclear. Do not invent completed artistic work, findings, or an
+experimental method to make the project sound scholarly. Keep a motivation
+letter, academic sample, portfolio, and research proposal distinct when requested.
+
 ## Packet coherence and exports
 
 Assign each document a job. Maintain a common factual account while allowing
