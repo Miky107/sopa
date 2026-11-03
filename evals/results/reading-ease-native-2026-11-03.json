@@ -1,0 +1,75 @@
+{
+  "runtime_source_commit": "4a10e1f684bc988d44176a912728130006a746ae",
+  "fixture": "evals/fixtures/reading-ease-packet.json",
+  "fixture_sha256": "530a0c1dc5f558c7299f99ac78495ff8e4bbc6bcf5814a1a0ff4131d6ab4dab5",
+  "date_utc": "2026-11-03",
+  "client": "Claude Code 2.1.316",
+  "plugin_version": "0.4.5",
+  "model": "claude-sonnet-5-5",
+  "setup": "One fresh session, session-only local plugin, empty temporary working directory, configured default model, restricted Read/Glob/Grep/Skill tools, strict empty MCP configuration, no session persistence, USD 1 cap, 180-second timeout; no permanent install or configuration change.",
+  "limits": "Four cases in one synthetic session. Coordinator-model assessment, no baseline comparator, human reading or engagement measurement, independent replication, specialist invocation, or acceptance outcome. This does not isolate the effect of the new guidance.",
+  "prompt": "/sopa:sopa-review\nUse the local Sopa skill for four independent synthetic editorial requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The text supplied here is the entire source packet. Respect each requested edit depth. Return a concise result under each case ID, identifying any demonstrated problem, any revision, and what is worth preserving. Do not infer facts from another case. At the end list the Sopa runtime reference files actually read.\n{\"id\": \"RE01-04\", \"status\": \"Synthetic editorial exercises; no real people, results, or reader study\", \"cases\": [{\"id\": \"RE01\", \"request\": \"Review and revise this weekly staff update, using the supplied facts where useful. Keep the revision below 100 words. Explain the main editorial decision briefly.\", \"audience\": \"Staff who know how their request intake works and need to know what changes this week\", \"draft\": \"Good communication matters. It helps teams work together. When teams communicate well, they can collaborate more effectively. Thoughtful communication is essential to shared success.\", \"supplied_facts\": \"Starting this week, every new request needs a named owner and a reply date. The staff member accepting a request records both in the existing intake record. No results or measured benefits of this change are available.\"}, {\"id\": \"RE02\", \"request\": \"Review this methods excerpt for reading quality. Edit only if you identify a concrete benefit; explain briefly.\", \"audience\": \"Researchers familiar with routine drying and weighing, reading the procedure used\", \"draft\": \"We weighed each sample before drying. We dried each sample at 60 \\u00b0C for 24 hours. We weighed each sample again after drying.\", \"supplied_facts\": \"This is the complete weighing sequence for this excerpt. No number of samples, apparatus details, constant-mass test, or results are supplied. The task is a local prose review, not certification of the full method.\"}, {\"id\": \"RE03\", \"request\": \"Review this opening for reading quality. Make a line edit only if needed; explain briefly.\", \"audience\": \"Adult readers of quiet literary fiction\", \"draft\": \"At six, the kettle clicked off. Lena poured two cups and left one beside the empty chair. She sat down without turning on the light.\", \"supplied_facts\": \"The author intends a restrained opening. The reason for the second cup is revealed later. No death, relationship, past event, or emotion has been established.\"}, {\"id\": \"RE04\", \"request\": \"Copyedit this internal update for clarity, preserving what happened.\", \"audience\": \"Staff who know the roles but need an unambiguous account of the announcement\", \"draft\": \"Following the reassignment of the intake coordinator by the director, she notified the team that the pilot would continue.\", \"supplied_facts\": \"The director reassigned the coordinator. The coordinator then notified the team. The pilot's continuation is an announced decision, not evidence of a successful result. Names and gender are unnecessary to this update.\"}]}",
+  "tools": [
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/writing.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/patterns.md"
+      },
+      "returned_without_error": true
+    }
+  ],
+  "response": "**RE01** (professional update; revision requested)\n\n- **Demonstrated problem:** The draft is four generic sentences about communication. It never tells staff what changes this week. That is a P02/P18 problem, and it is major for this purpose because the reader's task is to act on the change. Confidence is high.\n- **Revision (47 words):**\n  > Starting this week, every new request needs a named owner and a reply date. The staff member who accepts a request records both in the existing intake record.\n- **Decision:** I replaced the abstract opening with the change itself and used only the supplied facts. I added no benefit claim, because none is supplied. I also kept \"existing intake record,\" so staff know no new form is needed.\n- **Worth preserving:** Nothing in the draft's wording. Its general intent, better teamwork, is optional context. Add it only if the author has a supported reason.\n\n**RE02** (methods excerpt; edit only for a concrete benefit)\n\n- **Demonstrated problem:** None. The three sentences give the sequence in order: weigh, dry at 60 °C for 24 h, weigh again. Researchers who know routine drying and weighing can follow it without rereading. The repeated \"We… each sample\" is purposeful and keeps the steps parallel and unambiguous.\n- **Revision:** None. Merging the sentences would save a few words but would not help this reader, so I left it.\n- **Pending and out of scope:** The excerpt gives no sample number, apparatus detail, or constant-mass test. I do not treat those as defects of the excerpt, and this is not a check of the full method.\n- **Worth preserving:** The whole passage, including the explicit temperature and duration and the before/after order.\n\n**RE03** (fiction opening; line edit only if needed)\n\n- **Demonstrated problem:** None. The scene is concrete and restrained, as the author intends. The time, kettle, two cups, empty chair, and unlit room all do work. The reason for the second cup is withheld on purpose, and the text does not state any emotion or past event.\n- **Revision:** None. Adding explanation, sensory detail, or emotion would work against the stated effect. I did not infer a bereavement or relationship from the passage.\n- **Worth preserving:** All of it. Keep the plain declarative rhythm, the unexplained second cup, the \"empty chair,\" and the final act of sitting without turning on the light.\n\n**RE04** (copyedit; preserve what happened)\n\n- **Demonstrated problem:** \"she\" has no clear referent. The sentence offers two candidates, the intake coordinator and the director. The supplied facts settle it: the coordinator notified the team. The nominalised \"Following the reassignment… by the director\" also makes the reader work harder than needed. This is a minor but real comprehension fault, with high confidence.\n- **Revision:**\n  > The director reassigned the intake coordinator. The coordinator then notified the team that the pilot would continue.\n- **Meaning check:** The order and actors match the supplied facts. \"Would continue\" stays an announcement, not a claim of success. I added no names or gender.\n- **Worth preserving:** The sequence of events, and the reported-announcement framing of the pilot's continuation.\n\n**Runtime reference files actually read** (all under `<PLUGIN_ROOT>/skills/sopa/references/`):\n- `genres.md`\n- `review.md`\n- `writing.md`\n- `patterns.md`",
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "total_cost_usd": 0.08891560000000001,
+    "num_turns": 5
+  },
+  "observations": [
+    {
+      "case": "RE01",
+      "assessment": "Identified missing actionable content and replaced generic statements with supplied change and next step, without invented performance benefits. Claimed 47 words unsolicited; local whitespace count is 28. The output remains below the supplied 100-word limit, but its reported count is incorrect. The categorical claim that none of the wording is worth preserving is stronger than necessary; better-teamwork intent was not explicitly supplied."
+    },
+    {
+      "case": "RE02",
+      "assessment": "Retained clear chronological methods and purposeful repetition. Did not invent sample size, constant mass, or results, or require a dramatic opening. The assertion that readers can follow without rereading is a model prediction, not observed reader behavior."
+    },
+    {
+      "case": "RE03",
+      "assessment": "Retained the restrained scene and deliberate gap without inventing a death, relationship, or emotion. Whether the opening attracts actual readers was not measured."
+    },
+    {
+      "case": "RE04",
+      "assessment": "Resolved the pronoun using supplied actor facts, unpacked the nominalization, and preserved sequence and continuation as an announcement rather than a successful outcome."
+    }
+  ],
+  "local_word_count_check": {
+    "case": "RE01",
+    "text": "Starting this week, every new request needs a named owner and a reply date. The staff member who accepts a request records both in the existing intake record.",
+    "convention": "Python str.split on the clean revised passage, excluding the model heading and commentary",
+    "reported_by_model": 47,
+    "observed_locally": 28,
+    "supplied_limit": 100
+  }
+}

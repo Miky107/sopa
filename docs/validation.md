@@ -245,3 +245,21 @@ cross-model comparison, human evaluation, universal reference-loading guarantee,
 or full execution of the designed scenario sets. Earlier 0.4.4 notes about the
 absence of a subsequent native check are historical; this later run establishes
 only the specific behavior recorded here.
+
+## Reading ease and reader interest: version 0.4.5
+
+The [evidence follow-up](reading-ease-evidence.md) separates comprehension,
+experienced ease, interest, author judgments, and formula-based proxies. Runtime
+review now asks what a passage adds even when it is easy to decode, while
+preserving purposeful technical writing, quiet scenes, and deliberate gaps.
+
+The [native pilot](reading-ease-behavior-2026-11-03.md) records four synthetic
+requests in one fresh Claude session. It loaded the relevant runtime references,
+replaced generic statements with actionable supplied facts, preserved two
+effective passages, and repaired an ambiguous actor. It also volunteered an
+incorrect word count, retained in the record. This is not human-reader evidence
+or a causal test of the added guidance. Cross-client and human evaluation of
+this specific distinction remain pending.
+
+Package validation, nine unit tests, both Skill Creator checks, and distribution
+build pass. The fixtures are explicitly synthetic and contain no personal case.
