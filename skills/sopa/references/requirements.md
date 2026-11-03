@@ -81,6 +81,12 @@ Do not perform a restricted operation indirectly through tailored planning
 questions, fill-in templates, or paragraph-order prompts. When only procedure
 and grammar help are permitted, keep assistance within those operations.
 
+When permitted assistance requires disclosure, establish the required records
+before work begins: these may include tools, exact prompts, operations, supplied
+data, or retained passages. Keep required records in the author's authorized
+workspace, outside the plugin. Do not invent missing exact records or certify
+a complete history from a partial conversation. Report consequential gaps.
+
 Prefer the current official call, application portal, department and funder
 pages. Read linked PDFs and relevant FAQs. Program-specific instructions may
 differ from general admissions advice. Compare authority, cycle, and scope before

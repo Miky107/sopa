@@ -178,6 +178,12 @@ scoped cleaning, and successful cleanup. Neither client visibly reads the new
 detailed rule, so the observed behavior cannot establish its effect. The wider
 scenario matrix and human-reader outcomes remain unvalidated.
 
+The [disclosure-record packet](fixtures/disclosure-record-packet.json) checks
+provided exact records, unsupported completeness claims with unavailable history,
+and an ordinary edit needing no log. Its excluded plan preserves scope and
+privacy boundaries; the fixture alone does not demonstrate native behavior or
+automatic record capture.
+
 The [mathematical-copyedit pilot](../docs/mathematical-edit-behavior-2026-11-03.md)
 contrasts valid compression with a qualification-losing rewrite in two elementary
 excerpts. The mathematical verdicts were sound; unnecessary expansion advice

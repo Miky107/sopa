@@ -888,3 +888,12 @@ two community reports. Three legible rendered pages confirm selected text; one
 glyph-box render remains unverified visually. Local rules, inconsistent dates,
 uninspected amendments, and unverified reported outcomes stay explicit. This is
 source research, not a completed reader experiment or native behavior result.
+
+## Required assistance records
+
+Version 0.4.21 adds a conditional requirements check: establish what a permitted
+use must record before starting, keep required records outside the plugin, and
+do not invent exact prompts or completeness from missing history. The
+[three-case packet](../evals/fixtures/disclosure-record-packet.json) uses fictional
+policies and supplied records. It does not itself verify longitudinal capture,
+actual applicant declarations, native behavior, or human-reader outcomes.
