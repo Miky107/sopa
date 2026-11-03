@@ -808,3 +808,14 @@ wording tensions, and uninspected artifacts remain explicit. These are not
 admitted-essay outcomes, observed student revisions, or human-reader results.
 Existing runtime rules already address the transferable criteria; this source
 pass does not change the plugin version or claim new behavioral validation.
+
+## German mentor guidance and technical checks on a teaching revision
+
+The [source follow-up](german-writing-mentors.md) reads selected Black and
+Grubmüller guidance, Heidelberg course exercises, and CVPR 2026 reviewer criteria.
+Rendered PDF inspection confirms the displayed exponent and the workbook's
+replacement-table layout. Exact rational arithmetic checks the local intensity
+power while preserving the valid fixed-intensity mass conclusion. This is
+coordinator source analysis, not a Sopa response or a physical-model validation.
+Advice scope, procedural-role differences, and contradictory policy wording
+remain explicit. No runtime version change or new native/human outcome is claimed.

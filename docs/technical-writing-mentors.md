@@ -6,6 +6,10 @@ Accessed 3 November 2026 UTC. These researcher/lab sources extend the
 guidance, not controlled studies of reading ease, acceptance, or reviewer behavior.
 An author's standing does not make every prescription applicable to every genre.
 
+The [German mentor and course follow-up](german-writing-mentors.md) adds Black,
+Grubmüller, a Heidelberg workbook, and a comparison with actual venue criteria.
+It includes a locally checked algebra discrepancy in a teaching revision.
+
 ## Sources actually inspected
 
 | Source | Inspected content and access | Bounded use |
