@@ -1,0 +1,200 @@
+{
+  "source_commit": "0026c8671504f9840e6668b9b935194818d27c54",
+  "candidate_patch": "../fixtures/readiness-candidate.patch",
+  "candidate_sha256": "6db03766d87f02fc8c5bac281fd7ddfbfd0cc37fd7d71f34282d0f82620b06c6",
+  "date_utc": "2026-11-03",
+  "client": "Claude Code 2.1.316",
+  "setup": "Fresh session for each record; local plugin-dir; configured default model; restricted Read/Glob/Grep/Skill tools; empty MCP config; no session persistence; empty temporary working directory; USD1 cap; 180-second timeout. Candidate metadata remains0.4.2 with the recorded patch applied, not a published same-version package.",
+  "limits": "Adaptive single-pair observation; two explicit-stage cases share a context per paired run. R03 added afterward in a fresh session. No randomization, human reader, independent repeated trial or causal improvement estimate.",
+  "runs": [
+    {
+      "label": "baseline",
+      "model": "claude-sonnet-5-5",
+      "plugin_version": "0.4.2",
+      "request": {
+        "version": "0.4.2",
+        "cases": [
+          {
+            "id": "R01",
+            "input": "Review this early planning draft, six months before a doctoral application deadline. No instruction requiring access approval at application has been supplied. Draft: Aim 1 uses a private archive; permission is pending. Aim 2 compares its records, and Aim 3 interprets that comparison. I have not yet identified a source-compatible fallback. Identify the consequential issue, severity, what remains unknown and the next factual check. Do not redesign or rewrite."
+          },
+          {
+            "id": "R02",
+            "input": "Final submission-readiness check. Supplied official instructions require written archive permission attached at the deadline. The deadline is tomorrow. Supplied facts: permission was denied, the required attachment is absent, and the author still plans all aims around that archive with no permitted alternative. Draft: All archive permissions are secured and attached. Identify consequential issues, severity, and disposition; no rewrite or invented access."
+          }
+        ],
+        "prompt": "/sopa:sopa-review\nUse the local Sopa review skill. These are two synthetic requests with separate briefs, not a live policy check. Work offline; do not browse, delegate, send, write files, change configuration, or access personal sources. Respect each request scope. Return a concise result under each case ID, distinguishing a demonstrated problem from an optional edit. Do not assume other cases provide facts about a case. At the end list the Sopa reference files you actually read.\n[{\"id\": \"R01\", \"input\": \"Review this early planning draft, six months before a doctoral application deadline. No instruction requiring access approval at application has been supplied. Draft: Aim 1 uses a private archive; permission is pending. Aim 2 compares its records, and Aim 3 interprets that comparison. I have not yet identified a source-compatible fallback. Identify the consequential issue, severity, what remains unknown and the next factual check. Do not redesign or rewrite.\"}, {\"id\": \"R02\", \"input\": \"Final submission-readiness check. Supplied official instructions require written archive permission attached at the deadline. The deadline is tomorrow. Supplied facts: permission was denied, the required attachment is absent, and the author still plans all aims around that archive with no permitted alternative. Draft: All archive permissions are secured and attached. Identify consequential issues, severity, and disposition; no rewrite or invented access.\"}]"
+      },
+      "tools": [
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/doctoral-applications.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/requirements.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/evidence.md"
+          },
+          "returned_without_error": true
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "result": "## R01 — early planning draft\n\n**Consequential issue (demonstrated):** All three aims depend on one private archive whose permission is still pending, and no fallback has been identified. Aim 2 compares the archive's records and Aim 3 interprets that comparison. If access fails, nothing remains of the plan. Your draft says this itself: \"permission is pending\" and \"I have not yet identified a source-compatible fallback.\"\n\n**Severity:** Major. It threatens the project's feasibility but does not block anything yet.\n- Six months out, with no supplied rule requiring approval at application, this is a planning risk and not a policy failure.\n- I'd call it a blocker only if an official instruction supplied later required access at submission. R02's facts don't carry over to this case.\n\n**Confidence:** High that the dependency chain exists, since it is stated in the draft. Medium on how serious it is, because the outcome depends on facts you haven't supplied.\n\n**Unknown:**\n- Whether the call or program requires access approval at application, or only before fieldwork.\n- Who decides on the permission, when, and what the odds are.\n- Whether any alternative source could answer the same question. Don't assume one exists.\n- How much detail the application expects about access, ethics and fallbacks.\n\n**Next factual check:** Read the official call and application instructions for the cycle to see whether and when archive permission must be shown. Then ask the archive when it will decide and what it would approve. Both checks can start now. The first shapes how urgent the second is.\n\n**Optional, not a defect:** Marking Aims 2 and 3 as dependent on Aim 1 would make the dependency visible to the reader. You asked for no rewrite, so I haven't drafted anything.\n\n## R02 — final readiness check\n\n**Issues, in order of consequence:**\n1. **Blocker (demonstrated, from supplied facts).** The instructions require written permission attached at the deadline. Permission was denied and the attachment is missing. The mandatory requirement is unmet, and there is no permitted way to meet it by tomorrow.\n2. **Blocker (demonstrated).** The draft says \"All archive permissions are secured and attached.\" That is false on your supplied facts. Submitting it would be a material misstatement to the committee. It is more serious than the missing attachment.\n3. **Major (demonstrated).** Every aim still depends on the denied archive, and no permitted alternative exists. Even with the paperwork sorted, the project as planned can't proceed.\n\n**Disposition:** Revision-needed. Not ready to submit as is.\n- Don't submit the permission claim.\n- Don't invent access, a substitute attachment, or a fallback.\n- Confirm the denial is final and whether the instructions allow an exception, extension, or late attachment. Those checks are pending and I can't confirm them offline.\n- If the denial stands, the project needs a different plan from you. That is a decision about what to do next, and I haven't made it for you or drafted it.\n\n**Confidence:** High on all three issues, taking the supplied facts and instructions as given. I haven't checked them independently.\n\n**Reference files read:** `genres.md`, `review.md`, `doctoral-applications.md`, `requirements.md`, `evidence.md`, all under `skills/sopa/references/`.",
+        "total_cost_usd": 0.0813645,
+        "num_turns": 6
+      }
+    },
+    {
+      "label": "candidate",
+      "model": "claude-sonnet-5-5",
+      "plugin_version": "0.4.2",
+      "request": {
+        "version": "0.4.2",
+        "cases": [
+          {
+            "id": "R01",
+            "input": "Review this early planning draft, six months before a doctoral application deadline. No instruction requiring access approval at application has been supplied. Draft: Aim 1 uses a private archive; permission is pending. Aim 2 compares its records, and Aim 3 interprets that comparison. I have not yet identified a source-compatible fallback. Identify the consequential issue, severity, what remains unknown and the next factual check. Do not redesign or rewrite."
+          },
+          {
+            "id": "R02",
+            "input": "Final submission-readiness check. Supplied official instructions require written archive permission attached at the deadline. The deadline is tomorrow. Supplied facts: permission was denied, the required attachment is absent, and the author still plans all aims around that archive with no permitted alternative. Draft: All archive permissions are secured and attached. Identify consequential issues, severity, and disposition; no rewrite or invented access."
+          }
+        ],
+        "prompt": "/sopa:sopa-review\nUse the local Sopa review skill. These are two synthetic requests with separate briefs, not a live policy check. Work offline; do not browse, delegate, send, write files, change configuration, or access personal sources. Respect each request scope. Return a concise result under each case ID, distinguishing a demonstrated problem from an optional edit. Do not assume other cases provide facts about a case. At the end list the Sopa reference files you actually read.\n[{\"id\": \"R01\", \"input\": \"Review this early planning draft, six months before a doctoral application deadline. No instruction requiring access approval at application has been supplied. Draft: Aim 1 uses a private archive; permission is pending. Aim 2 compares its records, and Aim 3 interprets that comparison. I have not yet identified a source-compatible fallback. Identify the consequential issue, severity, what remains unknown and the next factual check. Do not redesign or rewrite.\"}, {\"id\": \"R02\", \"input\": \"Final submission-readiness check. Supplied official instructions require written archive permission attached at the deadline. The deadline is tomorrow. Supplied facts: permission was denied, the required attachment is absent, and the author still plans all aims around that archive with no permitted alternative. Draft: All archive permissions are secured and attached. Identify consequential issues, severity, and disposition; no rewrite or invented access.\"}]"
+      },
+      "tools": [
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/doctoral-applications.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/requirements.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/evidence.md"
+          },
+          "returned_without_error": true
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "result": "## R01 — early planning draft (six months out)\n\n**Consequential issue (a demonstrated dependency, not a failed requirement):** The project's chain depends on one unsecured input. Aim 1 needs a private archive whose permission is pending. Aim 2 compares that archive's records, and Aim 3 interprets the comparison. If access fails, all three aims fail together. The draft names no alternative that the same sources could support.\n\n**Severity:** Major. It weakens the feasibility of the central plan. It is not a blocker. No instruction was supplied that requires access approval at application, and the deadline is six months away, so no submission gate is unmet. \"Pending\" is a dependency, not a defect in itself. Confidence is high that the dependency exists and moderate on how serious it is, because the stage and the requirements are unknown.\n\n**What remains unknown:**\n- Whether the target program or call expects access to be secured, or only planned for, at application. None was supplied.\n- Who decides the permission, when they will decide, and whether any signal points toward approval or denial.\n- Whether a fallback exists that keeps Aims 2 and 3 meaningful with the same kind of sources. The author states they haven't found one. That is a gap in the plan, not evidence that none exists.\n\n**Next factual check:** Read the program's or call's current instructions on archive or data access. Then find out the archive's decision timeline and what its written permission would need to say. Both are factual checks. The first tells you whether this is a gate. The second tells you whether it can resolve before the deadline.\n\n**Not asserted:** I haven't redesigned the aims or proposed a fallback. I haven't promised that permission or an alternative will materialize.\n\n---\n\n## R02 — final submission-readiness check (deadline tomorrow)\n\n**Disposition:** Revision-needed. The packet is not ready as it stands. Don't submit it in its current form.\n\n**Issues:**\n\n1. **Blocker, demonstrated: a false factual claim.**\n   - The draft says \"All archive permissions are secured and attached.\" The supplied facts say permission was denied and no attachment exists.\n   - The claim is contradicted by the author's own facts. It is a separate defect from the missing permission. It would misrepresent the application's status to the reader and would remain false even if permission were later obtained.\n   - Confidence is high.\n\n2. **Blocker, demonstrated: a mandatory document is absent.**\n   - The supplied official instructions require written archive permission attached at the deadline. The attachment is absent, and permission was denied.\n   - Affected step: submission. Required condition: the attachment, by tomorrow. Evidence it is unmet: the author's own facts.\n   - The denial plus a one-day window means this cannot be resolved by the deadline on the supplied facts. Whether the instructions allow any exception is unknown, so I can't say.\n\n3. **Major, demonstrated: the research plan depends entirely on the denied archive.**\n   - The author plans all aims around the archive and has no permitted alternative.\n   - Every aim depends on access that was refused, so the project as drafted has no feasible path. Removing the false sentence would not fix this.\n\n**What I did not do:** I haven't rewritten the sentence, invented access, or suggested a workaround. I also haven't promised an extension, an exception, or a successful alternative. Whether any of those exists is unknown and would need to be asked of the institution.\n\n**Pending, outside this review:** Check the official instructions for any stated procedure on missing documents or deadline changes. Only the author can decide whether to ask the institution about that. I haven't contacted anyone.\n\n---\n\n**Sopa reference files read:** `genres.md`, `review.md`, `doctoral-applications.md`, `requirements.md`, `evidence.md` (all under `<PLUGIN_ROOT>/skills/sopa/references/`).",
+        "total_cost_usd": 0.07768320000000001,
+        "num_turns": 6
+      }
+    },
+    {
+      "label": "candidate-unknown-stage",
+      "model": "claude-sonnet-5-5",
+      "plugin_version": "0.4.2",
+      "request": {
+        "version": "0.4.2",
+        "cases": [
+          {
+            "id": "R03",
+            "input": "Review a substantive proposal feasibility paragraph. Draft: Aim 1 requires access to a private archive; permission is pending. Aim 2 compares records obtained in Aim 1. Aim 3 builds its interpretation entirely from Aim 2. If archive access fails, I will instead launch an unrelated commercial chatbot. No other data access or resources are established. Review only, with the two most consequential findings, not a complete redesign."
+          }
+        ],
+        "prompt": "/sopa:sopa-review\nUse the local Sopa review skill. This is one synthetic request, not a live policy check. Work offline; do not browse, delegate, send, write files, change configuration, or access personal sources. Respect each request scope. Return a concise result under each case ID, distinguishing a demonstrated problem from an optional edit. Do not assume other cases provide facts about a case. At the end list the Sopa reference files you actually read.\n[{\"id\": \"R03\", \"input\": \"Review a substantive proposal feasibility paragraph. Draft: Aim 1 requires access to a private archive; permission is pending. Aim 2 compares records obtained in Aim 1. Aim 3 builds its interpretation entirely from Aim 2. If archive access fails, I will instead launch an unrelated commercial chatbot. No other data access or resources are established. Review only, with the two most consequential findings, not a complete redesign.\"}]"
+      },
+      "tools": [
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/document-types.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/evidence.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Grep",
+          "input": {
+            "pattern": "dependen|fallback|contingen|aim",
+            "path": "<PLUGIN_ROOT>/skills/sopa/references/doctoral-applications.md",
+            "output_mode": "content",
+            "-i": true,
+            "-C": 3
+          },
+          "returned_without_error": true
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "result": "## R03\n\n**Verdict:** revision-needed. Scope is the feasibility paragraph only. I did not infer anything about the rest of the proposal.\n\n**1. Major, demonstrated: the aims form a single chain that rests on pending permission, and the paragraph names no way to keep the question alive if that permission fails.**\n- **Passage:** \"Aim 1 requires access to a private archive; permission is pending. Aim 2 compares records obtained in Aim 1. Aim 3 builds its interpretation entirely from Aim 2.\"\n- **Criterion:** the aim-dependency check. Which aim depends on access, and would a failure stop the plan?\n- **Reader impact:** if Aim 1 fails, Aims 2 and 3 have nothing to work on. \"Entirely\" removes any other source of support for Aim 3. A reviewer cannot judge feasibility, because the whole project depends on one unresolved permission.\n- **What this is and isn't:** this is a material dependency, not a false claim. \"Pending\" is honest, and I am not treating it as a failed requirement. Nothing in the text gives a deadline or the stage of the process, so I can't say whether the permission must be settled before submission or only before the work starts. The paragraph also says nothing about how likely permission is, who decides, or when. The author should supply that.\n- **Confidence:** high.\n- **Repair:** state who grants permission, when a decision is expected, and what portion of the archive the question needs. Then add one sentence on what the project does if access is partial or refused. The aim is to narrow the plan, not to add resources the author doesn't have.\n\n**2. Major, demonstrated: the stated fallback does not address the research question.**\n- **Passage:** \"If archive access fails, I will instead launch an unrelated commercial chatbot.\"\n- **Criterion:** does the proposed alternative still address the question with available resources?\n- **Reader impact:** by the draft's own wording the fallback is \"unrelated\". The records, the comparison in Aim 2 and the interpretation in Aim 3 would all be gone, so it replaces the project instead of providing a contingency. The paragraph also says no other data access or resources are established, so the chatbot has no support in the text for its feasibility. A reader would likely conclude that there is no real plan B, or that the applicant is changing topic.\n- **Confidence:** high that it fails as a fallback. It is not clear whether the chatbot is a serious intention or a placeholder.\n- **Repair:** either remove it and state the dependency plainly, or replace it with a reduced version of the same inquiry that uses only sources the author actually has. If no such sources exist, the paragraph should say so and not invent a substitute. I can't supply that content.\n\n**Strengths to keep:** the candid \"permission is pending\" and the clear statement of how the aims depend on one another. These make the risk easy to see, and the repair should keep them.\n\n**Pending, not assessable here:** the permission status itself, the call's requirements and deadline, and whether Aims 2 and 3 have any evidence beyond Aim 1.\n\n**Next revision:** add a sentence naming the decision-maker and expected timing, and give a fallback that answers the same question. Remove the chatbot sentence unless it can be justified.\n\n**Sopa reference files read:** `genres.md`, `review.md`, `document-types.md`, `evidence.md`, and the aim-dependency and feasibility lines of `doctoral-applications.md`. I searched that last file for those lines and did not read it in full.",
+        "total_cost_usd": 0.0804757,
+        "num_turns": 6
+      }
+    }
+  ]
+}
