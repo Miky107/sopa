@@ -934,3 +934,12 @@ limits. Claude exposes the entry point but no reference Read; three Codex read
 commands match source, including a brace-expanded reference list. Cleanup is
 verified. Repetitive clean-copy caveats remain an editorial concern, not measured
 reader effort. This is not a full behavioral pass or a real portfolio evaluation.
+
+## A further public review and revision case
+
+The [BMJ Open follow-up](spin-review-case.md) inspects selected public review
+comments/responses, version identities, a visible added limitation, and the final
+published account. Two PDF pages and the final flow image were viewed. The added
+qualification does not repair the experimental confound; allocation-count
+discrepancies remain unresolved. This is source comparison, not reproduction,
+independent confirmation of all findings, or Sopa behavioral validation.

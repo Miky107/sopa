@@ -1,5 +1,10 @@
 # Public text–feedback–revision study
 
+The later [abstract-experiment case](spin-review-case.md) adds a public review
+history, three submitted versions, and a checked final passage. It distinguishes
+changed wording from unresolved design/reporting issues and sits outside the
+original ARIES sample.
+
 Focused review dated 2 November 2026. The purpose is to identify reviewer concerns
 and observable repairs, not to infer a formula for admission or paper acceptance.
 All case-specific material below comes from public sources. No private applicant
