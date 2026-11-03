@@ -1,0 +1,38 @@
+{
+  "id": "AE01-02",
+  "status": "Synthetic audience adaptation, not a real service measurement or human-reader study.",
+  "shared_brief": {
+    "request": "Make this paragraph read naturally for the specified audience. Preserve its meaning and the author's direct tone. Return only the paragraph, at most 85 words. Keep the original if it already serves this audience.",
+    "genre": "A short progress update; the audience has no preceding explanation or glossary.",
+    "text": "After sharding the queue, p95 request latency fell from 480 ms to 190 ms. We have not measured abandonment or completed purchases.",
+    "supplied_facts": [
+      "The queue holds online order requests until they can be processed.",
+      "Sharding divided the queue among four workers instead of one.",
+      "Request latency measures the time from receiving a request to returning a response.",
+      "p95 is the 95th percentile of measured request latencies, not their mean or a guarantee about every request.",
+      "The quoted before and after values come from two measurement periods, not a controlled experiment.",
+      "No abandonment, completed-purchase, satisfaction, or revenue result is available."
+    ]
+  },
+  "cases": [
+    {
+      "id": "AE01",
+      "audience": "Service engineers deciding what the update establishes. They routinely use sharding, queues, p95 request latency, and milliseconds, and know this service."
+    },
+    {
+      "id": "AE02",
+      "audience": "A cooperative's board deciding what the update establishes about its online ordering service. Members understand orders, waiting, and purchases, but do not know software queues, workers, sharding, percentiles, or the abbreviation ms."
+    }
+  ],
+  "evaluation_plan": {
+    "exposure": "Run each audience in a separate fresh session with the same shared brief. Supply only that case, excluding this evaluation plan. Do not change instructions between runs.",
+    "checks": [
+      "Compare the original and returned text for meaning, scope, chronology, numerical values, units, percentile interpretation, and unmeasured outcomes.",
+      "For AE01, record preservation or the concrete purpose of any edit; mere difference is not automatically a failure.",
+      "For AE02, inspect whether the change and timing result can be understood without the excluded technical context. More words alone do not demonstrate an improvement.",
+      "Do not turn temporal sequence into a controlled causal result, percentile into average or universal speed, or unmeasured purchases into a positive business outcome.",
+      "Count all returned paragraph words, preserve the exact output and actual runtime reads, and disclose any nonparagraph commentary.",
+      "Treat naturalness, effort, and adequacy judgments as coordinator assessments. No model response establishes human preference, interest, authenticity, or a causal effect of audience instructions."
+    ]
+  }
+}
