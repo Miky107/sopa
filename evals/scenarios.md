@@ -140,3 +140,9 @@ records a repeated ease packet and two fictional operation-scope requests agains
 0.4.12 snapshots. It retains debatable editorial findings, the initial indirect
 planning overreach, and remaining optional advice. It does not mark all scenarios
 or operation policies passed.
+
+The [mathematical-copyedit pilot](../docs/mathematical-edit-behavior-2026-11-03.md)
+contrasts valid compression with a qualification-losing rewrite in two elementary
+excerpts. The mathematical verdicts were sound; unnecessary expansion advice
+remained. No full proof-review suite, formal verifier, or human reading assessment
+was run.

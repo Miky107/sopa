@@ -496,3 +496,21 @@ response removed tailored planning questions and kept grammar correction, while
 still adding optional advice beyond the limited mode. These are partial observed
 changes, not proof of reliable compliance or human benefit. Earlier overreach
 remains visible. Archives were rebuilt after the final runtime clarification.
+
+## French routes and mathematical detail: version 0.4.12 unchanged
+
+The [French application comparison](french-application-research.md) adds IP Paris
+track stages/checklist ownership and Paris-Saclay application, HeaDS, and motivation
+form examples. Rendered checklist columns resolve a referee exception; historical
+calendar and metadata ambiguity remain explicit. The EDMH lead stays unverified.
+The [Tao/McCarthy comparison](technical-writing-mentors.md#mathematical-detail-and-economical-prose)
+adds audience-specific detail and economical-prose advice without adopting fixed
+punctuation, equation, or repetition bans. No runtime change follows merely from
+these sources.
+
+The [native mathematical-copyedit pilot](mathematical-edit-behavior-2026-11-03.md)
+accepted valid compression with continuity and caught a false almost-everywhere
+to everywhere change for measurable functions. It supplied a valid elementary
+counterexample and correction, while still offering nonessential expansion. This
+is a bounded editorial/reasoning observation, not formal verification or a human
+reading study. Package/link and fixture provenance checks pass.

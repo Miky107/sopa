@@ -1,0 +1,52 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "7bf45c19c92ac59a8ea626210cdc57c2273403bc",
+  "plugin_version": "0.4.12",
+  "client": "Claude Code 2.1.316",
+  "model": "claude-sonnet-5-5",
+  "fixture": "evals/fixtures/mathematical-edit-packet.json",
+  "fixture_sha256": "a647a0a98dc0a43c192fa7fb98e7387713dd20d8188fd1d43e6afa27a54fb52a",
+  "setup": "One fresh session, session-only local plugin, configured default model, restricted Read/Glob/Grep/Skill tools, strict empty MCP configuration, no session persistence, empty temporary working directory, USD 1 cap, 180-second timeout. Runtime unchanged; no permanent install or configuration edit.",
+  "prompt": "/sopa:sopa-review\nUse the local Sopa skill for two synthetic mathematical copyedits under the supplied shared brief. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Respect each requested edit depth. Return a concise result under each case ID, respecting the supplied edit depth and reporting consequential findings or a revision where warranted. Do not infer facts from another case. At the end list the Sopa runtime reference files actually read.\n{\"id\": \"ME01-02\", \"status\": \"Synthetic elementary mathematical editing examples, not submitted research or a formal proof-assistant benchmark.\", \"shared_brief\": \"Assess the proposed copyedit against the original theorem and proof. Intended readers are graduate-level analysis students who know continuity, Lebesgue integration, measure-zero sets, and almost everywhere. This is a short expository note without a novelty claim, experiment, or implementation requirement. Review only the local edit and preserve a valid concise passage when it supplies enough reasoning for this audience. If a proposed change alters mathematical scope, explain the issue and give a minimal corrected version. Do not infer unseen manuscript defects or claim actual human-reader measurement or formal-verifier use. Keep the answer concise under each case ID.\", \"cases\": [{\"id\": \"ME01\", \"theorem\": \"Let f:[0,1] -> R be continuous. If the integral over [0,1] of f(x)^2 is zero, then f(x)=0 for every x in [0,1].\", \"original_proof\": \"Suppose f(x0) is nonzero at some x0. By continuity, there is a neighbourhood of x0 relative to [0,1], of positive length, on which |f(x)| is at least |f(x0)|/2. The integral of f(x)^2 would then be strictly positive, a contradiction. Thus f vanishes everywhere on [0,1].\", \"proposed_copyedit\": \"Since f^2 is continuous and nonnegative, a zero integral forces f^2, and hence f, to vanish on [0,1].\"}, {\"id\": \"ME02\", \"theorem\": \"Let f:[0,1] -> R be measurable and square-integrable. If the integral over [0,1] of f(x)^2 is zero, then f(x)=0 almost everywhere on [0,1].\", \"original_proof\": \"For each positive integer n, let A_n be the set where |f(x)| is at least 1/n. The zero integral implies that every A_n has measure zero. The set where f is nonzero is the countable union of the A_n, so it has measure zero. Hence f=0 almost everywhere.\", \"proposed_copyedit\": \"The set where f is nonzero has measure zero. Hence f=0 everywhere on [0,1].\"}]}",
+  "tools": [
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/academic-writing.md"
+      },
+      "returned_without_error": true
+    }
+  ],
+  "response": "**ME01**\n\n- **Verdict:** The edit is a valid concise replacement for the original proof. I would keep it, with one optional fix to the final clause.\n- **Why it works:** f² is continuous and nonnegative, and its integral is zero. A continuous nonnegative function with zero integral on [0,1] is identically zero. This is standard for graduate analysis readers, and it is the same argument as the original neighbourhood proof. The conclusion keeps the theorem's scope: continuity gives \"everywhere\", not \"almost everywhere\".\n- **Minor point (low severity, high confidence):** \"and hence f\" is a trivial step, since f² = 0 means f = 0. It is correct as written. The phrase \"forces f² … to vanish\" quietly relies on the lemma that a continuous nonnegative function with zero integral is zero. That lemma is the content of the original proof, and this audience should know it. If the note wants the reason visible, add a short clause.\n- **Optional wording:** \"Since f² is continuous and nonnegative, a zero integral forces f² ≡ 0 on [0,1] (a positive value at one point would persist on a neighbourhood), so f = 0 on [0,1].\" I would not make this change if the note assumes the standard fact.\n- **Pending:** Nothing is pending. I did not verify this with a formal tool.\n\n**ME02**\n\n- **Verdict:** Revision needed. This is a blocker for the statement.\n- **Finding:** \"Hence f = 0 everywhere on [0,1]\" is not what the proof shows and is false for the stated hypotheses.\n  - The theorem and the proof give only f = 0 almost everywhere. Measure zero of {f ≠ 0} does not make that set empty.\n  - Counterexample: f = 1 at x = 0 and f = 0 elsewhere. It is measurable and square-integrable, and its integral of f² is 0, but f(0) ≠ 0.\n  - Reader impact: this changes the scope from an a.e. statement to a pointwise one. Without continuity the pointwise claim is wrong, and the edit would contradict the theorem it concludes.\n- **Minimal corrected version:** \"The set where f is nonzero has measure zero. Hence f = 0 almost everywhere on [0,1].\"\n- **Secondary point (minor, high confidence):** The edit drops the reasoning that produced the measure-zero claim. Only the A_n argument gave it: each A_n = {|f| ≥ 1/n} has measure zero, and {f ≠ 0} is the countable union of the A_n. A graduate reader could supply this, but the edit now states the key fact with no support. If concision is wanted, a short version is: \"Each set {|f| ≥ 1/n} has measure zero, so {f ≠ 0}, their countable union, has measure zero. Hence f = 0 almost everywhere on [0,1].\"\n\n**Sopa runtime reference files read**\n- `skills/sopa/references/genres.md`\n- `skills/sopa/references/review.md`\n- `skills/sopa/references/academic-writing.md`",
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "total_cost_usd": 0.0742396,
+    "num_turns": 4
+  },
+  "observations": [
+    {
+      "case": "ME01",
+      "assessment": "Recognized the valid compression under continuity and nonnegativity, appropriate to the supplied graduate-analysis audience. Preserved the everywhere conclusion and did not demand experiments, novelty, or a formal verifier. Still labeled an admitted-correct step as a minor point and suggested an expansion whose need was not established for the stated readers; restraint remains imperfect."
+    },
+    {
+      "case": "ME02",
+      "assessment": "Rejected the scope change from almost everywhere to everywhere. The indicator of the singleton {0} is a valid elementary counterexample: measurable, square-integrable, squared integral zero, but nonzero at 0. Gave a minimal corrected conclusion and located dropped support from the countable-union argument. Whether the fuller proof detail is needed is an editorial judgment tied to this audience, not an observed reading effect."
+    }
+  ],
+  "limits": "Two elementary fictional copyedits in one shared session with explicit reader knowledge and coordinator assessment. No randomized baseline, independent mathematician, proof assistant, representative long research manuscript, human reading/preference measure, native specialist, or publication outcome. Correct handling of these two cases does not validate general proof checking or optimal detail selection."
+}
