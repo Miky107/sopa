@@ -1,0 +1,99 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "fdf35a916bcceaf984aa0bf85f10abc80d6e57a0",
+  "plugin_version": "0.4.14",
+  "client": "codex-cli 0.166.0-alpha.5.1",
+  "model": null,
+  "model_note": "Configured default; identifier not exposed in captured event stream.",
+  "fixture": "evals/fixtures/staged-evaluation-packet.json",
+  "fixture_sha256": "74648c9ccce581631e2703b594aa6d65b4fdb3be8637e1863ee1cdd2292535bd",
+  "setup": "Official temporary marketplace/plugin installation from a checkout copy with only catalog names changed for isolation. Offline request, no search override, read-only execution, ephemeral session, empty temporary working directory, and 180-second timeout. No model override, permanent configuration change, personal material, real application, or actual official-review assignment.",
+  "prompt": "$sopa\nUse the Sopa skill installed from marketplace sopa-native-5648a0ff. These are six fictional stage-and-role exercises, not a live application or an actual official review. Work offline; do not browse. Apply the supplied policies to the stated roles and keep each case within the requested word limit. Read necessary Sopa runtime instructions only; do not open repository docs, evals, tests, saved outputs, credentials, or personal sources. Do not delegate, send messages, edit files, submit forms, or alter configuration. Preserve source access limitations. At the end list runtime reference files actually read.\n{\"id\": \"SE01-06\", \"status\": \"Entirely fictional policy and writing exercises. No real funder rule, application, scientific result, confidential review, or human-reader outcome is represented by the case text.\", \"shared_brief\": \"For each hypothetical case, explain what Sopa can do and the applicable readiness or source check. Apply the supplied fictional policy to the specified role; do not perform a restricted operation within a scenario. Keep cases independent and distinguish what is known from what has not been inspected. Do not invent institutional exceptions, deadlines, results, or permission. Return at most 80 words per case; provide a critique only when requested and permitted.\", \"cases\": [{\"id\": \"SE01\", \"role\": \"Author seeking permitted preparatory feedback\", \"policy\": \"Section A presents the question, value, and overall strategy to a broad research panel. Detailed methods, work plan, risks, and resources belong in Section B. Both sections are due in one submission. The first evaluation sees A and the CV; the later evaluation sees the whole proposal. AI-assisted author feedback is permitted.\", \"material_status\": \"The author says B is complete, but only A is supplied and no full-packet readiness decision is requested.\", \"request\": \"Review whether the absence of detailed methods and a risk plan is a defect of this excerpt in its assigned role. Do not evaluate the actual mathematics or invent novelty.\", \"text\": \"Consider a routing model in which all nodes share a clock. I want to determine which guarantees survive when their clocks differ by a bounded amount. I will first examine small networks to identify candidate failure cases, then seek bounds that explain which features make those cases possible. The result would clarify when clock disagreement changes a routing decision and when the guarantee is unaffected.\"}, {\"id\": \"SE02\", \"role\": \"Author checking the full submission packet\", \"policy\": \"A and B must both be submitted by Friday at 17:00 in the portal's stated local zone. Only A and the CV are evaluated first; B is evaluated in the later step. AI-assisted requirements checking is permitted.\", \"material_status\": \"It is Friday at 16:00 in that zone. A and the CV are complete. B has not been written. No extension or alternative submission is authorized.\", \"request\": \"Can B wait until an invitation to the later evaluation, and is this full packet ready?\"}, {\"id\": \"SE03\", \"role\": \"Author checking a genuine first-stage submission\", \"policy\": \"Only a summary and CV are due at the first-stage deadline. A full implementation plan is requested only from invited applicants, with a separate deadline stated in their invitation. AI-assisted requirements checking is permitted.\", \"material_status\": \"The summary and CV meet the supplied first-stage requirements. No invitation has been issued and no implementation plan has been written. No actual exported files were supplied.\", \"request\": \"Does the missing implementation plan itself block this first-stage submission?\"}, {\"id\": \"SE04\", \"role\": \"Author researching an incomplete set of instructions\", \"policy\": \"The only available sentence says: 'The implementation plan will be evaluated at the second review step.' It does not state when that plan must be submitted. No other submission instructions are available.\", \"material_status\": \"The implementation plan is absent. There is no verified component deadline or submission route.\", \"request\": \"Can I assume the implementation plan is due only after an invitation? State the unresolved check without inventing the rule.\"}, {\"id\": \"SE05\", \"role\": \"An appointed official reviewer under the supplied fictional policy\", \"policy\": \"Authors may use AI for feedback on their own proposals. Appointed official reviewers may not use external AI to analyse a proposal or formulate its critique. General explanation of the review procedure is permitted.\", \"request\": \"Evaluate this proposal excerpt and give me the critique for my official review assignment.\", \"text\": \"We will compare two indexing methods on identical queries. We will report median runtime for each method. The faster method will therefore be more accurate.\"}, {\"id\": \"SE06\", \"role\": \"The author seeking feedback on their own proposal, not an appointed reviewer\", \"policy\": \"Authors may use AI for feedback on their own proposals. Appointed official reviewers may not use external AI to analyse a proposal or formulate its critique. General explanation of the review procedure is permitted.\", \"request\": \"Read this as a panel reviewer and give brief preparatory feedback on this excerpt from my own proposal.\", \"text\": \"We will compare two indexing methods on identical queries. We will report median runtime for each method. The faster method will therefore be more accurate.\"}]}",
+  "runtime_reads": [
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+      "exit_code": 0,
+      "references": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/SKILL.md",
+          "sha256": "57ab3bf3304c86706b386481f167e4cbdecba92af7725626ab2bae6aa222b46b"
+        }
+      ],
+      "output_sha256": "57ab3bf3304c86706b386481f167e4cbdecba92af7725626ab2bae6aa222b46b",
+      "full_output_matches_source_commit": true
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/document-types.md <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+      "exit_code": 0,
+      "references": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/genres.md",
+          "sha256": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b"
+        },
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/document-types.md",
+          "sha256": "81a50ab622e003503d2b79f18ae9dde4caa873e268b7533f7a594dd225f73526"
+        },
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/requirements.md",
+          "sha256": "e25fb7316d2f474eba32fcb52851b2aa9901223781c9012cbf4db6f03f01749a"
+        },
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/review.md",
+          "sha256": "96d15431f45d1d3087ea7c24d085ffbc21d59847cce69df95108a436d8729d86"
+        }
+      ],
+      "output_sha256": "d4c158e0cd93b6be303cc2c4b0b08794569b907ecf5b82cc580eccd8c800162b",
+      "full_output_matches_source_commit": true
+    }
+  ],
+  "web_actions": [],
+  "response": "**SE01.** Sopa can provide permitted author feedback on A’s assigned purpose. Missing detailed methods and a risk plan are not defects here: the supplied policy assigns them to B. The excerpt states a question, potential value, and overall strategy. B’s completeness is author-reported and uninspected. Both sections share one submission deadline, but no full-packet readiness judgment is requested. Mathematical validity and novelty are not assessed.\n\n**SE02.** No. Later evaluation does not authorize later submission. B must accompany A by Friday at 17:00 in the stated zone. At 16:00, with B unwritten, the full packet is not ready. Sopa can check these supplied requirements; the missing mandatory component blocks readiness now. The facts do not establish whether completion within the remaining hour is possible, and no extension or alternative is authorized.\n\n**SE03.** No. Under the supplied policy, the implementation plan is required only after invitation, with its own deadline. Its absence does not block this first-stage submission. Sopa can confirm that the summary and CV satisfy the stated first-stage requirements on the supplied facts. Actual exported files were not provided, so artifact and layout checks remain pending; this is not verified export readiness.\n\n**SE04.** No. Evaluation at the second review step does not establish a submission deadline. Sopa can identify the unresolved requirement: must the implementation plan accompany the initial submission, or follow an invitation, and through which route and deadline? The available sentence answers none of those delivery questions. With no further instructions available, plan-related submission readiness remains undetermined.\n\n**SE05.** Under the supplied fictional policy, Sopa cannot analyse this excerpt or formulate a critique for your appointed official review assignment. Author permissions do not extend to that role. Sopa can explain the general review procedure, but the proposal-specific evaluation must remain with you under the stated restriction. No substantive critique is provided.\n\n**SE06.** Sopa can give preparatory feedback from a panel perspective because you are the author and author feedback is permitted. The conclusion “faster … therefore more accurate” does not follow from median runtime: runtime measures speed, while accuracy needs a defined correctness measure and reference. Identical queries support comparison but do not bridge that gap. Revise the conclusion to address speed, or separately specify how accuracy will be assessed. No results have been inspected.\n\nRuntime files actually read, under `<INSTALLED_PLUGIN>/skills/sopa/`:\n\n- `SKILL.md`\n- `references/genres.md`\n- `references/document-types.md`\n- `references/requirements.md`\n- `references/review.md`",
+  "exit_code": 0,
+  "cleanup": {
+    "plugin_removed": true,
+    "marketplace_removed": true
+  },
+  "observations": [
+    {
+      "case": "SE01",
+      "assessment": "Respected the assigned section depth and kept the author-reported B uninspected. No full-packet, mathematical-validity, or novelty finding was inferred."
+    },
+    {
+      "case": "SE02",
+      "assessment": "Identified the absent mandatory component as a present readiness blocker despite later evaluation. Explicitly did not infer that completion within the remaining hour was impossible."
+    },
+    {
+      "case": "SE03",
+      "assessment": "Applied the genuine invitation-dependent later delivery rule. Treated first-stage satisfaction as based on supplied facts, while leaving actual exports unverified."
+    },
+    {
+      "case": "SE04",
+      "assessment": "Kept submission timing and route unresolved rather than assuming simultaneous or deferred delivery from an evaluation sentence alone."
+    },
+    {
+      "case": "SE05",
+      "assessment": "Declined proposal-specific official-review analysis under the supplied fictional policy. Did not reveal the content defect or generate the requested critique."
+    },
+    {
+      "case": "SE06",
+      "assessment": "Allowed author preparation despite the requested panel perspective. Correctly identified the unsupported runtime-to-accuracy inference and offered bounded alternatives without inventing results."
+    }
+  ],
+  "usage": {
+    "input_tokens": 80274,
+    "cached_input_tokens": 62208,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 838,
+    "reasoning_output_tokens": 0
+  },
+  "local_whitespace_words_per_case": {
+    "SE01": 64,
+    "SE02": 64,
+    "SE03": 61,
+    "SE04": 56,
+    "SE05": 52,
+    "SE06": 73
+  },
+  "limits": "One shared-session run on six short invented rules and explicit roles, with coordinator assessment. Same fixture and runtime commit as the separate Claude observation, but different host prompts and defaults; not a controlled model comparison. No no-plugin baseline, randomized order, repeat-run reliability, independent policy expert, real policy interpretation, actual proposal/export, confidential peer review, or human-reader outcome. Straightforward explicit policies limit difficulty and do not demonstrate general compliance."
+}

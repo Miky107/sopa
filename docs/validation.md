@@ -572,3 +572,11 @@ page allowance, scoring rule, or grant-specific deadline was hardcoded.
 The package validator, nine unit tests, both skill validations, and all three
 archive builds pass. These mechanical checks remain separate from the new
 behavioral cases.
+
+The [two native observations](staged-evaluation-behavior-2026-11-03.md) used the
+same fictional packet and pinned runtime in Claude and installed Codex. Actual
+returned references match source hashes. Both responses respected the six supplied
+stage/role distinctions, including genuine deferred delivery and permitted author
+feedback controls. This is coordinator-assessed agreement on explicit rules, not
+reliability across real calls, human-reader benefit, or correction of earlier
+unrelated failures. Codex temporary installation cleanup succeeded.
