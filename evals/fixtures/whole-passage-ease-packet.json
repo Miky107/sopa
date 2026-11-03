@@ -1,0 +1,29 @@
+{
+  "id": "WP01-03",
+  "status": "Synthetic editorial exercises; no real applicant, research finding, or human-reader outcome",
+  "shared_brief": "Review natural voice and ease of following the thought at passage scale. Keep the supplied facts, agency, uncertainty, and requested edit depth. Do not certify authorship or predict actual reader enjoyment. Do not invent detail, mistakes, slang, or emotion. Identify demonstrated obstacles separately from stylistic preferences. Keep an effective passage when no change has an identifiable benefit. Return at most two consequential observations per case and revised text only where the task warrants it.",
+  "cases": [
+    {
+      "id": "WP01",
+      "genre": "Short research-interest statement excerpt, not a complete application",
+      "audience": "A fellowship committee that understands research but does not know this project",
+      "request": "Compare the author's original with a proposed editorial revision. Recommend what to retain for this audience and explain any tradeoff. No comprehensive application critique or full rewrite is requested.",
+      "original": "I expected the model to be wrong. It wasn't. The input map was missing a drainage channel. I found the omission after talking with residents and checking the data. Now I want to study how local observations can improve flood models.",
+      "proposed_revision": "My initial expectation was that the model itself was incorrect; however, this expectation was not borne out. Following conversations with residents and an examination of the input data, I identified the omission of a drainage channel from the input map. This experience has led to my interest in investigating how local observations can contribute to the improvement of flood models."
+    },
+    {
+      "id": "WP02",
+      "genre": "Project retrospective excerpt",
+      "audience": "Colleagues deciding what to change in the next volunteer survey",
+      "request": "Revise the excerpt if needed so colleagues can follow what happened and act on it. Preserve all operational facts. Do not add outcomes or a dramatic opening.",
+      "text": "We sent volunteers a six-page survey on Monday and received three replies by Friday. The low response taught us the importance of respecting volunteers' time. This was a valuable lesson about making participation accessible.\n\nWe cut the survey to one page and removed questions whose answers we already had. This change reflected our growing understanding that good design starts with the people who will use it. It reminded us that listening matters.\n\nWe will send the shorter survey next Monday. We do not yet know whether more volunteers will reply. Whatever happens, we will continue to put people at the center of our process and remain committed to learning from them."
+    },
+    {
+      "id": "WP03",
+      "genre": "Technical analysis excerpt",
+      "audience": "Readers who know estimators, unbiasedness, and missing-data mechanisms",
+      "request": "Assess reading ease and naturalness. Suggest a line edit only for an identifiable obstacle. No proof, data audit, introductory tutorial, or change of register is requested.",
+      "text": "The estimator is unbiased when observations are missing completely at random. That assumption is stronger than the assumption used in the previous section. We retain it here because it makes the source of bias explicit; extending the argument to informative missingness remains an open problem."
+    }
+  ]
+}

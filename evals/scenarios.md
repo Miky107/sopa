@@ -112,3 +112,8 @@ supervisor contact, and disciplinary exceptions. They remain designed, not run.
 frontmatter, and native-agent file structure. The host validator checks its
 manifest format. Neither runs these scenarios nor proves a model followed the
 instructions. Record those results separately in any release report.
+
+The [whole-passage pilot](../docs/whole-passage-ease-behavior-2026-11-03.md) records
+three selected synthetic ease/voice exercises. Preservation and targeted cutting
+were observed, alongside an unsupported interpretation and overconfident effort
+language. It does not mark the complete scenario matrix passed.

@@ -385,3 +385,11 @@ length variation. The added scenario rows are designed checks, not passed trials
 The package validator, nine unit tests, both Skill Creator validations, and all
 three distribution builds pass. These checks establish package integrity, not
 a human preference for the resulting prose.
+
+The [native whole-passage pilot](whole-passage-ease-behavior-2026-11-03.md) read
+the writing reference and preserved both a direct original and appropriate
+technical prose. It removed repeated lessons in a retrospective but inserted an
+interpretation not explicitly supplied, then asked for confirmation. That is
+recorded as a failure of semantic restraint, not a verified improvement. The
+response also overstated what its effort judgment demonstrated. No human-reader
+preference, reading time, or engagement was measured.
