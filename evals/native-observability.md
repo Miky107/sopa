@@ -1,0 +1,45 @@
+# Native skill exposure and reference use
+
+**Status: evaluation protocol, not a completed activation test.** Assess the
+client's evidence before interpreting a response as Sopa-guided behavior.
+
+## Separate the observations
+
+1. Registration: the client lists the intended plugin/version and skill.
+2. Exposure: the client emits a skill expansion or successful invocation result
+   whose instruction body matches the pinned source. A listed name is insufficient.
+3. Reference access: completed tool results match the full required references,
+   accounting only for documented output formatting. A claimed filename is
+   insufficient; a partial or failed read remains partial or failed.
+4. Application: the returned work follows the relevant instructions. Exposure
+   and reading do not establish compliance, quality, or human-reader benefit.
+
+The [Claude skills documentation](https://code.claude.com/docs/en/skills)
+describes direct invocation at the start of a message and loading the skill body
+into the conversation. This need not produce a model-originated `Skill` tool
+call. Its [CLI reference](https://code.claude.com/docs/en/cli-reference) documents
+replaying stdin user messages with stream-JSON input/output. Replayed input might
+still omit an internally expanded message; inspect what actually appears rather
+than assuming this flag exposes every instruction.
+
+## Planned bounded observation
+
+Use AE01 from the [audience packet](fixtures/audience-ease-packet.json) in one
+fresh restricted Claude Code session with the local session-only plugin. Keep
+the earlier shared brief and wrapper byte-for-byte; send only that audience,
+excluding the assessment plan. Change input framing to a stream-JSON user
+message and request replayed user messages. Keep the configured model, read/skill
+tools, empty MCP configuration, no persistence, USD 1 cap, and 180-second timeout.
+No runtime instructions, author facts, or expected answer change.
+
+Preserve the raw stream outside this repository. Inspect emitted message types,
+instruction expansion if present, actual reference results, final output, and
+errors. Normalize installation paths only in a reviewed public record. Hash
+the original prompt, fixture, and pinned runtime; distinguish the exact source
+body from host-added framing. Do not publish private runtime context or assume
+all messages are safe because the test passage is synthetic.
+
+This is an instrumentation check, not a controlled comparison of writing quality
+or a retry to obtain better prose. Preserve any observed editorial defects. If
+the stream does not expose expansion, report exposure as unverified; do not
+invent a successful activation or immediately tune Sopa against the response.
