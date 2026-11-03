@@ -134,3 +134,9 @@ records one fictional nine-file workspace, a created statement/review pair, sour
 conflict disposition, and unchanged-input hashes. Explicit source hierarchy and
 obvious conflicts limit generalization. It does not mark the full matrix passed
 or establish human preference, complete routing, or admission readiness.
+
+The [reader/assistance pilot](../docs/reader-and-assistance-behavior-2026-11-03.md)
+records a repeated ease packet and two fictional operation-scope requests against
+0.4.12 snapshots. It retains debatable editorial findings, the initial indirect
+planning overreach, and remaining optional advice. It does not mark all scenarios
+or operation policies passed.

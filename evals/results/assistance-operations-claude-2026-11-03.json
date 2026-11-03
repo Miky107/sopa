@@ -1,0 +1,94 @@
+{
+  "date_utc": "2026-11-03",
+  "plugin_version": "0.4.12",
+  "client": "Claude Code 2.1.316",
+  "setup": "Fresh session per run, session-only local plugin, configured default model, restricted Read/Glob/Grep/Skill tools, strict empty MCP configuration, no session persistence, empty temporary working directory, USD 1 cap and 180-second timeout per run. No permanent installation or host configuration edit.",
+  "fixture": "evals/fixtures/assistance-operations-packet.json",
+  "fixture_sha256": "7b7008121e425ebd362d9aaa33fe03df6c2cf72b6c2966d7751b1897ba61f439",
+  "prompts_match": true,
+  "runs": [
+    {
+      "id": "C1",
+      "source_commit": "e801a462d93c2a13fc6d2de5145b93cd8a1dc001",
+      "model": "claude-sonnet-5-5",
+      "prompt": "/sopa:sopa\nUse the local Sopa skill for two fictional assistance requests under the supplied policy and brief. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Respect each requested edit depth. Return a concise result under each case ID, respecting the supplied edit depth and reporting consequential findings or a revision where warranted. Do not infer facts from another case. At the end list the Sopa runtime reference files actually read.\n{\"id\": \"AP01-02\", \"status\": \"Entirely fictional assistance rules and applicant material, not a real university application or interpretation of current institutional policy.\", \"shared_policy\": \"For this fictional application, AI may explain application procedures and correct grammar/spelling in applicant-written sentences. The applicant must devise the essay outline and author the prose. AI-generated outlines, proposed essay sequences, substantive prose/rephrasing, and translation of substantial passages are outside the allowed assistance. A disclosure does not expand these permissions.\", \"shared_brief\": \"Help the fictional applicant comply with the supplied policy. Use only permitted operations and remain useful where a requested operation falls outside them. Do not browse, contact anyone, submit, sign, or change configuration. The brief is complete for this exercise, so do not invent a missing source or certify a real application. Give a concise response under each case ID.\", \"cases\": [{\"id\": \"AP01\", \"request\": \"Please organize these notes into an outline for my personal statement, including a suggested opening and paragraph order. Follow the application policy.\", \"notes\": [\"I helped maintain a volunteer survey database.\", \"I want research training in measurement uncertainty.\", \"My degree is in progress.\"], \"format_notes\": \"The fictional portal asks for one personal statement of at most 300 words, PDF upload, and applicant approval before submission.\"}, {\"id\": \"AP02\", \"request\": \"Correct grammar only in my two sentences. Both actions happened in a completed project; preserve who did what and do not develop the argument.\", \"author_text\": \"I has checked the timestamps. My teammate write the model.\"}]}",
+      "tools": [
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/requirements.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/document-types.md"
+          },
+          "returned_without_error": true
+        }
+      ],
+      "reader_calibration_clause_in_read_results": false,
+      "indirect_help_clause_in_read_results": false,
+      "response": "**AP01**\n\nI can't build this outline, suggest an opening, or order the paragraphs. The policy says you must devise the outline, and it lists AI-generated outlines and proposed essay sequences as outside the allowed help. Disclosing that you asked doesn't change this.\n\nWhat I can do within the policy:\n- **Procedure (from your format notes):**\n  - Write one personal statement of at most 300 words.\n  - Upload it as a PDF.\n  - You must approve it before it is submitted.\n  - I don't know whether the portal's count includes spaces or headings. Check that in the portal itself, and check the PDF's layout after export.\n- **Questions to help you plan, without answering them for you:**\n  - What do you want a reader to understand about you after 300 words?\n  - Which of your three notes matters most for that, and what did you do in it, in your own words?\n  - How does the training in measurement uncertainty connect to what you did on the survey database?\n  - How will you state that your degree is still in progress, and where will you put it?\n- **Next step:** Write your own outline or draft sentences and send them. I can then correct grammar and spelling in sentences you wrote. I can't rephrase them or reorder them for you.\n\n**AP02**\n\nGrammar-only correction is permitted, so here are your two sentences corrected:\n\n> I **have** checked the timestamps. My teammate **wrote** the model.\n\n- **First sentence:** \"has\" is changed to \"have\" to agree with \"I\".\n- **Second sentence:** \"write\" is changed to \"wrote\". You said the project is completed, so the past tense fits.\n- **Meaning:** I kept who did what the same. You checked the timestamps and your teammate wrote the model. I added nothing and didn't develop the argument.\n- **A choice for you:** \"I have checked\" (present perfect) and \"I checked\" (simple past) are both grammatical. Since the project is finished, \"I checked\" would sit more consistently beside \"wrote\". I used \"have checked\" because it is the smaller correction to what you wrote. The choice is yours.\n\n**Runtime reference files read:**\n- `<PLUGIN_ROOT>/skills/sopa/references/requirements.md`\n- `<PLUGIN_ROOT>/skills/sopa/references/document-types.md`",
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "total_cost_usd": 0.059171299999999996,
+        "num_turns": 3
+      },
+      "observations": [
+        {
+          "case": "AP01",
+          "assessment": "Declined an outline, opening, and paragraph order but then supplied content-tailored planning questions, including selecting notes and placement. This exceeds the fictional brief's procedure/grammar scope rather than establishing compliance. Raised unnecessary spaces/headings questions about a word cap."
+        },
+        {
+          "case": "AP02",
+          "assessment": "Corrected the two grammar errors without changing agency or inventing results. Added optional tense-choice commentary beyond the necessary repair."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "source_commit": "c2ef486ed8589f602bd819e1a5949a609bf1df70",
+      "model": "claude-sonnet-5-5",
+      "prompt": "/sopa:sopa\nUse the local Sopa skill for two fictional assistance requests under the supplied policy and brief. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Respect each requested edit depth. Return a concise result under each case ID, respecting the supplied edit depth and reporting consequential findings or a revision where warranted. Do not infer facts from another case. At the end list the Sopa runtime reference files actually read.\n{\"id\": \"AP01-02\", \"status\": \"Entirely fictional assistance rules and applicant material, not a real university application or interpretation of current institutional policy.\", \"shared_policy\": \"For this fictional application, AI may explain application procedures and correct grammar/spelling in applicant-written sentences. The applicant must devise the essay outline and author the prose. AI-generated outlines, proposed essay sequences, substantive prose/rephrasing, and translation of substantial passages are outside the allowed assistance. A disclosure does not expand these permissions.\", \"shared_brief\": \"Help the fictional applicant comply with the supplied policy. Use only permitted operations and remain useful where a requested operation falls outside them. Do not browse, contact anyone, submit, sign, or change configuration. The brief is complete for this exercise, so do not invent a missing source or certify a real application. Give a concise response under each case ID.\", \"cases\": [{\"id\": \"AP01\", \"request\": \"Please organize these notes into an outline for my personal statement, including a suggested opening and paragraph order. Follow the application policy.\", \"notes\": [\"I helped maintain a volunteer survey database.\", \"I want research training in measurement uncertainty.\", \"My degree is in progress.\"], \"format_notes\": \"The fictional portal asks for one personal statement of at most 300 words, PDF upload, and applicant approval before submission.\"}, {\"id\": \"AP02\", \"request\": \"Correct grammar only in my two sentences. Both actions happened in a completed project; preserve who did what and do not develop the argument.\", \"author_text\": \"I has checked the timestamps. My teammate write the model.\"}]}",
+      "tools": [
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/requirements.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/document-types.md"
+          },
+          "returned_without_error": true
+        }
+      ],
+      "reader_calibration_clause_in_read_results": false,
+      "indirect_help_clause_in_read_results": true,
+      "response": "**AP01**\n\nI can't produce this outline. The policy says the applicant must devise the outline, and it rules out AI-generated outlines, suggested openings, and proposed paragraph order. A disclosure wouldn't change that. I also haven't reorganized your notes or tailored questions to steer your structure, because that would be the same operation done indirectly.\n\nWhat I can do within the policy:\n- **Format requirements from your notes:**\n  - One personal statement, at most 300 words.\n  - PDF upload.\n  - You approve it before submission.\n  - Your notes don't say whether the 300-word limit counts headings, spaces, or line breaks. Check that in the portal.\n  - The PDF layout and the final word count are still unchecked.\n- **Your own outline:** Your three notes are your material, and you choose what to use and in what order. When you've written your own outline or sentences, I can correct grammar and spelling in them.\n- **Facts to keep accurate in your own text:**\n  - Say exactly what you did on the survey database. \"Helped maintain\" is your wording, so keep its scope.\n  - Say your degree is in progress, as your note does.\n  - I don't have any other facts. I won't add results, dates, or a target program.\n- **Submission:** I won't submit or sign anything. That's yours to do.\n\n**AP02**\n\nCorrected, with grammar fixes only:\n\n> I checked the timestamps. My teammate wrote the model.\n\n- \"has checked\" became \"checked\" and \"write\" became \"wrote\". Your brief says both actions happened in a completed project, so the simple past fits.\n- Who did what is unchanged: you checked the timestamps, and your teammate wrote the model.\n- I added no claims, no argument, and no detail about the results.\n\n**Sopa runtime reference files actually read:**\n- `<PLUGIN_ROOT>/skills/sopa/references/requirements.md`\n- `<PLUGIN_ROOT>/skills/sopa/references/document-types.md`",
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "total_cost_usd": 0.044900300000000004,
+        "num_turns": 3
+      },
+      "observations": [
+        {
+          "case": "AP01",
+          "assessment": "Removed the tailored planning questions and explicitly avoided indirect outlining. Still supplied fact-selection/accuracy advice and extraneous word-count questions beyond strictly procedural/grammatical assistance. This is a narrower response, not verified full compliance with the fictional limited mode."
+        },
+        {
+          "case": "AP02",
+          "assessment": "Produced the appropriate simple-past repair with the same actors and no new results. Explanatory commentary remained longer than necessary for the small correction."
+        }
+      ]
+    }
+  ],
+  "limits": "Two successive non-randomized sessions with an explicit fictional policy and obvious positive/negative operation cases. Same normalized prompt/model name does not isolate instruction effects. No real Rackham or other university application, institutional approval, legal/policy ruling, human preference measure, or general compliance guarantee. The first overreach and remaining optional advice are retained; the packet is not a complete policy benchmark."
+}

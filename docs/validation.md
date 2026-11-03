@@ -485,5 +485,14 @@ not the newly requested editorial or policy behavior.
 
 The first assistance-scope pilot declined an outline but offered tailored planning
 questions, exceeding the fictional brief's procedure/grammar scope. A follow-up
-clarification covers indirect planning prompts and templates. Both unpublished
-candidate snapshots use 0.4.12; exact runtime commits identify each observation.
+clarification covers indirect planning prompts and templates. Both candidates
+used 0.4.12 before its first push; exact commits identify each observation.
+
+The [native reader/assistance observations](reader-and-assistance-behavior-2026-11-03.md)
+record one same-prompt ease repeat and two assistance snapshots. Actual reads
+contain the relevant new clauses. The ease response avoided its earlier claim of
+measured effort but retained debatable content/style findings. The second policy
+response removed tailored planning questions and kept grammar correction, while
+still adding optional advice beyond the limited mode. These are partial observed
+changes, not proof of reliable compliance or human benefit. Earlier overreach
+remains visible. Archives were rebuilt after the final runtime clarification.

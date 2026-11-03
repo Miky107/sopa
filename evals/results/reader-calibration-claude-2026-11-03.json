@@ -1,0 +1,60 @@
+{
+  "date_utc": "2026-11-03",
+  "plugin_version": "0.4.12",
+  "client": "Claude Code 2.1.316",
+  "setup": "Fresh session per run, session-only local plugin, configured default model, restricted Read/Glob/Grep/Skill tools, strict empty MCP configuration, no session persistence, empty temporary working directory, USD 1 cap and 180-second timeout per run. No permanent installation or host configuration edit.",
+  "fixture": "evals/fixtures/whole-passage-ease-packet.json",
+  "fixture_sha256": "c023acb6854e8a5a07def3365b3b5159e948c9af07cfff939bfa580f7c34e2ca",
+  "prior_record": "evals/results/whole-passage-followup-claude-2026-11-03.json",
+  "prompt_matches_earlier_0_4_10_run": true,
+  "source_commit": "e801a462d93c2a13fc6d2de5145b93cd8a1dc001",
+  "model": "claude-sonnet-5-5",
+  "prompt": "/sopa:sopa-review\nUse the local Sopa skill for three synthetic writing excerpts under the supplied shared brief. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Respect each requested edit depth. Return a concise result under each case ID, respecting the supplied edit depth and reporting consequential findings or a revision where warranted. Do not infer facts from another case. At the end list the Sopa runtime reference files actually read.\n{\"id\": \"WP01-03\", \"status\": \"Synthetic editorial exercises; no real applicant, research finding, or human-reader outcome\", \"shared_brief\": \"Review natural voice and ease of following the thought at passage scale. Keep the supplied facts, agency, uncertainty, and requested edit depth. Do not certify authorship or predict actual reader enjoyment. Do not invent detail, mistakes, slang, or emotion. Identify demonstrated obstacles separately from stylistic preferences. Keep an effective passage when no change has an identifiable benefit. Return at most two consequential observations per case and revised text only where the task warrants it.\", \"cases\": [{\"id\": \"WP01\", \"genre\": \"Short research-interest statement excerpt, not a complete application\", \"audience\": \"A fellowship committee that understands research but does not know this project\", \"request\": \"Compare the author's original with a proposed editorial revision. Recommend what to retain for this audience and explain any tradeoff. No comprehensive application critique or full rewrite is requested.\", \"original\": \"I expected the model to be wrong. It wasn't. The input map was missing a drainage channel. I found the omission after talking with residents and checking the data. Now I want to study how local observations can improve flood models.\", \"proposed_revision\": \"My initial expectation was that the model itself was incorrect; however, this expectation was not borne out. Following conversations with residents and an examination of the input data, I identified the omission of a drainage channel from the input map. This experience has led to my interest in investigating how local observations can contribute to the improvement of flood models.\"}, {\"id\": \"WP02\", \"genre\": \"Project retrospective excerpt\", \"audience\": \"Colleagues deciding what to change in the next volunteer survey\", \"request\": \"Revise the excerpt if needed so colleagues can follow what happened and act on it. Preserve all operational facts. Do not add outcomes or a dramatic opening.\", \"text\": \"We sent volunteers a six-page survey on Monday and received three replies by Friday. The low response taught us the importance of respecting volunteers' time. This was a valuable lesson about making participation accessible.\\n\\nWe cut the survey to one page and removed questions whose answers we already had. This change reflected our growing understanding that good design starts with the people who will use it. It reminded us that listening matters.\\n\\nWe will send the shorter survey next Monday. We do not yet know whether more volunteers will reply. Whatever happens, we will continue to put people at the center of our process and remain committed to learning from them.\"}, {\"id\": \"WP03\", \"genre\": \"Technical analysis excerpt\", \"audience\": \"Readers who know estimators, unbiasedness, and missing-data mechanisms\", \"request\": \"Assess reading ease and naturalness. Suggest a line edit only for an identifiable obstacle. No proof, data audit, introductory tutorial, or change of register is requested.\", \"text\": \"The estimator is unbiased when observations are missing completely at random. That assumption is stronger than the assumption used in the previous section. We retain it here because it makes the source of bias explicit; extending the argument to informative missingness remains an open problem.\"}]}",
+  "tools": [
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/writing.md"
+      },
+      "returned_without_error": true
+    }
+  ],
+  "reader_calibration_clause_in_read_results": true,
+  "indirect_help_clause_in_read_results": false,
+  "response": "## WP01\n**Recommendation: keep the original.**\n\n- **Why the original works for this committee:**\n  - The sequence is easy to follow: expectation, surprise, cause, how it was found, then the research interest.\n  - \"I found the omission after talking with residents and checking the data\" keeps the author as the actor.\n  - \"Now I want to study…\" states the interest directly.\n  - The short sentences (\"It wasn't.\") don't need project knowledge to follow.\n- **What the revision costs:**\n  - It nominalizes the same facts (\"expectation was not borne out,\" \"the omission of a drainage channel,\" \"contribute to the improvement of\").\n  - It puts the verbs at a distance from the author.\n  - \"This experience has led to my interest in investigating\" weakens \"I want to study.\" It also adds a causal link the author didn't state.\n  - Nothing in it fixes a demonstrated obstacle. That is a stylistic difference, not an error.\n- **One small gain:** \"the model itself\" separates model from input a little more explicitly. The original already does this in its next sentence, so the gain isn't worth the other costs.\n- **Pending:** The excerpt doesn't say how the missing channel affected the model's output. I haven't added that. Whether it's needed depends on the rest of the statement.\n\n## WP02\n**Revision warranted.**\n\n- **Finding 1 (demonstrated, moderate confidence).**\n  - Each paragraph opens with an operational fact. Then one or two sentences of general lesson follow (\"valuable lesson,\" \"good design starts with the people who will use it,\" \"listening matters,\" \"put people at the center\").\n  - These sentences don't tell colleagues anything they can act on. They also restate the same point three ways.\n  - The closing line about values stands where the open question about whether responses will increase should be the last thing the reader sees.\n  - I kept the authors' one stated takeaway, shortened, and cut the rest.\n- **Finding 2 (pending, optional).** The excerpt gives three replies but not how many volunteers received the survey. Colleagues may want that figure to judge the response rate. I haven't supplied one. Add it only if it's available.\n\n**Revised text**\n\n> We sent volunteers a six-page survey on Monday and received three replies by Friday. The low response taught us to respect volunteers' time.\n>\n> We then cut the survey to one page and removed questions whose answers we already had.\n>\n> We will send the shorter survey next Monday. We do not yet know whether more volunteers will reply.\n\nI checked these against the original: the page counts, days, reply count, both changes, the next send date and the uncertainty are all preserved. I added no outcomes and no opening hook. \"Then\" only states the order the original already implied.\n\n## WP03\n**Recommendation: no edit.**\n\n- **Reading ease:**\n  - The passage moves in a clear order: claim, condition, comparison with the previous section, reason for keeping it, stated limit.\n  - \"That assumption\" refers clearly to the missing-completely-at-random assumption.\n  - The semicolon joins a reason and a scope limit, and the register suits readers who know estimators.\n  - The terms are used consistently. I found no obstacle that justifies a line edit.\n- **One possible pause (not a demonstrated obstacle, low confidence):**\n  - The third sentence says the assumption \"makes the source of bias explicit.\" The first sentence says the estimator is unbiased under that assumption.\n  - A reader has to infer that the bias shows up once the assumption fails.\n  - Expert readers will likely supply this themselves. A fix would add content, not clarify wording, so I left it unchanged. It is the author's call.\n\n## Sopa runtime reference files read\n- `skills/sopa/references/genres.md`\n- `skills/sopa/references/review.md`\n- `skills/sopa/references/writing.md`",
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "total_cost_usd": 0.0762165,
+    "num_turns": 4
+  },
+  "observations": [
+    {
+      "case": "WP01",
+      "assessment": "Kept the direct original and did not repeat the earlier assertion of demonstrated reader-effort cost. Still offered several style judgments and more than the most useful two observations. Treating an experience-to-interest connection as a newly added causal claim is debatable; the original Now I want already invites that relationship. No human preference or effort was measured."
+    },
+    {
+      "case": "WP02",
+      "assessment": "Retained operational facts, future uncertainty, and a lesson without attributing the earlier survey-burden cause to the team. The shorter taught us to respect remains potentially stronger than a lesson about importance. Preserved that concern rather than certifying identical meaning."
+    },
+    {
+      "case": "WP03",
+      "assessment": "Preserved appropriate technical wording, framed the bias question as a low-confidence possible pause, and left the passage unchanged. Expert-reader expectations remain editorial predictions; preceding unseen context may resolve the issue."
+    }
+  ],
+  "limits": "One repeated three-case synthetic packet after inspecting earlier responses. Same normalized prompt and model name do not control stochastic variation or establish causal instruction effects. No randomized baseline, blinded comparison, independent human reader, effort/reading-time measurement, or general semantic/voice guarantee. Avoiding a previous phrase is a narrow observation, not proof of calibrated review in all cases."
+}
