@@ -43,6 +43,25 @@ adopt that cap. Pages 56–59 distinguish reader interest from effort alone;
 illustrative key ideas and substantive comparison with related work. These are
 teaching heuristics, not universal algorithms or experimental effect estimates.
 
+## Gopen and Swan: inspect the connections
+
+The complete article body of Gopen and Swan's 1990 essay was read in the
+[authorized Penn State reproduction](https://courses.ems.psu.edu/styleforstudents/print/c10_p6.html).
+The publisher page returned 503. These are instructional rewrites of published
+or accepted passages, not historical reviewer-linked drafts or a reader experiment.
+
+The URF example retains specialist language while reorganizing information.
+The earthquake example exposes uncertain connections despite grammatical
+sentences. The chemistry examples add explanatory relationships through the
+editors' scientific interpretations; those additions are not independently
+verified here. The essay acknowledges that editorial intent can differ from the
+author's. Its passive-voice example and final qualifications oppose a mechanical
+algorithm or fixed sentence-length limit.
+
+Use the examples to ask which connection or emphasis needs repair, then check
+the repair's meaning. Do not adopt their clarity judgments as measured reading
+outcomes or require every sentence to follow one order.
+
 ## Conditional application in Sopa
 
 The following are design inferences rather than experimentally validated rules:
