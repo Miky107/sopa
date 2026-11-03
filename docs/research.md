@@ -13,6 +13,7 @@ model behavior. An accessible page is not proof that all its links were inspecte
 
 | Question | Source record | Practical scope |
 | --- | --- | --- |
+| How can a coherent paper preserve the history of its inference? | [Scientific narrative and analysis history](inference-history-research.md) | Prior plans, data-informed explanations, existing-data knowledge, registered-report stages, and observational quality ratings |
 | How do creative doctoral rules and examiner perspectives differ? | [Auckland, Edinburgh, and a Wellington interview study](creative-doctoral-research.md) | Actual forms, field caps, funding stages, intake exceptions, integrated contributions, and attributed examiner disagreements |
 | What can actual literary edits establish? | [Revision and textual authority](literary-revision-evidence.md) | A visible galley repair, later normalization, annotator identity, edition scope, and incomplete author/archive access |
 | What do Taiwanese writing and doctoral resources add? | [Writing judgment and stage-specific documents](taiwan-writing-research.md) | Construct fidelity, assisted prose versus learning, mentor feedback levels, recommender exceptions, and admission versus dissertation review |
