@@ -357,3 +357,18 @@ demonstrated. Those remain visible in the record rather than being counted as
 extra defects. No proof assistant, independent mathematician, human-reader study,
 or causal comparison was used. Package/link checks pass; this source/evaluation
 pass does not change the distributed 0.4.9 content.
+
+## Indian sources and live retrieval: version 0.4.9 unchanged
+
+The [Indian departmental/lab follow-up](india-application-research.md) adds
+structured writing fields, proposal/upload-label differences, a scoped integrity
+undertaking, and admission-stage distinctions. IISc and IIT Delhi access gaps
+remain explicit; these examples are not a national template.
+
+The [installed Codex live-web pilot](public-requirements-behavior-2026-11-03.md)
+actually retrieved an SOP and explicit cycle page, while disclosing two supplied
+PDF failures and an unverified alternate filename. Seven native web actions and
+three installed-runtime read commands are recorded. Both temporary installations
+were removed. The ambiguous HSS word range was presented too categorically; that
+limitation is retained. This is not a complete requirements or policy audit.
+No runtime change accompanied this source/retrieval pass.

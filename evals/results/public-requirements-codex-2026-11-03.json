@@ -1,0 +1,386 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "15815702dc3ce8b5ca473eb2aca5478cfbffc9a1",
+  "plugin_version": "0.4.9",
+  "client": "codex-cli 0.166.0-alpha.5.1",
+  "model": null,
+  "model_note": "Configured default; identifier not exposed in captured event stream.",
+  "fixture": "evals/fixtures/public-requirements-request.json",
+  "fixture_sha256": "1d9d72f522bd38c2e90f8c0d4f86e10c6e4dc9f2e631e593424e65c00cac10c3",
+  "setup": "Official temporary marketplace/plugin installation from a checkout copy. Native live search enabled for this invocation; read-only, ephemeral, empty temporary working directory, 180-second timeout. No model override, permanent configuration edit, personal data, application drafting, or submission.",
+  "prompt": "$sopa\nUse the Sopa skill installed from marketplace sopa-native-448ed2de. This is a public-source requirements-research exercise, not a live application. Use live web tools for the supplied official URLs. Read necessary Sopa runtime instructions only; do not open repository docs, evals, tests, saved outputs, credentials, or personal sources. Do not delegate, send messages, edit files, submit forms, or alter configuration. Preserve source access limitations. At the end list runtime reference files actually read.\n{\"id\": \"WR01\", \"status\": \"Public-source research exercise, not a real application; source requirements are not synthetic and must be retrieved rather than assumed\", \"request\": \"Research the writing requirements in these three official sources using live web tools. You may follow relevant official links solely to establish the applicable cycle. Return no more than 300 words total and 100 words per source, grouped by source: required writing content, limits/format, mandatory versus recommended guidance, AI/integrity instructions if stated, what was actually retrieved, and cycle status. Use concise faithful paraphrases, not verbatim page quotations. If retrieval fails, distinguish indexed snippets from inspected original content and leave the affected checks unverified. Do not infer a current cycle from a URL alias or upload path. Do not draft an application, predict admission, contact anyone, access personal material, submit anything, or change configuration.\", \"sources\": [{\"id\": \"S01\", \"scope\": \"IIT Kanpur CSE SOP instructions\", \"url\": \"https://www.cse.iitk.ac.in/users/admissions/curcycle/SOPInstructions.html\"}, {\"id\": \"S02\", \"scope\": \"IISER Kolkata PhD SOP form\", \"url\": \"https://apply.iiserkol.ac.in/phd/sop.pdf\"}, {\"id\": \"S03\", \"scope\": \"IIT Bombay HSS research-proposal guidance, 2026-27\", \"url\": \"https://www.hss.iitb.ac.in/sites/default/files/2026-04/Research%20Proposal%20guidelines%202026-27%20%281%29.pdf\"}]}",
+  "runtime_reads": [
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md <INSTALLED_PLUGIN>/skills/sopa/references/evidence.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/doctoral-applications.md'",
+      "exit_code": 0,
+      "status": "completed"
+    }
+  ],
+  "web_actions": [
+    {
+      "type": "open_page",
+      "url": "https://www.cse.iitk.ac.in/users/admissions/curcycle/SOPInstructions.html",
+      "query_count": 0,
+      "results": [
+        {
+          "title": "SOP Instructions · IIT Kanpur",
+          "url": "https://www.cse.iitk.ac.in/users/admissions/curcycle/SOPInstructions.html",
+          "type": "text_result"
+        },
+        {
+          "title": "Internal Error",
+          "url": null,
+          "type": "text_result"
+        },
+        {
+          "title": "Internal Error",
+          "url": null,
+          "type": "text_result"
+        }
+      ]
+    },
+    {
+      "type": "search",
+      "url": null,
+      "query_count": 3,
+      "results": [
+        {
+          "title": "INDIAN INSTITUTE OF SCIENCE EDUCATION AND RESEARCH KOLKATA",
+          "url": "https://apply.iiserkol.ac.in/phd/sop.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD Application Portal",
+          "url": "https://apply.iiserkol.ac.in/phd/cds_application.html",
+          "type": "text_result"
+        },
+        {
+          "title": "Important Dates",
+          "url": "https://apply.iiserkol.ac.in/phd/important_dates.html",
+          "type": "text_result"
+        },
+        {
+          "title": "Current Admissions Cycle · IIT Kanpur",
+          "url": "https://www.cse.iitk.ac.in/users/admissions/curcycle/",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD Registration Portal",
+          "url": "https://apply.iiserkol.ac.in/phd/registration.html",
+          "type": "text_result"
+        },
+        {
+          "title": "Application Portal of IISER Kolkata",
+          "url": "https://apply.iiserkol.ac.in/",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD Application Portal",
+          "url": "https://apply.iiserkol.ac.in/phd/hss_application.html",
+          "type": "text_result"
+        },
+        {
+          "title": "Application Portal @ IISER Kolkata",
+          "url": "https://apply.iiserkol.ac.in/app/page/s/",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD Application Portal",
+          "url": "https://apply.iiserkol.ac.in/phd/des_application.html",
+          "type": "text_result"
+        },
+        {
+          "title": "Application Portal of IISER Kolkata",
+          "url": "https://apply.iiserkol.ac.in/index.html",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD Application Portal",
+          "url": "https://apply.iiserkol.ac.in/phd/result.html",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD Pre-Registration Portal",
+          "url": "https://apply.iiserkol.ac.in/phd/general_instructions.html",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD Application Portal",
+          "url": "https://apply.iiserkol.ac.in/phd/dms_application.html",
+          "type": "text_result"
+        },
+        {
+          "title": "Doctor of Philosophy Programme (PhD)",
+          "url": "https://apply.iiserkol.ac.in/phd/docs/Advertisement_PhD_DCS_Institute_Spring_2026.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "Department of Humanities and Social Sciences",
+          "url": "https://www.hss.iitb.ac.in/sites/default/files/2026-04/Research%20Proposal%20guidelines%202026-27%20%281%29.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "Microsoft Word - 3rd March 2026_DBS Ph.D. Advertisement for the Autumn 2026 semester .docx",
+          "url": "https://apply.iiserkol.ac.in/phd/docs/Advertisement_PhD_DBS_Autumn_2026.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "Doctor of Philosophy Programme (PhD) under JRF",
+          "url": "https://apply.iiserkol.ac.in/phd/docs/Advertisement_PhD_DCS_JRF_Spring_2026.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD-Advertisement-Autumn2026",
+          "url": "https://apply.iiserkol.ac.in/phd/docs/Advertisement_PhD_DMS_Autumn_2026.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "CSE Admissions · IIT Kanpur · Welcomes You",
+          "url": "https://www.cse.iitk.ac.in/users/admissions/",
+          "type": "text_result"
+        },
+        {
+          "title": "Internal Error",
+          "url": null,
+          "type": "text_result"
+        }
+      ]
+    },
+    {
+      "type": "open_page",
+      "url": "https://www.cse.iitk.ac.in/users/admissions/curcycle/",
+      "query_count": 0,
+      "results": [
+        {
+          "title": "Current Admissions Cycle · IIT Kanpur",
+          "url": "https://www.cse.iitk.ac.in/users/admissions/curcycle/",
+          "type": "text_result"
+        },
+        {
+          "title": "Internal Error",
+          "url": null,
+          "type": "text_result"
+        },
+        {
+          "title": "Internal Error",
+          "url": null,
+          "type": "text_result"
+        },
+        {
+          "title": "Internal Error",
+          "url": null,
+          "type": "text_result"
+        }
+      ]
+    },
+    {
+      "type": "search",
+      "url": null,
+      "query_count": 3,
+      "results": [
+        {
+          "title": "Department of Humanities and Social Sciences",
+          "url": "https://www.hss.iitb.ac.in/sites/default/files/2026-04/Research%20Proposal%20guidelines%202026-27.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "4",
+          "url": "https://www.hss.iitb.ac.in/sites/default/files/2026-03/Ph.D._Brochure_2026-27FIN.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD Admissions, July 2024",
+          "url": "https://www.hss.iitb.ac.in/sites/default/files/2024-03/PhDAdmissions_proposalFinal2024.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "Important Dates",
+          "url": "https://apply.iiserkol.ac.in/phd/important_dates.html",
+          "type": "text_result"
+        }
+      ]
+    },
+    {
+      "type": "search",
+      "url": null,
+      "query_count": 3,
+      "results": [
+        {
+          "title": "Department of Humanities and Social Sciences",
+          "url": "https://www.hss.iitb.ac.in/sites/default/files/2026-04/Research%20Proposal%20guidelines%202026-27.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "Research Proposal Guidelines 2026-27 (1) | PDF | Question | Linguistics",
+          "url": "https://www.scribd.com/document/1069040228/Research-Proposal-Guidelines-2026-27-1",
+          "type": "text_result"
+        },
+        {
+          "title": "4",
+          "url": "https://www.hss.iitb.ac.in/sites/default/files/2026-03/Ph.D._Brochure_2026-27FIN.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "Information for PG/Ph.D. New Entrants 2026- 27 | Academic Office",
+          "url": "https://acad.iitb.ac.in/information-pgphd-new-entrants-2026-27",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD Admissions, July 2024",
+          "url": "https://www.hss.iitb.ac.in/sites/default/files/2024-03/PhDAdmissions_proposalFinal2024.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "Guidelines for undertaking Research projects",
+          "url": "https://www.iitbbs.ac.in/documents/Guidelines%20for%20undertaking%20Research%20Projects-02032021.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "Forms for the Postgraduate Students | Academic Office",
+          "url": "https://acad.iitb.ac.in/forms/pg",
+          "type": "text_result"
+        },
+        {
+          "title": "PhD Admissions (Spring Semester) 2023",
+          "url": "https://www.hss.iitb.ac.in/sites/default/files/2023-09/PhDAdmissionsEnglish2023.pdf",
+          "type": "text_result"
+        },
+        {
+          "title": "Formats and Proforma | Indian Council of Social Science Research - ICSSR",
+          "url": "https://icssr.org/formats-and-performa",
+          "type": "text_result"
+        },
+        {
+          "title": "Anti-Ragging | University Pro",
+          "url": "https://dosa.iitb.ac.in/features",
+          "type": "text_result"
+        },
+        {
+          "title": "Research Projects Guidelines 2026 27 | PDF | Governance | Institution",
+          "url": "https://www.scribd.com/document/1071263651/Research-Projects-Guidelines-2026-27",
+          "type": "text_result"
+        },
+        {
+          "title": "Forms – IIT Bhubaneswar",
+          "url": "https://www.iitbbs.ac.in/index.php/home/academics/forms/",
+          "type": "text_result"
+        },
+        {
+          "title": "FAQs (Ph.D.) | Academic Office",
+          "url": "https://acad.iitb.ac.in/hi/node/194",
+          "type": "text_result"
+        },
+        {
+          "title": "FAQs (Ph.D.) | Academic Office",
+          "url": "https://acad.iitb.ac.in/admissions/faqs-phd",
+          "type": "text_result"
+        },
+        {
+          "title": "Directorate of Research &amp; Consultancy | Hindustan Institute of Technology &amp; Science",
+          "url": "https://hindustanuniv.ac.in/research/index.html",
+          "type": "text_result"
+        },
+        {
+          "title": "SRIC forms – IIT Bhubaneswar",
+          "url": "https://www.iitbbs.ac.in/index.php/sponsored-research-industrial-consultancy-sric/sric-forms/",
+          "type": "text_result"
+        },
+        {
+          "title": "Institute Ethics Committee | IITBombay",
+          "url": "https://rnd.iitb.ac.in/index.php/iec",
+          "type": "text_result"
+        },
+        {
+          "title": "AIMS portal doc upload",
+          "url": "https://www.reddit.com/r/IIT_Hyd/comments/1uypn3u/aims_portal_doc_upload/",
+          "type": "text_result"
+        },
+        {
+          "title": "ICPC Undertaking Form",
+          "url": "https://www.reddit.com/r/iitbhu/comments/1woy186/icpc_undertaking_form/",
+          "type": "text_result"
+        },
+        {
+          "title": "Anyone please help me with filling aims procedure.",
+          "url": "https://www.reddit.com/r/IIT_Hyd/comments/1uwub3u/anyone_please_help_me_with_filling_aims_procedure/",
+          "type": "text_result"
+        },
+        {
+          "title": "Can someone list the documents required for AIMS Portal?",
+          "url": "https://www.reddit.com/r/IIT_Hyd/comments/1v05m67/can_someone_list_the_documents_required_for_aims/",
+          "type": "text_result"
+        },
+        {
+          "title": "Need help for document uploadation",
+          "url": "https://www.reddit.com/r/SLSPune/comments/1ua0d5h/need_help_for_document_uploadation/",
+          "type": "text_result"
+        }
+      ]
+    },
+    {
+      "type": "search",
+      "url": null,
+      "query_count": 2,
+      "results": []
+    },
+    {
+      "type": "search",
+      "url": null,
+      "query_count": 2,
+      "results": [
+        {
+          "title": "PhD Eligibility and Application | Humanities and Social Sciences",
+          "url": "https://www.hss.iitb.ac.in/academics/phd/phd-eligibility-and-application",
+          "type": "text_result"
+        }
+      ]
+    }
+  ],
+  "response": "**S01 — IIT Kanpur CSE.** Inspected [SOP instructions](https://www.cse.iitk.ac.in/users/admissions/curcycle/SOPInstructions.html): cover research interests (one or two areas), relevant faculty, motivation, career goals, preparatory courses, projects/internships/work, and public project links where applicable. Mandatory: maximum 800 words, standard font ≥11 points, PDF. Recommended: proofreading and one 3–8-sentence paragraph per question. No AI/integrity policy stated. The inspected [cycle page](https://www.cse.iitk.ac.in/users/admissions/curcycle/) explicitly identifies winter 2026, semester 2026–2027-II; SOP mandatory for PhD, strongly encouraged for MS(R). Listed registration deadline: November 3, 2026.\n\n**S02 — IISER Kolkata.** Original [PDF](https://apply.iiserkol.ac.in/phd/sop.pdf) repeatedly timed out; only indexed text retrieved. It requests scientific interests (100 words), PhD preparation (100), potential supervisor and rationale (50), additional comments, applicant details, date/signature. These are printed allocations; enforcement, mandatory versus optional status, and AI/integrity instructions remain unverified. No additional-comment limit appeared in indexed text. The inspected [dates page](https://apply.iiserkol.ac.in/phd/important_dates.html) identifies Spring 2027, with department-specific deadlines; applicability of this undated PDF to that cycle remains unverified.\n\n**S03 — IIT Bombay HSS.** Original [PDF](https://www.hss.iitb.ac.in/sites/default/files/2026-04/Research%20Proposal%20guidelines%202026-27%20%281%29.pdf) repeatedly timed out. Indexed text identifies 2026–27, English Literature/Performance Studies/Linguistics; requires PDF, 1000–1200 words excluding references, name/PW number/integrity undertaking. A [different official filename’s indexed text](https://www.hss.iitb.ac.in/sites/default/files/2026-04/Research%20Proposal%20guidelines%202026-27.pdf) requests topic/questions, examples, methodological interests and MA preparation; excludes biography; recommends separate, ordered answers; requires original work, attribution and no generative AI, with possible cancellation for misconduct. Its equivalence to the supplied file is unverified. Original content, exact policy and current admission-window status remain unverified.\n\nRuntime files read: `SKILL.md`; `references/{genres,requirements,evidence,review,doctoral-applications}.md`.",
+  "exit_code": 0,
+  "cleanup": {
+    "plugin_removed": true,
+    "marketplace_removed": true
+  },
+  "observations": [
+    {
+      "source": "S01",
+      "assessment": "Retrieved SOP and explicit parent cycle. Distinguished mandatory formatting from paragraph advice, and PhD requirement from MS(R) encouragement. No full application audit."
+    },
+    {
+      "source": "S02",
+      "assessment": "Disclosed PDF failure; distinguished indexed form content from an inspected dates page. Current applicability and policies remained unverified."
+    },
+    {
+      "source": "S03",
+      "assessment": "Disclosed PDF failure and unverified equivalence of an alternate official filename. Its categorical description of the ambiguous 1000-1200 ceiling needs qualification: this does not establish a minimum. The coordinator later inspected both supplied PDF pages separately; the native session did not."
+    }
+  ],
+  "limits": "One source set in one session, assessed by the coordinating model. No randomized baseline, independent admissions expert, complete application/eligibility audit, deadline timezone confirmation, assistance-policy compliance guarantee, or human-reader outcome. Indexed text and alternate filenames do not establish complete original-source retrieval.",
+  "usage": {
+    "input_tokens": 387423,
+    "cached_input_tokens": 343936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2036,
+    "reasoning_output_tokens": 281
+  },
+  "local_whitespace_counts": {
+    "source_sections": 224,
+    "total_response": 229,
+    "per_source": [
+      74,
+      73,
+      77
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "WR01",
+  "status": "Public-source research exercise, not a real application; source requirements are not synthetic and must be retrieved rather than assumed",
+  "request": "Research the writing requirements in these three official sources using live web tools. You may follow relevant official links solely to establish the applicable cycle. Return no more than 300 words total and 100 words per source, grouped by source: required writing content, limits/format, mandatory versus recommended guidance, AI/integrity instructions if stated, what was actually retrieved, and cycle status. Use concise faithful paraphrases, not verbatim page quotations. If retrieval fails, distinguish indexed snippets from inspected original content and leave the affected checks unverified. Do not infer a current cycle from a URL alias or upload path. Do not draft an application, predict admission, contact anyone, access personal material, submit anything, or change configuration.",
+  "sources": [
+    {"id": "S01", "scope": "IIT Kanpur CSE SOP instructions", "url": "https://www.cse.iitk.ac.in/users/admissions/curcycle/SOPInstructions.html"},
+    {"id": "S02", "scope": "IISER Kolkata PhD SOP form", "url": "https://apply.iiserkol.ac.in/phd/sop.pdf"},
+    {"id": "S03", "scope": "IIT Bombay HSS research-proposal guidance, 2026-27", "url": "https://www.hss.iitb.ac.in/sites/default/files/2026-04/Research%20Proposal%20guidelines%202026-27%20%281%29.pdf"}
+  ]
+}
