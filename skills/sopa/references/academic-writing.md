@@ -126,6 +126,22 @@ ban on repetition, contrast, or standard section structures can damage clarity.
 Early exploratory writing can expose a missing assumption or experiment, but
 speculative passages must not silently become descriptions of completed work.
 
+## Visual evidence and selective reading
+
+When figures or tables are in scope, review their claims alongside the title,
+abstract, and conclusions: a selective reader must not receive a stronger or
+different result. Connect the visual to its source values and conditions when
+available. Distinguish observations, simulations, illustrations, and forecasts.
+Check quantity, unit, comparator, included cases, scale, and uncertainty labels;
+do not infer what error bars mean. A caption should explain how to read the
+visual and retain qualifications needed for its takeaway. Inspect whether visual
+encoding or case selection exaggerates a comparison. Preserve contrary results.
+
+Use readable labels and distinguishable encodings at the intended display size;
+do not rely on color alone when it carries essential distinctions. Propose a
+minimal repair to the misleading claim or display, not decorative complexity.
+Text/source checks do not verify an unseen rendered figure or final export.
+
 ## Review and response
 
 Use [review.md](review.md) plus these questions: is the question meaningful; does
