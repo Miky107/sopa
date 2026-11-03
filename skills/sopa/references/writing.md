@@ -102,6 +102,13 @@ A larger word count does not itself demonstrate greater reading effort or show
 which register the audience prefers. Distinguish editorial prediction from actual
 reader feedback without filling the clean text with hedges.
 
+Include a qualification in clean copy when it changes a relevant interpretation,
+serves the author's purpose, or is required by the brief. Do not turn every absent
+result, approval, or later step in the working record into a sentence. When the
+text already keeps a claim prospective or bounded, an extra status disclaimer
+may add no useful information; keep that check in review notes unless the reader
+needs it. Retain limitations and contrary evidence that affect the actual claim.
+
 Check what polishing does to the whole passage. Ceremonial wording, an explanation
 after every implication, or an equally conclusive ending for every paragraph can
 slow the thought and flatten emphasis. A locally smoother sentence can make the

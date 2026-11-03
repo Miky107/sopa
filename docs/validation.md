@@ -1019,3 +1019,10 @@ the fictional call requires the serif category. Temporary registrations are
 removed and absence checked. Repeated scope notes remain an editorial concern,
 not a measured reading failure. This does not establish full native completion,
 real-person dossier recovery, general export reliability, or human benefit.
+
+Version 0.4.25 adds an explicit clean-copy qualification decision to the writing
+reference: retain reader-relevant boundaries and required declarations, while
+keeping unrelated status checks in review notes. This responds to repeated
+absence statements in observed drafts without treating all limitations as clutter.
+The preserved export text remains unchanged; this later guidance was not tested
+by rerunning that case and does not establish a reader benefit.
