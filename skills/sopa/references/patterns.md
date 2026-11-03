@@ -76,6 +76,13 @@ confidence, minimal repair, and a reason to preserve it if appropriate. Rate the
 reader problem, not the presence of a construction. A contrast can be useful;
 a short paragraph can be effective; impeccable grammar is not suspicious.
 
+In personal application writing, first-person reference can make contribution and
+ownership clear. Do not remove every “I” to impose an impersonal academic register.
+A [small stylistic study](https://xchanges.org/rhetorical-style-analysis-of-the-statement-of-purpose-16-1/)
+of successful technical-communication master's statements illustrates this genre
+difference; it does not establish ideal pronoun, contraction, or sentence-length
+quotas, or explain which choices caused admission.
+
 Do not add errors, accents, forced slang, random bursts, fake citations, or
 fabricated experiences. Do not strip all qualifiers, passives, semicolons,
 em dashes, headings, or transitions. Cutting every addition can remove necessary

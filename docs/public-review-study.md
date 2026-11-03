@@ -98,8 +98,11 @@ prompts, or formatting into a current application without rechecking requirement
 We also located [MIT BE's additional annotated applications](https://mitcommlab.mit.edu/be/commkit/graduate-school-personal-statement/)
 and [Iowa State's cross-discipline annotated collection](https://iastate.pressbooks.pub/statementofpurpose/chapter/section-6-annotated-sop-examples/).
 The first includes examples described as successful; the second pairs statements
-with prompts and pedagogical categories. They are promising expansion sources,
-not additional deeply coded cases in the count above. A BE file with unavailable
+with prompts and pedagogical categories. The subsequent
+[genre evidence follow-up](genre-evidence-followup.md) records three close readings
+of visible Iowa State collection passages, without retrieved annotations or draft
+pairs. They do not change the scientific comment-to-edit counts above.
+A BE file with unavailable
 text/oversized image access was not treated as an inspected before/after pair.
 
 ## Reddit: useful context, weaker outcome evidence

@@ -32,6 +32,12 @@ disclosure may be treated differently. A policy permitting help on a proposal
 does not authorize help on the same application's statement or CV. If an operation
 is prohibited, explain the specific source and limit work to permitted assistance.
 Do not offer an indirect rewrite or stylistic camouflage as a substitute.
+Read the policy's permitted uses and explicit accessibility exceptions as well
+as its restrictions. Research help, mechanical correction, translation, idea
+generation, outlining, and substantive rewriting are different operations;
+permission for one does not imply the others. Honor stated accessibility
+permissions and supplied accommodation terms without inventing an additional
+approval requirement or claiming an accommodation has been granted.
 
 ## Show research judgment through selected episodes
 

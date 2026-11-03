@@ -108,8 +108,9 @@ This is a dated example for research, not a hardcoded university switch.
 
 Cornell's academic and personal-statement pages link an application-wide AI policy.
 The direct policy fetch timed out in this pass. Its content remains unverified;
-do not infer permission from the writing advice. Oxford likewise directs applicants
-to its separate AI guidance; that linked policy was not inspected in this pass.
+do not infer permission from the writing advice. Oxford's linked policy was not
+inspected in the initial pass; the subsequent
+[genre evidence follow-up](genre-evidence-followup.md) records its direct inspection.
 
 ## Changes to Sopa and how to challenge them
 

@@ -79,8 +79,8 @@ requirement register and are rechecked for that opportunity.
 - The HKUST [Humanities and Social Science application guide](https://fytgs.hkust.edu.hk/admissions/forms/shss_guide.pdf)
   returned 403. It remains a discovery lead, excluded from the institutional count.
 - Copenhagen and Sydney need clean direct retrieval. Cornell's linked AI policy
-  and Oxford's linked policy still need inspection before any institution-specific
-  permissions claim beyond the already-read pages.
+  remains unverified directly. Oxford's linked policy was subsequently inspected;
+  see the [genre evidence follow-up](genre-evidence-followup.md).
 - South Asia, Korea, more African/Latin American institutions, further European
   systems, and additional humanities/creative disciplines remain undercovered.
   Search results for unrelated faculty recruitment, enrolled-student milestones,

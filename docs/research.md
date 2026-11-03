@@ -68,6 +68,12 @@ disciplinary genre studies with explicit access limits. It supplies conditional
 admission-route, evidence, fit, and supervisor-contact checks rather than a
 universal SOP template. The survey and its behavioral validation remain open.
 
+The [genre evidence follow-up](genre-evidence-followup.md) adds direct methods
+and limitations from a style study, close readings of public application text,
+and field/policy exceptions. The [independent forward check](forward-check-2026-11-03.md)
+records eight observed synthetic responses with their inputs and assessment
+limits; this is separate from native client activation and human evaluation.
+
 | Source | Applicable observation | Limit |
 | --- | --- | --- |
 | [MIT BE: Journal article introduction](https://mitcommlab.mit.edu/be/commkit/journal-article-introduction/) | Motivate a question with relevant prior work and connect the actual contribution to it. | Institutional practice guidance; adapt by discipline and article type. |

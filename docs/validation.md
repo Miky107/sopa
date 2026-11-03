@@ -18,7 +18,7 @@ no web account upload was attempted, and no private writing entered the reposito
 | Distribution build | Produced two standalone skill archives and one skills-only plugin archive |
 | Repository content audit | English documentation/instructions; no supplied personal case identifiers or local home-directory paths found |
 
-The standalone skill archives include all twelve shared references. The review
+The standalone skill archives bundle the allowlisted shared references. The review
 archive rewrites sibling references to local bundled references. Unit tests inspect
 the built archives, rather than assuming source-folder link checks establish
 independent upload portability. The allowlist prevents arbitrary adjacent Markdown
@@ -106,3 +106,26 @@ identifying supervisors from permission to contact and initiation of formal step
 The same package validator, nine tests, both Skill Creator checks, and archive
 build pass at 0.3.1. Four additional behavioral cases bring the doctoral set to
 17 designed scenarios; none is represented as an executed editorial test.
+
+## Genre evidence and forward-check update: version 0.3.2
+
+3 November 2026 (UTC). The [follow-up research](genre-evidence-followup.md) adds
+directly inspected style-study methods/limitations, public example close readings,
+SNU's historical field specification, and Oxford's detailed assistance policy.
+Institution-specific facts remain sourced documentation, not runtime switches.
+
+The [forward check](forward-check-2026-11-03.md) preserves eight synthetic inputs,
+observed evaluator responses, reference-load records, and a coordinator assessment.
+It was run against 0.3.1 before this update: one independent evaluator session in
+two adaptive batches, not eight independent replications or native-client runs.
+The assessor is a model, not a blinded human reader. The C/F artifact-scope
+distinction and byte-count limitations are recorded without an aggregate score.
+
+The requirements guide now makes field units and counter assumptions explicit;
+the doctoral guide preserves operation-specific and accessibility permissions;
+the pattern guide preserves useful first-person attribution. These clarifications
+are source-informed, not demonstrated causal improvements from the smoke check.
+
+The offline validator, nine package tests, both Skill Creator checks, and archive
+build pass for 0.3.2. Native activation, human judgments, the complete designed
+scenario matrices, web uploads, and admissions/publication outcomes remain pending.

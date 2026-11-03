@@ -29,6 +29,14 @@ format and file size, references and submission ownership, funding conditions,
 evaluation criteria, AI/translation/editing policies, and allowed supplements.
 Record absence of a policy as unknown, not as permission or a prohibition.
 
+For form fields, distinguish words, character units, and bytes. Record
+whether spaces, line breaks, citations, and labels count. A rough word equivalent
+does not replace a byte limit. When measuring bytes locally, name the encoding
+and newline assumptions; do not certify an unknown portal counter or an unseen
+full entry from a short excerpt. Recheck the actual pasted entry when possible.
+Where Unicode matters, do not assume visible characters, code points, and UTF-16
+units have the same count; use the portal's specified convention when known.
+
 For an official rubric, keep criterion, descriptor, weight, minimum threshold,
 and elimination rule distinct. Map evidence and missing information to each
 applicable criterion; do not let an aggregate score conceal an elimination rule.
