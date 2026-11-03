@@ -1026,3 +1026,21 @@ keeping unrelated status checks in review notes. This responds to repeated
 absence statements in observed drafts without treating all limitations as clutter.
 The preserved export text remains unchanged; this later guidance was not tested
 by rerunning that case and does not establish a reader benefit.
+
+## Literary sources and fresh qualification-selection cases
+
+The [literary review](literary-revision-evidence.md) compares a visible galley
+correction with an opening transcription and selected critical-edition accounts
+of later normalization. One public image and one rendered preview page were
+viewed. Annotation authorship, lost versions, quoted correspondence, and blocked
+Morrison/archive continuation remain distinct. No success cause or human effect
+is inferred.
+
+The [new review observation](qualification-selection-behavior-2026-11-03.md)
+tests three fresh cases at unchanged 0.4.25, rather than rerunning the export
+exercise. Both clients retain a necessary evidence boundary, remove internal
+status details, and preserve deliberate fictional formality. Full entry-point
+and writing-reference exposure is observed in both clients; other read evidence
+is recorded separately. Claude's note is 36 words against 35; Codex's is 23.
+Temporary registrations are removed and absence checked. The single, explicit
+packet does not establish causal improvement, reliability, or reader benefit.

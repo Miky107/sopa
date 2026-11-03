@@ -92,6 +92,8 @@ also requires keeping boundaries the reader needs while leaving unrelated status
 checks in review notes. The [fresh synthetic packet](../evals/fixtures/qualification-selection-packet.json)
 tests that distinction alongside deliberately formal fictional speech. It does
 not imitate these authors or treat a historical edit as an instruction to copy.
+The separate [native observation](qualification-selection-behavior-2026-11-03.md)
+records actual responses, instruction exposure, and the retained word-limit failure.
 
 Hemingway ending-count results and inaccessible Fitzgerald correspondence found
 in search remain leads. No complete alternative-ending appendix, original

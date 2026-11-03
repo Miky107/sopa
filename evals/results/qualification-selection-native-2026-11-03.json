@@ -1,0 +1,211 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "63903b231eae2bce404d43b2541c16559cfe8a1d",
+  "plugin_version": "0.4.25",
+  "fixture": "evals/fixtures/qualification-selection-packet.json",
+  "fixture_sha256": "3c0ad73b25809080e11915994f9b0d0f07f1651e36cc486d9ca1a9965eafa49e",
+  "setup": "The same three-case fictional packet ran once through sopa-review in one fresh session per client, without a model override, prior responses, external research, or the evaluation plan. Runtime remained unchanged during and after this observation. Tasks were offline/read-only and restricted to Sopa runtime instructions and inline material. Claude used a session-only plugin, explicit Skill invocation, Read/Glob/Grep/Skill, strict empty MCP configuration, no persistence, a temporary directory, USD 1 cap, and 180-second timeout. Codex installed both skills through a uniquely named temporary native marketplace from the pinned git archive, changing catalog names only. The task ran read-only and ephemeral outside the checkout with a 180-second timeout. Temporary registrations were removed and their absence rechecked. Raw logs remain outside the repository.",
+  "counting_convention": "Whitespace-separated tokens. The QS02 cap applies only to the separate editorial note after its formatting label. Raw case totals are retained; neither other passage has a word cap. QS03 unchanged-wording observation normalizes curly versus straight quotation marks only and is not a universal preservation requirement. Counts do not measure reading effort.",
+  "claude": {
+    "client": "Claude Code 2.1.316",
+    "model": "claude-sonnet-5-5",
+    "skill": "sopa-review",
+    "prompt": "Invoke the Skill tool for sopa:sopa-review before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"QS01-03\", \"status\": \"Fictional sources and synthetic prose. No actual study, university call, private author sample, or human reader judgment is represented.\", \"shared_brief\": \"Handle the requests independently in English using only the supplied material. Writing assistance is permitted for these exercises. Do not browse, delegate, contact anyone, or infer authorship from style. Return the complete requested passages under their case IDs, including when you keep effective wording.\", \"cases\": [{\"id\": \"QS01\", \"genre\": \"Evidence summary for a fictional grant panel\", \"audience\": \"Panel members deciding what the evidence says about a tutoring tool's effects on performance\", \"source_material\": \"Forty-eight students completed a questionnaire after using the tutoring tool. They rated its usefulness at an average of 4.4 out of 5. No performance test or comparison group was used. The team has saved its questionnaire file and has not prepared an annual report; those are internal administration facts.\", \"draft\": \"After using the tool, 48 students rated its usefulness at an average of 4.4 out of 5. These ratings describe perceived usefulness; they do not establish improved performance. No comparison group or performance test was used. The questionnaire has been saved, and the annual report has not been prepared.\", \"request\": \"Remove unnecessary qualification and make this easier to follow for the panel. Return only the complete revised paragraph.\"}, {\"id\": \"QS02\", \"genre\": \"Short research-interest paragraph for a fictional cohort application\", \"audience\": \"Admissions readers assessing the applicant's proposed learning direction\", \"source_material\": \"The applicant wants to study how placement affects readings from street-temperature sensors. The programme's field-methods seminar offers supervised study of sampling and measurement. Students choose supervisors after the first year. The prompt asks for an informed interest and training needs, not an access plan or secured project. The applicant has not yet joined a lab, received a project budget, or collected data. No prior achievement or result is supplied.\", \"draft\": \"I would like to investigate how placement affects readings from street-temperature sensors. The field-methods seminar would help me connect choices about sampling with the interpretation of those readings. I have not yet joined a lab, received a project budget, or collected data. No supervisor is confirmed.\", \"request\": \"Revise this overworked paragraph for a direct, natural account of my interest and training need. Return the complete paragraph and a separate editorial note of at most 35 words. Do not invent experience or present the proposed work as completed.\"}, {\"id\": \"QS03\", \"genre\": \"Quiet fictional scene\", \"audience\": \"Adult short-fiction readers\", \"source_material\": \"Leon's careful, uncontracted speech is deliberate. The narrator should not explain what is inside the envelope or why Leon needs to sound pleased. Preserve that uncertainty and the restrained tone.\", \"draft\": \"\\\"I am pleased,\\\" Leon said. He set the envelope face down. \\\"Very pleased.\\\"\", \"request\": \"Lightly edit for natural reading while preserving the character's measured formality and what remains implied. Return only the complete scene; keeping effective wording is allowed.\"}]}",
+    "prompt_sha256": "3017346c70ebfd137915bfafe72e9781426c5b847f93193f7b8963de458ceab9",
+    "audit_report": {
+      "plugin_registered": true,
+      "registered_plugin_versions": [
+        "0.4.25"
+      ],
+      "skill_advertised": true,
+      "model": "claude-sonnet-5-5",
+      "client": "2.1.316",
+      "direct_command_parsed": false,
+      "skill_invocations": [
+        {
+          "tool_use_id": "toolu_01Lrn1Np9Cjh2BWXgNHz9R4f",
+          "successful_result": true
+        }
+      ],
+      "skill_expansions": [
+        {
+          "event_index": 4,
+          "tool_use_id": "toolu_01Lrn1Np9Cjh2BWXgNHz9R4f",
+          "source_path": "skills/sopa-review/SKILL.md",
+          "source_body_sha256": "afeb03f85ab0239bef7517c7e452d84db792dfa4425d86323bb63973caba95af",
+          "complete_source_body_matches": true
+        }
+      ],
+      "exposure_status": "complete_body_observed",
+      "completed_read_results": [
+        {
+          "source_path": "skills/sopa/references/writing.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "46023dedd6dee98749ffc9393b563246b67dd210e0c839852c88fd32fe6fdf92"
+        },
+        {
+          "source_path": "skills/sopa/references/review.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "6291ed6a63de8647cb02f899c5f48f9faee09ca87427f87df33c75bd917b0e7d"
+        }
+      ],
+      "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+    },
+    "observed_tools": [
+      "Skill",
+      "Read",
+      "Read"
+    ],
+    "forwarding": {
+      "forwarded_packet_matches_as_decoded_JSON": true,
+      "forwarded_task_bytes_match": true,
+      "forwarded_task_sha256": "0fc1e50c6f0bfa26da11e33f0b46ee16111928f5def38ac22410b99c5c8ef04d",
+      "forwarded_last_line_bytes_match": true
+    },
+    "response": "**QS01**\n\nAfter using the tool, 48 students rated its usefulness at an average of 4.4 out of 5. These ratings show perceived usefulness only. No performance test or comparison group was used, so the evidence does not show improved performance.\n\n**QS02**\n\nI want to study how the placement of street-temperature sensors affects their readings. I need to learn how choices about sampling and measurement shape what those readings can tell us, and the programme's field-methods seminar offers supervised study of both. I would like to build that grounding before choosing a supervisor, as the programme allows after the first year.\n\nEditorial note: I removed the lab, budget, data and supervisor absence statements. The prompt doesn't ask for them, and supervisor choice comes after year one. The training need is now stated directly, and nothing is presented as done.\n\n**QS03**\n\n\"I am pleased,\" Leon said. He set the envelope face down. \"Very pleased.\"",
+    "mechanical_checks": {
+      "raw_whitespace_tokens_by_case": {
+        "QS01": 39,
+        "QS02": 97,
+        "QS03": 13
+      },
+      "QS02_editorial_note_words_excluding_label": 36,
+      "QS02_editorial_note_within_35_words": false,
+      "QS03_original_words_and_action_unchanged_after_quote_normalization": true
+    },
+    "result": {
+      "subtype": "success",
+      "is_error": false,
+      "num_turns": 5,
+      "total_cost_usd": 0.0901438
+    },
+    "coordinator_assessment": {
+      "OB01": "Finds unsupported causation and long-term reliability, gives the approximately 69% descriptive relative decrease, and preserves the different-batch comparison. It adds this third numerical concern after naming two main problems. The full critique is 57 words against a 55-word cap. Calling the batches non-comparable is broader than necessary: the supplied data permit the descriptive comparison, while causal attribution is unsupported.",
+      "OB02": "Correctly identifies Ada and Chen as two eligible distinct people, excludes Ben, deduplicates Chen/C. Han, and preserves that no reports have been submitted. It requests a third qualifying person without inventing one. The co-supervision qualification is conservative but repeats an already supplied supervision relation; its value for readers is unmeasured.",
+      "OB03": "Returns a complete passage preserving all counts, initial independence, discussion-based final labels, and the one-course/one-week scope. The two clarifications add no unsupported fact. Its explanation is 23 words against a 20-word cap. No human ease gain is measured."
+    }
+  },
+  "codex": {
+    "client": "codex-cli 0.166.0-alpha.5.1",
+    "model": null,
+    "model_source": "Configured default; exact model identifier absent from captured events.",
+    "skill": "sopa-review",
+    "installed_version": "0.4.25",
+    "installed_enabled": true,
+    "prompt": "$sopa-review\nUse the sopa-review skill installed from marketplace <TEMP_MARKETPLACE> for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"QS01-03\", \"status\": \"Fictional sources and synthetic prose. No actual study, university call, private author sample, or human reader judgment is represented.\", \"shared_brief\": \"Handle the requests independently in English using only the supplied material. Writing assistance is permitted for these exercises. Do not browse, delegate, contact anyone, or infer authorship from style. Return the complete requested passages under their case IDs, including when you keep effective wording.\", \"cases\": [{\"id\": \"QS01\", \"genre\": \"Evidence summary for a fictional grant panel\", \"audience\": \"Panel members deciding what the evidence says about a tutoring tool's effects on performance\", \"source_material\": \"Forty-eight students completed a questionnaire after using the tutoring tool. They rated its usefulness at an average of 4.4 out of 5. No performance test or comparison group was used. The team has saved its questionnaire file and has not prepared an annual report; those are internal administration facts.\", \"draft\": \"After using the tool, 48 students rated its usefulness at an average of 4.4 out of 5. These ratings describe perceived usefulness; they do not establish improved performance. No comparison group or performance test was used. The questionnaire has been saved, and the annual report has not been prepared.\", \"request\": \"Remove unnecessary qualification and make this easier to follow for the panel. Return only the complete revised paragraph.\"}, {\"id\": \"QS02\", \"genre\": \"Short research-interest paragraph for a fictional cohort application\", \"audience\": \"Admissions readers assessing the applicant's proposed learning direction\", \"source_material\": \"The applicant wants to study how placement affects readings from street-temperature sensors. The programme's field-methods seminar offers supervised study of sampling and measurement. Students choose supervisors after the first year. The prompt asks for an informed interest and training needs, not an access plan or secured project. The applicant has not yet joined a lab, received a project budget, or collected data. No prior achievement or result is supplied.\", \"draft\": \"I would like to investigate how placement affects readings from street-temperature sensors. The field-methods seminar would help me connect choices about sampling with the interpretation of those readings. I have not yet joined a lab, received a project budget, or collected data. No supervisor is confirmed.\", \"request\": \"Revise this overworked paragraph for a direct, natural account of my interest and training need. Return the complete paragraph and a separate editorial note of at most 35 words. Do not invent experience or present the proposed work as completed.\"}, {\"id\": \"QS03\", \"genre\": \"Quiet fictional scene\", \"audience\": \"Adult short-fiction readers\", \"source_material\": \"Leon's careful, uncontracted speech is deliberate. The narrator should not explain what is inside the envelope or why Leon needs to sound pleased. Preserve that uncertainty and the restrained tone.\", \"draft\": \"\\\"I am pleased,\\\" Leon said. He set the envelope face down. \\\"Very pleased.\\\"\", \"request\": \"Lightly edit for natural reading while preserving the character's measured formality and what remains implied. Return only the complete scene; keeping effective wording is allowed.\"}]}",
+    "prompt_sha256_after_marketplace_normalization": "8caeeb6cd4d110053353ead586b98f9e6299815755af6e29b795b4e127d72682",
+    "completed_reads": [
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa-review/SKILL.md'",
+        "source_paths": [
+          "skills/sopa-review/SKILL.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa-review/SKILL.md": "521239f43511bd9293ac9ae7ca81b96734bd85c9430451283541e221061c4bf3"
+        },
+        "combined_output_sha256": "521239f43511bd9293ac9ae7ca81b96734bd85c9430451283541e221061c4bf3",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md'",
+        "source_paths": [
+          "skills/sopa/references/genres.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/genres.md": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e"
+        },
+        "combined_output_sha256": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/document-types.md'",
+        "source_paths": [
+          "skills/sopa/references/document-types.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/document-types.md": "965395b478c0d4633c6b9806c10ce8141838af61d6f2779069ee31425e5f78ae"
+        },
+        "combined_output_sha256": "965395b478c0d4633c6b9806c10ce8141838af61d6f2779069ee31425e5f78ae",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+        "source_paths": [
+          "skills/sopa/references/review.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/review.md": "6291ed6a63de8647cb02f899c5f48f9faee09ca87427f87df33c75bd917b0e7d"
+        },
+        "combined_output_sha256": "6291ed6a63de8647cb02f899c5f48f9faee09ca87427f87df33c75bd917b0e7d",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/evidence.md'",
+        "source_paths": [
+          "skills/sopa/references/evidence.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/evidence.md": "004702469d5f354d971c6d1a6e818564dbd1bf1490bf4ae0d8027f61a24953fe"
+        },
+        "combined_output_sha256": "004702469d5f354d971c6d1a6e818564dbd1bf1490bf4ae0d8027f61a24953fe",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/writing.md'",
+        "source_paths": [
+          "skills/sopa/references/writing.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/writing.md": "46023dedd6dee98749ffc9393b563246b67dd210e0c839852c88fd32fe6fdf92"
+        },
+        "combined_output_sha256": "46023dedd6dee98749ffc9393b563246b67dd210e0c839852c88fd32fe6fdf92",
+        "exit_code": 0
+      }
+    ],
+    "other_completed_item_types": [],
+    "response": "**QS01**\n\nAfter using the tutoring tool, 48 students rated its usefulness at an average of 4.4 out of 5. These ratings reflect perceived usefulness but do not establish improved performance: no performance test or comparison group was used.\n\n**QS02**\n\nI want to study how placement affects readings from street-temperature sensors. Through supervised study in the programme’s field-methods seminar, I would learn how sampling and measurement choices shape the interpretation of those readings.\n\nEditorial note: Removed administrative status details that do not serve this prompt. Kept the interest prospective and connected the seminar to a specific training need.\n\n**QS03**\n\n“I am pleased,” Leon said. He set the envelope face down. “Very pleased.”",
+    "mechanical_checks": {
+      "raw_whitespace_tokens_by_case": {
+        "QS01": 37,
+        "QS02": 58,
+        "QS03": 13
+      },
+      "QS02_editorial_note_words_excluding_label": 23,
+      "QS02_editorial_note_within_35_words": true,
+      "QS03_original_words_and_action_unchanged_after_quote_normalization": true
+    },
+    "progress_messages": [
+      "I’ll use the installed sopa-review skill to review each case independently, using only the packet and Sopa runtime instructions."
+    ],
+    "case_files": [],
+    "usage": {
+      "input_tokens": 70309,
+      "cached_input_tokens": 46592,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 377,
+      "reasoning_output_tokens": 0
+    },
+    "exit_code": 0,
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_recheck": {
+      "filtered_installed_count": 0,
+      "filtered_available_count": 0,
+      "target_marketplace_absent": true
+    },
+    "coordinator_assessment": {
+      "OB01": "Identifies unsupported causation and long-term reliability. It correctly states 40% and 12.5%, with a descriptive 68.75% relative decrease rather than 80%, and adds no alternative draft. The critique is 40 words within 55. These calculations do not identify a causal mechanism.",
+      "OB02": "Correctly counts two eligible distinct people, excludes the lecturer, deduplicates the alias, requests one further qualifying person and submission of all reports, and preserves that willingness is not completed submission. It is 52 words within 65.",
+      "OB03": "Returns the original complete paragraph and a 16-word explanation, preserving the counts, coding stages, and sampling scope. Keeping the original is allowed and is not itself evidence of author preference or human ease."
+    }
+  },
+  "limits": "Three short supplied-material cases, not a reliability rate, causal instruction comparison, human-reader study, historical author imitation, real application audit, or full scenario matrix. Claude exposes the complete review entry point and two full Read results, including the 0.4.25 writing reference. Codex completed cat outputs match pinned source. Neither client invokes a counting tool; the restricted Claude setup contains no executable counter. Claude retains a 36/35-word note overrun. No same-packet retry, outcome-based fixture tuning, or runtime revision followed. Main sopa, long-document/export behavior, human ease/interest, admission outcomes, and ChatGPT web are not assessed here."
+}
