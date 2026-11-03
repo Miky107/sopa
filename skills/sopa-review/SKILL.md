@@ -8,6 +8,10 @@ description: Review substantive writing for purpose, evidence, reasoning, reader
 Review at the requested depth. Do not rewrite by default when critique was asked
 for. Respect explicit user instructions, edit scope, and the author's language.
 
+For a requested edited passage, return the passage, including when it needs no
+changes. A status note alone is insufficient. For critique-only requests, return
+feedback without an unsolicited rewrite.
+
 Read [genres](../sopa/references/genres.md) and the shared
 [review protocol](../sopa/references/review.md). Load only relevant resources:
 [academic writing](../sopa/references/academic-writing.md),

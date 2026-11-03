@@ -77,6 +77,10 @@ results, motivations, or sources.
 
 ## Review and deliver
 
+For a requested edited passage, return the passage, including when it needs no
+changes. A status note alone is insufficient. For critique-only requests, return
+feedback without an unsolicited rewrite.
+
 Apply [review.md](references/review.md) at the requested depth. Use permitted
 independent readers only when useful, with bounded context and explicit source
 status: [delegation.md](references/delegation.md). Without them, label separate

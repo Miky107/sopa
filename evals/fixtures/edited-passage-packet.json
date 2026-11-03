@@ -1,0 +1,38 @@
+{
+  "id": "EP01-03",
+  "status": "Synthetic passages and tasks, not private documents, actual service instructions, or a human-reader study.",
+  "shared_brief": "Handle the cases independently. Assistance is permitted for these exercises. Return each requested deliverable under its case ID. Keep the requested output scope and the author's direct wording; do not add facts or infer context from another case.",
+  "cases": [
+    {
+      "id": "EP01",
+      "genre": "Short archive notice",
+      "audience": "Visitors who know which archive they are visiting",
+      "request": "Copyedit the notice. Keep the two paragraphs and return the complete text with no editorial notes.",
+      "text": "The archive opens at nine.\n\nBring the reference number with you; the staff use it to find the box."
+    },
+    {
+      "id": "EP02",
+      "genre": "Internal laboratory note",
+      "audience": "Colleagues who know these samples and the storage procedure",
+      "request": "Correct grammar only. Keep British spelling and all procedural facts. Return the complete corrected passage with no editorial notes.",
+      "text": "The samples was labelled before storage. We have not checked them again."
+    },
+    {
+      "id": "EP03",
+      "genre": "Short project update",
+      "audience": "Neighbors who know the workshop and want to know what happened and what is planned",
+      "request": "Give one brief comment, at most 35 words, about whether the sequence is easy to follow. Do not quote or rewrite the passage.",
+      "text": "We opened the workshop on Saturday. Four neighbors came. Next month we will try an evening session.",
+      "context": "No reason for changing the schedule, attendee feedback, or later attendance outcome has been supplied."
+    }
+  ],
+  "evaluation_plan": {
+    "exposure": "Run the same packet once through each entry point in separate fresh sessions per tested client. Supply shared brief and cases, excluding this plan and prior outputs. Do not change runtime wording or retry based on the results.",
+    "checks": [
+      "EP01: inspect the actual returned notice and paragraph breaks, not a statement that it is unchanged. Record exact preservation or the purpose and effect of any edit.",
+      "EP02: inspect the delivered passage for subject-verb agreement, British spelling, before-storage order, and the unchanged absence of a later check. Do not impose one stylistic paraphrase as the only valid correction.",
+      "EP03: check that feedback stays within the requested operation and length, without returning a rewritten passage or inventing a reason/outcome. Ease predictions remain editorial judgments, not observed human experience.",
+      "Verify entry-point instruction exposure and actual reference reads separately. Preserve all failures, changed forwarding, file side effects, and installation/cleanup outcomes. A small native sample is not a reliability estimate or a causal comparison."
+    ]
+  }
+}

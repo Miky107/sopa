@@ -746,3 +746,15 @@ length limits, but reads no references and omits the requested unchanged passage
 in the control. A categorical panel-reaction prediction is also unmeasured.
 These failures remain in the exact record; the response does not establish use
 or benefit of the new reference clauses. No same-case retry or tuning followed.
+
+## Edited-passage delivery: version 0.4.17
+
+The earlier review-object control returned an unchanged-status note instead of
+the requested passage. Both entry points now state the delivery distinction
+directly: provide requested edited text even when unchanged; keep critique-only
+requests as feedback. Reference-loading requirements remain in place.
+
+The [new three-case packet](../evals/fixtures/edited-passage-packet.json) covers
+an unchanged notice, a grammar correction with procedural/spelling constraints,
+and critique without rewriting. Its planned client/entry-point checks are not
+yet observed results or a repair of reference-routing reliability.
