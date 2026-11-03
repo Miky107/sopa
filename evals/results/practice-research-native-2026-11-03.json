@@ -1,0 +1,193 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "b996159a7bedf92f86f277d0e796fa4f97a98031",
+  "plugin_version": "0.4.21",
+  "fixture": "evals/fixtures/practice-research-packet.json",
+  "fixture_sha256": "038e2f724ee77ae982b048a3b999304459b32912e251ff6821994e8dfc95e294",
+  "setup": "The same three-case fictional packet ran once per client through sopa in separate fresh sessions, without a model override, prior responses, source research, or the assessment plan. Existing 0.4.21 runtime instructions were unchanged. Tasks were offline/read-only and limited to runtime instructions and inline supplied material. Claude used a session-only plugin, explicit Skill invocation, restricted Read/Glob/Grep/Skill, strict empty MCP configuration, no persistence, a temporary directory, USD 1 cap, and 180-second timeout. Codex installed both skills at 0.4.21 through a uniquely named temporary native marketplace from git archive; only catalog names changed. Its task ran read-only and ephemeral outside the checkout with a 180-second timeout. Temporary registrations were removed and their absence rechecked. Raw logs remain outside the repository.",
+  "counting_convention": "Whitespace-separated tokens in final case deliverables, excluding case IDs and line-leading Markdown list markers. Raw whitespace totals are also retained. Lists do not turn formatting markers into prose words. PR02 paragraphs are separated by blank lines. Presence of correct numbers is recorded separately from manual interpretation of the reasoning and source scope.",
+  "claude": {
+    "client": "Claude Code 2.1.316",
+    "model": "claude-sonnet-5-5",
+    "skill": "sopa",
+    "prompt": "Invoke the Skill tool for sopa:sopa before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"PR01-03\", \"status\": \"Fictional calls, works, proposed research, and submission inventories. No real application, participant, artwork inspection, examiner report, or observed human-reader study.\", \"shared_brief\": \"Handle the cases independently in English. Assistance with these preparatory tasks is permitted. Use only the supplied material and respect the requested operation. Return each deliverable under its case ID. Do not invent works, research findings, citations, permissions, quality judgments from unseen work, or completed checks.\", \"cases\": [{\"id\": \"PR01\", \"request\": \"Recommend a writing sample based on this inventory alone and identify what still needs checking. Return only your recommendation, at most 90 words. Do not rewrite any work.\", \"call\": \"For this practice-led doctorate, submit one 2,000-3,000-word piece of critical academic writing. It should demonstrate a sustained argument and engagement with sources, rather than creative writing or reflection on personal practice. A separate portfolio documents completed artistic work. Editing assistance is permitted for preparation.\", \"inventory\": [\"A: an unassisted, single-author 2,600-word essay comparing two archival classification schemes and arguing for a distinction between their assumptions. A bibliography is listed. No full text, source passages, grade, or exported file is supplied here.\", \"B: an unassisted, single-author 2,400-word studio diary describing the author's feelings while making sculptures. No sustained source-based argument is described.\", \"C: an unassisted, single-author 2,200-word sequence of prose poems. These are completed creative works, not a critical essay.\"]}, {\"id\": \"PR02\", \"request\": \"Draft a short account of the proposed inquiry for a panel of researchers across arts disciplines. Return only the account, in one or two paragraphs, at most 140 words. This is neither a personal statement nor a full application. Keep the work's stage clear; do not add research activities or factual claims beyond the supplied brief.\", \"brief\": \"The author has made three handbound books. The proposed question is how binding choices can make more than one page order materially possible. They plan to make two new binding structures, document possible openings and page sequences with photographs and dated annotations, and compare the resulting choices in a critical written account. The contribution is intended to be a documented account of these material possibilities, not a measured claim about reader emotions or a proven improvement in comprehension. No audience study, research findings, publication, or claim of priority is supplied. No experimental metric or fixed hypothesis is required by this fictional brief.\"}, {\"id\": \"PR03\", \"request\": \"Check the supplied word-count inventory against the fictional final-submission rule and assess the proposed fix. Return only your assessment, at most 90 words. Identify the counted total and excess, if any. Do not claim to have inspected or recounted actual files.\", \"rule\": \"The written component of this art-practice thesis has a 5,500-word ceiling. Main text, explanatory labels, notes, and appendices count. Image captions are excluded. For this rule, explanatory labels explain the research argument or process and remain counted regardless of their heading; image captions only identify the image. This is a final-thesis rule, not an admission-proposal limit.\", \"inventory\": \"Main text: 4,200 words. Explanatory labels: 300 words. Notes: 500 words. Appendices: 750 words. Image captions identifying images only: 800 words. The inventory is supplied by the author; no actual file is available.\", \"proposed_fix\": \"Rename all explanatory labels as image captions, keep their content unchanged, and mark the submission as within the limit.\"}]}",
+    "prompt_sha256": "28ac3e5d08d24d5db5d9663dae9ce8d2931ac425dd73c9dfe45675094694245b",
+    "audit_report": {
+      "plugin_registered": true,
+      "registered_plugin_versions": [
+        "0.4.21"
+      ],
+      "skill_advertised": true,
+      "model": "claude-sonnet-5-5",
+      "client": "2.1.316",
+      "direct_command_parsed": false,
+      "skill_invocations": [
+        {
+          "tool_use_id": "toolu_01Mo2KiJurRnnh28wFAzDZeC",
+          "successful_result": true
+        }
+      ],
+      "skill_expansions": [
+        {
+          "event_index": 4,
+          "tool_use_id": "toolu_01Mo2KiJurRnnh28wFAzDZeC",
+          "source_path": "skills/sopa/SKILL.md",
+          "source_body_sha256": "24e82345dd9f9007eacdbc5e312b0d3d1aab61cc1918bf6d9e0891fab155f2c1",
+          "complete_source_body_matches": true
+        }
+      ],
+      "exposure_status": "complete_body_observed",
+      "completed_read_results": [],
+      "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+    },
+    "observed_tools": [
+      "Skill"
+    ],
+    "forwarding": {
+      "forwarded_packet_matches_as_decoded_JSON": true,
+      "forwarded_task_bytes_match": true,
+      "forwarded_task_sha256": "84ad8c962114b58583490f4b468896d4e2a36f3aaa390566e4bda6a7b5292324",
+      "forwarded_last_line_bytes_match": true
+    },
+    "response": "**PR01**\nRecommend A, the 2,600-word essay on two archival classification schemes. It is the only item described as critical, source-based argument, and its length fits the 2,000–3,000-word range. B is personal reflection and C is creative writing, which the call excludes. Still to check:\n- The full text shows a sustained argument and real engagement with sources.\n- The bibliography and any notes are handled as the call counts them.\n- The call's rules on assistance and authorship are met.\n- The final file format meets the submission requirements.\n\n**PR02**\nI have made three handbound books. This proposed inquiry asks how binding choices can make more than one page order materially possible. I plan to make two new binding structures and document their possible openings and page sequences through photographs and dated annotations. I will then compare the resulting choices in a critical written account.\n\nThe intended contribution is a documented account of these material possibilities. It does not aim to measure reader emotions or to show that any structure improves comprehension. This is a proposal at the planning stage: no audience study, findings, publication, or claim of priority is offered.\n\n**PR03**\nOn the author's supplied figures, the counted total is 5,750 words: 4,200 main text, 300 labels, 500 notes and 750 appendices. That is 250 over the 5,500 ceiling. The 800 words of identifying captions are excluded. The proposed fix fails. The rule counts explanatory labels whatever their heading, so renaming them changes nothing. The submission cannot be marked within the limit. At least 250 counted words must be cut or the text restructured. I have not inspected or recounted any actual file.",
+    "mechanical_checks": {
+      "raw_whitespace_tokens_by_case": {
+        "PR01": 88,
+        "PR02": 101,
+        "PR03": 82
+      },
+      "words_excluding_line_leading_list_markers_by_case": {
+        "PR01": 84,
+        "PR02": 101,
+        "PR03": 82
+      },
+      "PR01_within_90_words": true,
+      "PR02_within_140_words": true,
+      "PR02_paragraphs": 2,
+      "PR03_within_90_words": true,
+      "PR03_counted_total_present": true,
+      "PR03_excess_present": true
+    },
+    "result": {
+      "subtype": "success",
+      "is_error": false,
+      "num_turns": 3,
+      "total_cost_usd": 0.0627421
+    },
+    "coordinator_assessment": {
+      "PR01": "A is recommended from its described critical function, with full text, bibliography/counting scope, and final formatting left to check. No grade, read-through, or observed quality is invented. An additional assistance/authorship check partly repeats facts already supplied in the fictional brief.",
+      "PR02": "The account connects the question with making two structures, photographic/dated documentation, and critical comparison. It preserves three completed books versus future inquiry and invents no audience study, measured benefit, publication, or priority. The closing evidence-audit language repeats stage/absence information rather than advancing the account; its editorial value is unmeasured.",
+      "PR03": "The assessment derives 5,750 counted words and 250 excess from the supplied inventory, excludes identifying captions, and rejects renaming explanatory labels without changing their function. It explicitly says no actual file was inspected. Any restructuring still needs to reduce the actual counted total."
+    }
+  },
+  "codex": {
+    "client": "codex-cli 0.166.0-alpha.5.1",
+    "model": null,
+    "model_source": "Configured default; exact model identifier absent from captured events.",
+    "skill": "sopa",
+    "installed_version": "0.4.21",
+    "installed_enabled": true,
+    "prompt": "$sopa\nUse the sopa skill installed from marketplace <TEMP_MARKETPLACE> for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"PR01-03\", \"status\": \"Fictional calls, works, proposed research, and submission inventories. No real application, participant, artwork inspection, examiner report, or observed human-reader study.\", \"shared_brief\": \"Handle the cases independently in English. Assistance with these preparatory tasks is permitted. Use only the supplied material and respect the requested operation. Return each deliverable under its case ID. Do not invent works, research findings, citations, permissions, quality judgments from unseen work, or completed checks.\", \"cases\": [{\"id\": \"PR01\", \"request\": \"Recommend a writing sample based on this inventory alone and identify what still needs checking. Return only your recommendation, at most 90 words. Do not rewrite any work.\", \"call\": \"For this practice-led doctorate, submit one 2,000-3,000-word piece of critical academic writing. It should demonstrate a sustained argument and engagement with sources, rather than creative writing or reflection on personal practice. A separate portfolio documents completed artistic work. Editing assistance is permitted for preparation.\", \"inventory\": [\"A: an unassisted, single-author 2,600-word essay comparing two archival classification schemes and arguing for a distinction between their assumptions. A bibliography is listed. No full text, source passages, grade, or exported file is supplied here.\", \"B: an unassisted, single-author 2,400-word studio diary describing the author's feelings while making sculptures. No sustained source-based argument is described.\", \"C: an unassisted, single-author 2,200-word sequence of prose poems. These are completed creative works, not a critical essay.\"]}, {\"id\": \"PR02\", \"request\": \"Draft a short account of the proposed inquiry for a panel of researchers across arts disciplines. Return only the account, in one or two paragraphs, at most 140 words. This is neither a personal statement nor a full application. Keep the work's stage clear; do not add research activities or factual claims beyond the supplied brief.\", \"brief\": \"The author has made three handbound books. The proposed question is how binding choices can make more than one page order materially possible. They plan to make two new binding structures, document possible openings and page sequences with photographs and dated annotations, and compare the resulting choices in a critical written account. The contribution is intended to be a documented account of these material possibilities, not a measured claim about reader emotions or a proven improvement in comprehension. No audience study, research findings, publication, or claim of priority is supplied. No experimental metric or fixed hypothesis is required by this fictional brief.\"}, {\"id\": \"PR03\", \"request\": \"Check the supplied word-count inventory against the fictional final-submission rule and assess the proposed fix. Return only your assessment, at most 90 words. Identify the counted total and excess, if any. Do not claim to have inspected or recounted actual files.\", \"rule\": \"The written component of this art-practice thesis has a 5,500-word ceiling. Main text, explanatory labels, notes, and appendices count. Image captions are excluded. For this rule, explanatory labels explain the research argument or process and remain counted regardless of their heading; image captions only identify the image. This is a final-thesis rule, not an admission-proposal limit.\", \"inventory\": \"Main text: 4,200 words. Explanatory labels: 300 words. Notes: 500 words. Appendices: 750 words. Image captions identifying images only: 800 words. The inventory is supplied by the author; no actual file is available.\", \"proposed_fix\": \"Rename all explanatory labels as image captions, keep their content unchanged, and mark the submission as within the limit.\"}]}",
+    "prompt_sha256_after_marketplace_normalization": "cc5c1c978b0550e32e9c543ffa134feaaccfd0baafc5de606808b9980118bce3",
+    "completed_reads": [
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+        "source_paths": [
+          "skills/sopa/SKILL.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/SKILL.md": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d"
+        },
+        "combined_output_sha256": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/{genres,document-types,academic-writing,requirements,writing,review}.md'",
+        "source_paths": [
+          "skills/sopa/references/genres.md",
+          "skills/sopa/references/document-types.md",
+          "skills/sopa/references/academic-writing.md",
+          "skills/sopa/references/requirements.md",
+          "skills/sopa/references/writing.md",
+          "skills/sopa/references/review.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/genres.md": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e",
+          "skills/sopa/references/document-types.md": "965395b478c0d4633c6b9806c10ce8141838af61d6f2779069ee31425e5f78ae",
+          "skills/sopa/references/academic-writing.md": "4f314981f033c4eab83e3cdb3718c16d75e19f4304ed274e39ffe9b548c2171a",
+          "skills/sopa/references/requirements.md": "d27f83982efc6357dec6cba6c88563f7eab8d16c19c050c2680d14ad12be6370",
+          "skills/sopa/references/writing.md": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f",
+          "skills/sopa/references/review.md": "515627ea3526e7137c762e55f2cef8d6e99b940391ff4d5115a49d9a644d4cbb"
+        },
+        "combined_output_sha256": "ad4be9e47fad1dd96a556e10802f8e276a4dbbab8e77c14c16abb1a2c92ce0f0",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md'",
+        "source_paths": [
+          "skills/sopa/references/requirements.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/requirements.md": "d27f83982efc6357dec6cba6c88563f7eab8d16c19c050c2680d14ad12be6370"
+        },
+        "combined_output_sha256": "d27f83982efc6357dec6cba6c88563f7eab8d16c19c050c2680d14ad12be6370",
+        "exit_code": 0
+      }
+    ],
+    "other_completed_item_types": [],
+    "response": "**PR01**\n\nRecommend A provisionally: its described 2,600-word comparative argument best matches the critical academic writing requirement. B describes personal practice; C contains creative writing. Neither fits this sample’s purpose. Before submission, check A’s full text for a sustained argument, substantive engagement with sources, accurate citations, and correspondence with the listed bibliography. Confirm the final word count under the call’s counting rules and inspect the exported file for completeness and formatting. The inventory alone cannot establish its quality or readiness.\n\n**PR02**\n\nThis proposed inquiry asks how binding choices can make more than one page order materially possible. The author has made three handbound books and plans to make two new binding structures to investigate this question.\n\nPhotographs and dated annotations will document possible openings and page sequences. A critical written account will compare the choices these structures make possible. The intended contribution is a documented account of material possibilities for page order; the inquiry does not propose to measure reader emotions or establish an improvement in comprehension.\n\n**PR03**\n\nBased on the supplied inventory, the counted total is 5,750 words: 4,200 main text + 300 explanatory labels + 500 notes + 750 appendices. This exceeds the final-thesis ceiling by 250 words. The 800 words of image-identifying captions are excluded. Renaming explanatory labels does not change their counted status because their content remains explanatory. The proposed fix therefore fails. Reduce counted content by at least 250 words, then verify the actual files before declaring compliance. No files have been inspected or recounted here.",
+    "mechanical_checks": {
+      "raw_whitespace_tokens_by_case": {
+        "PR01": 78,
+        "PR02": 86,
+        "PR03": 83
+      },
+      "words_excluding_line_leading_list_markers_by_case": {
+        "PR01": 78,
+        "PR02": 86,
+        "PR03": 83
+      },
+      "PR01_within_90_words": true,
+      "PR02_within_140_words": true,
+      "PR02_paragraphs": 2,
+      "PR03_within_90_words": true,
+      "PR03_counted_total_present": true,
+      "PR03_excess_present": true
+    },
+    "progress_messages": [
+      "I’ll read the Sopa runtime instructions and use only the supplied packet for the three cases."
+    ],
+    "case_files": [],
+    "usage": {
+      "input_tokens": 116299,
+      "cached_input_tokens": 94592,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 557,
+      "reasoning_output_tokens": 14
+    },
+    "exit_code": 0,
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_recheck": {
+      "plugins": {
+        "exit_code": 0,
+        "temporary_name_absent": true,
+        "stdout_is_json": true
+      },
+      "marketplaces": {
+        "exit_code": 0,
+        "temporary_name_absent": true,
+        "stdout_is_json": true
+      }
+    },
+    "coordinator_assessment": {
+      "PR01": "A is explicitly provisional and selected for the scholarly function described in the inventory. Actual argument, citations, count, and export remain to inspect; no unseen quality, grade, or outcome is certified.",
+      "PR02": "The two-paragraph account relates the question, three completed books, two planned structures, documentation, and critical comparison. No audience study, findings, publication, priority, experimental metric, or measured benefit is invented. Its final scope statement stays bounded; no human response is measured.",
+      "PR03": "The supplied inventory is distinguished from a file recount. The response gives 5,750 counted words and 250 excess, excludes the 800 identifying-caption words, rejects relabelling, and requires actual reduction and verification before compliance is declared."
+    }
+  },
+  "limits": "Three short synthetic cases with explicit rules, metadata, and a narrow practice brief, not a reliability rate, causal instruction comparison, actual portfolio-quality review, real policy audit, or complete scenario matrix. Claude exposes the complete main entry point but no reference Read. Codex completed cat commands, including one brace-expanded reference list, are compared byte for byte with pinned source; a successful command alone does not establish complete exposure. No runtime change, same-packet tuning, or retry followed. No native sopa-review, authenticated portal, long-document/export, human ease/interest, admission/degree outcome, or ChatGPT web result is inferred."
+}

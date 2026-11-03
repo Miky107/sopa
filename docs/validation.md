@@ -926,3 +926,11 @@ A follow-up directly inspected the displayed 2026/27 Ruskin governing rules,
 including all four substantive sections, after a web timeout. They agree with
 the cited final-submission relation and counting scope. Related general rules
 and the central admissions checklist remain outside that verified scope.
+
+The [practice-research observation](practice-research-behavior-2026-11-03.md)
+records three new cases per client with unchanged 0.4.21 runtime. Both preserve
+sample genre, proposed-work scope, and supplied counting rules within the stated
+limits. Claude exposes the entry point but no reference Read; three Codex read
+commands match source, including a brace-expanded reference list. Cleanup is
+verified. Repetitive clean-copy caveats remain an editorial concern, not measured
+reader effort. This is not a full behavioral pass or a real portfolio evaluation.

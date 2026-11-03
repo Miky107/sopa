@@ -196,6 +196,12 @@ account, and a final-thesis counting boundary. It uses fictional material and
 an excluded assessment plan. Current instructions remain unchanged; the fixture
 alone establishes neither native behavior nor human response.
 
+The [two-client practice-research observation](../docs/practice-research-behavior-2026-11-03.md)
+retains source-matching reads, complete outputs, and successful cleanup. Both
+clients follow the explicit genre/stage/counting distinctions within their caps.
+No runtime change, full-matrix pass, artwork-quality judgment, or observed human
+reading benefit follows from these short synthetic cases.
+
 The [mathematical-copyedit pilot](../docs/mathematical-edit-behavior-2026-11-03.md)
 contrasts valid compression with a qualification-losing rewrite in two elementary
 excerpts. The mathematical verdicts were sound; unnecessary expansion advice
