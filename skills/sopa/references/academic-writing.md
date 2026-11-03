@@ -126,6 +126,15 @@ ban on repetition, contrast, or standard section structures can damage clarity.
 Early exploratory writing can expose a missing assumption or experiment, but
 speculative passages must not silently become descriptions of completed work.
 
+Preserve which questions and analyses were specified before relevant outcomes
+were known, which arose during exploration, and consequential deviations from a
+plan. A coherent narrative can reorganize presentation without inventing that
+history. Do not recast a data-informed finding as a prespecified prediction or
+its own independent confirmation. Check registration timing, plan coverage, and
+prior data knowledge before claiming preregistration; existing data alone do not
+settle those questions. Keep valuable exploratory work accurately described, and
+do not infer misconduct or invalidity from an absent registration.
+
 ## Visual evidence and selective reading
 
 When figures or tables are in scope, review their claims alongside the title,
