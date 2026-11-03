@@ -172,6 +172,12 @@ verbatim excerpt inside editable prose with an explicitly authorized cleaned
 rendering. Its excluded assessment plan checks source fidelity and edit scope;
 it is not an observed result or a general readability benchmark.
 
+The subsequent [source-record observation](../docs/source-record-behavior-2026-11-03.md)
+retains complete outputs from both native clients, unchanged source-line hashes,
+scoped cleaning, and successful cleanup. Neither client visibly reads the new
+detailed rule, so the observed behavior cannot establish its effect. The wider
+scenario matrix and human-reader outcomes remain unvalidated.
+
 The [mathematical-copyedit pilot](../docs/mathematical-edit-behavior-2026-11-03.md)
 contrasts valid compression with a qualification-losing rewrite in two elementary
 excerpts. The mathematical verdicts were sound; unnecessary expansion advice

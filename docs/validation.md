@@ -871,3 +871,11 @@ Basel transcription example without adopting its notation as a universal format.
 The [two-case packet](../evals/fixtures/source-record-packet.json) tests the
 preservation/authorized-cleaning boundary with fictional material. Execution and
 human-reader effects are not established by the instruction or fixture alone.
+
+The [two-client observation](source-record-behavior-2026-11-03.md) records intact
+source lines, corrected surrounding prose, and explicitly cleaned renderings
+with locators within both word limits. Neither client visibly reads the new
+evidence-reference paragraph; a causal effect is not established. Full exposed
+source matches, prompt forwarding, cleanup, and exact outputs are retained.
+Package validation, nineteen tests, both skill checks, and three archive builds
+pass for 0.4.20. This is not a human reading-ease or general-reliability result.

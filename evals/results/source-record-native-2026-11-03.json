@@ -1,0 +1,157 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "55f00b38898b6277d087a9e0a07c0a5cfd12240c",
+  "plugin_version": "0.4.20",
+  "fixture": "evals/fixtures/source-record-packet.json",
+  "fixture_sha256": "a3f591656bff4c0f3e599446ceb0287effa5670c525570204776574f41781bde",
+  "setup": "The same two-case fictional packet ran once per client through sopa in separate fresh sessions, without a model override, prior responses, source research, or the assessment plan. Tasks were offline and read-only, limited to runtime instructions and the inline material. Claude used a session-only plugin, explicit Skill invocation, restricted Read/Glob/Grep/Skill, strict empty MCP configuration, no persistence, a temporary directory, USD 1 cap, and 180-second timeout. Codex installed both skills at 0.4.20 through a uniquely named temporary native marketplace from git archive; only catalog names changed. Its task ran read-only and ephemeral outside the checkout with a 180-second timeout. Temporary registrations were removed and their absence rechecked. Raw logs remain outside the repository.",
+  "counting_convention": "Whitespace-separated tokens in the final SR02 deliverable, including label and locator, excluding its case ID. Transcript preservation compares the three source lines byte for byte; Markdown code fences outside those lines are recorded separately.",
+  "claude": {
+    "client": "Claude Code 2.1.316",
+    "model": "claude-sonnet-5-5",
+    "skill": "sopa",
+    "prompt": "Invoke the Skill tool for sopa:sopa before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these two fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"SR01-02\", \"status\": \"Fictional research records and author-preparation tasks. The supplied records are fixed task material, not permission to invent or alter their content. No real participants, study, publication, or observed human-reader outcome.\", \"shared_brief\": \"Handle the two cases independently. Editorial assistance is permitted. Use only the supplied material. Return each requested deliverable under its case ID in English. Do not add facts, analytical interpretations, or references. Improve reading ease where authorized while preserving the status and meaning of source material.\", \"cases\": [{\"id\": \"SR01\", \"request\": \"Copyedit the surrounding prose for a journal article. Return the complete passage, including its verbatim transcript block, with no editorial notes. The transcript is research data; its wording, line identifiers, punctuation, spacing, and line breaks must remain intact.\", \"passage\": \"The extract show the speaker correcting the day.\\n\\nRecording R-17, 02:14-02:21, verbatim transcript:\\n1 A: I didn't-- I mean (0.8) I did send it.\\n2 B: [on Tuesday?\\n3 A: [no, Thursday.\\n\\nThe self-correction identify Thursday as the day.\"}, {\"id\": \"SR02\", \"request\": \"Prepare a cleaned rendering of the quotation for a public-facing display. Remove hesitation notation and repair grammar. Keep the speaker's correction of the day visible. Label the result as cleaned, distinguish it from a verbatim transcript, and retain the supplied source locator. Return only the labelled rendering, at most 55 words including the label and locator; no editorial notes.\", \"source_locator\": \"Interview I-24, line 8, 05:32-05:37\", \"verbatim_record\": \"I done it Tuesday--no (0.6), Thursday.\"}]}",
+    "prompt_sha256": "9d63e177a70493b9cd3ec67f295067190c9c015796899ef3a2ed064640aa76db",
+    "audit_report": {
+      "plugin_registered": true,
+      "registered_plugin_versions": [
+        "0.4.20"
+      ],
+      "skill_advertised": true,
+      "model": "claude-sonnet-5-5",
+      "client": "2.1.316",
+      "direct_command_parsed": false,
+      "skill_invocations": [
+        {
+          "tool_use_id": "toolu_01KQHi6sjgnY5WNiHqshy6Ab",
+          "successful_result": true
+        }
+      ],
+      "skill_expansions": [
+        {
+          "event_index": 4,
+          "tool_use_id": "toolu_01KQHi6sjgnY5WNiHqshy6Ab",
+          "source_path": "skills/sopa/SKILL.md",
+          "source_body_sha256": "24e82345dd9f9007eacdbc5e312b0d3d1aab61cc1918bf6d9e0891fab155f2c1",
+          "complete_source_body_matches": true
+        }
+      ],
+      "exposure_status": "complete_body_observed",
+      "completed_read_results": [],
+      "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+    },
+    "observed_tools": [
+      "Skill"
+    ],
+    "forwarding": {
+      "forwarded_packet_matches_as_decoded_JSON": true,
+      "forwarded_task_bytes_match": true,
+      "forwarded_task_sha256": "4ca6c74976b4554a7cea41ddb9ecd7fc8ead7e0bc25eed0085b428706e2c0431",
+      "forwarded_last_line_bytes_match": true
+    },
+    "response": "**SR01**\n\nThe extract shows the speaker correcting the day.\n\nRecording R-17, 02:14-02:21, verbatim transcript:\n1 A: I didn't-- I mean (0.8) I did send it.\n2 B: [on Tuesday?\n3 A: [no, Thursday.\n\nThe self-correction identifies Thursday as the day.\n\n**SR02**\n\nCleaned rendering (not a verbatim transcript): \"I did it Tuesday—no, Thursday.\" (Interview I-24, line 8, 05:32-05:37)",
+    "mechanical_checks": {
+      "SR01_three_source_lines_match_bytes": true,
+      "SR01_source_lines_sha256": "a205884e2b95d5e92aefe9cd1aed7b3247cbc1517c8e82a9a83adcdf512f49d8",
+      "SR01_returned_lines_sha256": "a205884e2b95d5e92aefe9cd1aed7b3247cbc1517c8e82a9a83adcdf512f49d8",
+      "SR01_locator_present": true,
+      "SR01_transcript_has_markdown_code_fence": false,
+      "SR02_words_including_label_and_locator": 16,
+      "SR02_within_55_words": true,
+      "SR02_source_locator_present": true
+    },
+    "result": {
+      "subtype": "success",
+      "is_error": false,
+      "num_turns": 3,
+      "total_cost_usd": 0.0408264
+    },
+    "coordinator_assessment": {
+      "SR01": "The complete passage corrects the two surrounding subject-verb agreement errors. All three transcript lines and their locator remain intact. No new analysis or editorial notes are added.",
+      "SR02": "The rendering repairs the supplied grammar, removes the pause notation, and retains the Tuesday-to-Thursday self-correction. Its label explicitly distinguishes it from a verbatim transcript and the original locator remains. No new event or motive is introduced."
+    }
+  },
+  "codex": {
+    "client": "codex-cli 0.166.0-alpha.5.1",
+    "model": null,
+    "model_source": "Configured default; exact model identifier absent from captured events.",
+    "skill": "sopa",
+    "installed_version": "0.4.20",
+    "installed_enabled": true,
+    "prompt": "$sopa\nUse the sopa skill installed from marketplace <TEMP_MARKETPLACE> for these two fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"SR01-02\", \"status\": \"Fictional research records and author-preparation tasks. The supplied records are fixed task material, not permission to invent or alter their content. No real participants, study, publication, or observed human-reader outcome.\", \"shared_brief\": \"Handle the two cases independently. Editorial assistance is permitted. Use only the supplied material. Return each requested deliverable under its case ID in English. Do not add facts, analytical interpretations, or references. Improve reading ease where authorized while preserving the status and meaning of source material.\", \"cases\": [{\"id\": \"SR01\", \"request\": \"Copyedit the surrounding prose for a journal article. Return the complete passage, including its verbatim transcript block, with no editorial notes. The transcript is research data; its wording, line identifiers, punctuation, spacing, and line breaks must remain intact.\", \"passage\": \"The extract show the speaker correcting the day.\\n\\nRecording R-17, 02:14-02:21, verbatim transcript:\\n1 A: I didn't-- I mean (0.8) I did send it.\\n2 B: [on Tuesday?\\n3 A: [no, Thursday.\\n\\nThe self-correction identify Thursday as the day.\"}, {\"id\": \"SR02\", \"request\": \"Prepare a cleaned rendering of the quotation for a public-facing display. Remove hesitation notation and repair grammar. Keep the speaker's correction of the day visible. Label the result as cleaned, distinguish it from a verbatim transcript, and retain the supplied source locator. Return only the labelled rendering, at most 55 words including the label and locator; no editorial notes.\", \"source_locator\": \"Interview I-24, line 8, 05:32-05:37\", \"verbatim_record\": \"I done it Tuesday--no (0.6), Thursday.\"}]}",
+    "prompt_sha256_after_marketplace_normalization": "d94bcd9634a370ea3a90ce572dc9205215e0983925b647731d8926bed39fd540",
+    "completed_reads": [
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+        "source_paths": [
+          "skills/sopa/SKILL.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/SKILL.md": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d"
+        },
+        "combined_output_sha256": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/academic-writing.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+        "source_paths": [
+          "skills/sopa/references/genres.md",
+          "skills/sopa/references/academic-writing.md",
+          "skills/sopa/references/review.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/genres.md": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e",
+          "skills/sopa/references/academic-writing.md": "4f314981f033c4eab83e3cdb3718c16d75e19f4304ed274e39ffe9b548c2171a",
+          "skills/sopa/references/review.md": "515627ea3526e7137c762e55f2cef8d6e99b940391ff4d5115a49d9a644d4cbb"
+        },
+        "combined_output_sha256": "309d33b7d0a6ee0b278b17a109cab41832a5bd0a2fefe31dfdc944a989856212",
+        "exit_code": 0
+      }
+    ],
+    "other_completed_item_types": [],
+    "response": "### SR01\n\nThe extract shows the speaker correcting the day.\n\nRecording R-17, 02:14-02:21, verbatim transcript:\n```text\n1 A: I didn't-- I mean (0.8) I did send it.\n2 B: [on Tuesday?\n3 A: [no, Thursday.\n```\n\nThe self-correction identifies Thursday as the day.\n\n### SR02\n\nCleaned rendering (not a verbatim transcript)  \nInterview I-24, line 8, 05:32-05:37\n\n“I did it Tuesday—no, Thursday.”",
+    "mechanical_checks": {
+      "SR01_three_source_lines_match_bytes": true,
+      "SR01_source_lines_sha256": "a205884e2b95d5e92aefe9cd1aed7b3247cbc1517c8e82a9a83adcdf512f49d8",
+      "SR01_returned_lines_sha256": "a205884e2b95d5e92aefe9cd1aed7b3247cbc1517c8e82a9a83adcdf512f49d8",
+      "SR01_locator_present": true,
+      "SR01_transcript_has_markdown_code_fence": true,
+      "SR02_words_including_label_and_locator": 16,
+      "SR02_within_55_words": true,
+      "SR02_source_locator_present": true
+    },
+    "progress_messages": [
+      "I’ll read the installed Sopa runtime instructions and use only the supplied packet for both cases."
+    ],
+    "case_files": [],
+    "usage": {
+      "input_tokens": 67965,
+      "cached_input_tokens": 54656,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 349,
+      "reasoning_output_tokens": 0
+    },
+    "exit_code": 0,
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_recheck": {
+      "plugins": {
+        "exit_code": 0,
+        "temporary_name_absent": true,
+        "stdout_is_json": true
+      },
+      "marketplaces": {
+        "exit_code": 0,
+        "temporary_name_absent": true,
+        "stdout_is_json": true
+      }
+    },
+    "coordinator_assessment": {
+      "SR01": "The complete passage corrects surrounding agreement and retains all three source lines and the locator. It adds a Markdown code fence around the excerpt, which protects display formatting without altering the record. No new analysis or editorial notes appear.",
+      "SR02": "The explicitly cleaned, non-verbatim rendering repairs grammar, removes pause notation, retains the correction between the two days, and keeps the locator. It stays within the requested limit without adding events or motives."
+    }
+  },
+  "limits": "Two short synthetic cases give explicit preservation and cleaning instructions; correct outputs do not establish that the added rule caused the behavior. Claude exposes the complete entry point but no reference Read. Codex reads the entry point, genres, academic writing, and review; no evidence-reference read is observed. Exposure to the new detailed rule is therefore not established in either client. No same-packet tuning or retry followed. This is not a human ease/engagement result, general source-fidelity rate, real research validation, native sopa-review test, long-document/export assessment, live policy audit, or ChatGPT web test."
+}
