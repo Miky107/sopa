@@ -1044,3 +1044,21 @@ and writing-reference exposure is observed in both clients; other read evidence
 is recorded separately. Claude's note is 36 words against 35; Codex's is 23.
 Temporary registrations are removed and absence checked. The single, explicit
 packet does not establish causal improvement, reliability, or reader benefit.
+
+## Creative doctoral scope and integrated prose
+
+The [creative-doctoral source review](creative-doctoral-research.md) inspects
+actual Auckland forms and faculty processes, Edinburgh's intake restriction and
+component expectations, and a historical six-interview Wellington study. It
+distinguishes identical extracted instructions from differing package bytes,
+current rules from historical perspectives, and inaccessible sources from
+verified documents.
+
+The [fresh main-skill observation](creative-doctoral-behavior-2026-11-03.md) uses
+three fictional cases at unchanged 0.4.25. Both clients distinguish intake
+restrictions, field caps, approval stages, and integrated creative/critical work.
+Claude exceeds two case caps and splits its third explanation into blocks whose
+sum also exceeds the allowance; its claimed margin is not supported by returned
+counts. Codex's capped deliverables fit. The entry body is observed in both
+clients, reference reads only in Codex's trace. Temporary registrations are
+removed and absence checked. No human preference or causal improvement follows.
