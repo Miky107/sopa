@@ -684,3 +684,14 @@ and skill availability were observed; skill invocation and reference reads were
 not. These outputs do not establish Sopa instruction execution, editorial
 reliability, easier reading, or actual human interest. No runtime change or
 same-case retry followed.
+
+## Chinese routes and forms: version 0.4.15 unchanged
+
+The [Chinese source comparison](chinese-application-research.md) inspects three
+universities' selected application sources, actual PKU forms, and a dated
+individual referee policy. It retains document-specific exceptions, source-unit
+uncertainty, a later FAQ provision, and inaccessible leads. Both statement DOCs
+were extracted; the one-page commitment PDF was extracted and rendered for
+inspection. No form was completed or signed, no portal or individual capacity
+verified, and no native writing or human-reader trial conducted. Existing runtime
+criteria already cover the transferable distinctions; no version changed.
