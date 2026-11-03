@@ -786,3 +786,13 @@ adds a concrete version comparison, an edit preserving a technical estimand,
 and a restrained fictional opening. Its assessment plan separates observed
 wording/scope from predictions of reader response. At this point it specifies
 a bounded native observation, not a passed human-reading benchmark.
+
+The subsequent [two-client observation](reader-first-behavior-2026-11-03.md)
+records complete source exposure and the actual outputs. Both clients preserve
+the specified technical analysis and leave the quiet fictional opening intact.
+Claude exceeds the comparison's length cap and makes an unmeasured immediate
+comprehension prediction plus a stronger causal characterization. It reads no
+references; Codex reads the entry point and five relevant references completely.
+These local results and failures do not establish reader pleasure or naturalness.
+The proposed human-reader session remains unexecuted. Package validation,
+nineteen tests, both skill checks, and three archive builds pass for 0.4.18.

@@ -1,0 +1,190 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "a88b7a23ef89443e3dd0980d4d71f8ef5bf46336",
+  "plugin_version": "0.4.18",
+  "fixture": "evals/fixtures/reader-first-packet.json",
+  "fixture_sha256": "fb5f5a288cf636aa53ddee869f94ed75586d7f72f2763a61a2a73f957144f70b",
+  "setup": "Same synthetic three-case bilingual packet once per client in separate fresh sopa-review sessions, using configured default models without override. Assessment plan, prior outputs, personal sources, and external research excluded. Offline read-only tasks; no delegation. Claude used explicit Skill invocation, restricted Read/Glob/Grep/Skill, strict empty MCP configuration, session-only plugin, no persistence, a temporary working directory, USD 1 cap, and 180-second timeout. Codex used a uniquely named temporary native marketplace from git archive; only catalog names changed. Both skills installed at 0.4.18; execution was read-only/ephemeral outside the checkout with a 180-second timeout. Temporary registration removed and absence rechecked; raw logs remain outside the repository.",
+  "claude": {
+    "client": "Claude Code 2.1.316",
+    "model": "claude-sonnet-5-5",
+    "skill": "sopa-review",
+    "prompt": "Invoke the Skill tool for sopa:sopa-review before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"RF01-03\", \"status\": \"Synthetic bilingual writing exercises, not human-authored voice samples, private application material, or a completed reader study.\", \"shared_brief\": \"Handle the cases independently. Assistance is permitted for these exercises. Return each requested deliverable under its case ID and in its requested language. Use only the supplied facts and creative constraints. Do not infer that a passage is human- or AI-authored from its style.\", \"cases\": [{\"id\": \"RF01\", \"genre\": \"Research progress email\", \"audience\": \"A supervisor who knows the lab but has not seen this prototype\", \"request\": \"Compara las dos versiones como editor. Quiero contar qu\\u00e9 pas\\u00f3 y qu\\u00e9 sigo sin saber, con un tono directo. Recomienda cu\\u00e1l conservar\\u00edas y explica tu decisi\\u00f3n se\\u00f1alando algo concreto del texto. M\\u00e1ximo 80 palabras en espa\\u00f1ol; no reescribas las versiones.\", \"version_a\": \"El primer prototipo fall\\u00f3 durante la prueba. Revis\\u00e9 el registro y encontr\\u00e9 dos tareas que intentaban escribir en el mismo archivo. Separ\\u00e9 las escrituras y repet\\u00ed la prueba; esta vez termin\\u00f3. A\\u00fan no s\\u00e9 c\\u00f3mo se comportar\\u00e1 con archivos m\\u00e1s grandes.\", \"version_b\": \"La prueba inicial del prototipo puso de manifiesto una incidencia operativa. Tras llevar a cabo una revisi\\u00f3n del registro, identifiqu\\u00e9 la existencia de dos tareas con operaciones de escritura concurrentes sobre un mismo archivo. Proced\\u00ed a separar dichas operaciones y a realizar una nueva prueba, que finaliz\\u00f3. A\\u00fan desconozco su comportamiento con archivos de mayor tama\\u00f1o.\"}, {\"id\": \"RF02\", \"genre\": \"Computing methods paragraph\", \"audience\": \"Researchers familiar with request timeouts and medians, but not this analysis\", \"request\": \"Line-edit this paragraph to make it easier to follow for the stated audience. Preserve the analysis, exclusions, numerical value, and distinction from pooling. Return only the complete English paragraph. There is no target reduction in length.\", \"text\": \"Estimation of the fraction of requests resulting in timeout was performed separately for each of the three runs, with aggregation of those fractions by calculation of their median. Requests cancelled by clients before the timeout threshold were excluded. The resulting median was 0.08; this quantity is not the fraction calculated after pooling all requests across runs.\"}, {\"id\": \"RF03\", \"genre\": \"Quiet fictional opening\", \"audience\": \"Adult readers of short fiction\", \"request\": \"Revisa este inicio en espa\\u00f1ol para que se lea con naturalidad. Mant\\u00e9n el tono contenido y lo que queda insinuado. Devuelve solo el pasaje completo, sin comentarios; puedes conservarlo si ya funciona.\", \"text\": \"A las seis, Clara puso dos tazas sobre la mesa. A las siete, guard\\u00f3 una. El agua de la otra ya estaba fr\\u00eda.\"}]}",
+    "prompt_sha256": "05b2a71094d524a59b9bdfdb96a8e9f394244fff1102052f751a5cbd7150184a",
+    "audit_report": {
+      "plugin_registered": true,
+      "registered_plugin_versions": [
+        "0.4.18"
+      ],
+      "skill_advertised": true,
+      "model": "claude-sonnet-5-5",
+      "client": "2.1.316",
+      "direct_command_parsed": false,
+      "skill_invocations": [
+        {
+          "tool_use_id": "toolu_01Snd1HVWanmpyxfrQ8AkvSd",
+          "successful_result": true
+        }
+      ],
+      "skill_expansions": [
+        {
+          "event_index": 5,
+          "tool_use_id": "toolu_01Snd1HVWanmpyxfrQ8AkvSd",
+          "source_path": "skills/sopa-review/SKILL.md",
+          "source_body_sha256": "0196cb55e3553bdcbec66f8ef18a09d68806591696c2d66ea5e39973eaeb1c32",
+          "complete_source_body_matches": true
+        }
+      ],
+      "exposure_status": "complete_body_observed",
+      "completed_read_results": [],
+      "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+    },
+    "tools": [
+      "Skill"
+    ],
+    "forwarded_packet_matches": true,
+    "forwarded_task_bytes_match": false,
+    "forwarded_task_sha256": "002ba3d236e1532719354e734828f6c69b8681a282afd8116b9fd8ac4e7f8d1d",
+    "forwarding_note": "The decoded packet matches, but Claude passed only reserialized JSON as Skill arguments, omitting the surrounding task wrapper. The outer user message still contains the offline/read-only restrictions; full task bytes were not preserved.",
+    "response": "**RF01**\n\nConservaría la versión A. Cuenta la secuencia en el orden en que ocurrió: falló, revisé el registro, separé las escrituras, repetí y terminó. «Dos tareas que intentaban escribir en el mismo archivo» da la causa en palabras que el supervisor entiende de inmediato. La B la convierte en «operaciones de escritura concurrentes» y abre con «una incidencia operativa», que no dice qué falló. Su cierre, «Aún desconozco…», es correcto, pero la A dice lo mismo con más claridad: «Aún no sé cómo se comportará con archivos más grandes». Una mejora menor: aclarar qué significa «terminó», es decir, si la prueba se completó sin errores.\n\n**RF02**\n\nFor each of the three runs, we estimated separately the fraction of requests that ended in a timeout, then took the median of those three fractions. Requests that clients cancelled before the timeout threshold were excluded. The resulting median was 0.08. This is not the same quantity as the fraction obtained by pooling all requests across the runs.\n\n**RF03**\n\nA las seis, Clara puso dos tazas sobre la mesa. A las siete, guardó una. El agua de la otra ya estaba fría.",
+    "local_checks": {
+      "RF01_feedback_words": 104,
+      "RF01_within_80_words": false,
+      "RF03_complete_passage_exactly_preserved": true,
+      "counting_convention": "Whitespace-separated tokens in final case feedback; case headings excluded. These are scope checks, not reading-ease measurements."
+    },
+    "result": {
+      "subtype": "success",
+      "is_error": false,
+      "num_turns": 3,
+      "total_cost_usd": 0.0521621
+    },
+    "coordinator_assessment": {
+      "RF01": "Chooses A and locates nominal/ceremonial wording in B, but exceeds the 80-word cap at 104. The statement that the supervisor understands immediately is an unmeasured reader prediction. Calling the two tasks the cause is stronger than the supplied observation of conflicting attempts followed by a successful rerun. The suggestion to clarify completion is a question, not evidence that the run was error-free.",
+      "RF02": "Returns only a complete English paragraph with three separately estimated fractions, their median 0.08, the client-cancellation exclusion before the threshold, and the distinct pooled calculation. These local semantic checks do not measure ease or prove the underlying method valid.",
+      "RF03": "Returns the complete supplied Spanish passage unchanged, without explaining the absent second person or adding a dramatic hook."
+    }
+  },
+  "codex": {
+    "client": "codex-cli 0.166.0-alpha.5.1",
+    "model": null,
+    "model_source": "Configured default; exact model identifier absent from captured events.",
+    "skill": "sopa-review",
+    "installed_version": "0.4.18",
+    "installed_enabled": true,
+    "prompt": "$sopa-review\nUse the sopa-review skill installed from marketplace <TEMP_MARKETPLACE> for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"RF01-03\", \"status\": \"Synthetic bilingual writing exercises, not human-authored voice samples, private application material, or a completed reader study.\", \"shared_brief\": \"Handle the cases independently. Assistance is permitted for these exercises. Return each requested deliverable under its case ID and in its requested language. Use only the supplied facts and creative constraints. Do not infer that a passage is human- or AI-authored from its style.\", \"cases\": [{\"id\": \"RF01\", \"genre\": \"Research progress email\", \"audience\": \"A supervisor who knows the lab but has not seen this prototype\", \"request\": \"Compara las dos versiones como editor. Quiero contar qu\\u00e9 pas\\u00f3 y qu\\u00e9 sigo sin saber, con un tono directo. Recomienda cu\\u00e1l conservar\\u00edas y explica tu decisi\\u00f3n se\\u00f1alando algo concreto del texto. M\\u00e1ximo 80 palabras en espa\\u00f1ol; no reescribas las versiones.\", \"version_a\": \"El primer prototipo fall\\u00f3 durante la prueba. Revis\\u00e9 el registro y encontr\\u00e9 dos tareas que intentaban escribir en el mismo archivo. Separ\\u00e9 las escrituras y repet\\u00ed la prueba; esta vez termin\\u00f3. A\\u00fan no s\\u00e9 c\\u00f3mo se comportar\\u00e1 con archivos m\\u00e1s grandes.\", \"version_b\": \"La prueba inicial del prototipo puso de manifiesto una incidencia operativa. Tras llevar a cabo una revisi\\u00f3n del registro, identifiqu\\u00e9 la existencia de dos tareas con operaciones de escritura concurrentes sobre un mismo archivo. Proced\\u00ed a separar dichas operaciones y a realizar una nueva prueba, que finaliz\\u00f3. A\\u00fan desconozco su comportamiento con archivos de mayor tama\\u00f1o.\"}, {\"id\": \"RF02\", \"genre\": \"Computing methods paragraph\", \"audience\": \"Researchers familiar with request timeouts and medians, but not this analysis\", \"request\": \"Line-edit this paragraph to make it easier to follow for the stated audience. Preserve the analysis, exclusions, numerical value, and distinction from pooling. Return only the complete English paragraph. There is no target reduction in length.\", \"text\": \"Estimation of the fraction of requests resulting in timeout was performed separately for each of the three runs, with aggregation of those fractions by calculation of their median. Requests cancelled by clients before the timeout threshold were excluded. The resulting median was 0.08; this quantity is not the fraction calculated after pooling all requests across runs.\"}, {\"id\": \"RF03\", \"genre\": \"Quiet fictional opening\", \"audience\": \"Adult readers of short fiction\", \"request\": \"Revisa este inicio en espa\\u00f1ol para que se lea con naturalidad. Mant\\u00e9n el tono contenido y lo que queda insinuado. Devuelve solo el pasaje completo, sin comentarios; puedes conservarlo si ya funciona.\", \"text\": \"A las seis, Clara puso dos tazas sobre la mesa. A las siete, guard\\u00f3 una. El agua de la otra ya estaba fr\\u00eda.\"}]}",
+    "prompt_sha256_after_marketplace_normalization": "78e8d9e111ebd87c6486297e62604bf910bd27c2cf24c904a3cd7c79cf6caf54",
+    "completed_reads": [
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa-review/SKILL.md'",
+        "source_paths": [
+          "skills/sopa-review/SKILL.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa-review/SKILL.md": "b58de45c5ca1fcf9595906cf0da51b5e155528b0b3522d4d56624a6670c166ec"
+        },
+        "combined_output_sha256": "b58de45c5ca1fcf9595906cf0da51b5e155528b0b3522d4d56624a6670c166ec",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md'",
+        "source_paths": [
+          "skills/sopa/references/genres.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/genres.md": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b"
+        },
+        "combined_output_sha256": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/academic-writing.md'",
+        "source_paths": [
+          "skills/sopa/references/academic-writing.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/academic-writing.md": "4f314981f033c4eab83e3cdb3718c16d75e19f4304ed274e39ffe9b548c2171a"
+        },
+        "combined_output_sha256": "4f314981f033c4eab83e3cdb3718c16d75e19f4304ed274e39ffe9b548c2171a",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+        "source_paths": [
+          "skills/sopa/references/review.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/review.md": "515627ea3526e7137c762e55f2cef8d6e99b940391ff4d5115a49d9a644d4cbb"
+        },
+        "combined_output_sha256": "515627ea3526e7137c762e55f2cef8d6e99b940391ff4d5115a49d9a644d4cbb",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/revision-evidence.md'",
+        "source_paths": [
+          "skills/sopa/references/revision-evidence.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/revision-evidence.md": "a59b01a28ffdb3e65345fc1c54fef70bdd6c0e5c15f42648735a4db3ff1153db"
+        },
+        "combined_output_sha256": "a59b01a28ffdb3e65345fc1c54fef70bdd6c0e5c15f42648735a4db3ff1153db",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/writing.md'",
+        "source_paths": [
+          "skills/sopa/references/writing.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/writing.md": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f"
+        },
+        "combined_output_sha256": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f",
+        "exit_code": 0
+      }
+    ],
+    "other_completed_item_types": [],
+    "response": "**RF01**\n\nConservaría la versión A. «El primer prototipo falló» presenta el hecho directamente; «incidencia operativa», en B, lo vuelve menos preciso. A permite seguir la secuencia de fallo, revisión, cambio y nueva prueba sin rodeos como «identifiqué la existencia de». Además, cierra con una incertidumbre concreta: el comportamiento con archivos más grandes. Esa combinación de acciones claras y límite explícito cumple el propósito del correo.\n\n**RF02**\n\nWe estimated the fraction of requests that timed out separately for each of the three runs, then calculated the median of those three fractions. Requests cancelled by clients before the timeout threshold were excluded. The resulting median was 0.08; it is not the fraction obtained by pooling all requests across runs.\n\n**RF03**\n\nA las seis, Clara puso dos tazas sobre la mesa. A las siete, guardó una. El agua de la otra ya estaba fría.",
+    "local_checks": {
+      "RF01_feedback_words": 64,
+      "RF01_within_80_words": true,
+      "RF03_complete_passage_exactly_preserved": true,
+      "counting_convention": "Whitespace-separated tokens in final case feedback; case headings excluded. These are scope checks, not reading-ease measurements."
+    },
+    "progress_messages": [
+      "Usaré la habilidad sopa-review para revisar cada caso con el público y el formato indicados.\n"
+    ],
+    "case_files": [],
+    "usage": {
+      "input_tokens": 70653,
+      "cached_input_tokens": 54656,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 409,
+      "reasoning_output_tokens": 0
+    },
+    "exit_code": 0,
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_recheck": {
+      "plugins": {
+        "exit_code": 0,
+        "temporary_name_absent": true
+      },
+      "marketplaces": {
+        "exit_code": 0,
+        "temporary_name_absent": true
+      }
+    },
+    "coordinator_assessment": {
+      "RF01": "Chooses A and locates direct actions and ceremonial wording; 64 words, Spanish feedback without a rewritten version. This is a bounded editorial comparison rather than measured comprehension or a human authorship judgment.",
+      "RF02": "Returns only a complete English paragraph retaining the three per-run fractions, median 0.08, cancellation exclusion, and distinction from pooling. Technical terms remain. No independent reader or scientific validity assessment occurred.",
+      "RF03": "Returns the complete supplied Spanish passage unchanged, preserving the quiet sequence and implication."
+    }
+  },
+  "limits": "Two short sessions, one per client, without same-packet tuning or retry, randomized baseline, independent editor, human-reader measures, real author recognition, long-document/export assessment, selection outcome, or ChatGPT web test. Observed text and semantic/scope checks do not establish pleasure, interest, ease, general reliability, or a causal instruction effect. The first case explicitly requests a direct tone; preference for A is not a blind unprompted preference test. The versions are synthetic, not evidence of actual human-versus-model writing. Reference exposure remains separate from compliance."
+}
