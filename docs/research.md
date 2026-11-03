@@ -36,6 +36,7 @@ model behavior. An accessible page is not proof that all its links were inspecte
 | What do real comments and revisions show? | [Public comparison study](public-review-study.md), [genre close readings](genre-evidence-followup.md) | Comment-linked edits, instructional annotations, source access, and outcome limitations |
 | When does an edit actually help? | [Revision-purpose follow-up](revision-purpose-research.md) | Human-corrected interfaces, context-dependent revision labels, feedback scope, and preserved commitments |
 | Which AI-associated complaints merit checking? | Research below, [community observations](community-research.md), [craft expansion](writing-craft-research.md) | Empirical feature families versus anecdote and proposed contextual diagnostics |
+| What can lexical and diversity studies establish? | [Language-variation follow-up](ai-language-variation-research.md) | Corpus estimates, disclosure labels, historical detectors, reader ratings, and individual-text limits |
 | What has Sopa actually done in a client? | [Validation record](validation.md) and its linked run records | Installation, activation, reference reads, synthetic editorial observations, and failures |
 
 The original maps document 33 institutions in their defined sample; subsequent
@@ -84,7 +85,7 @@ actual reader effect instead of copying its substitutions as templates.
 ## Earlier empirical sources retained
 
 - [Reinhart et al., Do LLMs write like humans?, PNAS 2025 / arXiv v2](https://arxiv.org/html/2410.16107v2): parallel-corpus grammatical/rhetorical variation; full text was consulted in the initial review. Tested models/genres do not establish a universal blacklist.
-- [Doshi and Hauser, Science Advances 2024](https://doi.org/10.1126/sciadv.adn5290): AI ideas improved some individual short-fiction evaluations while reducing collective variation; abstract and study description consulted. This does not establish admissions or manuscript outcomes.
+- [Doshi and Hauser, Science Advances 2024](https://doi.org/10.1126/sciadv.adn5290): initially abstract-only; the [later source review](ai-language-variation-research.md) inspects main methods/results and selected rated examples.
 - [Saha and Feizi, Findings of ACL 2025](https://aclanthology.org/2025.findings-acl.1303/): abstract reports detector difficulty with lightly AI-polished text.
 - [Tufts, Zhao, and Li, Findings of NAACL 2025](https://aclanthology.org/2025.findings-naacl.271/): abstract reports out-of-domain/adversarial detector limitations.
 

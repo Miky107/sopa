@@ -153,6 +153,12 @@ specialists or certify a simplified contract.
 
 ## Consequences for editorial work
 
+The [language-variation follow-up](ai-language-variation-research.md) adds
+discussion-section formula scores, a creative-writing experiment with reader
+ratings, and population-level vocabulary evidence. Their measures and labels
+remain distinct; neither a formula nor a corpus pattern measures an individual
+reader's effort or certifies the quality of a revision.
+
 Treat ease as its own criterion, alongside reasoning, correctness, and voice.
 Locate the burden: an unresolved referent, an unexplained relationship, an
 overloaded sentence, or a point delayed without purpose. Keep useful technical

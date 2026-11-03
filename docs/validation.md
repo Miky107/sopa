@@ -660,3 +660,15 @@ The final critique exceeded its word ceiling once all feedback was counted.
 These selected observations are not a full genre benchmark, correction of the
 earlier factual-editing failures, independent reader preference, or source-policy
 validation. No runtime version change followed from this source/test pass.
+
+## Language variation and rated examples: version 0.4.15 unchanged
+
+The [language-variation review](ai-language-variation-research.md) inspects four
+published studies through primary repository text, separating corpus estimates,
+disclosure labels, historical detector findings, and creative-task ratings.
+Selected public supplementary story examples were also read, with two pages
+rendered and checked. The record preserves source hashes, blocked publisher
+access, a rejected mismatching identifier, and limits on causal/individual-text
+interpretation. No corpus, statistical analysis, detector, or native behavior
+test was run, and no human benefit of Sopa was established. No new runtime
+version, word blacklist, detector score, or automatic style intervention follows.
