@@ -13,6 +13,7 @@ model behavior. An accessible page is not proof that all its links were inspecte
 
 | Question | Source record | Practical scope |
 | --- | --- | --- |
+| Which qualifications belong in clean copy? | [Mentor and reader follow-up](qualification-and-reader-evidence.md), [public abstract-review case](spin-review-case.md) | Necessary scope, unrelated audit clauses, distinct ease/trust measures, visible revisions, and reporting discrepancies |
 | How do practice-research artifacts and doctoral stages differ? | [Art/design follow-up](practice-research-writing.md) | Making and inquiry, portfolios versus arguments, stage-specific review, documentation, and route-specific counting |
 | How do Brazilian writing, admission, and funding examples differ? | [Portuguese-language follow-up](brazilian-writing-research.md) | Reader orientation, alternative structures, actual evaluation stages, distinct CV schemas, disclosure records, and community limits |
 | How do research applications differ? | [Original institutional/PI map](doctoral-writing-research.md), [international extension](international-doctoral-research.md), [program/lab differences](program-and-lab-research.md) | Admission routes, department exceptions, recruitment stages, fit, and dated instructions |

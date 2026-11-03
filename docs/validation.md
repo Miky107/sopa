@@ -943,3 +943,12 @@ published account. Two PDF pages and the final flow image were viewed. The added
 qualification does not repair the experimental confound; allocation-count
 discrepancies remain unresolved. This is source comparison, not reproduction,
 independent confirmation of all findings, or Sopa behavioral validation.
+
+## Qualifications and reader measures
+
+The [mentor/experiment follow-up](qualification-and-reader-evidence.md) inspects
+selected book, lab, and slide guidance plus primary article/supplement text.
+Experienced ease, perceived trust, inference, and study scope remain separate.
+One local book page was rendered; supplement DOCX layout and the extracted slides
+were not verified visually. Existing runtime instructions remain unchanged at
+0.4.21; no new native observation, course completion, or human benefit is claimed.

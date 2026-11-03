@@ -179,3 +179,5 @@ The proposed [first-reader session](../evals/reader-session.md) turns those
 distinctions into neutral questions and revision decisions. It is a practical
 design aid, not an instrument validated by the cited studies or a completed
 Sopa human evaluation.
+
+See also the [qualification follow-up](qualification-and-reader-evidence.md).
