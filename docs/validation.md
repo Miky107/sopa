@@ -553,3 +553,22 @@ The response resolved explicit source priority but omitted a track exception.
 Native web metadata does not reproduce full returned bodies. The exact response,
 provenance, local response counts, and successful temporary-install cleanup are
 retained; no complete policy audit, real report, or human-reader result is claimed.
+
+## Delivery, assessment, and role: version 0.4.14
+
+The [funding review comparison](funding-review-research.md) distinguishes submission
+from evaluation stages, component purposes, applicable criteria, and role-specific
+assistance rules. Requirements guidance now records delivery separately from
+reviewer visibility and assessment. Proposal review respects the actual division
+between scientific strategy and implementation. Author preparation and official
+reviewer assignments are checked under their respective permissions.
+
+The [six-case fictional packet](../evals/fixtures/staged-evaluation-packet.json)
+contrasts simultaneous delivery, genuine staged delivery, unknown deadlines, and
+official versus author review. Its presence is a designed check, not proof of
+reference loading, reliable compliance, or human benefit. No ERC/NIH institution,
+page allowance, scoring rule, or grant-specific deadline was hardcoded.
+
+The package validator, nine unit tests, both skill validations, and all three
+archive builds pass. These mechanical checks remain separate from the new
+behavioral cases.

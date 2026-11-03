@@ -16,6 +16,8 @@ Record one actionable requirement per entry:
 - ID, opportunity, exact cycle and applicant track.
 - Decision/stage being assessed: admission, funding, recruitment, nomination,
   or a milestone after enrollment. A rubric for one stage does not govern another.
+- Delivery deadline, evaluation step, and material visible to each reviewer;
+  later assessment does not itself permit later submission.
 - Requirement text or faithful paraphrase; category and affected document.
 - Mandatory / preferred / inferred editorial advice. Never promote inference to policy.
 - Original URL, page title, section or page locator, access date, and short excerpt
@@ -28,6 +30,8 @@ time zones, required documents, exact questions, word/character/page limits,
 format and file size, references and submission ownership, funding conditions,
 evaluation criteria, AI/translation/editing policies, and allowed supplements.
 Record absence of a policy as unknown, not as permission or a prohibition.
+Distinguish staged submission from staged evaluation. Verify when each component
+must be delivered even if the requested review covers only an earlier-facing part.
 
 Record anonymity and identity rules per document and review stage. A named CV,
 administrative cover, or portal field can coexist with an anonymous proposal.
@@ -61,12 +65,18 @@ conflicts by preferring whichever wording helps the application.
 
 For research degrees, use [doctoral-applications.md](doctoral-applications.md).
 Verify whether admission, lab appointment, supervisor approval, and funding are
-separate steps; determine the actual pre-contact rules. Check assistance policy
-by document and operation before substantive planning, outlining, drafting,
+separate steps; determine the actual pre-contact rules.
+
+Check assistance policy by document and operation before substantive planning, outlining, drafting,
 rewriting, or translation. Process guidance, grammar checks, phrase translation,
 and content generation can have different permissions. Disclosure alone does not
 authorize a prohibited operation. Permission for proposal support does not
 establish permission to draft/edit a statement or CV.
+Check the person's role as well: permission for an author's preparation does not
+authorize external help with an official reviewer assignment. Do not transfer a
+reviewer-specific restriction to an author's otherwise permitted self-review.
+A requested reviewer perspective on the author's own work does not itself
+establish an official appointment.
 Do not perform a restricted operation indirectly through tailored planning
 questions, fill-in templates, or paragraph-order prompts. When only procedure
 and grammar help are permitted, keep assistance within those operations.

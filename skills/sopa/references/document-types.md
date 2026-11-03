@@ -119,6 +119,11 @@ mechanism and assessment; “benefits society” is insufficient. Do not copy NS
 criteria into unrelated funders. Record permissions, ethics, data or collaboration
 dependencies where they affect feasibility, without inventing approvals.
 
+When a call separates an idea/strategy section from implementation, assess each
+at its requested depth. Details reserved for another section are not automatically
+missing here. Check all components against their delivery deadlines separately
+from when evaluators will read them.
+
 For a substantive proposal, use the question-to-inference and aim-dependency
 checks in [doctoral-applications.md](doctoral-applications.md), adapted to the
 actual call. They do not require a doctoral admission route, one type of evidence,
