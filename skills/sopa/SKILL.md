@@ -96,6 +96,10 @@ repairs; keep effective original wording. Reread the clean passage continuously
 to check whether local polishing has buried the point or made the sequence harder
 to follow. Natural prose can retain technical precision and a formal register.
 
+Before returning capped work, check the complete deliverable, including notes
+and explanations within that cap. Use an available counter when useful; if exact
+counting is unavailable, leave a margin and do not claim an exact check.
+
 Use suitable host tools for the requested format. Inspect rendered exports when
 available; otherwise mark layout checks pending. Return the artifact or critique,
 consequential changes, and material unresolved checks. Keep internal claim IDs and

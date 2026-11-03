@@ -60,3 +60,7 @@ outside the plugin if persistence is needed.
 For a short passage, keep missing-detail suggestions proportionate to its job.
 Explain the consequence before escalating severity; do not infer a whole-document
 failure from an excerpt or treat every possible improvement as a required repair.
+
+Before returning capped work, check the complete deliverable, including notes
+and explanations within that cap. Use an available counter when useful; if exact
+counting is unavailable, leave a margin and do not claim an exact check.

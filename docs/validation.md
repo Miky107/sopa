@@ -994,3 +994,9 @@ Claude exposes the main skill but no reference Read, while Codex's three read
 outputs match source including the new paragraph. Neither uses a counting tool;
 Claude's restricted tool set has none. Temporary registration cleanup is checked.
 No retry, causal instruction effect, or human reading benefit is claimed.
+
+Version 0.4.24 moves the essential complete-deliverable cap check into both skill
+entry points and leaves review-specific prioritization in the shared reference.
+This addresses an exposure weakness without claiming it caused earlier overruns.
+The 0.4.23 packet was not rerun; its failures remain. Structural validation of
+the new source does not establish improved native compliance or human ease.

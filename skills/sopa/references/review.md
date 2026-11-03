@@ -148,12 +148,9 @@ An export is not verified from word count alone, and a polished application is
 not guaranteed competitive.
 
 Apply targeted changes, then recheck affected claims, requirements, and meaning.
-Check the final requested deliverable against its output limits, including notes
-and explanations within the capped scope. Use available counting tools when
-useful; revise and recount after the last change. When exact counting is
-unavailable, leave room below the ceiling and do not claim an exact check. Keep
-the most consequential feedback within the budget rather than appending routine
-qualifications beyond it. Preserve the required text and its meaning while cutting.
+For capped feedback, keep the most consequential findings within the budget;
+routine qualifications should not displace them. Preserve the required text and
+its meaning while cutting, and recheck the limit after the last change.
 
 Stop when requested scope is met and material defects are addressed. After two
 broad rounds without new evidence, expose remaining tradeoffs before expanding
