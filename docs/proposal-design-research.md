@@ -30,6 +30,14 @@ The guide was originally published in 2016 and records a substantial 2026 update
 It explicitly directs applicants to the relevant annual solicitation. Examples
 and teaching structure do not certify current eligibility or format.
 
+The linked [NSF 26-526 solicitation](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation)
+identifies the FY2027 competition. Relevant research-eligibility and statement
+sections were inspected, not every requirement. They distinguish excluded health
+research from specified engineering/materials/fundamental-science exceptions;
+they also require separate merit/impact sections. A blanket “medical topic is
+ineligible” rule would lose the exceptions. The examples establish neither an
+individual applicant's eligibility nor compliance with the current full call.
+
 Both linked PDFs contain two original-page panels and annotations on one wide
 PDF page. Text extraction missed the original prose in example 1; both pages
 were therefore rendered and visually inspected. PDFs and page images were kept
@@ -67,3 +75,6 @@ The runtime adds a selective proposal check, not another mandatory questionnaire
 These are design inferences. Current mechanical checks cover packaging and links;
 source-informed proposal checks do not establish editorial efficacy or measured
 human understanding. Any later behavioral observations need their own run record.
+
+A subsequent [native pilot](proposal-behavior-2026-11-03.md) records four synthetic
+cases against 0.4.2, including a remaining feasibility-severity calibration concern.

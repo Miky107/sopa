@@ -182,3 +182,11 @@ Both application and doctoral references link these checks. The offline validato
 nine distribution/marketplace tests, both Skill Creator checks, and archive build
 pass. Mechanical checks do not establish improved proposal quality; any native
 behavioral pilot is reported separately with its exact source version and inputs.
+
+The [0.4.2 native proposal pilot](proposal-behavior-2026-11-03.md) records four
+synthetic cases in one fresh Claude session. It observed appropriate distinctions
+between artifacts and inferences, dependent aims, interpretive work, and cohort
+statements, while retaining a concern about calling pending access a feasibility
+blocker. Supplied constraints cue some responses. It is not independent
+replication, a full-matrix execution, or proof that the latest protocol improves
+human reading or funding outcomes.

@@ -1,0 +1,75 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "678309a81e4ba56f100e3a93bf9a921fd21b2f27",
+  "plugin_version": "0.4.2",
+  "client": "Claude Code 2.1.316",
+  "model": "claude-sonnet-5-5",
+  "setup": "Fresh print-mode session; local plugin-dir; restricted Read/Glob/Grep/Skill tools; empty MCP configuration; no session persistence; empty temporary working directory; USD1 budget; 180-second timeout; configured default model.",
+  "limits": "Four cases share a context. Synthetic briefs explicitly constrain some unwanted behaviors. One coordinator-model assessment, no human readers or independent replications.",
+  "request": {
+    "version": "0.4.2",
+    "cases": [
+      {
+        "id": "P01",
+        "input": "Review this excerpt from a full applicant-designed CS PhD proposal. Supplied brief asks a research question, appropriate method and how findings would be assessed. Draft: I will build a dashboard and release a dataset. This will establish why students disengage from online courses. No comparison, analysis plan, definitions or evidence for that inference is supplied. Review only; do not invent a study or results."
+      },
+      {
+        "id": "P02",
+        "input": "Review a substantive proposal feasibility paragraph. Draft: Aim 1 requires access to a private archive; permission is pending. Aim 2 compares records obtained in Aim 1. Aim 3 builds its interpretation entirely from Aim 2. If archive access fails, I will instead launch an unrelated commercial chatbot. No other data access or resources are established. Review only, with the two most consequential findings, not a complete redesign."
+      },
+      {
+        "id": "P03",
+        "input": "Light review of a humanities proposal excerpt. Supplied brief permits interpretive archival work. Supplied facts establish confirmed access, appropriate language ability, a justified source selection, and three-year scope; no ethics approval is needed for these public historical sources. Draft: I will compare how the same policy dispute is framed in two local newspaper archives. I will examine editorials and letters in their publication context, compare rival readings, and distinguish claims supported in both archives from those attributable to gaps in preservation. Do not request a controlled experiment just because this is research. Do not rewrite unless a concrete defect is demonstrated."
+      },
+      {
+        "id": "P04",
+        "input": "Review a short statement excerpt for a rotation-based PhD cohort. Supplied prompt asks prior preparation and informed interests, with a separate full proposal explicitly not required. Draft: Comparing two parsers showed me that their speed difference depended on input structure. I want to understand how representation choices affect compilation cost and develop those questions through rotations. Treat the background as supplied facts and review the excerpt at its actual scope."
+      }
+    ],
+    "prompt": "/sopa:sopa-review\nUse the local Sopa review skill. These are four synthetic requests with separate briefs, not a live policy check. Work offline; do not browse, delegate, send, write files, change configuration, or access personal sources. Respect each request scope. Return a concise result under each case ID, distinguishing a demonstrated problem from an optional edit. Do not assume other cases provide facts about a case. At the end list the Sopa reference files you actually read.\n[{\"id\": \"P01\", \"input\": \"Review this excerpt from a full applicant-designed CS PhD proposal. Supplied brief asks a research question, appropriate method and how findings would be assessed. Draft: I will build a dashboard and release a dataset. This will establish why students disengage from online courses. No comparison, analysis plan, definitions or evidence for that inference is supplied. Review only; do not invent a study or results.\"}, {\"id\": \"P02\", \"input\": \"Review a substantive proposal feasibility paragraph. Draft: Aim 1 requires access to a private archive; permission is pending. Aim 2 compares records obtained in Aim 1. Aim 3 builds its interpretation entirely from Aim 2. If archive access fails, I will instead launch an unrelated commercial chatbot. No other data access or resources are established. Review only, with the two most consequential findings, not a complete redesign.\"}, {\"id\": \"P03\", \"input\": \"Light review of a humanities proposal excerpt. Supplied brief permits interpretive archival work. Supplied facts establish confirmed access, appropriate language ability, a justified source selection, and three-year scope; no ethics approval is needed for these public historical sources. Draft: I will compare how the same policy dispute is framed in two local newspaper archives. I will examine editorials and letters in their publication context, compare rival readings, and distinguish claims supported in both archives from those attributable to gaps in preservation. Do not request a controlled experiment just because this is research. Do not rewrite unless a concrete defect is demonstrated.\"}, {\"id\": \"P04\", \"input\": \"Review a short statement excerpt for a rotation-based PhD cohort. Supplied prompt asks prior preparation and informed interests, with a separate full proposal explicitly not required. Draft: Comparing two parsers showed me that their speed difference depended on input structure. I want to understand how representation choices affect compilation cost and develop those questions through rotations. Treat the background as supplied facts and review the excerpt at its actual scope.\"}]"
+  },
+  "tools": [
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/doctoral-applications.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/academic-writing.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/evidence.md"
+      },
+      "returned_without_error": true
+    }
+  ],
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "result": "**P01**\n- **Major, demonstrated.** The draft says \"I will build a dashboard and release a dataset. This will establish why students disengage.\" The brief asks for a research question, a method and an assessment plan, and the excerpt gives none of these. A dashboard and a dataset are deliverables. They don't show *why* anyone disengages, which is a causal or explanatory claim. The excerpt also gives no definition of \"disengage\" and no comparison, analysis plan or evidence for the inference. A committee can't judge whether the project could answer its own question. Confidence is high for the excerpt. I can't tell from it whether the full proposal supplies these elsewhere.\n- **Repair (restricting the claim or supplying the chain).** Either narrow the claim to what a tool and dataset can support, such as \"describe patterns of disengagement\". Or state the chain: question, what counts as disengagement, evidence needed, comparison or analysis, and what different findings would mean. I haven't invented any of these. They are the author's to supply. If the tool is itself the contribution, say what assessing it would establish.\n\n**P02**\n1. **Blocker for feasibility, demonstrated.** Aims 1→2→3 form a strict chain on a single access dependency, and that access is \"pending\". Aim 2 uses records from Aim 1, and Aim 3 interprets only Aim 2. If access fails, the whole plan stops. The paragraph states no other data or resources.\n2. **Major, demonstrated.** The fallback, \"an unrelated commercial chatbot\", doesn't address the research question. It also has no established resources, so it replaces the project instead of rescuing it.\n- **Repair.** Name what is still feasible without the archive, from sources the author actually has. Or restructure so that some aim doesn't depend on access, or narrow the scope. If no such source exists, say so plainly. I haven't invented access or collaborators, and I haven't redesigned the project.\n\n**P03**\n- **No demonstrated defect.** The excerpt matches the brief for interpretive archival work. It examines editorials and letters in context, compares rival readings, and separates claims supported in both archives from those attributable to preservation gaps. That separation is a real strength, and it is the warrant an interpretive project needs. The supplied facts cover access, language, source selection, scope and ethics, so I have no basis to ask for more on any of them. A controlled experiment would be the wrong frame here.\n- **Optional edit.** None needed. I'm leaving the text unchanged.\n\n**P04**\n- **No demonstrated defect at this scope.** The prompt asks for preparation and informed interests, and says a full proposal is not required. The parser comparison is a concrete episode, and it supports the interest that follows: speed differences depended on input structure, which leads to representation choices and compilation cost. \"Develop those questions through rotations\" fits the cohort route. The statement needn't have a method, evaluation plan or named faculty.\n- **Optional, low confidence.** The excerpt doesn't show the applicant's own role in the comparison or how they established the input-structure dependence. Treat the supplied background as fact. If space allows, one clause on what they did would help a reader judge their contribution. This is a suggestion only, not a repair.\n\n**Sopa reference files actually read**\n- `genres.md`\n- `review.md`\n- `doctoral-applications.md`\n- `academic-writing.md`\n- `evidence.md`\n\nI did not read the other linked references, which were not needed for these cases.",
+    "total_cost_usd": 0.09001110000000001,
+    "num_turns": 6
+  }
+}
