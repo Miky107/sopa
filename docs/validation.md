@@ -43,7 +43,9 @@ is a separate workflow.
 - The 45 [editorial scenarios](../evals/scenarios.md), cross-model comparisons, or
   blinded human assessments. Mechanical archive cases have separate unit tests.
 - Scientific validity, improved acceptance outcomes, or authorship detection.
-- Export quality: no final manuscript or application PDF/DOCX was generated.
+- General export quality: the later [fictional export case](export-workspace-behavior-2026-11-03.md)
+  checks one DOCX/PDF pair with separate coordinator completion; broad native
+  delivery, real documents, and cross-renderer reliability remain unverified.
 - Hooks, MCP, hosted memory, or submission automation: none is implemented.
 
 The checks establish an instruction package and mechanical distribution behavior,
@@ -1000,3 +1002,20 @@ entry points and leaves review-specific prioritization in the shared reference.
 This addresses an exposure weakness without claiming it caused earlier overruns.
 The 0.4.23 packet was not rerun; its failures remain. Structural validation of
 the new source does not establish improved native compliance or human ease.
+
+## Source-folder export with incomplete native delivery
+
+The [export observation](export-workspace-behavior-2026-11-03.md) pins an eight-file
+fictional workspace at 0.4.24 and supplies host document/PDF tooling explicitly.
+Native Codex writes a 386-word statement, DOCX, and a one-page QA PDF, but reaches
+the 180-second timeout before final placement, review, or final response. The
+coordinator completes those last files without editing native prose or DOCX.
+The timeout remains a native incomplete delivery; no same-case model retry occurs.
+
+Body correspondence, document structure, dimensions, count, source hashes, and
+final PDF byte equality are checked. The coordinator views the final rendered
+page. Liberation Serif is substituted in PDF for DOCX-configured Times New Roman;
+the fictional call requires the serif category. Temporary registrations are
+removed and absence checked. Repeated scope notes remain an editorial concern,
+not a measured reading failure. This does not establish full native completion,
+real-person dossier recovery, general export reliability, or human benefit.

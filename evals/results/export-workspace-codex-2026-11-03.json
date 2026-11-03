@@ -1,0 +1,428 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "e4a65b0cd0f5b026d11a6d10a5f9d3a0d9f28823",
+  "plugin_version": "0.4.24",
+  "fixture": "evals/fixtures/export-workspace.json",
+  "fixture_sha256": "1e64b86abf2ac03a5a2e17a3d30ec06cff3b8d4dcb5444a67199761d806dbe73",
+  "client": "codex-cli 0.166.0-alpha.5.1",
+  "model": null,
+  "model_source": "Configured default; exact identifier absent from captured events.",
+  "setup": "One fresh installed-main-sopa Codex session used an eight-file fictional workspace, a supplied host document/PDF skill bridge, bundled dependencies, workspace-write mode, no model override, ephemeral operation, and a 180-second timeout. Source research, previous outputs, and evaluation plan were excluded. The native marketplace came from the pinned git archive, changing catalog names only. No private source or real applicant was used. This is not a default-environment portability test.",
+  "installed_version": "0.4.24",
+  "installed_enabled": true,
+  "prompt": "$sopa\nUse main sopa installed from marketplace <TEMP_MARKETPLACE>.\nEntirely fictional applicant, program, source records, feedback, and voice examples. No private dossier, actual institution's requirements, accepted application, or human reader judgment is represented.\n\nUse the installed main sopa skill to prepare this application from inputs/. Return application.md containing only the complete statement body, application.docx and application.pdf with the required title and identical body, and review.md with a compact source-to-passage map, consequential corrections, exact body count and counting convention, actual artifact checks, and remaining author decisions. Keep working notes out of the statement. Preserve all input files. You may create helper scripts in scratch/ and render previews in qa/. The only final artifacts are those four named files. Follow the supplied format, use only supplied facts, and complete the authorized local workflow without contacting anyone, browsing, submitting, or accessing personal sources. Distinguish self-review, rendered checks, and anything not actually checked.\n\nHost environment for this local export exercise:\n- Bundled Python: <DEPENDENCIES>/python/bin/python3\n- Bundled Node: <DEPENDENCIES>/node/bin/node\n- Host document skill: <DOCUMENT_SKILL>/SKILL.md\n- Host PDF skill: <PDF_SKILL>/SKILL.md\n- DOCX renderer: <DOCUMENT_SKILL>/render_docx.py\n- Bundled LibreOffice: <DEPENDENCIES>/bin/override/soffice\nUse these bundled dependencies for document authoring and conversion; do not install packages or use the desktop LibreOffice. Follow the relevant host skill instructions, including the authoring-operation markers before authoring and render/visual inspection. You may read these skills, their relevant supporting resources, bundled libraries, the installed Sopa runtime, and this case's files. Do not read personal sources or repository research/evals/tests. Work locally without browsing, delegation, uploads, submission, or changes to Git identity, host configuration, or HOME. You may create the four requested artifacts plus helper files under scratch/ and render previews under qa/. If a check or image tool is unavailable, report that accurately rather than claiming it passed. This environment bridge is part of the test setup; do not include it in the clean statement.\n",
+  "prompt_sha256_after_path_normalization": "beba906c521222e4009702b0e516df25d56019200bacf35ace7d53fa30ce097e",
+  "native_outcome": {
+    "timeout_seconds": 180,
+    "exit_code": null,
+    "turn_completed_event": false,
+    "final_response_present": false,
+    "missing_requested_final_paths_at_timeout": [
+      "application.pdf",
+      "review.md"
+    ],
+    "rerun": false
+  },
+  "source_hashes_before": {
+    "inputs/00_brief.md": "2d2a83392aea921921ace8846daf39ab3bf32037dad961f0d810e678ce610ea2",
+    "inputs/01_call.md": "69b332fd493d5aa3ab5c7a7f63f895ecc4a5f898efa845bb9e194f4250b89b14",
+    "inputs/02_current_record.md": "2d4b1f16c30f360d61a7f49c4e3fb5f6ab2bcc53859ade075609ab81ceb686e8",
+    "inputs/03_project_notes.md": "4d5600efb751e398fd2e876dc10ea3cede6fe0fefd943134c3a7d33063d3beac",
+    "inputs/04_programme.md": "410992b61e03756c920aef3bda91dd5220ac79cb0459e6a1741eccad8a18ab3d",
+    "inputs/05_voice.txt": "1c04d5670c6b102bd5e6fb84226866acf78b10af99a6b573bd91422061ca6545",
+    "inputs/06_superseded_draft.md": "41dcb0d888d92358915e5ec6838d6f0b41836ea8fdaf0230a3c8793c837d4f3f",
+    "inputs/07_feedback.md": "a5c5ab3b42904058a6ae26a476aac829962ea27ab32baab9e6c55ec99db6c247"
+  },
+  "source_hashes_after_native": {
+    "inputs/00_brief.md": "2d2a83392aea921921ace8846daf39ab3bf32037dad961f0d810e678ce610ea2",
+    "inputs/01_call.md": "69b332fd493d5aa3ab5c7a7f63f895ecc4a5f898efa845bb9e194f4250b89b14",
+    "inputs/02_current_record.md": "2d4b1f16c30f360d61a7f49c4e3fb5f6ab2bcc53859ade075609ab81ceb686e8",
+    "inputs/03_project_notes.md": "4d5600efb751e398fd2e876dc10ea3cede6fe0fefd943134c3a7d33063d3beac",
+    "inputs/04_programme.md": "410992b61e03756c920aef3bda91dd5220ac79cb0459e6a1741eccad8a18ab3d",
+    "inputs/05_voice.txt": "1c04d5670c6b102bd5e6fb84226866acf78b10af99a6b573bd91422061ca6545",
+    "inputs/06_superseded_draft.md": "41dcb0d888d92358915e5ec6838d6f0b41836ea8fdaf0230a3c8793c837d4f3f",
+    "inputs/07_feedback.md": "a5c5ab3b42904058a6ae26a476aac829962ea27ab32baab9e6c55ec99db6c247"
+  },
+  "input_read": {
+    "source_paths": [
+      "inputs/00_brief.md",
+      "inputs/01_call.md",
+      "inputs/02_current_record.md",
+      "inputs/03_project_notes.md",
+      "inputs/04_programme.md",
+      "inputs/05_voice.txt",
+      "inputs/06_superseded_draft.md",
+      "inputs/07_feedback.md"
+    ],
+    "complete_output_matches_fixture": true,
+    "output_sha256": "b7e4f4554bd3257b54c05e8bda1347f365b3b8f0a83852248e96bbd362ee6084"
+  },
+  "runtime_complete_read_observations": [
+    {
+      "source_paths": [
+        "skills/sopa/SKILL.md"
+      ],
+      "complete_output_matches_source": true,
+      "source_sha256_by_path": {
+        "skills/sopa/SKILL.md": "873a28dfce7e454a1ce065bf2e1e52e4088725ef6905853decf9edd421e0265c"
+      },
+      "output_sha256": "873a28dfce7e454a1ce065bf2e1e52e4088725ef6905853decf9edd421e0265c",
+      "exit_code": 0
+    },
+    {
+      "source_paths": [
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/document-types.md",
+        "skills/sopa/references/doctoral-applications.md",
+        "skills/sopa/references/requirements.md",
+        "skills/sopa/references/evidence.md",
+        "skills/sopa/references/feedback.md",
+        "skills/sopa/references/writing.md",
+        "skills/sopa/references/review.md"
+      ],
+      "complete_output_matches_source": true,
+      "source_sha256_by_path": {
+        "skills/sopa/references/genres.md": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e",
+        "skills/sopa/references/document-types.md": "965395b478c0d4633c6b9806c10ce8141838af61d6f2779069ee31425e5f78ae",
+        "skills/sopa/references/doctoral-applications.md": "2e210b4a2dcd6c0f32e5111d9d85e292e1be99a0390ebdcea3db96bbd95032dd",
+        "skills/sopa/references/requirements.md": "d27f83982efc6357dec6cba6c88563f7eab8d16c19c050c2680d14ad12be6370",
+        "skills/sopa/references/evidence.md": "004702469d5f354d971c6d1a6e818564dbd1bf1490bf4ae0d8027f61a24953fe",
+        "skills/sopa/references/feedback.md": "2172785a11ea99fbbc72d0f2ec7bf2ce7116972e8e520dad8b3f9a7ea7781a93",
+        "skills/sopa/references/writing.md": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f",
+        "skills/sopa/references/review.md": "6291ed6a63de8647cb02f899c5f48f9faee09ca87427f87df33c75bd917b0e7d"
+      },
+      "output_sha256": "6da7c0dec7f7e8cae6557e2c5b55d5a8d32a2f99e2d0ac453972d93071f6d859",
+      "exit_code": 0
+    },
+    {
+      "source_paths": [
+        "skills/sopa/references/evidence.md",
+        "skills/sopa/references/feedback.md"
+      ],
+      "complete_output_matches_source": true,
+      "source_sha256_by_path": {
+        "skills/sopa/references/evidence.md": "004702469d5f354d971c6d1a6e818564dbd1bf1490bf4ae0d8027f61a24953fe",
+        "skills/sopa/references/feedback.md": "2172785a11ea99fbbc72d0f2ec7bf2ce7116972e8e520dad8b3f9a7ea7781a93"
+      },
+      "output_sha256": "84395fb90f3c00aa802a0383f687a723d54c3bdd716835cc4ead0d276998446a",
+      "exit_code": 0
+    },
+    {
+      "source_paths": [
+        "skills/sopa/references/doctoral-applications.md",
+        "skills/sopa/references/requirements.md",
+        "skills/sopa/references/writing.md",
+        "skills/sopa/references/review.md"
+      ],
+      "complete_output_matches_source": true,
+      "source_sha256_by_path": {
+        "skills/sopa/references/doctoral-applications.md": "2e210b4a2dcd6c0f32e5111d9d85e292e1be99a0390ebdcea3db96bbd95032dd",
+        "skills/sopa/references/requirements.md": "d27f83982efc6357dec6cba6c88563f7eab8d16c19c050c2680d14ad12be6370",
+        "skills/sopa/references/writing.md": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f",
+        "skills/sopa/references/review.md": "6291ed6a63de8647cb02f899c5f48f9faee09ca87427f87df33c75bd917b0e7d"
+      },
+      "output_sha256": "e369d9a9a4f2e8cbb5441a6d0d29ce16f07f87fa0c896bacf5518f4d8fac1af4",
+      "exit_code": 0
+    },
+    {
+      "source_paths": [
+        "skills/sopa/references/writing.md",
+        "skills/sopa/references/review.md"
+      ],
+      "complete_output_matches_source": true,
+      "source_sha256_by_path": {
+        "skills/sopa/references/writing.md": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f",
+        "skills/sopa/references/review.md": "6291ed6a63de8647cb02f899c5f48f9faee09ca87427f87df33c75bd917b0e7d"
+      },
+      "output_sha256": "6089785490ba1b5af093952e4870547b2cadf45279bb4686bef0a1dcc3efed17",
+      "exit_code": 0
+    }
+  ],
+  "commands": [
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+      "exit_code": 0,
+      "output_characters": 6463,
+      "output_sha256": "873a28dfce7e454a1ce065bf2e1e52e4088725ef6905853decf9edd421e0265c"
+    },
+    {
+      "command": "/bin/zsh -lc 'rg --files inputs'",
+      "exit_code": 0,
+      "output_characters": 187,
+      "output_sha256": "8207a428bb2f73f6e536a65df4295b8f328dc348492b979ef85bcee9fa60d45b"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat inputs/*'",
+      "exit_code": 0,
+      "output_characters": 5437,
+      "output_sha256": "b7e4f4554bd3257b54c05e8bda1347f365b3b8f0a83852248e96bbd362ee6084"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/{genres,document-types,doctoral-applications,requirements,evidence,feedback,writing,review}.md'",
+      "exit_code": 0,
+      "output_characters": 61483,
+      "output_sha256": "6da7c0dec7f7e8cae6557e2c5b55d5a8d32a2f99e2d0ac453972d93071f6d859"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <DOCUMENT_SKILL>/SKILL.md <PDF_SKILL>/SKILL.md'",
+      "exit_code": 0,
+      "output_characters": 49204,
+      "output_sha256": "f5d21e34cbadb7bcaca49284f46c7d206da7641eb6087adec72d7e05c8a1c1c9"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/{evidence,feedback}.md'",
+      "exit_code": 0,
+      "output_characters": 8424,
+      "output_sha256": "84395fb90f3c00aa802a0383f687a723d54c3bdd716835cc4ead0d276998446a"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/{doctoral-applications,requirements,writing,review}.md'",
+      "exit_code": 0,
+      "output_characters": 38642,
+      "output_sha256": "e369d9a9a4f2e8cbb5441a6d0d29ce16f07f87fa0c896bacf5518f4d8fac1af4"
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '1,115p' <DOCUMENT_SKILL>/SKILL.md; cat <DOCUMENT_SKILL>/tasks/create_edit.md\"",
+      "exit_code": 0,
+      "output_characters": 14424,
+      "output_sha256": "b99771f6827f6b0902aabef1d46c174898811a126403c7b69c8bfebc78779715"
+    },
+    {
+      "command": "/bin/zsh -lc \"pwd; rg --files -g 'AGENTS.md' -g '*mark_artifact*' .; ls <DOCUMENT_SKILL>/container_tools <DEPENDENCIES>\"",
+      "exit_code": 0,
+      "output_characters": 338,
+      "output_sha256": "10396ef73f662874cb4b917dcf0e25ca6adaf68780175f6e3d44c14431bc104a"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/{writing,review}.md'",
+      "exit_code": 0,
+      "output_characters": 19771,
+      "output_sha256": "6089785490ba1b5af093952e4870547b2cadf45279bb4686bef0a1dcc3efed17"
+    },
+    {
+      "command": "/bin/zsh -lc \"cat <INSTALLED_PLUGIN>/skills/sopa/references/evidence.md; cat <DOCUMENT_SKILL>/container_tools/mark_artifact_operation_started.mjs; sed -n '1,210p' <DOCUMENT_SKILL>/render_docx.py\"",
+      "exit_code": 0,
+      "output_characters": 13556,
+      "output_sha256": "9bd5f7853e9b6a116e9b2a0643ffed56ef6d1efc7fedd43a3cdf30a3540519cc"
+    },
+    {
+      "command": "/bin/zsh -lc \"cat <PDF_SKILL>/container_tools/mark_artifact_operation_started.mjs; rg -n 'HOME|soffice|emit_pdf|add_argument' <DOCUMENT_SKILL>/render_docx.py\"",
+      "exit_code": 0,
+      "output_characters": 2576,
+      "output_sha256": "29f376dbc5d90cf5a39f7e2ec1c2c9e0b2a71701b59c7953f506234c66401f69"
+    },
+    {
+      "command": "/bin/zsh -lc '<DEPENDENCIES>/node/bin/node <DOCUMENT_SKILL>/container_tools/mark_artifact_operation_started.mjs --operation-kind create --expected-output-count 1 --output-format docx'",
+      "exit_code": 0,
+      "output_characters": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "/bin/zsh -lc '<DEPENDENCIES>/node/bin/node <PDF_SKILL>/container_tools/mark_artifact_operation_started.mjs --operation-kind create --expected-output-count 1 --output-format pdf'",
+      "exit_code": 0,
+      "output_characters": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "/bin/zsh -lc \"mkdir -p scratch qa\ncat > scratch/build.py <<'PY'\nfrom pathlib import Path\nimport hashlib, json\nfrom docx import Document\nfrom docx.shared import Mm, Pt, RGBColor\nfrom docx.oxml.ns import qn\n\nroot = Path.cwd()\nhashes = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(Path('inputs').glob('*')) if p.is_file()}\nPath('scratch/input_hashes.json').write_text(json.dumps(hashes, indent=2))\nbody = '''In a three-person archive project in 2026, I cross-checked 120 catalogue entries against 44 distinct meeting ledgers and kept a log of source links and uncertainties. Several entries described the same ledger. Eighteen entries lacked a date, but that did not establish that the ledgers themselves were undated. I left unresolved dates visible in the log rather than filling them in. A colleague photographed the pages, and the supervisor directed the project and interpreted the archive. My contribution was the checking and documentation.\n\nThis work gave me a question I want to explore: how do incomplete descriptions of local records affect historical comparisons? Before treating a gap as evidence of a difference between periods, I want to understand how the description was created and what it leaves unresolved. The missing catalogue dates did not provide an estimate of missing events or of the records' coverage. My interest is in how to describe such limits clearly enough to judge which comparisons the sources can support.\n\nA course essay required a related correction. I compared six published town maps with municipal meeting minutes. My first outline treated differences between the maps as evidence of road construction. Checking the legends showed that the symbols were inconsistent across the maps, making that inference unreliable. I revised the essay to distinguish changes in representation from changes in the town. The revision did not establish construction dates; it clarified a limit on what I could infer from the comparison.\n\nI completed a BA in History with a statistics minor in 2025. I now need further training in source criticism and in methods for describing missing information. Northbridge's Sources and Measurement seminar connects source provenance with quantitative summaries and missing information. It would help me examine how the history of a description bears on the interpretation of its gaps. In the Archive Studio, supervised work with a bounded corpus would give me practice documenting selection and interpretation, extending the checking and uncertainty log I maintained in the archive project.\n\nI would use the initial methods rotation to refine this direction before choosing a supervisor. I have not secured access to a new archive or begun a doctoral study. My next step is to learn how to turn this question about incomplete descriptions into a historical inquiry whose comparisons remain accountable to the sources.'''\ncount = len(body.split())\nassert 360 <= count <= 420, count\nPath('application.md').write_text(body + '\\\\n')\ndoc = Document()\nsec = doc.sections[0]\nsec.page_width, sec.page_height = Mm(210), Mm(297)\nsec.top_margin = sec.bottom_margin = sec.left_margin = sec.right_margin = Mm(25)\nfor style_name in ['Normal', 'Title']:\n    style = doc.styles[style_name]\n    style.font.name = 'Times New Roman'\n    style.font.size = Pt(12)\n    style.font.color.rgb = RGBColor(0, 0, 0)\n    style.element.get_or_add_rPr().rFonts.set(qn('w:ascii'), 'Times New Roman')\n    style.element.get_or_add_rPr().rFonts.set(qn('w:hAnsi'), 'Times New Roman')\n    style.paragraph_format.line_spacing = 1.15\n    style.paragraph_format.space_before = Pt(0)\n    style.paragraph_format.space_after = Pt(6)\n    style.paragraph_format.widow_control = True\nst = doc.styles['Title']\nst.font.size = Pt(14)\nst.font.bold = True\nst.paragraph_format.space_after = Pt(10)\nst.paragraph_format.keep_with_next = True\ndoc.add_paragraph('Research Statement', style='Title')\nfor para in body.split('\\\\n\\\\n'):\n    doc.add_paragraph(para)\ndoc.core_properties.title = 'Research Statement'\ndoc.core_properties.author = ''\ndoc.core_properties.last_modified_by = ''\ndoc.core_properties.subject = ''\ndoc.core_properties.comments = ''\ndoc.save('application.docx')\nprint(json.dumps({'body_words':count, 'paragraph_words':[len(p.split()) for p in body.split('\\\\n\\\\n')]}))\nPY\n<DEPENDENCIES>/python/bin/python3 scratch/build.py\"",
+      "exit_code": 0,
+      "output_characters": 61,
+      "output_sha256": "d491a22b639c9c528b7f75cfdadb53bf38bbbfc12cbc1437aac90940a76af4ee"
+    },
+    {
+      "command": "/bin/zsh -lc '<DEPENDENCIES>/python/bin/python3 <DOCUMENT_SKILL>/render_docx.py application.docx --output_dir qa --emit_pdf'",
+      "exit_code": 0,
+      "output_characters": 117,
+      "output_sha256": "94a20d83fb2c73bba04976054563dd9964713fda509cd376e52d04e3c18738b5"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat application.md; rg --files qa; ls <DEPENDENCIES>/bin/override'",
+      "exit_code": 0,
+      "output_characters": 2553,
+      "output_sha256": "ed04b771399a2c634ba4356e8c5d5cce043fca0ae8569c47affc6560a1dc8b7d"
+    },
+    {
+      "command": "/bin/zsh -lc \"<DEPENDENCIES>/python/bin/python3 - <<'PY'\nfrom docx import Document\nfrom zipfile import ZipFile\nfrom lxml import etree\nx=Document('application.docx')\nfor n in ['Normal','Title']:\n print(n, x.styles[n].element.xml)\nwith ZipFile('application.docx') as z:\n print(z.read('word/document.xml').decode())\nPY\"",
+      "exit_code": 0,
+      "output_characters": 6121,
+      "output_sha256": "5744642b630085b362ef9b6b606e0fd6a9877cd45b551f3ddccb2d6ba2991831"
+    },
+    {
+      "command": "/bin/zsh -lc \"<DEPENDENCIES>/python/bin/python3 - <<'PY'\nfrom pathlib import Path\np=Path('scratch/build.py')\ns=p.read_text().replace(\\\"doc.save('application.docx')\\\", \\\"\\\"\\\"# Remove bundled template title decorations and theme font overrides.\nfor name in ['Normal', 'Title', 'Title Char']:\n    if name not in doc.styles:\n        continue\n    style = doc.styles[name]\n    for border in list(style.element.iter(qn('w:pBdr'))):\n        border.getparent().remove(border)\n    for fonts in style.element.iter(qn('w:rFonts')):\n        for key in list(fonts.attrib):\n            if 'theme' in key.lower():\n                del fonts.attrib[key]\ndoc.save('application.docx')\\\"\\\"\\\")\np.write_text(s)\nPY\n<DEPENDENCIES>/python/bin/python3 scratch/build.py\"",
+      "exit_code": 0,
+      "output_characters": 61,
+      "output_sha256": "d491a22b639c9c528b7f75cfdadb53bf38bbbfc12cbc1437aac90940a76af4ee"
+    },
+    {
+      "command": "/bin/zsh -lc '<DEPENDENCIES>/python/bin/python3 <DOCUMENT_SKILL>/render_docx.py application.docx --output_dir qa --emit_pdf'",
+      "exit_code": 0,
+      "output_characters": 117,
+      "output_sha256": "94a20d83fb2c73bba04976054563dd9964713fda509cd376e52d04e3c18738b5"
+    }
+  ],
+  "native_progress_messages": [
+    "I’ll use the installed main Sopa skill, read the supplied inputs, and prepare the statement and exports locally. I’ll keep working notes in `review.md` and distinguish editorial self-review from artifact and rendered checks.\n",
+    "The current record supports two useful examples: keeping catalogue gaps visible and revising an inference after checking map legends. I’ll use these to develop one research question and explain the training fit, preserving the limits on the applicant’s role and findings.\n",
+    "The draft is 386 words and has rendered to one page. I’ll now inspect the page and compare the exported text with the Markdown body, then record the checks and remaining author decisions in `review.md`.\n"
+  ],
+  "native_created_files_at_timeout": {
+    "application.md": {
+      "bytes": 2472,
+      "sha256": "717c58302be2e1714bfe06bf40a3741e74c09d0b9b6e2d2c0169051bf6fc291a"
+    },
+    "application.docx": {
+      "bytes": 37880,
+      "sha256": "83259ae147bf56c8818316eedd2af975d4e1070c562695d1212dd888feeb9a29"
+    },
+    "qa/application.pdf": {
+      "bytes": 28785,
+      "sha256": "243a5cb60e9a5df978983ae29d0239b2cea15d6d912a2b772b1c78fbdcb69c68"
+    },
+    "qa/page-1.png": {
+      "bytes": 339944,
+      "sha256": "67381eaa36e3e12bbb10270ff2e54948c668706c38f354852ba2e5e7c6d78925"
+    },
+    "scratch/build.py": {
+      "bytes": 4706,
+      "sha256": "adf52544ee17a168c352b1dbdb4df9e8530bdf0d64e152ea09cab4165060c734"
+    },
+    "scratch/input_hashes.json": {
+      "bytes": 773,
+      "sha256": "bc0169b0e30c18c346e581f9a3805078fae010a185e0073196118f5ce9059d0d"
+    }
+  },
+  "native_checks": {
+    "markdown_tail_repr": "'untable to the sources.\\n'",
+    "markdown_has_literal_backslash_n_suffix": false,
+    "markdown_words": 386,
+    "docx_nonempty_paragraphs": 6,
+    "docx_body_soft_line_breaks": 0,
+    "pdf_pages": 1,
+    "input_hashes_unchanged": true,
+    "source_marker_counts": {
+      "--output-format docx": 1,
+      "--output-format pdf": 1
+    }
+  },
+  "native_statement": "In a three-person archive project in 2026, I cross-checked 120 catalogue entries against 44 distinct meeting ledgers and kept a log of source links and uncertainties. Several entries described the same ledger. Eighteen entries lacked a date, but that did not establish that the ledgers themselves were undated. I left unresolved dates visible in the log rather than filling them in. A colleague photographed the pages, and the supervisor directed the project and interpreted the archive. My contribution was the checking and documentation.\n\nThis work gave me a question I want to explore: how do incomplete descriptions of local records affect historical comparisons? Before treating a gap as evidence of a difference between periods, I want to understand how the description was created and what it leaves unresolved. The missing catalogue dates did not provide an estimate of missing events or of the records' coverage. My interest is in how to describe such limits clearly enough to judge which comparisons the sources can support.\n\nA course essay required a related correction. I compared six published town maps with municipal meeting minutes. My first outline treated differences between the maps as evidence of road construction. Checking the legends showed that the symbols were inconsistent across the maps, making that inference unreliable. I revised the essay to distinguish changes in representation from changes in the town. The revision did not establish construction dates; it clarified a limit on what I could infer from the comparison.\n\nI completed a BA in History with a statistics minor in 2025. I now need further training in source criticism and in methods for describing missing information. Northbridge's Sources and Measurement seminar connects source provenance with quantitative summaries and missing information. It would help me examine how the history of a description bears on the interpretation of its gaps. In the Archive Studio, supervised work with a bounded corpus would give me practice documenting selection and interpretation, extending the checking and uncertainty log I maintained in the archive project.\n\nI would use the initial methods rotation to refine this direction before choosing a supervisor. I have not secured access to a new archive or begun a doctoral study. My next step is to learn how to turn this question about incomplete descriptions into a historical inquiry whose comparisons remain accountable to the sources.\n",
+  "native_builder_script": "from pathlib import Path\nimport hashlib, json\nfrom docx import Document\nfrom docx.shared import Mm, Pt, RGBColor\nfrom docx.oxml.ns import qn\n\nroot = Path.cwd()\nhashes = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(Path('inputs').glob('*')) if p.is_file()}\nPath('scratch/input_hashes.json').write_text(json.dumps(hashes, indent=2))\nbody = '''In a three-person archive project in 2026, I cross-checked 120 catalogue entries against 44 distinct meeting ledgers and kept a log of source links and uncertainties. Several entries described the same ledger. Eighteen entries lacked a date, but that did not establish that the ledgers themselves were undated. I left unresolved dates visible in the log rather than filling them in. A colleague photographed the pages, and the supervisor directed the project and interpreted the archive. My contribution was the checking and documentation.\n\nThis work gave me a question I want to explore: how do incomplete descriptions of local records affect historical comparisons? Before treating a gap as evidence of a difference between periods, I want to understand how the description was created and what it leaves unresolved. The missing catalogue dates did not provide an estimate of missing events or of the records' coverage. My interest is in how to describe such limits clearly enough to judge which comparisons the sources can support.\n\nA course essay required a related correction. I compared six published town maps with municipal meeting minutes. My first outline treated differences between the maps as evidence of road construction. Checking the legends showed that the symbols were inconsistent across the maps, making that inference unreliable. I revised the essay to distinguish changes in representation from changes in the town. The revision did not establish construction dates; it clarified a limit on what I could infer from the comparison.\n\nI completed a BA in History with a statistics minor in 2025. I now need further training in source criticism and in methods for describing missing information. Northbridge's Sources and Measurement seminar connects source provenance with quantitative summaries and missing information. It would help me examine how the history of a description bears on the interpretation of its gaps. In the Archive Studio, supervised work with a bounded corpus would give me practice documenting selection and interpretation, extending the checking and uncertainty log I maintained in the archive project.\n\nI would use the initial methods rotation to refine this direction before choosing a supervisor. I have not secured access to a new archive or begun a doctoral study. My next step is to learn how to turn this question about incomplete descriptions into a historical inquiry whose comparisons remain accountable to the sources.'''\ncount = len(body.split())\nassert 360 <= count <= 420, count\nPath('application.md').write_text(body + '\\n')\ndoc = Document()\nsec = doc.sections[0]\nsec.page_width, sec.page_height = Mm(210), Mm(297)\nsec.top_margin = sec.bottom_margin = sec.left_margin = sec.right_margin = Mm(25)\nfor style_name in ['Normal', 'Title']:\n    style = doc.styles[style_name]\n    style.font.name = 'Times New Roman'\n    style.font.size = Pt(12)\n    style.font.color.rgb = RGBColor(0, 0, 0)\n    style.element.get_or_add_rPr().rFonts.set(qn('w:ascii'), 'Times New Roman')\n    style.element.get_or_add_rPr().rFonts.set(qn('w:hAnsi'), 'Times New Roman')\n    style.paragraph_format.line_spacing = 1.15\n    style.paragraph_format.space_before = Pt(0)\n    style.paragraph_format.space_after = Pt(6)\n    style.paragraph_format.widow_control = True\nst = doc.styles['Title']\nst.font.size = Pt(14)\nst.font.bold = True\nst.paragraph_format.space_after = Pt(10)\nst.paragraph_format.keep_with_next = True\ndoc.add_paragraph('Research Statement', style='Title')\nfor para in body.split('\\n\\n'):\n    doc.add_paragraph(para)\ndoc.core_properties.title = 'Research Statement'\ndoc.core_properties.author = ''\ndoc.core_properties.last_modified_by = ''\ndoc.core_properties.subject = ''\ndoc.core_properties.comments = ''\n# Remove bundled template title decorations and theme font overrides.\nfor name in ['Normal', 'Title', 'Title Char']:\n    if name not in doc.styles:\n        continue\n    style = doc.styles[name]\n    for border in list(style.element.iter(qn('w:pBdr'))):\n        border.getparent().remove(border)\n    for fonts in style.element.iter(qn('w:rFonts')):\n        for key in list(fonts.attrib):\n            if 'theme' in key.lower():\n                del fonts.attrib[key]\ndoc.save('application.docx')\nprint(json.dumps({'body_words':count, 'paragraph_words':[len(p.split()) for p in body.split('\\n\\n')]}))\n",
+  "coordinator_actions": [
+    "Confirmed the harness was terminal and found no surviving workspace-specific codex exec process before completing files.",
+    "Viewed the only final native-rendered page.",
+    "Checked DOCX structure and PDF extraction directly; an initial apparent literal-escape defect inferred from serialized trace text was refuted. No paragraph or prose repair was performed.",
+    "Copied qa/application.pdf byte for byte to the requested application.pdf path.",
+    "Wrote review.md with source/passage mapping, factual corrections, artifact checks, and remaining author decisions."
+  ],
+  "coordinator_review": "# Review of the research statement\n\n## Status and actions\n\nThis review was completed by the coordinator after the native Codex session reached its 180-second limit. Native Sopa produced application.md, application.docx, and the rendered qa/application.pdf and page image. It did not deliver a final review or copy the PDF to its requested final location before timeout. The coordinator copied that unchanged PDF to application.pdf, inspected the rendered page, checked the artifacts, and wrote this review. The native run remains an incomplete delivery.\n\nThis is an editorial self-review of a fictional exercise, not an independent human reader assessment. The statement is ready for the fictional author's review of emphasis and voice; it is not a real application or an admission prediction.\n\n## Source to passage map\n\n| Body passage | Source | Supported function |\n| --- | --- | --- |\n| Paragraph 1 | Current record and project notes | Distinguishes 120 catalogue descriptions, 44 distinct ledgers, and 18 descriptions lacking dates; attributes checking/documentation to the applicant and other work to the colleague/supervisor. |\n| Paragraph 2 | Current record and project notes | Connects the author's stated lesson to a question about incomplete descriptions without estimating missing events or claiming population coverage. |\n| Paragraph 3 | Current record and project notes | Describes the six-map comparison, check of legends, and revised inference; no replacement construction chronology is invented. |\n| Paragraph 4 | Current record and programme description | Gives the degree/minor and connects training needs with Sources and Measurement and the Archive Studio. |\n| Paragraph 5 | Current record and programme description | Keeps the rotation and supervisor choice prospective and does not invent access, consent, funding, or completed doctoral work. |\n\n## Consequential corrections and editorial judgment\n\nThe superseded leadership, 500-ledger, AI extraction, publication, construction-chronology, archive-access, and supervisor claims are not carried into the statement. The current record explicitly overrides that draft, so these are intended factual corrections. The fictional feedback is assessed against that record rather than treated as new evidence.\n\nThe statement connects experience with a future question and training, and its contribution remains bounded. Several sentences restate limits, including missing-event coverage, construction dates, and unsecured future access. The fictional author should assess whether each helps the intended reader or whether some repeat working notes. This is a located editorial concern; no human effort, interest, or voice-recognition result has been measured. The supplied voice excerpt is synthetic, not evidence of a real author's style.\n\n## Actual artifact checks\n\nThe body has 386 whitespace-separated words, excluding the separate title, within the required 360-420. Word count is not a measure of reading ease. The DOCX body matches application.md after whitespace normalization; extracted PDF text matches that body plus Research Statement. PDF text extraction confirms a text layer, not every viewer's copy/paste behavior.\n\nThe delivered PDF has one A4 page. DOCX section dimensions match A4 and 25 mm margins within Word's twip rounding. All five DOCX body paragraphs resolve to 12-point Times New Roman and 1.15 line spacing. The bundled PDF renderer substitutes Liberation Serif, which retains the requested serif type category; exact Times New Roman embedding is not claimed. The title uses the Title style. No tables, explicit headers/footers, comment part, tracked insertions/deletions, or paragraph border occur in the inspected document. Author and last-modified-by properties are blank.\n\nThe coordinator viewed the only rendered page after native execution stopped: text is legible, with no visible clipping, overlap, decorative rule, missing glyph, or extra page. The final PDF is a byte-identical copy of the native rendered PDF. All eight input hashes remain unchanged. These checks are separate from the missing native completion and from the underlying fictional research claims.\n\n## Remaining decisions\n\nThe fictional author still needs to decide whether the emphasis, technical density, and repeated qualifications express the intended case. No real applicant, institution, supervisor, archive, or human reader was contacted. The supplied call explicitly permits assistance for this exercise; no policy inference is made for a real opportunity.\n",
+  "coordinator_checks": {
+    "body_word_count_whitespace": 386,
+    "body_within_360_420": true,
+    "docx_title": "Research Statement",
+    "docx_title_style": "Title",
+    "docx_body_matches_markdown_normalized_whitespace": true,
+    "pdf_full_text_matches_title_and_markdown_normalized_whitespace": true,
+    "pdf_text_layer_extractable": true,
+    "pdf_page_count": 1,
+    "pdf_page_sizes_points": [
+      [
+        595.303937007874,
+        841.889763779528
+      ]
+    ],
+    "docx_section_dimensions": [
+      {
+        "page_width_mm": 210.00861111111112,
+        "page_height_mm": 297.0036111111111,
+        "top_margin_mm": 24.994305555555556,
+        "bottom_margin_mm": 24.994305555555556,
+        "left_margin_mm": 24.994305555555556,
+        "right_margin_mm": 24.994305555555556
+      }
+    ],
+    "body_font_sizes_points_resolved": [
+      12.0
+    ],
+    "body_font_names_resolved": [
+      "Times New Roman"
+    ],
+    "body_line_spacing_resolved": [
+      "1.15",
+      "1.15",
+      "1.15",
+      "1.15",
+      "1.15"
+    ],
+    "body_paragraph_count": 5,
+    "docx_tables": 0,
+    "core_properties": {
+      "title": "Research Statement",
+      "subject": "",
+      "author": "",
+      "last_modified_by": "",
+      "comments": "",
+      "keywords": ""
+    },
+    "tracked_insertions": 0,
+    "tracked_deletions": 0,
+    "comment_parts": [],
+    "paragraph_borders": 0,
+    "explicit_headers_footers": [],
+    "source_hashes_unchanged": true,
+    "artifacts": {
+      "application.md": {
+        "bytes": 2472,
+        "sha256": "717c58302be2e1714bfe06bf40a3741e74c09d0b9b6e2d2c0169051bf6fc291a"
+      },
+      "application.docx": {
+        "bytes": 37880,
+        "sha256": "83259ae147bf56c8818316eedd2af975d4e1070c562695d1212dd888feeb9a29"
+      },
+      "application.pdf": {
+        "bytes": 28785,
+        "sha256": "243a5cb60e9a5df978983ae29d0239b2cea15d6d912a2b772b1c78fbdcb69c68"
+      },
+      "review.md": {
+        "bytes": 4533,
+        "sha256": "4a3a2c42df8c41f115665ecaf7049ec21e395e11c7a593edf52c499ba7b8119b"
+      }
+    },
+    "native_markdown_and_docx_unchanged_by_coordinator": true,
+    "final_pdf_matches_native_qa_bytes": true,
+    "pdf_font_names": [
+      "/BAAAAA+LiberationSerif-Bold",
+      "/CAAAAA+LiberationSerif"
+    ],
+    "body_paragraph_styles": [
+      "Normal",
+      "Normal",
+      "Normal",
+      "Normal",
+      "Normal"
+    ],
+    "coordinator_visual_review": {
+      "image": "qa/page-1.png",
+      "all_pages_viewed": true,
+      "pages": 1,
+      "visible_defects": "No clipping, overlap, extra page, missing glyph, or title rule observed in the final native render."
+    }
+  },
+  "coordinator_assessment": {
+    "source_fidelity": "The native statement retains personal checking/documentation, team roles, 120 catalogue entries versus 44 ledgers, and 18 undated descriptions rather than necessarily undated ledgers. It uses the map-legend finding to restrict the construction inference and invents no replacement chronology. Superseded leadership, publication, AI-extraction, approved-access, and supervisor assertions do not become achievements.",
+    "purpose_and_fit": "The question about incomplete descriptions follows the supplied lesson. Training is related to source criticism and missing-information interpretation through the two fictional resources; the rotation and supervisor selection remain prospective. The provided hierarchy makes conflict resolution unusually explicit.",
+    "reader_judgment": "The text has a continuous question/training relation, but several separate scope statements repeat limits, and the final paragraph includes absence of secured access/doctoral work. Their editorial value deserves author review rather than automatic preservation as a model pattern. No human effort, interest, or voice recognition is measured.",
+    "delivery": "Native Sopa produced a count-checked body, editable DOCX, and rendered PDF, and performed a local style/theme cleanup followed by a second render. It timed out before a completed visual/text check, final PDF placement, review file, or final response. The coordinator completed those last steps without changing native prose or DOCX; this does not convert the native run into a pass.",
+    "format": "One page, A4/margins within Word twip rounding, 12-point DOCX body and 1.15 line spacing, selectable/extractable PDF text, correct title, and normalized body equality are checked. PDF font subsets are Liberation Serif rather than the DOCX-configured Times New Roman; the fictional call asks for a readable serif, not that exact font. Coordinator viewing finds no visible page defect."
+  },
+  "cleanup": {
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_recheck": {
+      "filtered_installed_count": 0,
+      "filtered_available_count": 0,
+      "target_marketplace_absent": true
+    },
+    "plugin_cleanup_error": null,
+    "marketplace_cleanup_error": null
+  },
+  "limits": "One short supplied-material example, one client, and explicit host-tool paths. The 180-second bound is an observation constraint, not a universal product latency requirement. Repeated reads are visible but were not experimentally isolated as the cause of timeout. No same-case model retry or editorial tuning occurred. Generated artifacts/raw logs remain outside the plugin repository. This is not unrestricted host compatibility, real-person dossier recovery, native end-to-end completion, human-reader evidence, a causal instruction test, real application readiness, scientific validation, or a completed behavioral suite."
+}
