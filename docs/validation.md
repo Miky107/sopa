@@ -906,3 +906,12 @@ reference Read; Codex's completed reads match source, including requirements.
 Temporary registrations are removed and their absence checked. Package
 validation, nineteen tests, both skill checks, and three builds pass for 0.4.21;
 these do not establish a fully passed behavioral suite or human benefit.
+
+## Art/design research writing and assessment
+
+The [practice-research source pass](practice-research-writing.md) compares selected
+Frayling passages, Ruskin/RCA/UAL application guidance, and cohort-scoped handbook
+rules. Two local rendered pages were viewed; UAL web screenshots yielded no
+inspectable image. Access and policy gaps remain explicit. Existing runtime rules
+already cover the transferable distinctions; source review alone does not
+establish behavior, human ease, or admission/degree outcomes.
