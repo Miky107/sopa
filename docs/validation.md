@@ -915,3 +915,9 @@ rules. Two local rendered pages were viewed; UAL web screenshots yielded no
 inspectable image. Access and policy gaps remain explicit. Existing runtime rules
 already cover the transferable distinctions; source review alone does not
 establish behavior, human ease, or admission/degree outcomes.
+
+The [three-case practice packet](../evals/fixtures/practice-research-packet.json)
+is prepared for a bounded observation of existing 0.4.21 behavior. It separates
+sample genre from unseen quality, planned making from measured outcomes, and
+final-thesis counts from admission limits. No runtime change or executed result
+is established by the fixture itself.

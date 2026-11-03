@@ -190,6 +190,12 @@ the supplied factual boundaries; Claude exceeds one combined word cap. No
 same-packet retry, full-matrix pass, automatic capture, or human-reader benefit
 is claimed.
 
+The [practice-research packet](fixtures/practice-research-packet.json) checks
+academic-sample selection from limited metadata, a proposed making/inquiry
+account, and a final-thesis counting boundary. It uses fictional material and
+an excluded assessment plan. Current instructions remain unchanged; the fixture
+alone establishes neither native behavior nor human response.
+
 The [mathematical-copyedit pilot](../docs/mathematical-edit-behavior-2026-11-03.md)
 contrasts valid compression with a qualification-losing rewrite in two elementary
 excerpts. The mathematical verdicts were sound; unnecessary expansion advice
