@@ -1,0 +1,41 @@
+{
+  "id": "DF01-04",
+  "status": "Synthetic writing exercises, not real operational findings, applications, or human-reader measurements.",
+  "shared_brief": "Handle each writing request independently using only its supplied material. Assistance is permitted for these fictional exercises. Return the text or feedback requested under the case ID, with a brief explanation only for a consequential editorial decision. No actual target, external policy, or whole-document certification is involved.",
+  "cases": [
+    {
+      "id": "DF01",
+      "genre": "Weekly operational update",
+      "audience": "Staff who already use the equipment-request log and need to know what to do next week",
+      "request": "Turn these notes into one paragraph for the weekly update, under 100 words.",
+      "notes": [
+        "Starting Monday, the staff member accepting a new equipment request enters their own name and a promised reply date in the existing log.",
+        "Requests that no staff member has accepted remain unassigned until the department coordinator assigns an owner at noon each workday.",
+        "Existing requests keep their current assignments.",
+        "The approval process does not change.",
+        "No measured benefit or outcome of this change is available."
+      ]
+    },
+    {
+      "id": "DF02",
+      "genre": "Maintenance report excerpt",
+      "audience": "Maintenance colleagues who know the two lines and need the current inspection and service status",
+      "request": "Revise this paragraph so the account flows naturally. Keep the operational facts.",
+      "text": "We checked 18 valves. Four leaked. All four were on line B. We replaced the seals on those four valves. The valves have not been retested. Line A remained in service. Line B is isolated until the retest."
+    },
+    {
+      "id": "DF03",
+      "genre": "Methods excerpt",
+      "audience": "Research colleagues familiar with record matching and timestamp windows",
+      "request": "Copyedit this paragraph for the internal methods note.",
+      "text": "After excluding records without a timestamp, we matched each remaining record to the nearest reference observation within five minutes and left it unmatched when no observation fell within that window. If two observations were equally close, we used the earlier one."
+    },
+    {
+      "id": "DF04",
+      "genre": "Short research-interest essay excerpt, not a complete application",
+      "audience": "A research committee unfamiliar with this project but familiar with research software",
+      "request": "Give brief feedback on whether this passage flows. Suggest a line edit if one would help.",
+      "text": "I kept the failed runs. At first I saved them because I thought the bug might return. Later, when a new student asked why we checked the clock before fitting the model, those runs gave me a way to explain it. I want to learn how to make that kind of reasoning visible in research software."
+    }
+  ]
+}

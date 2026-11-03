@@ -514,3 +514,19 @@ to everywhere change for measurable functions. It supplied a valid elementary
 counterexample and correction, while still offering nonessential expansion. This
 is a bounded editorial/reasoning observation, not formal verification or a human
 reading study. Package/link and fixture provenance checks pass.
+
+## Drafting route and reading flow: version 0.4.13
+
+The earlier multi-file drafting run did not open the writing reference. The main
+skill now explicitly routes substantial drafting and substantive revision through
+its existing reader, movement, and voice guidance. Local edits remain scoped.
+This makes the guidance part of the drafting process without adding a new style
+template, automatic agent, readability threshold, or authorship test.
+
+The [drafting-flow packet](../evals/fixtures/drafting-flow-packet.json) combines
+notes-to-update drafting, a short-sentence report, a formal methods control, and
+a direct personal excerpt. Its inclusion alone establishes neither reference
+loading nor editorial behavior; native observations are recorded separately.
+
+The package validator, nine unit tests, both skill validations, and three archive
+builds pass. These mechanical checks do not measure reading ease or engagement.

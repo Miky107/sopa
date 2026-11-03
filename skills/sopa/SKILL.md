@@ -66,9 +66,11 @@ For fiction, connect creative brief → world/character constraints → choices 
 reader effects; invention is appropriate within the agreed creative scope.
 Never carry fictional invention into factual claims, citations, or credentials.
 
-Before a substantial draft, choose its central question, claim, request, or
-narrative purpose and how the selected material serves it. A paragraph needs a
-recognizable job, not a compulsory template. Use a short outline when it helps.
+Before a substantial draft or substantive revision, read
+[writing.md](references/writing.md) for reader, movement, and voice checks.
+Choose the central question, claim, request, or narrative purpose and how the
+selected material serves it. A paragraph needs a recognizable job, not a
+compulsory template. Use a short outline when it helps.
 Do the authorized drafting without approval rituals for routine intermediate steps.
 Keep factual gaps visible in working notes rather than filling them with invented
 results, motivations, or sources.
