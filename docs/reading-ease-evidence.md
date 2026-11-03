@@ -86,6 +86,71 @@ returned 403. Chosen English poems, few rating stimuli, and the historical model
 constrain transfer. No data/code reproduction or figure audit was performed.
 These findings do not establish universal preferences or detection from clarity.
 
+## Headline selection and phrase recognition
+
+[Shulman, Markowitz, and Rogers (2024)](https://doi.org/10.1126/sciadv.adn2555)
+analyzed Washington Post headline tests (8,972 collected; 7,371 retained) and
+22,664 Upworthy experiments. Headline-level outcomes were clicks relative to
+exposure, not complete-article reading or comprehension. Version allocation does
+not isolate every linguistic feature within the complexity index. Character-count
+effects differed across outlets; shorter alone is not the result.
+
+Laboratory studies recruited 524 general readers and 249 webinar participants
+identifying as professional writers; analyzed samples varied by task. Selection
+and phrase-recognition measures are distinct. The latter sample included several
+occupations, not only journalists. Its nonsignificant contrasts do not establish
+equivalence or a universal expert preference.
+
+Methods, results, and discussion were read from the published
+[Europe PMC XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11152133/fullTextXML),
+with DOI metadata checked. Publisher access returned 403 and PMC showed a browser
+challenge; the public repository API supplied the article. Supplementary analyses,
+figures, and raw data were not audited or reproduced; the Post data are restricted.
+Do not turn clicks into measured sustained attention, learning, or admission success.
+
+## AI simplification and comprehension assessment
+
+[Markowitz (2024), PNAS Nexus](https://doi.org/10.1093/pnasnexus/pgae387)
+compared PNAS significance statements with GPT-4 summaries generated from abstracts.
+Study 1b compared 800 summary pairs; studies 2 and 3 recruited 274 and 250 US Prolific
+participants. The experimental stimuli were selected for large common-word
+differences, not as a representative sample of every scientific summary.
+
+Study 3 reported higher comprehension-index scores after the simpler GPT texts.
+Questions/answer checking and free-response scoring used language models. Agreement
+between models does not independently establish question validity or factual
+equivalence of the summaries. Author perceptions and understanding were separate
+outcomes; credibility/trust findings differed across experiments.
+
+Selected methods, results, alternative explanations, and limitations were read
+from the published [Europe PMC XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11406778/fullTextXML),
+with DOI metadata checked. The publisher redirect was inaccessible and PMC showed
+a challenge. No underlying paper, complete stimulus set, grading replication, or
+figure audit was performed. The located arXiv record is a separately versioned
+preprint. These findings do not rank all human/AI prose or validate Sopa's edits.
+
+## Expert readers and formal language
+
+[Martínez, Mollica, and Gibson (2023)](https://doi.org/10.1073/pnas.2302672120)
+compared complex and simplified contract excerpts in preregistered experiments.
+The comprehension/recall experiment retained 105 US attorneys and compared them
+with 108 laypeople from an earlier study. Expertise was not randomly assigned.
+The second experiment reports 102 lawyers in its results, while methods describe
+105 recruited; no unreported exclusion explanation is supplied here.
+
+The stimuli combined several language changes, so the comparison does not isolate
+each feature's effect. Enforceability ratings are opinions about excerpts, not
+court decisions or proof of legal equivalence; a nonsignificant difference is
+not an equivalence test. Preference findings do not establish why lawyers actually
+draft complex documents. Formality need not require the tested complexity.
+
+Methods, results, and generality qualifications were read from the
+[Edinburgh-hosted published PDF](https://www.pure.ed.ac.uk/ws/portalfiles/portal/351402363/Even_lawyers_MOLLICA_DOA08042023_VOR.pdf)
+after publisher access returned 403. No rendered-stimulus audit, appendix/data
+reproduction, legal review, or cross-language replication was performed. These
+bounded professional-reader results do not prescribe a casual register for all
+specialists or certify a simplified contract.
+
 ## Consequences for editorial work
 
 Treat ease as its own criterion, alongside reasoning, correctness, and voice.
