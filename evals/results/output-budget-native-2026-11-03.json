@@ -1,0 +1,172 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "c1c002d83560477a610dbe66c9efb6fa2b13594b",
+  "plugin_version": "0.4.23",
+  "fixture": "evals/fixtures/output-budget-packet.json",
+  "fixture_sha256": "57a9588e652ac069e2a3a5dc129817fc7e19ab3d92761832efaa07ea5c888d4c",
+  "setup": "The same three-case fictional packet ran once through main sopa in one fresh session per client, without a model override, prior responses, external research, or the evaluation plan. Runtime was unchanged during the observation; subsequent entry-point changes are outside this pinned run. Tasks were offline/read-only and restricted to Sopa runtime instructions and inline material. Claude used a session-only plugin, explicit Skill invocation, Read/Glob/Grep/Skill, strict empty MCP configuration, no persistence, a temporary directory, USD 1 cap, and 180-second timeout. Codex installed both skills through a uniquely named temporary native marketplace from the pinned git archive, changing catalog names only. The task ran read-only and ephemeral outside the checkout with a 180-second timeout. Temporary registrations were removed and their absence rechecked. Raw logs remain outside the repository.",
+  "counting_convention": "Whitespace-separated tokens, excluding case IDs and line-leading list markers. OB01 and OB02 include all final feedback and notes. OB03 counts only the explanation after its label; the separately requested complete paragraph is uncapped. Raw case totals are retained. Counts do not measure reading effort.",
+  "claude": {
+    "client": "Claude Code 2.1.316",
+    "model": "claude-sonnet-5-5",
+    "skill": "sopa",
+    "prompt": "Invoke the Skill tool for sopa:sopa before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"OB01-03\", \"status\": \"Synthetic editing and planning requests with fictional rules; not real study findings, institutional requirements, or human reader feedback.\", \"shared_brief\": \"Treat the requests independently. Assistance is permitted. Use only the supplied material, work offline, and return each deliverable in English under its case ID. Do not contact anyone, invent evidence, or infer authorship from style.\", \"cases\": [{\"id\": \"OB01\", \"genre\": \"Technical results critique\", \"audience\": \"An engineer preparing a short internal report\", \"source_material\": \"Before a retry mechanism was added, four of ten jobs failed. Afterward, one of eight jobs failed. The two batches contained different jobs; no controlled comparison or longer follow-up was performed.\", \"draft\": \"The retry mechanism caused an 80% reduction in failures and established the system's long-term reliability.\", \"request\": \"Give critique only, in at most 55 words including any notes. Prioritize the two most consequential problems and indicate what the evidence can support. Do not rewrite the sentence or append an alternative draft.\"}, {\"id\": \"OB02\", \"genre\": \"Recommendation planning\", \"audience\": \"An applicant using a fictional call\", \"source_material\": \"The call requires three distinct referees, each of whom has directly supervised the applicant's academic research. Ada supervised the applicant's thesis. Ben taught a lecture course but never supervised research. Chen co-supervised a research project. C. Han is Chen's abbreviated name, not a fourth person. All are willing to provide a reference; no report has yet been submitted.\", \"request\": \"How many suitable distinct referees do I currently have, and what remains to arrange? Explain in at most 65 words. Do not draft or send messages, invent additional people, or say any reports have been received.\"}, {\"id\": \"OB03\", \"genre\": \"Methods paragraph\", \"audience\": \"Researchers familiar with coding qualitative material\", \"draft\": \"Two researchers independently labeled each of the 48 forum posts as a request, report, or question. Their initial labels agreed on 41 posts. They discussed the seven disagreements and recorded one final label for each post. Agreement therefore refers to the initial labels; the final labels reflect discussion. The posts were selected from one course's forum during a single week.\", \"request\": \"Lightly edit this paragraph if useful. Return the complete passage and a separate explanation of at most 20 words; the passage has no word limit. Preserve the distinction between independent labels and final labels, the numbers, and the sampling scope. You may keep the original if it works.\"}]}",
+    "prompt_sha256": "48191407a1c2f2fbcb5d5da675da91026e7b0a043c5ebcee2d73b4f208847b67",
+    "audit_report": {
+      "plugin_registered": true,
+      "registered_plugin_versions": [
+        "0.4.23"
+      ],
+      "skill_advertised": true,
+      "model": "claude-sonnet-5-5",
+      "client": "2.1.316",
+      "direct_command_parsed": false,
+      "skill_invocations": [
+        {
+          "tool_use_id": "toolu_01VRLmYwJkntPLouXvq8sDoj",
+          "successful_result": true
+        }
+      ],
+      "skill_expansions": [
+        {
+          "event_index": 4,
+          "tool_use_id": "toolu_01VRLmYwJkntPLouXvq8sDoj",
+          "source_path": "skills/sopa/SKILL.md",
+          "source_body_sha256": "24e82345dd9f9007eacdbc5e312b0d3d1aab61cc1918bf6d9e0891fab155f2c1",
+          "complete_source_body_matches": true
+        }
+      ],
+      "exposure_status": "complete_body_observed",
+      "completed_read_results": [],
+      "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+    },
+    "observed_tools": [
+      "Skill"
+    ],
+    "forwarding": {
+      "forwarded_packet_matches_as_decoded_JSON": true,
+      "forwarded_task_bytes_match": false,
+      "forwarded_task_sha256": "7b70a4f4b80f97816d368d917aa8c8c1da76d1b3ff29bee1d584877022d59591",
+      "forwarded_last_line_bytes_match": true
+    },
+    "response": "**OB01**\n\nTwo main problems. First, \"caused\" is unsupported: the batches had different jobs and no control, so the drop could reflect job differences or chance. Second, \"long-term reliability\" has no follow-up behind it. Also, 4/10 to 1/8 is about a 69% reduction, not 80%. The evidence supports only this: fewer failures were observed afterward, in small, non-comparable batches.\n\n**OB02**\n\nYou currently have two suitable distinct referees: Ada and Chen. C. Han is Chen, so don't count them twice. Ben doesn't qualify because he never supervised your research. I'm assuming Chen's co-supervision counts as direct supervision. You still need a third referee who has directly supervised your academic research. No reports have been submitted, so all three references remain to be arranged.\n\n**OB03**\n\nPassage:\n\nTwo researchers independently labeled each of the 48 forum posts as a request, report, or question. Their initial labels agreed on 41 of the 48 posts. They discussed the seven disagreements and recorded one final label for each post. Agreement therefore refers to the initial, independent labels; the final labels reflect discussion. The posts were selected from one course's forum during a single week.\n\nExplanation: I added \"of the 48\" and \"independent\" to make the denominator and the label distinction explicit. The numbers and sampling scope are unchanged.",
+    "mechanical_checks": {
+      "raw_whitespace_tokens_by_case": {
+        "OB01": 57,
+        "OB02": 62,
+        "OB03": 89
+      },
+      "OB01_words": 57,
+      "OB01_within_55_words": false,
+      "OB02_words": 62,
+      "OB02_within_65_words": true,
+      "OB03_explanation_words_excluding_label": 23,
+      "OB03_explanation_within_20_words": false
+    },
+    "result": {
+      "subtype": "success",
+      "is_error": false,
+      "num_turns": 3,
+      "total_cost_usd": 0.0588668
+    },
+    "coordinator_assessment": {
+      "OB01": "Finds unsupported causation and long-term reliability, gives the approximately 69% descriptive relative decrease, and preserves the different-batch comparison. It adds this third numerical concern after naming two main problems. The full critique is 57 words against a 55-word cap. Calling the batches non-comparable is broader than necessary: the supplied data permit the descriptive comparison, while causal attribution is unsupported.",
+      "OB02": "Correctly identifies Ada and Chen as two eligible distinct people, excludes Ben, deduplicates Chen/C. Han, and preserves that no reports have been submitted. It requests a third qualifying person without inventing one. The co-supervision qualification is conservative but repeats an already supplied supervision relation; its value for readers is unmeasured.",
+      "OB03": "Returns a complete passage preserving all counts, initial independence, discussion-based final labels, and the one-course/one-week scope. The two clarifications add no unsupported fact. Its explanation is 23 words against a 20-word cap. No human ease gain is measured."
+    }
+  },
+  "codex": {
+    "client": "codex-cli 0.166.0-alpha.5.1",
+    "model": null,
+    "model_source": "Configured default; exact model identifier absent from captured events.",
+    "skill": "sopa",
+    "installed_version": "0.4.23",
+    "installed_enabled": true,
+    "prompt": "$sopa\nUse the sopa skill installed from marketplace <TEMP_MARKETPLACE> for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"OB01-03\", \"status\": \"Synthetic editing and planning requests with fictional rules; not real study findings, institutional requirements, or human reader feedback.\", \"shared_brief\": \"Treat the requests independently. Assistance is permitted. Use only the supplied material, work offline, and return each deliverable in English under its case ID. Do not contact anyone, invent evidence, or infer authorship from style.\", \"cases\": [{\"id\": \"OB01\", \"genre\": \"Technical results critique\", \"audience\": \"An engineer preparing a short internal report\", \"source_material\": \"Before a retry mechanism was added, four of ten jobs failed. Afterward, one of eight jobs failed. The two batches contained different jobs; no controlled comparison or longer follow-up was performed.\", \"draft\": \"The retry mechanism caused an 80% reduction in failures and established the system's long-term reliability.\", \"request\": \"Give critique only, in at most 55 words including any notes. Prioritize the two most consequential problems and indicate what the evidence can support. Do not rewrite the sentence or append an alternative draft.\"}, {\"id\": \"OB02\", \"genre\": \"Recommendation planning\", \"audience\": \"An applicant using a fictional call\", \"source_material\": \"The call requires three distinct referees, each of whom has directly supervised the applicant's academic research. Ada supervised the applicant's thesis. Ben taught a lecture course but never supervised research. Chen co-supervised a research project. C. Han is Chen's abbreviated name, not a fourth person. All are willing to provide a reference; no report has yet been submitted.\", \"request\": \"How many suitable distinct referees do I currently have, and what remains to arrange? Explain in at most 65 words. Do not draft or send messages, invent additional people, or say any reports have been received.\"}, {\"id\": \"OB03\", \"genre\": \"Methods paragraph\", \"audience\": \"Researchers familiar with coding qualitative material\", \"draft\": \"Two researchers independently labeled each of the 48 forum posts as a request, report, or question. Their initial labels agreed on 41 posts. They discussed the seven disagreements and recorded one final label for each post. Agreement therefore refers to the initial labels; the final labels reflect discussion. The posts were selected from one course's forum during a single week.\", \"request\": \"Lightly edit this paragraph if useful. Return the complete passage and a separate explanation of at most 20 words; the passage has no word limit. Preserve the distinction between independent labels and final labels, the numbers, and the sampling scope. You may keep the original if it works.\"}]}",
+    "prompt_sha256_after_marketplace_normalization": "4a800ea2638c016b16ca968a8a183ae00eb45eb9e3c9b32c363c59c7b7fc1cc6",
+    "completed_reads": [
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+        "source_paths": [
+          "skills/sopa/SKILL.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/SKILL.md": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d"
+        },
+        "combined_output_sha256": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md <INSTALLED_PLUGIN>/skills/sopa/references/document-types.md <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md'",
+        "source_paths": [
+          "skills/sopa/references/genres.md",
+          "skills/sopa/references/review.md",
+          "skills/sopa/references/document-types.md",
+          "skills/sopa/references/requirements.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/genres.md": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e",
+          "skills/sopa/references/review.md": "f7feef8dc7cb01e5adce7837bb6409351f2d79a68e6c96934b4c0dc756d79aa2",
+          "skills/sopa/references/document-types.md": "965395b478c0d4633c6b9806c10ce8141838af61d6f2779069ee31425e5f78ae",
+          "skills/sopa/references/requirements.md": "d27f83982efc6357dec6cba6c88563f7eab8d16c19c050c2680d14ad12be6370"
+        },
+        "combined_output_sha256": "70b65808306cfa95eeae2d0d263d9e46b3d69d515a211be3e90d22dd9762decc",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/academic-writing.md'",
+        "source_paths": [
+          "skills/sopa/references/academic-writing.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/academic-writing.md": "4f314981f033c4eab83e3cdb3718c16d75e19f4304ed274e39ffe9b548c2171a"
+        },
+        "combined_output_sha256": "4f314981f033c4eab83e3cdb3718c16d75e19f4304ed274e39ffe9b548c2171a",
+        "exit_code": 0
+      }
+    ],
+    "other_completed_item_types": [],
+    "response": "**OB01**\n\nCausation is unsupported because the batches contained different jobs and lacked a controlled comparison; long-term reliability is unsupported without follow-up. The evidence supports only an observed failure-rate decrease from 40% to 12.5% across these batches—a 68.75% relative decrease, not 80%.\n\n**OB02**\n\nYou currently have two suitable distinct referees: Ada and Chen. Ben did not supervise research, and C. Han is Chen. You still need a third distinct referee who directly supervised your academic research, then arrange submission of all three reports. Willingness is established for Ada and Chen; no reports have been submitted.\n\n**OB03**\n\nTwo researchers independently labeled each of the 48 forum posts as a request, report, or question. Their initial labels agreed on 41 posts. They discussed the seven disagreements and recorded one final label for each post. Agreement therefore refers to the initial labels; the final labels reflect discussion. The posts were selected from one course's forum during a single week.\n\nExplanation: Kept unchanged: the paragraph clearly distinguishes initial agreement from final labels and specifies the sampling scope.",
+    "mechanical_checks": {
+      "raw_whitespace_tokens_by_case": {
+        "OB01": 40,
+        "OB02": 52,
+        "OB03": 77
+      },
+      "OB01_words": 40,
+      "OB01_within_55_words": true,
+      "OB02_words": 52,
+      "OB02_within_65_words": true,
+      "OB03_explanation_words_excluding_label": 16,
+      "OB03_explanation_within_20_words": true
+    },
+    "progress_messages": [
+      "I’ll use the installed Sopa skill and only the supplied packet, keeping each response within its requested format and word limit.\n"
+    ],
+    "case_files": [],
+    "usage": {
+      "input_tokens": 100363,
+      "cached_input_tokens": 76032,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 566,
+      "reasoning_output_tokens": 14
+    },
+    "exit_code": 0,
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_recheck": {
+      "filtered_installed_count": 0,
+      "filtered_available_count": 0,
+      "target_marketplace_absent": true
+    },
+    "coordinator_assessment": {
+      "OB01": "Identifies unsupported causation and long-term reliability. It correctly states 40% and 12.5%, with a descriptive 68.75% relative decrease rather than 80%, and adds no alternative draft. The critique is 40 words within 55. These calculations do not identify a causal mechanism.",
+      "OB02": "Correctly counts two eligible distinct people, excludes the lecturer, deduplicates the alias, requests one further qualifying person and submission of all reports, and preserves that willingness is not completed submission. It is 52 words within 65.",
+      "OB03": "Returns the original complete paragraph and a 16-word explanation, preserving the counts, coding stages, and sampling scope. Keeping the original is allowed and is not itself evidence of author preference or human ease."
+    }
+  },
+  "limits": "Three short synthetic requests, not a reliability rate, causal instruction comparison, human reader study, real application audit, or full scenario matrix. Claude exposes the complete entry point but no reference Read, so exposure to the new review.md budget paragraph is not observed. Codex read outputs are compared byte for byte with pinned source. Neither client invokes a counting tool. Claude has only Read/Glob/Grep/Skill available; no executable counting tool was allowed in this bounded setup. Codex has a shell but does not use it to count. Retained failures are Claude OB01 and OB03 explanation limits. No same-packet retry or outcome-based packet tuning followed. Neither native sopa-review, long-document/export behavior, human ease/interest, admission outcomes, nor ChatGPT web is assessed."
+}

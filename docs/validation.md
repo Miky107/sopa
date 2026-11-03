@@ -977,3 +977,20 @@ observed. Three Codex read outputs match source, including the review reference;
 this does not reveal an internal continuous-reading pass. Temporary registrations
 are removed and absence checked. No retry, runtime tuning, or human ease result
 is claimed.
+
+## Taiwanese sources and output-budget observation
+
+The [Taiwan source review](taiwan-writing-research.md) distinguishes AI-assisted
+teaching examples, author learning, PI house guidance, international admission,
+and dissertation review. Selected admission-guide text and one rendered page
+were inspected. Live maintenance/deadline uncertainty and uninspected linked
+policies remain explicit; no learning or acceptance outcome is established.
+
+The [budget observation](output-budget-behavior-2026-11-03.md) pins three new cases
+at 0.4.23 after adding a shared-reference delivery check. Both clients preserve
+roles, duplicate identity, coding stages, and source quantities. Claude exceeds
+two caps, at 57/55 and 23/20 words; Codex's three capped deliverables comply.
+Claude exposes the main skill but no reference Read, while Codex's three read
+outputs match source including the new paragraph. Neither uses a counting tool;
+Claude's restricted tool set has none. Temporary registration cleanup is checked.
+No retry, causal instruction effect, or human reading benefit is claimed.
