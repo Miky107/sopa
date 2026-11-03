@@ -60,6 +60,10 @@ source and image hashes for a bounded native check. A blank reference layout is
 not automatically an authorized submission artifact. No live portal counter,
 filled entry, or full assistance policy was inspected.
 
+The [native observation](korean-form-behavior-2026-11-03.md) records the actual
+installed-client response and its omitted time-zone label, rather than treating
+the fixture as an executed full-policy check.
+
 The [three-page international FAQ](https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?articleNo=308862&mode=view)
 and its attached PDF were read. It distinguishes locked application information
 from replaceable uploads, with different October 2026 deadlines. General

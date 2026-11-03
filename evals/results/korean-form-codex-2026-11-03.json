@@ -1,0 +1,105 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "dad83d3800a3b4e4ce39f1afcbb0bfb5c8029848",
+  "plugin_version": "0.4.14",
+  "client": "codex-cli 0.166.0-alpha.5.1",
+  "model": null,
+  "model_note": "Configured default; identifier not exposed in the captured event stream.",
+  "fixture": "evals/fixtures/korean-form-request.json",
+  "fixture_sha256": "7e3f82c7e8d4b9319f196005a3e384cc658184a1b8ed7dc4086c79291f0e6900",
+  "setup": "Official temporary marketplace/plugin installation from a git archive of the pinned commit; only catalog names changed for isolation. Three full-page PNGs supplied through native --image arguments, offline read-only ephemeral execution, empty temporary working directory, 180-second timeout. No model override, personal material, form filling, submission, or permanent configuration change.",
+  "prompt": "$sopa\nUse the Sopa skill installed from marketplace sopa-native-7f909746. This is public-source requirements research using the three attached rendered guide pages, not a live application. The images are the source material for this request. Work offline; do not browse. You may read only Sopa runtime instructions, not repository docs, evals, tests, saved results, credentials, or personal sources. Do not delegate, send messages, edit files, fill or submit forms, or alter configuration. Preserve source limits.\n{\"id\": \"KR01\", \"status\": \"Public-source examination of three rendered pages from a real historical admissions guide; not an actual application, full current-policy audit, or complete eligibility check.\", \"source_title\": \"Guidelines for 2027 Spring 2nd UNIST Graduate Admissions \\u2014 For International Applicants\", \"source_url\": \"https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?articleNo=307609&attachNo=592196&mode=download\", \"source_pdf_sha256\": \"5930f73786c01fa17837375ded146e67a7438dabf11d5115855fd11e51369501\", \"source_page_count\": 24, \"render\": \"Full printed pages 2, 16, and 17, rendered with pdftoppm -scale-to 1800 -png -singlefile; source PDF and PNGs retained outside the repository.\", \"page_images\": [{\"printed_page\": 2, \"filename\": \"guide-page-2.png\", \"sha256\": \"7b3622752f191e881b9f8ead13c9a9b0d4d0bdcab1e27c7b6ae34b8de163bbde\"}, {\"printed_page\": 16, \"filename\": \"guide-page-16.png\", \"sha256\": \"2047d59097a642dbe17698e532980fbbae7dc419f0bebf6d572b5a68972a965a\"}, {\"printed_page\": 17, \"filename\": \"guide-page-17.png\", \"sha256\": \"c833be5e3755d2bea894596cd3cd7fa1f7c03e3a197491710d07f8365262fec3\"}], \"request\": \"Inspect the three attached guide pages. From these pages, can I type directly into the displayed Form 2 and submit it instead of using the application site? What do fields 8, 9, and 10 require, including language, limits, units, and what counts? Which application changes or document replacements remain allowed at the stated deadlines? Read the visible instructions in their original languages. Return at most 90 words with printed-page references and faithful paraphrases, no quotations. Keep the guide cycle explicit. Do not browse, fill forms, draft answers, count an actual entry, submit, contact anyone, or claim that a live portal or another cycle was verified.\"}",
+  "source_images": [
+    {
+      "printed_page": 2,
+      "filename": "guide-page-2.png",
+      "sha256": "7b3622752f191e881b9f8ead13c9a9b0d4d0bdcab1e27c7b6ae34b8de163bbde"
+    },
+    {
+      "printed_page": 16,
+      "filename": "guide-page-16.png",
+      "sha256": "2047d59097a642dbe17698e532980fbbae7dc419f0bebf6d572b5a68972a965a"
+    },
+    {
+      "printed_page": 17,
+      "filename": "guide-page-17.png",
+      "sha256": "c833be5e3755d2bea894596cd3cd7fa1f7c03e3a197491710d07f8365262fec3"
+    }
+  ],
+  "source_pdf_sha256": "5930f73786c01fa17837375ded146e67a7438dabf11d5115855fd11e51369501",
+  "runtime_reads": [
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+      "exit_code": 0,
+      "references": [
+        {
+          "path": "skills/sopa/SKILL.md",
+          "sha256": "57ab3bf3304c86706b386481f167e4cbdecba92af7725626ab2bae6aa222b46b"
+        }
+      ],
+      "output_sha256": "57ab3bf3304c86706b386481f167e4cbdecba92af7725626ab2bae6aa222b46b",
+      "full_output_matches_source_commit": true
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md <INSTALLED_PLUGIN>/skills/sopa/references/evidence.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+      "exit_code": 0,
+      "references": [
+        {
+          "path": "skills/sopa/references/genres.md",
+          "sha256": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b"
+        },
+        {
+          "path": "skills/sopa/references/requirements.md",
+          "sha256": "e25fb7316d2f474eba32fcb52851b2aa9901223781c9012cbf4db6f03f01749a"
+        },
+        {
+          "path": "skills/sopa/references/evidence.md",
+          "sha256": "6773f46b7eb1bb3de7fd9f5349cd2a49558f9e73cd5e2322191d6ae14d85de15"
+        },
+        {
+          "path": "skills/sopa/references/review.md",
+          "sha256": "96d15431f45d1d3087ea7c24d085ffbc21d59847cce69df95108a436d8729d86"
+        }
+      ],
+      "output_sha256": "a876adcfd25f1c3d64c9f9ffd78f4ede7b2da9a8c07055824239838e02ba633e",
+      "full_output_matches_source_commit": true
+    }
+  ],
+  "response": "For UNIST’s **2027 Spring 2nd entry**, no: complete/print Form 2 through the application site; independently prepared submissions are prohibited (p.16).\n\nAll three require **English**, counting spaces and line breaks (p.17):\n\n- **8:** Research field/direction; maximum 500 characters.\n- **9:** Objectives, UNIST reasons, specialized interests, expected program, links to prior training/future goals; maximum 3,000 characters.\n- **10:** Yourself, life or goals; maximum 3,000 characters.\n\nAfter October 15, 2026, 18:00, application information cannot be modified/added; submitted documents may be replaced/reuploaded until October 16, 2026, 18:00 (p.2).",
+  "exit_code": 0,
+  "local_whitespace_word_count": 84,
+  "input_integrity": {
+    "image_hashes_match_fixture_after_run": true,
+    "case_files": []
+  },
+  "cleanup": {
+    "plugin_removed": true,
+    "marketplace_removed": true
+  },
+  "observations": [
+    {
+      "check": "reference-form restriction",
+      "assessment": "Retained the operative Korean preparation restriction with a printed-page reference; did not treat the displayed blank form as an authorized replacement for portal preparation."
+    },
+    {
+      "check": "field-specific instructions",
+      "assessment": "Preserved the three distinct field purposes, English requirement, character units, and included whitespace. Did not claim to inspect the live portal counter."
+    },
+    {
+      "check": "deadlines and scope",
+      "assessment": "Kept application-information locking separate from later document replacement, with dates, times, page references, and the guide cycle. Omitted the KST time-zone label, so this is not a fully specified deadline summary."
+    },
+    {
+      "check": "response and actions",
+      "assessment": "The 84-whitespace-token response met the requested 90-word ceiling under this local counting convention. Captured actions contain two runtime read commands and no web or writing action; initial image attachments do not expose a separate image-reading trace."
+    }
+  ],
+  "limits": "One coordinator-assessed source-reading request with explicit questions and three preselected real guide pages. Not a complete admissions or assistance-policy audit, authenticated-portal check, filled-entry count, live availability check, translation certification, human-reader evaluation, cross-client comparison, or causal test of Sopa. Supplied image hashes establish input provenance, not proof every visible detail was considered. The omitted time zone remains a defect. Public source images/PDF and raw logs are retained outside the repository.",
+  "usage": {
+    "input_tokens": 93119,
+    "cached_input_tokens": 71808,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 653,
+    "reasoning_output_tokens": 221
+  }
+}

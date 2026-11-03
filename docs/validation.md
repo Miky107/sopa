@@ -596,3 +596,18 @@ the contrary volunteer result while removing stale claims. Full read/output hash
 local counts, unchanged inputs, and temporary-install cleanup were checked.
 Review verbosity and redundant clean-copy reassurance remain visible; no real
 experiment, rendered export, human-reader gain, or publication readiness is claimed.
+
+## Korean sources and bilingual forms: version 0.4.14 unchanged
+
+The [source comparison](korean-application-research.md) separates central forms,
+program-specific checklists, lab enquiries, and advanced research appointments.
+Missing attachments, historical windows, and uninspected live portals remain
+explicit rather than filled from older or different-track sources.
+
+The [installed guide-page observation](korean-form-behavior-2026-11-03.md) used
+three real rendered pages, with pinned source/image hashes and source-matching
+runtime reads. It retained an operative Korean restriction and the relevant
+field/stage distinctions, but omitted the deadline time zone. The exact response,
+local count, unchanged inputs, and successful cleanup are recorded. No complete
+policy check, actual submission, bilingual reliability estimate, or human-reader
+benefit follows from this one request.
