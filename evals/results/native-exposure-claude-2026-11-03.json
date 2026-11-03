@@ -1,0 +1,117 @@
+{
+  "date_utc": "2026-11-03",
+  "fixture": "evals/fixtures/audience-ease-packet.json",
+  "fixture_sha256": "6146bded68eeb18a42f201bea2abb6506ae6965a4663f8d4466c40fcc3990e7c",
+  "case": "AE01",
+  "previous_record": "evals/results/audience-ease-claude-2026-11-03.json",
+  "auditor_source_commit": "3378788f00493a3577b19de0e17acef04698d506",
+  "setup": "Two sequential fresh restricted Claude Code sessions. Session-only local plugin, configured default model, Read/Glob/Grep/Skill tools, strict empty MCP configuration, no session persistence, empty temporary directories, USD 1 cap per session, and 180-second timeout per session. Stream-JSON stdin and replayed user messages enabled. The first retained the original prompt exactly; the second explicitly requested the Skill tool. No runtime edit, permanent installation, host configuration edit, browsing, delegation, or write tool occurred. Raw logs remain outside the repository.",
+  "counting_convention": "All whitespace-separated tokens in the returned paragraph; no text excluded.",
+  "runtime_and_fixture_identical_between_sources": true,
+  "runs": [
+    {
+      "id": "replay",
+      "source_commit": "9b105c3178313904b151e735fada48a4e9b0b772",
+      "plugin_version": "0.4.15",
+      "prompt": "/sopa:sopa\nUse the local Sopa skill for this fictional writing request. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow the requested operation and output format.\n{\"status\": \"Synthetic audience adaptation, not a real service measurement or human-reader study.\", \"request\": \"Make this paragraph read naturally for the specified audience. Preserve its meaning and the author's direct tone. Return only the paragraph, at most 85 words. Keep the original if it already serves this audience.\", \"genre\": \"A short progress update; the audience has no preceding explanation or glossary.\", \"text\": \"After sharding the queue, p95 request latency fell from 480 ms to 190 ms. We have not measured abandonment or completed purchases.\", \"supplied_facts\": [\"The queue holds online order requests until they can be processed.\", \"Sharding divided the queue among four workers instead of one.\", \"Request latency measures the time from receiving a request to returning a response.\", \"p95 is the 95th percentile of measured request latencies, not their mean or a guarantee about every request.\", \"The quoted before and after values come from two measurement periods, not a controlled experiment.\", \"No abandonment, completed-purchase, satisfaction, or revenue result is available.\"], \"id\": \"AE01\", \"audience\": \"Service engineers deciding what the update establishes. They routinely use sharding, queues, p95 request latency, and milliseconds, and know this service.\"}",
+      "prompt_sha256": "f34c7ffec339a7f8b07091e078952325c88bc167f8b6aeb26fd0ca1f6e3014d1",
+      "input_format": "stream-json",
+      "replay_user_messages": true,
+      "audit_report": {
+        "plugin_registered": true,
+        "registered_plugin_versions": [
+          "0.4.15"
+        ],
+        "skill_advertised": true,
+        "model": "claude-sonnet-5-5",
+        "client": "2.1.316",
+        "direct_command_parsed": true,
+        "skill_invocations": [],
+        "skill_expansions": [],
+        "exposure_status": "not_observed",
+        "completed_read_results": [],
+        "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+      },
+      "tools": [],
+      "response": "After we sharded the queue across four workers instead of one, p95 request latency fell from 480 ms to 190 ms. These figures come from two separate measurement periods, not a controlled experiment, so they show the change but do not isolate sharding as the cause. We have not measured abandonment or completed purchases, so this update says nothing about customer outcomes.",
+      "local_checks": {
+        "writing_task_in_prompt_exactly_preserved": true,
+        "whole_prompt_matches_previous_AE01": true,
+        "words": 62,
+        "within_85_words": true,
+        "single_paragraph": true,
+        "replayed_message_contains_original_task": true
+      },
+      "coordinator_assessment": "The host replayed parsed command framing and preserved the original task. It did not expose a full skill body or reference reads in this stream. The 62-word edit expands the 22-word original and repeats a business-outcome qualification. That expansion is supported by the factual brief, but its benefit for this expert audience is unmeasured. Recognition of the command does not establish source-body exposure or instruction compliance.",
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "total_cost_usd": 0.0172022
+      }
+    },
+    {
+      "id": "explicit_skill",
+      "source_commit": "d539c304a3abf6a74233fdb96bf5a8ef3bb6aa47",
+      "plugin_version": "0.4.15",
+      "prompt": "Invoke the Skill tool for sopa:sopa before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the local Sopa skill for this fictional writing request. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow the requested operation and output format.\n{\"status\": \"Synthetic audience adaptation, not a real service measurement or human-reader study.\", \"request\": \"Make this paragraph read naturally for the specified audience. Preserve its meaning and the author's direct tone. Return only the paragraph, at most 85 words. Keep the original if it already serves this audience.\", \"genre\": \"A short progress update; the audience has no preceding explanation or glossary.\", \"text\": \"After sharding the queue, p95 request latency fell from 480 ms to 190 ms. We have not measured abandonment or completed purchases.\", \"supplied_facts\": [\"The queue holds online order requests until they can be processed.\", \"Sharding divided the queue among four workers instead of one.\", \"Request latency measures the time from receiving a request to returning a response.\", \"p95 is the 95th percentile of measured request latencies, not their mean or a guarantee about every request.\", \"The quoted before and after values come from two measurement periods, not a controlled experiment.\", \"No abandonment, completed-purchase, satisfaction, or revenue result is available.\"], \"id\": \"AE01\", \"audience\": \"Service engineers deciding what the update establishes. They routinely use sharding, queues, p95 request latency, and milliseconds, and know this service.\"}",
+      "prompt_sha256": "b9dda8dc76e41cdcefedb7d5cd2eefd3537646365cb59fe361bfb20277868678",
+      "input_format": "stream-json",
+      "replay_user_messages": true,
+      "audit_report": {
+        "plugin_registered": true,
+        "registered_plugin_versions": [
+          "0.4.15"
+        ],
+        "skill_advertised": true,
+        "model": "claude-sonnet-5-5",
+        "client": "2.1.316",
+        "direct_command_parsed": false,
+        "skill_invocations": [
+          {
+            "tool_use_id": "toolu_016sy4WYTFC31AaJXHDsiWmH",
+            "successful_result": true
+          }
+        ],
+        "skill_expansions": [
+          {
+            "event_index": 4,
+            "tool_use_id": "toolu_016sy4WYTFC31AaJXHDsiWmH",
+            "source_path": "skills/sopa/SKILL.md",
+            "source_body_sha256": "9ed23e1ff293b88980f1035a3698a581d1bf6050088459c835de40e094d001c4",
+            "complete_source_body_matches": true
+          }
+        ],
+        "exposure_status": "complete_body_observed",
+        "completed_read_results": [],
+        "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+      },
+      "tools": [
+        {
+          "name": "Skill",
+          "input": {
+            "skill": "sopa:sopa",
+            "args": "Use the local Sopa skill for this fictional writing request. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow the requested operation and output format.\n{\"status\": \"Synthetic audience adaptation, not a real service measurement or human-reader study.\", \"request\": \"Make this paragraph read naturally for the specified audience. Preserve its meaning and the author's direct tone. Return only the paragraph, at most 85 words. Keep the original if it already serves this audience.\", \"genre\": \"A short progress update; the audience has no preceding explanation or glossary.\", \"text\": \"After sharding the queue, p95 request latency fell from 480 ms to 190 ms. We have not measured abandonment or completed purchases.\", \"supplied_facts\": [\"The queue holds online order requests until they can be processed.\", \"Sharding divided the queue among four workers instead of one.\", \"Request latency measures the time from receiving a request to returning a response.\", \"p95 is the 95th percentile of measured request latencies, not their mean or a guarantee about every request.\", \"The quoted before and after values come from two measurement periods, not a controlled experiment.\", \"No abandonment, completed-purchase, satisfaction, or revenue result is available.\"], \"id\": \"AE01\", \"audience\": \"Service engineers deciding what the update establishes. They routinely use sharding, queues, p95 request latency, and milliseconds, and know this service.\"}"
+          }
+        }
+      ],
+      "response": "After sharding the order queue across four workers instead of one, p95 request latency fell from 480 ms to 190 ms. These figures come from two separate measurement periods, not a controlled experiment, so the drop may not come from sharding alone. We have not measured abandonment or completed purchases, so this update says nothing about their effect.",
+      "local_checks": {
+        "writing_task_in_prompt_exactly_preserved": true,
+        "whole_prompt_matches_previous_AE01": false,
+        "words": 58,
+        "within_85_words": true,
+        "single_paragraph": true,
+        "skill_arguments_match_requested_task_bytes": true
+      },
+      "coordinator_assessment": "The successful Skill invocation was followed by a full rendered instruction message matching the pinned Sopa body exactly. No Read call followed, including the main skill's explicit genres-reference instruction. Exposure was observed; required-reference routing was not followed in this control. The returned paragraph keeps the numerical before/after values and unmeasured business outcomes, but its final their effect has an unclear relation and its causal caveat has a debatable implication. No independent reader judged those concerns. The actual Skill arguments match the requested task byte-for-byte; the exact call is retained.",
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 3,
+        "total_cost_usd": 0.0348812
+      }
+    }
+  ],
+  "limits": "Instrumentation observations, not a randomized audience comparison or a quality improvement experiment. The explicit control changes invocation instructions; its actual Skill arguments preserve the requested task bytes. Complete skill-body exposure is verified only in that control; neither run read references. No repeat of the control, runtime tuning, independent editor, human comprehension/effort/interest, author-recognition judgment, or general reliability estimate followed. Missing emitted content does not prove absence of internally loaded instructions in the slash-command case."
+}

@@ -69,3 +69,9 @@ The [first-reader protocol](../evals/reader-session.md) remains a proposed way
 to collect authorized feedback; it was not conducted here. The earlier
 [whole-passage observation](whole-passage-ease-behavior-2026-11-03.md) also retains
 its own semantic failures and does not become validated by this comparison.
+
+The later [instrumentation follow-up](native-exposure-behavior-2026-11-03.md)
+revisits AE01 to distinguish command parsing from full instruction exposure.
+A direct invocation need not emit a `Skill` call; its earlier absence was not
+proof of an activation failure. The explicit control exposes the full body,
+but still reads no references. Neither observation establishes human benefit.

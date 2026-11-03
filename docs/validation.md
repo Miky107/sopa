@@ -683,7 +683,8 @@ paraphrase. Context and meaning concerns remain explicit. Plugin registration
 and skill availability were observed; skill invocation and reference reads were
 not. These outputs do not establish Sopa instruction execution, editorial
 reliability, easier reading, or actual human interest. No runtime change or
-same-case retry followed.
+same-case retry occurred during that observation. A later instrumentation
+follow-up below revisits AE01 without tuning runtime wording.
 
 ## Chinese routes and forms: version 0.4.15 unchanged
 
@@ -703,3 +704,17 @@ selected researcher-authored guidance, including original/comment/alternative
 teaching passages. No underlying student revision history, response study,
 book, script, or embedded video was audited. No native trial or independent
 reader result was added, and no personal house style became a runtime rule.
+
+## Native instruction exposure: version 0.4.15 unchanged
+
+The [instrumentation follow-up](native-exposure-behavior-2026-11-03.md) captures
+parsed direct-command framing and, in a separate explicit-invocation control,
+the complete skill body matching its pinned source. Neither run reads references;
+the control therefore does not follow the exposed genre-reference instruction.
+Both exact outputs and remaining editorial concerns are retained. No runtime
+wording, version, or human-reader result changed.
+
+A new offline trace auditor separates those observations without grading prose.
+Its ten tests plus the existing nine marketplace/distribution tests pass, as does
+package validation. Those checks do not establish general activation, reference
+routing reliability, editorial quality, or human reading outcomes.

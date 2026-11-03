@@ -80,3 +80,8 @@ is reported as not observed. It does not determine which references this task
 required, prove internal model attention, or grade editorial quality. The report
 omits prompt/document bodies and outside paths; inspect metadata before sharing.
 It is not a privacy scanner, and raw traces must remain outside this repository.
+
+The [3 November observations](../docs/native-exposure-behavior-2026-11-03.md)
+record both the replay probe and explicit control, including exposed instructions
+without the required reference read. They do not turn this protocol into a
+validated instrument for editorial quality.
