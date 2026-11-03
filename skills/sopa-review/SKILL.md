@@ -12,6 +12,7 @@ Read [genres](../sopa/references/genres.md) and the shared
 [review protocol](../sopa/references/review.md). Load only relevant resources:
 [academic writing](../sopa/references/academic-writing.md),
 [applications](../sopa/references/document-types.md),
+[doctoral applications and supervisor enquiries](../sopa/references/doctoral-applications.md),
 [requirements](../sopa/references/requirements.md),
 [evidence](../sopa/references/evidence.md),
 [writing](../sopa/references/writing.md),

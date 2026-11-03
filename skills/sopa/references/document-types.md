@@ -21,6 +21,11 @@ applicant did and what follows from it; allocate space to the strongest relevant
 evidence. A motivation letter can have different prompts and emphasis. Do not
 assume its title determines what is required.
 
+For research degrees, doctoral vacancies, or supervisor enquiries, use
+[doctoral-applications.md](doctoral-applications.md) to distinguish admission
+routes, research judgment, future direction, and verified fit. A professional
+degree does not automatically need a PI list or a dissertation plan.
+
 ## Personal / community / experience statement
 
 Answer its distinct prompt with experiences, perspectives, choices, or service

@@ -32,6 +32,13 @@ and reproducibility using [academic-writing.md](academic-writing.md). For an
 application add specific fit and personal contribution. For fiction add continuity,
 agency, viewpoint, and intentional reader effects. Some lenses do not apply.
 
+For research-degree applications and supervisor enquiries, apply the relevant
+route and research-judgment checks in
+[doctoral-applications.md](doctoral-applications.md). Review preparation through
+attributed choices and supported outcomes, and assess future direction at the
+specificity actually requested. Do not turn a professional-degree statement
+into a research proposal or equate PI interest with admission or funding.
+
 Use qualitative anchors when helpful: absent, asserted, demonstrated, convincingly
 connected. Do not average away a factual or formal blocker. Use official scoring
 criteria where available; never invent admission, acceptance, or funding odds.

@@ -89,6 +89,10 @@ the default.
 
 ## Package checks versus behavior
 
+The [doctoral application scenarios](doctoral-applications.md) add source-informed
+fixtures for admission routes, research judgment, assistance policies, fit,
+supervisor contact, and disciplinary exceptions. They remain designed, not run.
+
 `scripts/validate_package.py` checks manifests, link containment/existence,
 frontmatter, and native-agent file structure. The host validator checks its
 manifest format. Neither runs these scenarios nor proves a model followed the

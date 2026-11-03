@@ -158,7 +158,12 @@ Source landmarks:
 
 The package is an initial implementation. Structural checks and distribution tests pass; native marketplace installation has also been checked in both clients. Editorial scenarios and ChatGPT web uploads have separate pending checks. Read the [validation record](docs/validation.md) for the observed results and limits.
 
-Further reading: [System design](docs/system-design.md) · [Writing research](docs/research.md) · [Public review study](docs/public-review-study.md) · [Community observations](docs/community-research.md).
+For research degrees, Sopa distinguishes cohort admission, advertised doctoral
+positions, and applicant-designed proposals. It reviews research judgment,
+future direction, verified fit, supervisor enquiries, and complementary packet
+roles using guidance whose authority and scope remain explicit.
+
+Further reading: [System design](docs/system-design.md) · [Writing research](docs/research.md) · [Doctoral writing research](docs/doctoral-writing-research.md) · [Public review study](docs/public-review-study.md) · [Community observations](docs/community-research.md).
 
 ---
 

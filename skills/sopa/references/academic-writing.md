@@ -68,6 +68,23 @@ Write in the order that helps the project. A stable contribution and results map
 often clarify the opening better than polishing an introduction first. This is
 optional workflow advice, not a required sequence.
 
+## Reader orientation and contribution structure
+
+For the introduction, check whether the intended reader can locate the problem,
+its stakes, what makes it difficult, the relevant prior-work boundary, and the
+supported contribution. These are functions, not a required five-paragraph plan.
+When helpful, use a concrete running example to explain an abstraction; distinguish
+illustration from experimental evidence. Establish enough context to make the
+claim assessable without making readers wait through irrelevant background.
+
+Reverse-outline the argument, not the chronology of the investigation. Multiple
+results can support a coherent contribution; do not delete necessary facets to
+manufacture a single catchy claim. Use parallel structure for genuinely parallel
+reasoning, and repeat a term when stable reference helps comprehension. A blanket
+ban on repetition, contrast, or standard section structures can damage clarity.
+Early exploratory writing can expose a missing assumption or experiment, but
+speculative passages must not silently become descriptions of completed work.
+
 ## Review and response
 
 Use [review.md](review.md) plus these questions: is the question meaningful; does

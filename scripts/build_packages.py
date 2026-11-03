@@ -8,7 +8,8 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 REFERENCE_FILES = (
-    "academic-writing.md", "delegation.md", "document-types.md", "evidence.md",
+    "academic-writing.md", "delegation.md", "document-types.md",
+    "doctoral-applications.md", "evidence.md",
     "feedback.md", "genres.md", "patterns.md", "requirements.md", "review.md",
     "revision-evidence.md", "state.md", "writing.md",
 )

@@ -34,6 +34,8 @@ For a familiar local edit, use only the relevant part. The profile changes the
 success criteria, evidence rules, opening, structure, and appropriate review.
 
 - Application or proposal: [document-types.md](references/document-types.md).
+- Research-degree statement, doctoral position, or supervisor enquiry:
+  [doctoral-applications.md](references/doctoral-applications.md).
 - Research manuscript, literature synthesis, or response to reviewers:
   [academic-writing.md](references/academic-writing.md).
 - Argument, opening, transitions, ending, or voice:

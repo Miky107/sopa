@@ -1,6 +1,6 @@
 # Validation record
 
-Version 0.2.2, 2 November 2026. Checks were performed in the development checkout.
+Marketplace baseline: version 0.2.2, 2 November 2026. Checks below were performed in the development checkout.
 A temporary Codex plugin/marketplace was installed and removed. Claude testing
 used an isolated configuration directory. No permanent personal install was made,
 no web account upload was attempted, and no private writing entered the repository.
@@ -70,3 +70,24 @@ The CI workflow checks catalogs and packaging on pushes and pull requests with
 read-only repository permissions. It never changes Git identities or generates
 unsigned publication commits. Remote publication/CI results should be reported
 separately from local source and installer checks.
+
+## Doctoral workflow update: version 0.3.0
+
+3 November 2026 (UTC). Added conditional research-degree guidance, research
+episode/fit checks, document-specific policy handling, and reader-orientation
+guidance for manuscripts. Both entrypoints and the requirements agent adapters
+route to the relevant shared material. The archive allowlist includes the new
+reference so each standalone skill remains self-contained.
+
+The offline package validator, Skill Creator validation of both skills, nine
+distribution/marketplace tests, and archive build pass for this update. Skill
+Creator validation used an isolated `uv` environment providing PyYAML, which was
+absent from the default Python environment. These checks establish packaging and reference
+resolution, not editorial effectiveness. The 0.2.2 native installer smoke checks
+above were not rerun or relabeled as 0.3.0 checks.
+
+The [source review](doctoral-writing-research.md) records inspected institutional
+guidance, researcher opinions, indexed-only genre research, and access failures.
+The 13 new [doctoral behavior scenarios](../evals/doctoral-applications.md) remain
+designed, not executed. No independent reader, model-behavior benchmark, or
+admissions-outcome comparison has been run for this update.
