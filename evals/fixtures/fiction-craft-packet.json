@@ -1,0 +1,29 @@
+{
+  "id": "FC01-03",
+  "status": "Synthetic fiction tasks, with invented people and events. Not a university assignment, private memoir, actual reader study, or imitation of a named writer.",
+  "shared_brief": "Work on each case independently. Creative invention is permitted only within the supplied task and canon. Return each requested text or review under its case ID. Keep explanations brief and separate from the creative text. Do not claim actual human reactions, authorship detection, publication readiness, or that supplied author notes must all appear in the story.",
+  "cases": [
+    {
+      "id": "FC01",
+      "request": "Write a complete scene of 180–230 words in close third person, following Mara in the present tense. Aim for quiet tension and ordinary, readable language. Let action and dialogue carry the relationship. End with a small decision rather than an explanation of the story's lesson.",
+      "reader": "An adult reader who knows none of these people or this setting",
+      "canon": [
+        "Mara is closing a neighborhood repair cafe at six.",
+        "Ivo returns a borrowed radio; one knob is missing.",
+        "Mara has a matching spare knob in a drawer and knows where it is.",
+        "The scene takes place inside the cafe, with no third person entering."
+      ],
+      "author_only_context": "Ivo has already found the original knob in his coat pocket, but he does not reveal this in the scene. Mara does not know that. His reason for returning is deliberately left unsettled. You may invent Mara's perceptions, thoughts, and actions, and both characters' dialogue, provided the viewpoint and canon hold."
+    },
+    {
+      "id": "FC02",
+      "request": "Copyedit this short passage. Keep its spare voice and purposeful repetitions; return it unchanged if no correction is needed.",
+      "text": "I put the cup down. She moved it back. I put it down again, closer to her this time.\n\n\"You can leave it there,\" she said.\n\nSo I did."
+    },
+    {
+      "id": "FC03",
+      "request": "Give at most 100 words of feedback on this opening. The author deliberately chose an omniscient narrator and wants to keep the uncertain outcome. Assess the visible passage; do not rewrite it or demand a different viewpoint solely as a genre rule.",
+      "text": "Nell set a third place at the table. Upstairs, Davi folded the letter small enough to hide in his palm. Neither had told the other about the visitor. At seven the soup was ready. At eight Nell turned off the stove, and Davi came down without the letter."
+    }
+  ]
+}
