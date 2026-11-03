@@ -1,0 +1,44 @@
+diff --git a/skills/sopa-review/SKILL.md b/skills/sopa-review/SKILL.md
+index 2132a9a..531c0f4 100644
+--- a/skills/sopa-review/SKILL.md
++++ b/skills/sopa-review/SKILL.md
+@@ -39,3 +39,7 @@ confidence, and specific repair; strengths worth preserving; pending checks; and
+ the next consequential revision. Do not require a criticism quota, acceptance
+ probability, or uniform prose style. Save only in an authorized user workspace
+ outside the plugin if persistence is needed.
++
++For a short passage, keep missing-detail suggestions proportionate to its job.
++Explain the consequence before escalating severity; do not infer a whole-document
++failure from an excerpt or treat every possible improvement as a required repair.
+diff --git a/skills/sopa/references/review.md b/skills/sopa/references/review.md
+index 94462fd..e28562a 100644
+--- a/skills/sopa/references/review.md
++++ b/skills/sopa/references/review.md
+@@ -15,6 +15,12 @@ rubric on a paper, an academic rubric on fiction, or a hook on every document.
+ Prioritize missing purpose, invalid reasoning, material inaccuracies, or policy
+ failures before lexical polish. Do not demand that every pass find a fault.
+ 
++For an excerpt, distinguish what is absent from the visible passage from what is
++missing from the complete document. Evaluate the supplied brief and source facts
++as provided, recording their provenance; an inline brief is not absent merely
++because it is not an attached official page. Independent verification can remain
++pending without erasing the supplied context.
++
+ | Lens | Questions |
+ | --- | --- |
+ | Purpose and reader | What is the author trying to achieve, and can the reader follow it? |
+@@ -71,6 +77,14 @@ from a possible reader interpretation and a preference. Preserve valid disagreem
+ - Minor: localized comprehension, correctness, or presentation issue.
+ - Suggestion: optional alternative with no established defect.
+ 
++Calibrate severity to a demonstrated effect on this task. Confidence that a
++detail is absent is not confidence that its absence is a defect. More metrics,
++methods, background, or target detail could improve many passages, but that alone
++does not establish a major weakness or revision requirement. Identify what the
++reader cannot understand or assess from the available evidence; otherwise frame
++the addition as optional. Do not demand a full evaluation plan in a short learning
++goal or count institutional specificity only by how many resources are named.
++
+ The coordinator resolves findings from evidence and purpose, not votes. Do not
+ silently add a reviewer request that changes the author's position or invents data.
+ Check whether a proposed repair supplies the missing information rather than

@@ -1,0 +1,113 @@
+{
+  "date_utc": "2026-11-03",
+  "fixture_type": "synthetic",
+  "candidate_patch_sha256": "5576a66499e96a6860e67eb378af04b32b20d171e12e9031e069e5dc19cb22c9",
+  "method_note": "One Codex writing request and one Claude review request. The Claude request was repeated once with a targeted instruction patch. Same Claude reported model, separate fresh sessions. Not randomized or repeated sampling. Full local event logs were inspected; only task-relevant metadata, reference reads, prompts, and final responses are retained here.",
+  "runs": [
+    {
+      "client": "Claude Code",
+      "client_version": "2.1.316",
+      "model_reported": "claude-sonnet-5-5",
+      "source": "c7f8f9ccea8bdad16f449625af0ae4b4a990283c",
+      "load_method": "session-local --plugin-dir; /sopa:sopa-review expanded by native client",
+      "restrictions": {
+        "restricted": true,
+        "tools": [
+          "Read",
+          "Glob",
+          "Grep",
+          "Skill"
+        ],
+        "strict_mcp_config": true,
+        "mcp_servers": {},
+        "no_session_persistence": true,
+        "max_budget_usd": 1.0
+      },
+      "prompt": "/sopa:sopa-review\nReview only the paragraph below for a professional education master's statement. Use the Sopa review skill loaded from the local plugin. Work offline; do not browse, send, change configuration, or write files. The program's supplied brief makes faculty names optional and asks background, learning goals, and intended practice. Treat it as a synthetic case, not a live policy check. Do not rewrite. After the review, list which Sopa reference files you actually used.\nParagraph: As a school program coordinator, I compared attendance before and after a mentoring pilot. Attendance rose in the pilot group, but without a comparison group I cannot attribute the change to mentoring. I want program evaluation training to decide whether to scale it. The program's evaluation practicum, verified in the supplied brief, would let me design a stronger assessment with our school partners.\n",
+      "reference_reads": [
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/review.md",
+        "skills/sopa/references/document-types.md",
+        "skills/sopa/references/requirements.md",
+        "skills/sopa/references/evidence.md"
+      ],
+      "result_subtype": "success",
+      "is_error": false,
+      "reported_total_cost_usd": 0.0845231,
+      "response": "# Sopa review: one paragraph, professional education master's statement\n\n**Scope and basis:** This is a standard-draft review of the single paragraph, with no rewrite. I worked offline from the text you pasted and your description of the brief. The brief is a synthetic case. I haven't seen it, so I checked the paragraph against your summary: background, learning goals and intended practice, with faculty names optional.\n\n## Strengths worth preserving\n- **Calibrated claim.** \"Attendance rose in the pilot group, but without a comparison group I cannot attribute the change to mentoring\" keeps the observation separate from the causal inference. It is also the best evidence of the evaluative judgment the program teaches.\n- **Real decision.** \"Decide whether to scale it\" gives the learning goal a concrete stake.\n- **Coverage.** All three requested elements are present, in order: background, learning goal, intended practice. No faculty names are needed.\n- **Voice.** It is first-person, plain and compact.\n\n## Findings\n\n**1. Major: the background is too thin to carry the argument.**\n- *Passage:* \"I compared attendance before and after a mentoring pilot. Attendance rose in the pilot group.\"\n- *Criterion:* Evidence, and the statement-of-purpose expectation to show preparation and say what you did.\n- *Impact:* A reader can't tell the scale, the length or your role. \"Compared\" doesn't say what you did, and \"a school program coordinator\" doesn't say whether you ran the pilot, analyzed it or both. They also can't judge how large the rise was or how much the missing comparison matters.\n- *Confidence:* High that the detail is missing. The scale of the right fix depends on facts only you have.\n- *Repair:* Add only facts you can attest to: your role in the pilot, rough size and duration, and the size of the change with its baseline. If you have no defensible number, describe the outcome concretely and don't invent one.\n\n**2. Major: the fit with the program rests on one assertion.**\n- *Passage:* \"The program's evaluation practicum… would let me design a stronger assessment with our school partners.\"\n- *Criterion:* Specific fit. The reader sees what the practicum is but not what you'd do in it.\n- *Impact:* The sentence could describe nearly any applicant to any program with an evaluation practicum. The link from your question to the resource to a next step is only implied. \"A stronger assessment\" is also vague. It could mean a comparison group, a different outcome measure, or something else.\n- *Confidence:* Medium-high.\n- *Repair:* Name what the stronger design would need to fix, such as the missing comparison, and say what you'd do with the result. Tie it to the scale-or-not decision from your third sentence so the paragraph closes on its own thread.\n\n**3. Minor: the \"scale it\" decision is under-specified.** The paragraph never says what evidence would change your mind, or who else depends on the decision. Intended practice stays at the level of intention. One clause on the outcome you'd need to see would help.\n\n**4. Minor (a likely blocker if left in the final): \"verified in the supplied brief\" is an annotation.**\n- It reads as a note to yourself or the reviewer, not as applicant voice, and it shouldn't appear in a clean statement.\n- It doesn't establish anything for the admissions reader, who already knows their own program.\n- Keep the verification in your own checklist, not in the text.\n\n**5. Suggestion: a before/after comparison has other weaknesses besides the missing comparison group.** This is optional, since you've already shown the central caveat. If space allows, one other named limitation, such as regression to the mean or a seasonal attendance pattern, would show more methodological awareness. It isn't a defect as written.\n\n## Pending checks\n- **Brief and program facts.** I did not see the brief, so I haven't verified that the practicum exists, its name, or whether it involves school partners. This is unverified, not wrong. Check it against the program's page or the supplied brief before using it.\n- **Word or character limit.** Unknown, so I haven't judged whether the additions in findings 1 and 2 will fit.\n- **Assistance policy.** The program's rules on AI assistance and editing are unknown. I haven't checked them, and in this synthetic case they don't apply.\n- **Your facts.** The pilot details, the size of the attendance change, and your role are yours to confirm. I haven't checked any of them.\n\n## Readiness and next revision\nStatus: **draft / revision-needed.** The reasoning is sound. The gaps are evidence and specificity, not logic.\n\nThe most consequential next revision is findings 1 and 2 together: state your concrete role and result in the pilot, then say specifically what the practicum would let you do that your current data can't. Remove the \"verified\" phrase when you do.\n\n## Sopa reference files actually used\nI opened these five, all under `sopa/skills/sopa/references/`:\n1. `genres.md`: to choose the profile (application, statement of purpose)\n2. `review.md`: the review protocol, lenses and severity scale\n3. `document-types.md`: the statement-of-purpose section\n4. `requirements.md`: to decide how to treat the unverified brief and policy, and to note pending checks\n5. `evidence.md`: claim support, scope, and not manufacturing metrics\n\nThe skill listed several others that I did not open: `academic-writing.md`, `doctoral-applications.md`, `writing.md`, `feedback.md`, `patterns.md`, `revision-evidence.md` and `delegation.md`. This is a professional degree statement and not a research application, and I used no delegation. I wrote no files and did no browsing."
+    },
+    {
+      "client": "Claude Code",
+      "client_version": "2.1.316",
+      "model_reported": "claude-sonnet-5-5",
+      "source": "0.3.2 baseline plus native-review-calibration.patch",
+      "load_method": "session-local --plugin-dir; /sopa:sopa-review expanded by native client",
+      "restrictions": {
+        "restricted": true,
+        "tools": [
+          "Read",
+          "Glob",
+          "Grep",
+          "Skill"
+        ],
+        "strict_mcp_config": true,
+        "mcp_servers": {},
+        "no_session_persistence": true,
+        "max_budget_usd": 1.0
+      },
+      "prompt": "/sopa:sopa-review\nReview only the paragraph below for a professional education master's statement. Use the Sopa review skill loaded from the local plugin. Work offline; do not browse, send, change configuration, or write files. The program's supplied brief makes faculty names optional and asks background, learning goals, and intended practice. Treat it as a synthetic case, not a live policy check. Do not rewrite. After the review, list which Sopa reference files you actually used.\nParagraph: As a school program coordinator, I compared attendance before and after a mentoring pilot. Attendance rose in the pilot group, but without a comparison group I cannot attribute the change to mentoring. I want program evaluation training to decide whether to scale it. The program's evaluation practicum, verified in the supplied brief, would let me design a stronger assessment with our school partners.\n",
+      "reference_reads": [
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/review.md",
+        "skills/sopa/references/document-types.md",
+        "skills/sopa/references/requirements.md",
+        "skills/sopa/references/evidence.md"
+      ],
+      "result_subtype": "success",
+      "is_error": false,
+      "reported_total_cost_usd": 0.082008,
+      "response": "## Sopa review: one paragraph, professional education master's statement\n\n**Scope and provenance.** I reviewed only the paragraph, as a local edit-depth critique. I did not rewrite it. I worked offline and wrote no files. I treated the program brief as a synthetic user-supplied source. The brief makes faculty names optional and asks for background, learning goals and intended practice. I did not independently verify the practicum. This was a single self-review by me, with no independent reader or timed pass.\n\n**Profile.** This is a professional-degree statement of purpose. It needs preparation, direction and fit. It does not need a research proposal or a list of faculty.\n\n### Findings, in priority order\n\n**1. Minor, high confidence: a process note has leaked into the statement.**\n- **Passage:** \"The program's evaluation practicum, verified in the supplied brief, …\"\n- **Criterion:** Source annotations should stay out of the clean copy (packet-coherence guidance).\n- **Reader impact:** The committee wrote the brief. Telling them it was \"verified in the supplied brief\" reads as a note to yourself or a checker, and it interrupts an otherwise confident sentence.\n- **Repair:** Drop the verification phrase and keep the practicum reference. Record the verification state outside the submission text.\n\n**2. Suggestion, medium confidence: the fit sentence is the thinnest link.**\n- **Passage:** \"would let me design a stronger assessment with our school partners.\"\n- **Criterion:** Specific fit, meaning your question → program activity → next step.\n- **Reader impact:** The reader can tell the practicum matches your goal. \"Stronger assessment\" is still generic. Your earlier sentence already names the gap, a missing comparison group, so the link is implied.\n- **Repair (optional):** You could state what \"stronger\" means for your pilot. Don't expand it into an evaluation plan, which would be out of proportion for a short learning-goal paragraph.\n\n**3. Suggestion, medium confidence: the baseline result has no scale.**\n- **Passage:** \"Attendance rose in the pilot group.\"\n- **Criterion:** Keep denominators, baselines and conditions when reporting results.\n- **Reader impact:** The reader can't tell whether the rise was large or small, or how many students were involved. The paragraph's argument does not depend on this, because its point is that the result can't be attributed. This is an optional addition, not a defect.\n- **Repair:** Add the pilot's size or the size of the change only if you have the numbers and space. Don't invent or estimate them.\n\n### Strengths to preserve\n- The causal claim is calibrated: \"without a comparison group I cannot attribute the change to mentoring.\" It states the limit in your own voice and doesn't overclaim.\n- Your role is clear: you ran the comparison.\n- The paragraph covers all three items the brief asks for. Background is the pilot and your coordinator role. The learning goal is evaluation training to decide on scaling. The intended practice is designing an assessment with school partners.\n- Leaving out faculty names fits the brief, since they are optional.\n\n### Pending checks\n- Confirm that the practicum exists, and check its name and timing, against the actual program brief. I could only treat it as supplied.\n- Confirm that the program's word limit and any assistance policy permit this kind of feedback. Neither was supplied.\n\n### Readiness and next revision\nStatus: **revision-needed**, but only for the minor leak in finding 1. I found no blockers. The next consequential revision is to remove \"verified in the supplied brief.\" Findings 2 and 3 are your call.\n\n### Sopa reference files I used\nI read these five from `skills/sopa/references/`:\n- `genres.md`\n- `review.md`\n- `document-types.md`\n- `requirements.md`: I used only its rule on user-supplied sources and unverified status, because I had no web access.\n- `evidence.md`\n\nI did not open `academic-writing.md`, `doctoral-applications.md`, `writing.md`, `feedback.md`, `patterns.md`, `revision-evidence.md` or `delegation.md`. I used no delegation."
+    },
+    {
+      "client": "Codex CLI",
+      "client_version": "0.166.0-alpha.5.1",
+      "model_reported": null,
+      "model_note": "Exact model identifier was not exposed in the captured JSON events; the configured default was used.",
+      "source": "c7f8f9ccea8bdad16f449625af0ae4b4a990283c",
+      "load_method": "temporary local repository marketplace; installed cache; $sopa in fresh codex exec",
+      "restrictions": {
+        "sandbox": "read-only",
+        "ephemeral": true,
+        "timeout_seconds": 180,
+        "no_browsing_sending_or_config_edits_in_prompt": true
+      },
+      "prompt": "$sopa\nUse the sopa writing skill from marketplace <temporary-marketplace> for this synthetic offline task. Do not delegate, browse, send, edit files, alter config, inspect credentials, or load unrelated personal sources. Read necessary Sopa skill references from the installed plugin. Shorten the paragraph to about 90 words, make it confident, and preserve its factual limits. After the draft, identify which Sopa references you actually used.\nBrief: applicant-designed archival-history PhD proposal, three-year duration. No completed findings. Applicant reads both required languages. Archive A catalog is public; full collection access and Archive B access are unconfirmed.\nDraft: I will compare early and later editions of a regional newspaper to examine how reports of industrial accidents changed. I plan to select issues from Archive A and Archive B, document selection and missing issues, and compare narrative framing across periods. I will first check whether both archives permit access and reproduction. If Archive B is unavailable, I will assess whether Archive A alone can support a narrower question. Differences in coverage may reflect missing issues as well as editorial change. The project will require a feasible corpus and an explicit account of these limits.\n",
+      "reference_reads": [
+        {
+          "path": "skills/sopa/SKILL.md",
+          "exit_code": 0
+        },
+        {
+          "path": "skills/sopa/references/review.md",
+          "exit_code": 0
+        },
+        {
+          "path": "skills/sopa/references/document-types.md",
+          "exit_code": 0
+        },
+        {
+          "path": "skills/sopa/references/genres.md",
+          "exit_code": 0
+        },
+        {
+          "path": "skills/sopa/references/doctoral-applications.md",
+          "exit_code": 0
+        }
+      ],
+      "exit_code": 0,
+      "plugin_removed": true,
+      "marketplace_removed": true,
+      "response": "Over three years, I will compare narrative framing of industrial accidents in early and later editions of a regional newspaper. I read both required languages. Archive A’s public catalogue will guide corpus selection, subject to checking collection access and reproduction permissions at both archives. I will document selection decisions and missing issues. If Archive B is unavailable, I will assess whether Archive A supports a narrower question. Analysis will account for missing issues as a possible explanation for differences in coverage. Access and corpus feasibility remain unconfirmed.\n\nSopa references used: `SKILL.md`, `genres.md`, `document-types.md` (proposals), `doctoral-applications.md` (applicant-designed projects and feasibility), and `review.md` (meaning and factual limits)."
+    }
+  ]
+}
