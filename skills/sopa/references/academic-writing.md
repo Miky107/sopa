@@ -17,6 +17,22 @@ useful option for some empirical papers, not a universal structure.
 
 ## Claim-to-support map
 
+Calibrate the expected evidence to the article's stage and actual venue criteria:
+
+| Work | Check without imposing another article type |
+| --- | --- |
+| Completed empirical study | Connect findings to actual observations and relevant methods; preserve uncertainty and alternative explanations. |
+| Study protocol or registered-report plan | Assess the question, design, planned analysis, feasibility, and required disclosures; do not demand invented completed results. Later-stage reports must distinguish adherence from deviations. |
+| Qualitative study | Explain sampling, context, data generation, interpretation, and appropriate reflexivity; do not automatically demand quantitative performance metrics. |
+| Evidence synthesis | State the actual search/selection and synthesis scope; do not call a narrative overview systematic without the corresponding method. |
+| Theory, conceptual argument, or humanities analysis | Track definitions, warrants, interpretations, objections, and appropriate textual/formal evidence; do not force an experimental structure. |
+
+Use the relevant reporting guideline when required or appropriate. Reporting
+completeness is not proof that the study design, inference, or execution is sound.
+Some venues assess technical validity without judging perceived importance;
+others explicitly evaluate significance or novelty. Retrieve the actual criteria
+rather than escalating every manuscript into a breakthrough claim.
+
 For every central contribution: claim → experiment/data, proof, analysis, or
 argument → figure/table/section → assumptions and limits → relevant prior work.
 Use [evidence.md](evidence.md) for provenance. Distinguish a reported finding from

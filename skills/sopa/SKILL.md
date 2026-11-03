@@ -40,6 +40,8 @@ success criteria, evidence rules, opening, structure, and appropriate review.
   [academic-writing.md](references/academic-writing.md).
 - Argument, opening, transitions, ending, or voice:
   [writing.md](references/writing.md).
+- Reader knowledge, unexplained references, or missing context:
+  [audience.md](references/audience.md).
 - Formal instructions, eligibility, editorial policy, or external target fit:
   [requirements.md](references/requirements.md).
 - Sources, attribution, factual support, or author memories:

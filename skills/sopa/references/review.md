@@ -15,6 +15,12 @@ rubric on a paper, an academic rubric on fiction, or a hook on every document.
 Prioritize missing purpose, invalid reasoning, material inaccuracies, or policy
 failures before lexical polish. Do not demand that every pass find a fault.
 
+For an excerpt, distinguish what is absent from the visible passage from what is
+missing from the complete document. Evaluate the supplied brief and source facts
+as provided, recording their provenance; an inline brief is not absent merely
+because it is not an attached official page. Independent verification can remain
+pending without erasing the supplied context.
+
 | Lens | Questions |
 | --- | --- |
 | Purpose and reader | What is the author trying to achieve, and can the reader follow it? |
@@ -23,7 +29,7 @@ failures before lexical polish. Do not demand that every pass find a fault.
 | Reasoning | Does the conclusion follow? Are alternative explanations or relevant objections addressed? |
 | Requirements | Does it meet the actual brief, prompt, venue, limits, and assistance policy? |
 | Voice and meaning | Is the author's position preserved? Do expressions suit this author and genre? |
-| Reader effort | Are terminology, compression, syntax, and transitions comprehensible? |
+| Reader effort | Where must the intended reader reread or supply unavailable context? Does polish obscure a clear thought or flatten this author's voice? |
 | Whole document | Do sections and related documents agree and avoid redundant work? |
 | Artifact | Did the final export actually pass the necessary format checks? |
 
@@ -44,6 +50,11 @@ connected. Do not average away a factual or formal blocker. Use official scoring
 criteria where available; never invent admission, acceptance, or funding odds.
 
 ## Fresh-reader exercises
+
+Use [audience.md](audience.md) for knowledge dependencies and bounded handoffs.
+On the first reading, do not rescue unclear references through browsing, author
+history, or background sources the intended reader would not have. Diagnose the
+missing link before an informed repair pass consults authorized evidence.
 
 Give a reader only the current document, brief/prompt, and audience context on the
 first pass; withhold writer rationale and previous scores. Ask for the main point,
@@ -70,6 +81,14 @@ from a possible reader interpretation and a preference. Preserve valid disagreem
 - Major: the central purpose, argument, contribution, or narrative is weakened.
 - Minor: localized comprehension, correctness, or presentation issue.
 - Suggestion: optional alternative with no established defect.
+
+Calibrate severity to a demonstrated effect on this task. Confidence that a
+detail is absent is not confidence that its absence is a defect. More metrics,
+methods, background, or target detail could improve many passages, but that alone
+does not establish a major weakness or revision requirement. Identify what the
+reader cannot understand or assess from the available evidence; otherwise frame
+the addition as optional. Do not demand a full evaluation plan in a short learning
+goal or count institutional specificity only by how many resources are named.
 
 The coordinator resolves findings from evidence and purpose, not votes. Do not
 silently add a reviewer request that changes the author's position or invents data.

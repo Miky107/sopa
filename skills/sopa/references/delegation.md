@@ -25,6 +25,12 @@ tool availability, and expected result. Do not assume loaded skills or chat
 history are inherited. Keep the first reader free of author rationale and previous
 scores where possible; disclose when this is not achieved.
 
+For the skeptical reader, distinguish domain/subdomain knowledge from local
+project/person knowledge using [audience.md](audience.md). Supply only material
+the intended reader would have for the first pass. No browsing or source rescue
+until the coordinator evaluates the reported dependency. Ask where rereading is
+needed and why; allow no material issue. A model is not a human-reader sample.
+
 Reviewers return findings without writing shared drafts, contacting others, or
 recursively delegating. The coordinator evaluates evidence rather than counting
 votes. Use one writer for shared files. Parallelize genuinely independent passes

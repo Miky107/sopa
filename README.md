@@ -156,7 +156,7 @@ Source landmarks:
 - [`evals`](evals) — synthetic scenarios and public comparison provenance.
 - [`docs`](docs) — architecture, research, compatibility, and validation records.
 
-The package is an initial implementation. Structural checks and distribution tests pass; native marketplace installation has also been checked in both clients. An [independent forward check](docs/forward-check-2026-11-03.md) records eight synthetic writing/review responses. Broader editorial evaluation, native activation behavior, and ChatGPT web uploads remain pending. Read the [validation record](docs/validation.md) for the observed results and limits.
+The package is an initial implementation. Structural checks and distribution tests pass; native marketplace installation has also been checked in both clients. An [independent forward check](docs/forward-check-2026-11-03.md) records eight synthetic writing/review responses. A separate [native client pilot](docs/native-behavior-2026-11-03.md) records skill activation and bounded editorial observations. Broader behavioral evaluation, human-reader assessment, and ChatGPT web uploads remain pending. Read the [validation record](docs/validation.md) for the tested versions and limits.
 
 For research degrees, Sopa distinguishes cohort admission, advertised doctoral
 positions, and applicant-designed proposals. It reviews research judgment,
@@ -164,6 +164,12 @@ future direction, verified fit, supervisor enquiries, and complementary packet
 roles using guidance whose authority and scope remain explicit.
 
 Further reading: [System design](docs/system-design.md) · [Writing research](docs/research.md) · [Doctoral writing research](docs/doctoral-writing-research.md) · [Public review study](docs/public-review-study.md) · [Community observations](docs/community-research.md).
+
+[Writing craft and reading effort](docs/writing-craft-research.md) connects selected
+courses, writers, and lectures to conditional editing checks. The
+[audience guide](skills/sopa/references/audience.md) distinguishes field knowledge
+from private project context; a technically correct passage should also be easy
+for its intended reader to follow.
 
 ---
 

@@ -16,6 +16,7 @@ Read [genres](../sopa/references/genres.md) and the shared
 [requirements](../sopa/references/requirements.md),
 [evidence](../sopa/references/evidence.md),
 [writing](../sopa/references/writing.md),
+[audience and context](../sopa/references/audience.md),
 [feedback](../sopa/references/feedback.md), or
 [pattern review](../sopa/references/patterns.md).
 
@@ -39,3 +40,7 @@ confidence, and specific repair; strengths worth preserving; pending checks; and
 the next consequential revision. Do not require a criticism quota, acceptance
 probability, or uniform prose style. Save only in an authorized user workspace
 outside the plugin if persistence is needed.
+
+For a short passage, keep missing-detail suggestions proportionate to its job.
+Explain the consequence before escalating severity; do not infer a whole-document
+failure from an excerpt or treat every possible improvement as a required repair.

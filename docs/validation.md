@@ -34,7 +34,8 @@ is a separate workflow.
 ## Not yet established
 
 - Acceptance of standalone ZIP uploads or plugin import in ChatGPT web.
-- Model-driven reference loading and editorial behavior in fresh host sessions.
+- Broad model-driven editorial reliability; the later native pilot below records
+  limited activation/reference-loading observations for specific versions.
 - Native-agent execution and actual tool surfaces on each client; installation
   verified files, without invoking model-backed reviewers.
 - Universal public-directory review. Native Codex accepted the source marketplace
@@ -129,3 +130,23 @@ are source-informed, not demonstrated causal improvements from the smoke check.
 The offline validator, nine package tests, both Skill Creator checks, and archive
 build pass for 0.3.2. Native activation, human judgments, the complete designed
 scenario matrices, web uploads, and admissions/publication outcomes remain pending.
+
+## Reader context and craft update: version 0.4.0
+
+3 November 2026 UTC. Added a packaged audience-context reference, conditional
+reader-effort checks, wider contextual pattern review, article-stage distinctions,
+and source records for craft guidance and the two requested lectures. Both skill
+entrypoints and the skeptical-reader adapters route the relevant checks. The
+seven [audience scenarios](../evals/audience-readability.md) are designed, not run.
+
+The [native pilot](native-behavior-2026-11-03.md) records actual Codex and Claude
+activation/reference reads against 0.3.2, plus one Claude candidate with a recorded
+review-calibration patch. Baseline and candidate responses differ in severity and
+optional-detail handling, but one adaptive pair cannot establish causation or
+reliability. The pilot predates the new audience/craft additions; it is not an
+execution of the new scenarios or of native specialist agents.
+
+The package validator, nine unit tests, both Skill Creator checks, and archive
+build pass for 0.4.0. These are distribution/instruction-structure checks. No
+human comprehension or engagement experiment, full-course/book completion,
+universal pattern inventory, or acceptance-outcome validation is claimed.

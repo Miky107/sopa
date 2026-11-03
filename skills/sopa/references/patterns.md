@@ -20,6 +20,8 @@ Never estimate an AI percentage, fabricate irregularity, or optimize for evasion
 - **C:** community anecdotes, not measured prevalence: the three Reddit threads
   in the local community source list below.
 - **D:** sopa's proposed diagnostic, not an empirical finding about AI authorship.
+- **W:** [Wikipedia community essay](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing),
+  a changing collection of examples, not a validated detector.
 
 Research support applies to a feature family in the studied setting. It does not
 validate every practical diagnostic below or generalize automatically to a new
@@ -69,6 +71,23 @@ model, language, genre, or author. Read only the relevant rows.
 | P23 | Sensory/body descriptions, similes, or emotional signals recur without function | Keep details that locate, distinguish, or change the scene | Repetition or sensory emphasis is artistically purposeful | R4, C |
 | P24 | Surface polish hides continuity gaps, generic setting, or inconsequential choices | Check what characters know/do and what changes | Abstraction or disorientation is deliberate and coherent | C; D |
 
+## Context, attribution, and production residue
+
+Use [audience.md](audience.md) for dependencies and proportionate repairs. These
+are editing risks in both human and machine-assisted work, not authorship signals.
+
+| ID | Inspect | Repair when it causes a problem | Keep when | Basis |
+| --- | --- | --- | --- | --- |
+| P25 | A project, person, institution, or event is named as though private context were shared | Supply a verified functional gloss or relationship at the relevant use, or omit an irrelevant label | The intended reader already has the context, or withholding serves the narrative | D; audience guidance |
+| P26 | Acronyms appear unexplained, change meaning, or multiply unnecessarily | Define the supported term where needed; use one stable label; never invent an expansion | The abbreviation is established for these readers or required by the venue | D |
+| P27 | Fashionable jargon or a named framework adds prestige without an identifiable meaning or job | State the supported action/relation, define a necessary concept, or remove the empty label | The precise technical distinction is necessary and understood or taught | D; audience guidance |
+| P28 | Vague attribution turns a limited source into consensus or authority | Identify the actual source and its scope; inspect support through the evidence protocol | Accurate collective attribution is supported and suits the genre | W, C; audit D |
+| P29 | A supposed range joins unrelated examples and implies completeness | Name relevant examples as examples, or specify an actual dimension and supported limits | The endpoints form a meaningful scale or deliberate literary contrast | C; D |
+| P30 | Chatbot replies, drafting instructions, placeholders, or internal source handles enter clean copy | Resolve against verified facts; remove production notes; retain unresolved gaps outside clean copy | The requested deliverable is explicitly a working template or annotated draft | W; D |
+| P31 | A plausible citation or valid identifier is used for a different claim or work | Verify identity AND relevant passage; correct attribution or restrict the claim | The source actually supports the statement and scope | W; evidence protocol D |
+| P32 | Labels, register, viewpoint, or certainty change across assembled sections without a reason | Compare referents, stance, chronology, and voice; repair unintended seams without flattening deliberate variation | Different voices or section conventions are purposeful and coherent | D |
+| P33 | Specific numbers, incidents, emotion, errors, or slang are added to manufacture authenticity | Restore supported facts and recognizable voice; ask for missing evidence only when needed | The detail is true, relevant, or invented within an explicitly fictional brief | D |
+
 ## Apply the taxonomy
 
 For a finding record ID, passage, observed pattern, concrete effect, evidence label,
@@ -93,3 +112,5 @@ context and uncertainty. Review meaning after every intervention.
 - [Four prose patterns](https://www.reddit.com/r/WritingWithAI/comments/1t583ro/4_prose_patterns_that_betray_an_ai_draft_and_the/): anecdotal observations about repeated list items, delayed openings, and edit bloat; no universal rule that edits may only cut.
 - [Informal spotting experiment](https://www.reddit.com/r/writingfeedback/comments/1s6b8sm/an_experiment_in_spotting_ai_in_writing/): illustrates how artificial errors and cadence can produce new defects; do not adopt its evasion procedure.
 - [Community discussion of recurring constructions](https://www.reddit.com/r/WritingWithAI/comments/1uywrn6/what_instantly_makes_ai_writing_obvious_to_you/): negative contrasts, triads, similes, and mechanical fragments are reported by commenters, not established as universal AI signals.
+
+- [Ex-journalist's editing checklist](https://www.reddit.com/r/WritingWithAI/comments/1qwyhvt/what_i_learned_as_an_exjournalist_from/): vague attribution, misleading ranges, and synonym cycling are useful diagnostic leads. Its classifier-scale and training-cause claims are unverified. Do not adopt its word blacklist, passive-voice ban, punctuation rules, or detector-evasion goal.

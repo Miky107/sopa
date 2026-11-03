@@ -48,6 +48,10 @@ invented expansion. Use professional titles according to verified facts and genr
 
 ## Manage reading effort
 
+Use [audience.md](audience.md) to separate domain expertise from knowledge of
+private projects, people, and prior events. Test the context the reader actually
+has, rather than repairing an unclear passage from the author's chat history.
+
 Favor identifiable actors and concrete relations. Unpack noun stacks, ambiguous
 modifiers, distant subjects and verbs, compressed comparisons, and unfamiliar
 word combinations when they burden the intended reader. A few extra words can
@@ -58,6 +62,35 @@ Transitions should carry a relation: cause, contrast, consequence, extension,
 qualification, or chronology. Adding a connector does not create the relation.
 Lists need distinct items and a reason to be lists. Read aloud or use a fresh
 reader to catch rhythm problems; do not generate random sentence lengths.
+
+### Make the text inviting to follow
+
+Judge ease of reading separately from grammatical correctness and visual polish.
+A flawless sentence can still obscure the thought or make the reader work too
+hard. Ask where a reader must reread, hold an unresolved reference, reconstruct
+a relationship, or wait for a point. Locate the cause before changing the prose.
+Do not label smoothness, formality, or correctness as proof of artificial authorship.
+
+When useful, inspect a short sequence: what is already available to the reader;
+what new idea arrives; what makes that idea relevant; and what the next sentence
+does with it. Put orientation before a demanding new concept when it helps.
+Place emphasis where the intended takeaway lands. Keep subjects and their actions
+close enough to follow. These are revision options, not compulsory word order,
+sentence-ending, or paragraph templates, especially across languages.
+
+Preserve a person's direct phrasing, purposeful repetitions, stance, and rhythm
+when they work. Remove ceremonial introductions, redundant reassurance, and
+content-free summaries that interrupt the thought. Stable terminology often
+reads better than cycling through elegant synonyms. Natural writing can be
+formal, technical, lyrical, or conversational; choose the register for this
+author, reader, and task. Do not manufacture mistakes, slang, intimate anecdotes,
+or random cadence to make prose seem human.
+
+For a substantial edit, reread the revised passage continuously, without editorial
+notes. Can the intended reader identify what happens, why it matters, and how the
+thought develops? Check a supported example or relationship before adding more
+adjectives. Keep an already effective passage. A readability score, reading aloud,
+or model's preference can suggest a question; none measures reader engagement.
 
 ## Conclude proportionately
 
