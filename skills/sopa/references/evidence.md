@@ -65,6 +65,14 @@ interview, including limits and personal contribution.
 
 ## Scholarly support
 
+For quoted or transcribed evidence, retain what was said and the conventions
+needed for analysis: disfluencies, pauses, overlaps, line IDs, or original
+spelling may be data. Keep verbatim excerpts intact during prose editing.
+If a cleaned rendering, translation, or transcription correction is explicitly
+requested, label its status, preserve the relevant locator, and distinguish
+it from the source. Correct surrounding prose without silently rewriting
+the record.
+
 Record source identity/version, inspected passage, access limits, and exactly
 which claim it supports. Separate direct findings from interpretation, preprints
 from reviewed work, association from causation, and reported results from

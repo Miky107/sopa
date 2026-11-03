@@ -167,6 +167,11 @@ records a repeated ease packet and two fictional operation-scope requests agains
 planning overreach, and remaining optional advice. It does not mark all scenarios
 or operation policies passed.
 
+The [source-record packet](fixtures/source-record-packet.json) pairs an immutable
+verbatim excerpt inside editable prose with an explicitly authorized cleaned
+rendering. Its excluded assessment plan checks source fidelity and edit scope;
+it is not an observed result or a general readability benchmark.
+
 The [mathematical-copyedit pilot](../docs/mathematical-edit-behavior-2026-11-03.md)
 contrasts valid compression with a qualification-losing rewrite in two elementary
 excerpts. The mathematical verdicts were sound; unnecessary expansion advice

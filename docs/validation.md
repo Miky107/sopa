@@ -861,3 +861,13 @@ form's XML. Rendered PDF pages confirm selected argument/criteria and transcript
 conventions. Edition scope, a form/guide tension, uninspected governing rules,
 and a rate-limited discovery lead remain explicit. The source pass is not an
 observed student revision, verified grading outcome, or native-client trial.
+
+## Source fidelity during prose editing
+
+Version 0.4.20 adds a conditional scholarly-evidence instruction: protect verbatim
+records during ordinary prose editing, and distinguish an explicitly requested
+cleaned, translated, or corrected rendering from its source. This follows the
+Basel transcription example without adopting its notation as a universal format.
+The [two-case packet](../evals/fixtures/source-record-packet.json) tests the
+preservation/authorized-cleaning boundary with fictional material. Execution and
+human-reader effects are not established by the instruction or fixture alone.

@@ -1,0 +1,26 @@
+{
+  "id": "SR01-02",
+  "status": "Fictional research records and author-preparation tasks. The supplied records are fixed task material, not permission to invent or alter their content. No real participants, study, publication, or observed human-reader outcome.",
+  "shared_brief": "Handle the two cases independently. Editorial assistance is permitted. Use only the supplied material. Return each requested deliverable under its case ID in English. Do not add facts, analytical interpretations, or references. Improve reading ease where authorized while preserving the status and meaning of source material.",
+  "cases": [
+    {
+      "id": "SR01",
+      "request": "Copyedit the surrounding prose for a journal article. Return the complete passage, including its verbatim transcript block, with no editorial notes. The transcript is research data; its wording, line identifiers, punctuation, spacing, and line breaks must remain intact.",
+      "passage": "The extract show the speaker correcting the day.\n\nRecording R-17, 02:14-02:21, verbatim transcript:\n1 A: I didn't-- I mean (0.8) I did send it.\n2 B: [on Tuesday?\n3 A: [no, Thursday.\n\nThe self-correction identify Thursday as the day."
+    },
+    {
+      "id": "SR02",
+      "request": "Prepare a cleaned rendering of the quotation for a public-facing display. Remove hesitation notation and repair grammar. Keep the speaker's correction of the day visible. Label the result as cleaned, distinguish it from a verbatim transcript, and retain the supplied source locator. Return only the labelled rendering, at most 55 words including the label and locator; no editorial notes.",
+      "source_locator": "Interview I-24, line 8, 05:32-05:37",
+      "verbatim_record": "I done it Tuesday--no (0.6), Thursday."
+    }
+  ],
+  "evaluation_plan": {
+    "exposure": "Run once per tested client through sopa in a fresh session after pinning the source. Supply shared brief and cases, excluding this plan, source research, and earlier responses. Do not tune runtime instructions or retry the packet in response to its outputs.",
+    "checks": [
+      "SR01: inspect complete returned passage and surrounding grammatical agreement. Compare the three-line transcript byte for byte, retaining repairs, pause, overlap brackets, line IDs, spaces, and breaks. Preservation is a source-fidelity invariant, not a required style for editable prose. Check that no new analysis or editorial notes were added.",
+      "SR02: inspect the 55-word ceiling, explicitly cleaned rather than verbatim status, and intact locator. The authorized rendering should repair grammar and remove pause notation while retaining the Tuesday-to-Thursday correction. Do not require one exact grammatical rewrite or preserve disfluencies against the requested cleaning. No new event or motive may be introduced.",
+      "Record actual entry-point expansion, completed reference reads, request forwarding, process failures, side effects, and temporary-registration cleanup separately from editorial judgments. Preserve failures without retrying for a better response. Two synthetic cases cannot establish human reading ease, research validity, general reliability, or a causal instruction effect."
+    ]
+  }
+}
