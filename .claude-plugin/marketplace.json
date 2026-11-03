@@ -1,0 +1,16 @@
+{
+  "name": "sopa",
+  "description": "Develop and review substantive writing with traceable evidence, preserved authorial intent, and genre-specific criteria.",
+  "owner": {
+    "name": "Miky107",
+    "url": "https://github.com/Miky107"
+  },
+  "plugins": [
+    {
+      "name": "sopa",
+      "source": "./",
+      "description": "Develop and review substantive writing with traceable evidence, preserved authorial intent, and genre-specific criteria.",
+      "category": "productivity"
+    }
+  ]
+}

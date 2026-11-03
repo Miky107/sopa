@@ -11,6 +11,54 @@ import tomllib
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def validate_marketplaces(root, manifest):
+    """Check that both host catalogs install the complete plugin from this repo."""
+    errors = []
+    for relative, host in (
+        (".claude-plugin/marketplace.json", "claude"),
+        (".agents/plugins/marketplace.json", "codex"),
+    ):
+        try:
+            catalog = json.loads((root / relative).read_text())
+            if catalog.get("name") != manifest["name"]:
+                errors.append(f"Marketplace name differs: {relative}")
+            entries = catalog.get("plugins", [])
+            if len(entries) != 1 or entries[0].get("name") != manifest["name"]:
+                errors.append(f"Expected one matching plugin entry: {relative}")
+                continue
+            entry = entries[0]
+            source = entry.get("source")
+            path = source if isinstance(source, str) else source.get("path") if isinstance(source, dict) and source.get("source") == "local" else None
+            if not isinstance(path, str) or not path.startswith("./"):
+                errors.append(f"Expected a bundled local plugin source: {relative}")
+                continue
+            if ".." in Path(path).parts:
+                errors.append(f"Marketplace source contains parent traversal: {relative}")
+                continue
+            destination = (root / path).resolve()
+            if not destination.is_relative_to(root.resolve()):
+                errors.append(f"Marketplace source escapes root: {relative}")
+                continue
+            # Both catalogs should reuse the source tree, without another build.
+            if destination != root.resolve():
+                errors.append(f"Marketplace must install the repository root: {relative}")
+            required = ("plugin.json", ".codex-plugin/plugin.json",
+                        ".claude-plugin/plugin.json", "assets/sopa.svg",
+                        "skills/sopa/SKILL.md", "skills/sopa-review/SKILL.md",
+                        "skills/sopa/references/review.md")
+            for target in required:
+                if not (destination / target).is_file():
+                    errors.append(f"Missing marketplace resource: {relative} -> {target}")
+            if host == "codex" and (entry.get("category") != "Productivity" or
+                    entry.get("policy") != {"installation": "AVAILABLE", "authentication": "ON_INSTALL"}):
+                errors.append(f"Invalid Codex discovery policy: {relative}")
+            if host == "claude" and catalog.get("owner") != manifest["author"]:
+                errors.append(f"Marketplace publisher differs: {relative}")
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            errors.append(f"{relative}: {exc}")
+    return errors
+
+
 def validate():
     errors = []
     manifests = []
@@ -28,6 +76,7 @@ def validate():
                 errors.append(f"Manifest metadata differs: {key}")
         if manifests[2].get("skills") != "./skills/":
             errors.append("Codex manifest must point to shared skills")
+        errors.extend(validate_marketplaces(ROOT, manifests[0]))
 
     skills = sorted((ROOT / "skills").glob("*/SKILL.md"))
     if len(skills) != 2:
@@ -79,4 +128,4 @@ if __name__ == "__main__":
     if findings:
         print("\n".join(findings), file=sys.stderr)
         sys.exit(1)
-    print("Package structure OK: manifests, two skills, local links, three agent pairs.")
+    print("Package structure OK: both marketplaces, manifests, skills, links, agents.")
