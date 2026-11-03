@@ -1,9 +1,33 @@
 # Research basis and limits
 
-Updated 2 November 2026. This is a focused review of writing research and tooling,
+Updated 3 November 2026 UTC. This is a focused review of writing research and tooling,
 not a systematic review, detector benchmark, or study of publication/admission
 outcomes. Public sources are recorded here; private documents are not part of the
 repository's evidence corpus. No study was reproduced in this work.
+
+## Find the detailed evidence
+
+This page is the research entry point. The linked records distinguish official
+requirements, teaching advice, research findings, public examples, and observed
+model behavior. An accessible page is not proof that all its links were inspected.
+
+| Question | Source record | Practical scope |
+| --- | --- | --- |
+| How do research applications differ? | [Original institutional/PI map](doctoral-writing-research.md), [international extension](international-doctoral-research.md), [program/lab differences](program-and-lab-research.md) | Admission routes, department exceptions, recruitment stages, fit, and dated instructions |
+| What makes a research proposal assessable? | [Proposal design](proposal-design-research.md), [scholarly criteria](scholarly-reporting-research.md) | Question–method–inference links, dependencies, article stage, and reporting limits |
+| How should a recommender's evidence be used? | [Recommendation writing](recommendation-writing-research.md) | Direct observations, assessments, comparison context, ownership, and translation scope |
+| What does a writing sample demonstrate? | [Writing samples](writing-sample-research.md) | Sustained reasoning, selection, excerpts, attribution, and local requirements |
+| How can writing invite continued reading? | [Craft/courses/writers](writing-craft-research.md), [McEnerney/Dreyer follow-up](reader-expectations-talks.md) | Reader value, information flow, rhythm, openings, voice, and conditional techniques |
+| What context can the reader reasonably have? | [Audience research](audience-research.md) | Domain, subdomain, local knowledge, jargon, and bounded reader exercises |
+| What do real comments and revisions show? | [Public comparison study](public-review-study.md), [genre close readings](genre-evidence-followup.md) | Comment-linked edits, instructional annotations, source access, and outcome limitations |
+| Which AI-associated complaints merit checking? | Research below, [community observations](community-research.md), [craft expansion](writing-craft-research.md) | Empirical feature families versus anecdote and proposed contextual diagnostics |
+| What has Sopa actually done in a client? | [Validation record](validation.md) and its linked run records | Installation, activation, reference reads, synthetic editorial observations, and failures |
+
+The original maps document 33 institutions in their defined sample; subsequent
+records add perspectives without claiming a deduplicated worldwide total or
+complete coverage of top universities. Most source work remains English-language;
+disciplines and regions are unevenly represented. No source count is a quality
+score, and no example substitutes for checking the user's actual opportunity.
 
 ## Requested writing research
 
@@ -62,7 +86,7 @@ reader complaints and negative tests, not establishing frequency or causation.
 
 ## Writing practice and genre
 
-The expanded [doctoral writing review](doctoral-writing-research.md) maps official
+The initial [doctoral writing review](doctoral-writing-research.md) maps official
 guidance across 33 universities with its [international extension](international-doctoral-research.md), named researcher perspectives, and three
 disciplinary genre studies with explicit access limits. It supplies conditional
 admission-route, evidence, fit, and supervisor-contact checks rather than a
@@ -103,7 +127,7 @@ or causal claims about acceptance.
 
 There is no complete or permanent list of AI-writing patterns, no validated rule
 that one phrase proves authorship, and no evidence here that removing tics alone
-creates good writing. The 24-family catalog mixes clearly labeled research,
+creates good writing. The 33-family catalog mixes clearly labeled research,
 practice advice, anecdotes, and proposed diagnostics. Profiles, reverse outlines,
 feedback triage, and brief-reader exercises are design choices requiring behavior
 evaluation. No live web installation, cross-host editorial benchmark, or research

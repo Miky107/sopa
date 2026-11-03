@@ -163,27 +163,7 @@ positions, and applicant-designed proposals. It reviews research judgment,
 future direction, verified fit, supervisor enquiries, and complementary packet
 roles using guidance whose authority and scope remain explicit.
 
-Further reading: [System design](docs/system-design.md) · [Writing research](docs/research.md) · [Doctoral writing research](docs/doctoral-writing-research.md) · [Public review study](docs/public-review-study.md) · [Community observations](docs/community-research.md).
-
-[Writing craft and reading effort](docs/writing-craft-research.md) connects selected
-courses, writers, and lectures to conditional editing checks. The
-[audience guide](skills/sopa/references/audience.md) distinguishes field knowledge
-from private project context; a technically correct passage should also be easy
-for its intended reader to follow.
-
-The [audience pilot](docs/audience-behavior-2026-11-03.md) records both useful
-decisions and remaining overediting problems. The
-[recommendation review](docs/recommendation-writing-research.md) distinguishes
-observed evidence, the purpose of the reference, and target-specific authorship rules.
-
-[Proposal design research](docs/proposal-design-research.md) compares doctoral
-planning guidance with publicly annotated fellowship examples, including the
-difference between a promised artifact and the question it helps answer.
-
-[Writing-sample guidance](docs/writing-sample-research.md) addresses selection,
-excerpts, scholarly reasoning, and authorship. The
-[readiness follow-up](docs/readiness-behavior-2026-11-03.md) records remaining
-calibration failures alongside the behavior the model handled appropriately.
+Further reading: [Research and source index](docs/research.md) · [System design](docs/system-design.md) · [Validation and observed behavior](docs/validation.md).
 
 ---
 
