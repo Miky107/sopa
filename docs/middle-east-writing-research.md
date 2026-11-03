@@ -78,13 +78,29 @@ The source does not identify an application cycle.
 ## Weizmann Science Teaching: an explicit local override
 
 The department's [academic-report guidance](https://www.weizmann.ac.il/ScienceTeaching/academics/research-student-program)
-was read, including its stated precedence over conflicting central requirements.
-Its PhD proposal permits 30 pages, excluding references/supplements; Hebrew or
-English is accepted, with English preferred. Preliminary results are optional.
-Reports must remain understandable without supplements or earlier reports.
-It requests an AI-assistance declaration. This is a milestone-specific source,
-not an initial admissions essay rubric or blanket permission for all AI uses.
-No current-cycle notice or actual report export was verified.
+was read. It overrides conflicting central instructions: 30 PhD-proposal pages
+excluding references/supplements; Hebrew or English, English preferred; optional
+preliminary results; AI-use declaration; understandable without supplements or
+earlier reports. This concerns milestones, not admissions essays or blanket AI
+permission. No cycle or actual export was verified.
+
+## Weizmann postdoctoral tracks: research and career plans are distinct
+
+The separate [postdoctoral application page](https://www.weizmann.ac.il/wsos/admissions/how-apply-1)
+was read in its host, procedure, and document sections. Regular postdoctoral
+applications request a research-proposal summary of up to two pages, references,
+and host support. Host agreement has a stated Mathematics/Computer Science
+exception; the visible regular-track host-letter requirement still needs checking
+for that route. Do not silently erase one instruction to reconcile the other.
+
+Senior-postdoc materials instead distinguish a two-page CV/publication list,
+two-page research plan, and one-page career-development plan. The latter asks
+for practical steps toward an independent scientific career, rather than extra
+research-plan space. Reference independence, host funding endorsement, and a
+reapplication change note have their own roles. These are track-specific requests,
+not a universal postdoc bundle or permission to invent funding. No live call,
+authenticated submission, host capacity, or actual candidate's eligibility was
+verified. The adjacent PhD URL and generic page title do not establish this scope.
 
 ## Transfer to Sopa
 
