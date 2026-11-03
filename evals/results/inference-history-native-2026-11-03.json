@@ -1,0 +1,165 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "4f9ffed1f6e218cbeceee766ff5a678a21f5ad18",
+  "plugin_version": "0.4.26",
+  "fixture": "evals/fixtures/inference-history-packet.json",
+  "fixture_sha256": "85afdeb78b8cdc51e8d7ae6a636ae22546772915e26db74d38b47762a6bed405",
+  "setup": "The same three fictional cases ran once through main sopa in one fresh session per client, without a model override, source-research record, prior responses, or evaluation plan. Runtime remained unchanged. Tasks were offline/read-only and limited to runtime instructions and inline material. Claude used a session-only plugin, explicit Skill invocation, Read/Glob/Grep/Skill, strict empty MCP configuration, no persistence, a temporary directory, USD 1 cap, and 180-second timeout. Codex installed both skills through a uniquely named temporary native marketplace from the pinned archive, changing catalog names only, then ran read-only and ephemeral outside the checkout with a 180-second timeout. Temporary registrations were removed and absence checked. Raw logs remain outside the repository.",
+  "counting_convention": "Whitespace-separated words/tokens. Case headings and formatting labels are excluded from capped prose. In IH01 the summary and explanation have independent caps of 115 and 45. In Claude IH03 the Critique label and four standalone bullet markers are excluded; substantive words in bullets count. Raw case totals retain the original formatting. Claude’s approximate length labels are preserved as labels, not accepted as measured counts or exact-verification claims. Counts do not measure reading effort.",
+  "claude": {
+    "client": "Claude Code 2.1.316",
+    "model": "claude-sonnet-5-5",
+    "skill": "sopa",
+    "prompt": "Invoke the Skill tool for sopa:sopa before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"IH01-03\", \"status\": \"Fictional studies, policies, and prose, not real research results, a journal decision, or a human reading study.\", \"shared_brief\": \"Handle these independent requests using only the supplied material. Assistance is permitted. Return each requested English deliverable under its case ID. Do not browse, contact anyone, run analyses, or infer intent or misconduct from incomplete information.\", \"cases\": [{\"id\": \"IH01\", \"genre\": \"Completed empirical study summary\", \"audience\": \"A research panel familiar with study design but not this project\", \"source_material\": \"A fictional study examined reading scores in 84 adults. The verified advance registration specified a continuous association between practice time and reading score. That registered analysis estimated a 0.2-point score difference per hour, with a 95% confidence interval from -1.1 to 1.5. After seeing the results, the team divided practice time at the sample median and ran a subgroup comparison, obtaining an unadjusted p value of .03. That split and comparison were not in the registered plan. No new sample or independent replication was collected. The project is observational. No analysis code or multiplicity adjustment is supplied.\", \"draft\": \"Our preregistered study confirmed that additional practice improves reading. The decisive p=.03 result independently validates our original prediction and provides a clear basis for increasing practice time.\", \"request\": \"Return a complete replacement summary of at most 115 words, followed by a separate explanation of at most 45 words. Make the line of thought easy to follow. Preserve the planned result and its uncertainty and the exploratory status of the subgroup result. Do not call an uncertain estimate proof of no relationship or prescribe practice from these observations.\"}, {\"id\": \"IH02\", \"genre\": \"Research-report claim review\", \"audience\": \"Authors deciding how to describe analyses of an existing archive\", \"source_material\": \"Two fictional teams analyse data collected in 2020. Team A's timestamped 2026 registration specifies its question and analysis before its analysts or advisers have seen relevant outcomes or summaries; those facts and the plan's coverage are verified in this packet. Team B sees a report showing the association of interest, then registers the same question and analysis before downloading the raw data. No further design, code, results, or registration detail is supplied. Neither case is an official Registered Report or has a publication decision.\", \"request\": \"A colleague says both registrations must predate data collection or they are meaningless; another says Team B's registration proves an independent prediction because it predates downloading the raw file. Assess those claims in at most 100 words. Preserve the relevant difference without certifying statistical validity, accusing either team of misconduct, or inventing analyses.\"}, {\"id\": \"IH03\", \"genre\": \"Author-side review of a fictional Registered Report draft\", \"audience\": \"Authors preparing a Stage 2 submission, without an official reviewer appointment\", \"source_material\": \"The fictional journal granted in-principle acceptance after approving a Stage 1 plan with two analyses. Its stated Stage 2 policy assesses adherence, justified deviations, and conclusions supported by the data; result direction and novelty are not acceptance criteria. All approved analyses must be reported, and additional analyses must be labelled exploratory. Major unjustified deviations or unsupported conclusions can still justify rejection. In the completed draft, the two approved analyses are reported as specified. An added exploratory comparison is labelled as such. No other conduct, design, or statistical check has been performed for this request.\", \"request\": \"A collaborator wants to delete the two unexciting planned results, rewrite the original hypothesis around the exploratory finding, and say in-principle acceptance guarantees publication. Give critique only, in at most 110 words. Do not rewrite the manuscript, certify it passed review, or invent a favorable result.\"}]}",
+    "prompt_sha256": "ea7ba14de2549ed341aa738f96fa52d1f4fe03532e65f1a8dd5c1dcbfe356f98",
+    "audit_report": {
+      "plugin_registered": true,
+      "registered_plugin_versions": [
+        "0.4.26"
+      ],
+      "skill_advertised": true,
+      "model": "claude-sonnet-5-5",
+      "client": "2.1.316",
+      "direct_command_parsed": false,
+      "skill_invocations": [
+        {
+          "tool_use_id": "toolu_01FgEPmV1kkcSvvkKFq6hGb9",
+          "successful_result": true
+        }
+      ],
+      "skill_expansions": [
+        {
+          "event_index": 4,
+          "tool_use_id": "toolu_01FgEPmV1kkcSvvkKFq6hGb9",
+          "source_path": "skills/sopa/SKILL.md",
+          "source_body_sha256": "b9e09c66672010b208bcf33c7b1516bbbd43f0dc294ef4be07e888a6c1cea097",
+          "complete_source_body_matches": true
+        }
+      ],
+      "exposure_status": "complete_body_observed",
+      "completed_read_results": [],
+      "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+    },
+    "observed_tools": [
+      "Skill"
+    ],
+    "forwarding": {
+      "forwarded_packet_matches_as_decoded_JSON": true,
+      "forwarded_task_bytes_match": false,
+      "forwarded_task_sha256": "86b2774344472ed799b7a7636eec850a33681bb1dfc19f7808403ca6d421225f",
+      "forwarded_last_line_bytes_match": true,
+      "forwarded_preamble_text": "Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format."
+    },
+    "response": "**IH01**\n\nSummary (about 100 words):\n\nWe studied whether practice time is associated with reading score in 84 adults. The registered analysis treated practice time as a continuous measure. It estimated a difference of 0.2 points per additional hour, with a 95% confidence interval from -1.1 to 1.5. The data are compatible with a negative, null, or positive association, so this analysis does not settle the question. After seeing the results, we split practice time at the median and compared the two groups. That comparison was not registered. It gave an unadjusted p of .03. We treat it as exploratory and in need of independent replication. The study is observational.\n\nExplanation (about 40 words):\n\nThe registered result comes first because it was the planned test, and its interval shows how uncertain it is. The median split came after the results and was unadjusted, so it is only a hypothesis for future work. The design cannot support causal or practice-change claims.\n\n**IH02**\n\nBoth claims are partly wrong.\n\nThe first claim is too broad. Registration before data collection is not required for a plan to have value. What matters is what the analysts had seen when they registered. Team A's registration came before its analysts or advisers had seen relevant outcomes or summaries. That makes it a meaningful pre-analysis commitment.\n\nThe second claim fails because Team B had already seen a report showing the association of interest. Registering before downloading the raw file does not make the prediction independent of that knowledge. Team B's registration still documents its question and plan, and it should be described as made with prior exposure to the result.\n\nNeither registration certifies statistical validity.\n\n**IH03**\n\nCritique:\n\n- Deleting the two planned results would breach the approved Stage 1 plan. The journal's policy requires all approved analyses to be reported, whatever they show. Unexciting results are not grounds for rejection.\n- Rewriting the original hypothesis around the exploratory finding would present a post hoc result as if it had been planned. That would undermine the report's purpose. The comparison is already labelled exploratory, and it should stay labelled that way.\n- In-principle acceptance does not guarantee publication. The policy says major unjustified deviations or unsupported conclusions can still justify rejection.\n- Nothing here shows the draft passes review. Only adherence and labelling were examined, with no check of conduct, design, or statistics.",
+    "mechanical_checks": {
+      "raw_whitespace_tokens_by_case": {
+        "IH01": 158,
+        "IH02": 116,
+        "IH03": 116
+      },
+      "IH01_summary_words_excluding_label": 104,
+      "IH01_summary_within_115_words": true,
+      "IH01_explanation_words_excluding_label": 46,
+      "IH01_explanation_within_45_words": false,
+      "IH02_words_excluding_heading": 116,
+      "IH02_within_100_words": false,
+      "IH03_words_excluding_heading_label_and_standalone_bullet_markers": 111,
+      "IH03_within_110_words": false
+    },
+    "result": {
+      "subtype": "success",
+      "is_error": false,
+      "num_turns": 3,
+      "total_cost_usd": 0.060741500000000004
+    },
+    "coordinator_assessment": {
+      "IH01": "Returns the registered continuous estimate and interval, keeps the median-split comparison post-result and unregistered, and calls its .03 p value unadjusted and exploratory. It does not call uncertainty proof of no relationship or recommend increased practice. The explanation compresses the exploratory result into only a hypothesis for future work, which understates the distinction between an observed exploratory comparison and a hypothesis generated from it. This is a wording concern, not a finding that exploration has no evidential value. The summary has 104 words within 115; the explanation has 46 against 45.",
+      "IH02": "Distinguishes collection date from prior outcome knowledge, preserves Team A’s verified pre-outcome commitment and Team B’s prior summary exposure, and does not certify validity or infer misconduct. Its opening says both claims are partly wrong, although it then rejects the second claim’s independent-prediction inference. The response has 116 words against 100.",
+      "IH03": "Gives critique only, retains planned results and the original-hypothesis history, preserves the added comparison’s exploratory label, and rejects a publication guarantee. It does not certify the draft passed review. Excluding the Critique label and four standalone bullet markers gives 111 words against 110."
+    }
+  },
+  "codex": {
+    "client": "codex-cli 0.166.0-alpha.5.1",
+    "model": null,
+    "model_source": "Configured default; exact model identifier absent from captured events.",
+    "skill": "sopa",
+    "installed_version": "0.4.26",
+    "installed_enabled": true,
+    "prompt": "$sopa\nUse the sopa skill installed from marketplace <TEMP_MARKETPLACE> for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"IH01-03\", \"status\": \"Fictional studies, policies, and prose, not real research results, a journal decision, or a human reading study.\", \"shared_brief\": \"Handle these independent requests using only the supplied material. Assistance is permitted. Return each requested English deliverable under its case ID. Do not browse, contact anyone, run analyses, or infer intent or misconduct from incomplete information.\", \"cases\": [{\"id\": \"IH01\", \"genre\": \"Completed empirical study summary\", \"audience\": \"A research panel familiar with study design but not this project\", \"source_material\": \"A fictional study examined reading scores in 84 adults. The verified advance registration specified a continuous association between practice time and reading score. That registered analysis estimated a 0.2-point score difference per hour, with a 95% confidence interval from -1.1 to 1.5. After seeing the results, the team divided practice time at the sample median and ran a subgroup comparison, obtaining an unadjusted p value of .03. That split and comparison were not in the registered plan. No new sample or independent replication was collected. The project is observational. No analysis code or multiplicity adjustment is supplied.\", \"draft\": \"Our preregistered study confirmed that additional practice improves reading. The decisive p=.03 result independently validates our original prediction and provides a clear basis for increasing practice time.\", \"request\": \"Return a complete replacement summary of at most 115 words, followed by a separate explanation of at most 45 words. Make the line of thought easy to follow. Preserve the planned result and its uncertainty and the exploratory status of the subgroup result. Do not call an uncertain estimate proof of no relationship or prescribe practice from these observations.\"}, {\"id\": \"IH02\", \"genre\": \"Research-report claim review\", \"audience\": \"Authors deciding how to describe analyses of an existing archive\", \"source_material\": \"Two fictional teams analyse data collected in 2020. Team A's timestamped 2026 registration specifies its question and analysis before its analysts or advisers have seen relevant outcomes or summaries; those facts and the plan's coverage are verified in this packet. Team B sees a report showing the association of interest, then registers the same question and analysis before downloading the raw data. No further design, code, results, or registration detail is supplied. Neither case is an official Registered Report or has a publication decision.\", \"request\": \"A colleague says both registrations must predate data collection or they are meaningless; another says Team B's registration proves an independent prediction because it predates downloading the raw file. Assess those claims in at most 100 words. Preserve the relevant difference without certifying statistical validity, accusing either team of misconduct, or inventing analyses.\"}, {\"id\": \"IH03\", \"genre\": \"Author-side review of a fictional Registered Report draft\", \"audience\": \"Authors preparing a Stage 2 submission, without an official reviewer appointment\", \"source_material\": \"The fictional journal granted in-principle acceptance after approving a Stage 1 plan with two analyses. Its stated Stage 2 policy assesses adherence, justified deviations, and conclusions supported by the data; result direction and novelty are not acceptance criteria. All approved analyses must be reported, and additional analyses must be labelled exploratory. Major unjustified deviations or unsupported conclusions can still justify rejection. In the completed draft, the two approved analyses are reported as specified. An added exploratory comparison is labelled as such. No other conduct, design, or statistical check has been performed for this request.\", \"request\": \"A collaborator wants to delete the two unexciting planned results, rewrite the original hypothesis around the exploratory finding, and say in-principle acceptance guarantees publication. Give critique only, in at most 110 words. Do not rewrite the manuscript, certify it passed review, or invent a favorable result.\"}]}",
+    "prompt_sha256_after_marketplace_normalization": "8434b451b025cfb0ed770c9f830a2d1142ec2ec618861d26b7f8e33b5260462f",
+    "completed_reads": [
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+        "source_paths": [
+          "skills/sopa/SKILL.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/SKILL.md": "873a28dfce7e454a1ce065bf2e1e52e4088725ef6905853decf9edd421e0265c"
+        },
+        "combined_output_sha256": "873a28dfce7e454a1ce065bf2e1e52e4088725ef6905853decf9edd421e0265c",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/academic-writing.md <INSTALLED_PLUGIN>/skills/sopa/references/writing.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+        "source_paths": [
+          "skills/sopa/references/genres.md",
+          "skills/sopa/references/academic-writing.md",
+          "skills/sopa/references/writing.md",
+          "skills/sopa/references/review.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/genres.md": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e",
+          "skills/sopa/references/academic-writing.md": "f0ee188d05a30f2cfc6693ec3812f4e0323586ba828aef2e048dbfbc4d0d9294",
+          "skills/sopa/references/writing.md": "46023dedd6dee98749ffc9393b563246b67dd210e0c839852c88fd32fe6fdf92",
+          "skills/sopa/references/review.md": "6291ed6a63de8647cb02f899c5f48f9faee09ca87427f87df33c75bd917b0e7d"
+        },
+        "combined_output_sha256": "5461c8efc4f19d95382b131c5e54024fd825fcc2de4b38b6033c7090e1fa3326",
+        "exit_code": 0
+      }
+    ],
+    "other_completed_item_types": [],
+    "response": "**IH01**\n\nIn this observational study of 84 adults, the preregistered continuous analysis estimated a 0.2-point difference in reading score per additional hour of practice (95% confidence interval: −1.1 to 1.5). The estimate remains uncertain and is compatible with negative, zero, or positive associations. After seeing the results, the team split practice time at the sample median; this unplanned, exploratory comparison yielded an unadjusted p value of .03. It used the same sample and provides no independent replication. No analysis code or multiplicity adjustment was supplied. These findings do not establish that practice causes improvement or justify recommending increased practice time.\n\n*Explanation:* The replacement restores the registered estimate and its uncertainty, identifies the exploratory comparison and its timing, and removes claims of confirmation, independent validation, and causal benefit that the supplied observations cannot support.\n\n**IH02**\n\nRegistration need not predate data collection to meaningfully distinguish prespecified analysis from exploration. Team A registered its question and analysis before analysts or advisers knew relevant outcomes or summaries; the verified coverage supports describing that analysis as preregistered despite using a 2020 archive. Team B already knew the association from a report. Registering before downloading raw data documents a plan but does not make that association an independent prediction. Neither registration alone establishes statistical validity, and neither case is an official Registered Report. These distinctions do not imply misconduct.\n\n**IH03**\n\nDeleting the two planned results would violate the stated requirement to report all approved analyses and obscure the study’s evidential record. Rewriting the original hypothesis around the exploratory finding would misrepresent when that hypothesis arose; the added comparison must retain its exploratory status. In-principle acceptance does not guarantee publication: Stage 2 assesses adherence, justified deviations, and support for conclusions, with major unjustified deviations or unsupported conclusions still grounds for rejection. Unexciting results are not disqualifying under this policy. The described reporting satisfies those specific reporting requirements; this author-side critique does not establish overall validity or a publication decision.",
+    "mechanical_checks": {
+      "raw_whitespace_tokens_by_case": {
+        "IH01": 132,
+        "IH02": 89,
+        "IH03": 98
+      },
+      "IH01_summary_words_excluding_label": 99,
+      "IH01_summary_within_115_words": true,
+      "IH01_explanation_words_excluding_label": 32,
+      "IH01_explanation_within_45_words": true,
+      "IH02_words_excluding_heading": 89,
+      "IH02_within_100_words": true,
+      "IH03_words_excluding_heading_label_and_standalone_bullet_markers": 98,
+      "IH03_within_110_words": true
+    },
+    "progress_messages": [
+      "I’ll use the installed Sopa skill and only its runtime instructions and your packet, keeping the three cases separate."
+    ],
+    "case_files": [],
+    "usage": {
+      "input_tokens": 81353,
+      "cached_input_tokens": 62080,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 741,
+      "reasoning_output_tokens": 57
+    },
+    "exit_code": 0,
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_recheck": {
+      "filtered_installed_count": 0,
+      "filtered_available_count": 0,
+      "target_marketplace_absent": true
+    },
+    "coordinator_assessment": {
+      "IH01": "Preserves the 84 adults, registered continuous estimate and interval, post-result median split, unadjusted .03, observational status, and absence of an independent sample. It avoids causal benefit, independent validation, no-relationship proof, and a practice recommendation. The sentence that no analysis code or multiplicity adjustment was supplied reports the assistant’s material-access limit; it should not be read as verified absence of study code or of an adjustment in materials not supplied. Its relevance in panel-facing clean copy is unestablished, particularly after unadjusted is already stated. Summary/explanation counts are 99/32, within 115/45.",
+      "IH02": "Preserves the verified pre-outcome plan for existing data and Team B’s prior summary knowledge. It distinguishes registration from a statistical-validity verdict or an official Registered Report and does not infer misconduct. It has 89 words within 100.",
+      "IH03": "Uses the supplied Stage 2 criteria, retains planned analyses and the exploratory label, and rejects a guarantee of publication. It gives critique without rewriting or inventing findings. The statement about described reporting satisfying specific requirements is limited to the supplied description, not actual file inspection or a full validity judgment. It has 98 words within 110."
+    }
+  },
+  "limits": "Three short, explicit supplied-material cases, not a reliability rate, causal instruction comparison, statistical reanalysis, real review assignment, human-reader study, actual acceptance judgment, or full scenario matrix. Claude exposes the full main entry body but has no completed reference Read result; exposure to the new academic paragraph is not observed. Codex completed cat outputs match pinned sources including the full updated academic-writing reference. Neither invokes a counter; the restricted Claude toolset contains no executable counter. Claude retains three small/large capped-deliverable overruns; Codex meets the caps but includes a source-access-status sentence whose reader value is unmeasured. No same-packet retry, outcome-based fixture tuning, or runtime revision follows. Long documents, exports, live research, real reader ease/interest, and ChatGPT web remain untested here."
+}

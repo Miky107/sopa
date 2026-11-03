@@ -1062,3 +1062,23 @@ sum also exceeds the allowance; its claimed margin is not supported by returned
 counts. Codex's capped deliverables fit. The entry body is observed in both
 clients, reference reads only in Codex's trace. Temporary registrations are
 removed and absence checked. No human preference or causal improvement follows.
+
+## Inference history in version 0.4.26
+
+The [research review](inference-history-research.md) inspects selected
+methodological arguments and staged reviewer guidance, with an empirical lead
+limited to author-team reporting and accessible metadata/abstracts. The academic
+reference adds a safeguard for preserving prior plans, exploratory findings,
+deviations, and relevant data knowledge while reorganizing a paper. All three
+manifests are 0.4.26. Package validation, 19 unit tests, both skill validators,
+and the three-archive build passed.
+
+The [fresh native packet](inference-history-behavior-2026-11-03.md) observes both
+clients preserving the planned/exploratory distinction and conditional acceptance.
+The complete main entry is observed in both clients; the full updated academic
+reference is observed only in Codex's completed reads. Claude exceeds three
+deliverable caps; Codex fits the caps but adds a material-access sentence with
+unestablished reader relevance. Outputs and concerns are preserved without a
+retry or follow-up tuning. Registrations are removed and absence checked. These
+observations do not establish causal improvement, research validity, acceptance,
+or human readability.
