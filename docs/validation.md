@@ -832,3 +832,13 @@ joint-team contribution accounts. Actual headings, attribution, complementary
 capabilities, optional context, and counting rules control the work. The new
 [synthetic packet](../evals/fixtures/narrative-cv-packet.json) specifies drafting
 and critique checks with fictional calls; it is not yet an observed result.
+
+The subsequent [two-client observation](narrative-cv-behavior-2026-11-03.md)
+records one account with the requested headings, retained attribution/counting
+scope, and critique within both limits. Claude exposes the complete entry point
+but no reference Read occurs. Codex's nine completed read commands match source,
+including the new CV guidance. Cleanup succeeds; an unfiltered listing timeout
+and successful narrower absence check are preserved. Both drafts include several
+audit-like caveats, whose editorial value remains unmeasured. These observations
+do not establish persuasive quality or human benefit. Package validation,
+nineteen tests, both skill checks, and all three archive builds pass for 0.4.19.

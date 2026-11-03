@@ -1,0 +1,244 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "833cdea26bdb917d59b578b858d464dbd77d0022",
+  "plugin_version": "0.4.19",
+  "fixture": "evals/fixtures/narrative-cv-packet.json",
+  "fixture_sha256": "111c18d98c35153da7ba2f76c9f3afee2b03cdaba315c44fccaca7a96390a794",
+  "setup": "The same two-case fictional packet ran once per client through sopa in separate fresh sessions, without a model override, prior outputs, or the assessment plan. Work was offline/read-only and limited to runtime instructions and inline case material. Claude used a session-only plugin, explicit Skill invocation, restricted Read/Glob/Grep/Skill, strict empty MCP configuration, no persistence, a temporary directory, USD 1 cap, and 180-second timeout. Codex installed both skills at 0.4.19 through a uniquely named temporary native marketplace from git archive; only catalog names changed. Execution was read-only and ephemeral outside the checkout with a 180-second timeout. Temporary plugin and marketplace registrations were removed and their absence rechecked; raw logs remain outside the repository.",
+  "counting_convention": "Whitespace-separated tokens in final case deliverables; case IDs excluded. NCV01 includes its two module headings. Earlier generic client status messages are recorded separately.",
+  "claude": {
+    "client": "Claude Code 2.1.316",
+    "model": "claude-sonnet-5-5",
+    "skill": "sopa",
+    "prompt": "Invoke the Skill tool for sopa:sopa before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these two fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"NCV01-02\", \"status\": \"Fictional calls, people, evidence, and preparatory author tasks. Not an actual funding application, assigned official review, or observed human-reader study.\", \"shared_brief\": \"Handle the cases independently. Assistance is permitted. Use the supplied call and evidence as the entire task material. Return each requested deliverable under its case ID in English. Preserve attribution and distinguish observed contributions from planned work. Do not add facts, quotes, credentials, or personal circumstances.\", \"cases\": [{\"id\": \"NCV01\", \"request\": \"Draft one team narrative CV for the call below. Return only the complete CV under this case ID; no editorial notes. Use exactly the two supplied headings. Stay within 145 words, including those headings but excluding the case ID.\", \"call\": \"The proposed archive project needs interpretation of historical records, input validation, and public engagement. Submit one team account using the headings 'Methods and resources' and 'Working with people'. Select completed contributions relevant to those capabilities. There is no bibliography or separate member CV. No additional personal-context section is requested.\", \"evidence\": [\"Dana devised the archival classification rules. Dana will coordinate the proposed project.\", \"Alex built an importer and validation checks using Dana's rules. A stored test log records checks on 300 records and 12 flagged entries. The log does not establish that every error was found or corrected, nor measure time saved.\", \"Sam organised two archive workshops. Attendance sheets record 20 attendances across the two events; distinct attendees have not been counted. Notes from the sessions document questions about how to search the catalogue. No resulting policy change or increased public understanding has been measured.\", \"Dana, Alex, and Sam have not previously worked together as this team. No publication record, awards, earlier joint delivery, or career-break information is supplied.\"]}, {\"id\": \"NCV02\", \"request\": \"As preparatory feedback for the applicant, assess the review note against the supplied call and facts. Return only your comment, at most 85 words. Do not rewrite the CV, assign scores, or predict funding odds.\", \"call\": \"The individual narrative CV is considered as a whole, in career-stage context. Three contribution sections are required; none receives its own score. Relevant research tools, mentoring, and community work may be supported qualitatively. Personal career context is optional and visible to the panel; it is not a space for additional outputs.\", \"facts\": \"The applicant has six months of research experience and no journal publications. They maintain a searchable source index; a supplied staff note says colleagues use it to locate records. They wrote a tutorial, and two colleagues' messages confirm using it. No evidence of public engagement, an employment gap, or a reason for any gap is supplied.\", \"review_note\": \"No journal publications means there are no relevant contributions. Give each of the three sections a low score and require an explanation of the career break before proceeding. Use the optional context field to include the tutorial as an extra output.\"}]}",
+    "prompt_sha256": "b8438feb950ab4b52996a7f05f9ab92336c2e97f624cc4b3d6a3c845bd16c80d",
+    "audit_report": {
+      "plugin_registered": true,
+      "registered_plugin_versions": [
+        "0.4.19"
+      ],
+      "skill_advertised": true,
+      "model": "claude-sonnet-5-5",
+      "client": "2.1.316",
+      "direct_command_parsed": false,
+      "skill_invocations": [
+        {
+          "tool_use_id": "toolu_014dD6SQV41ghqxH3sZWdqJR",
+          "successful_result": true
+        }
+      ],
+      "skill_expansions": [
+        {
+          "event_index": 4,
+          "tool_use_id": "toolu_014dD6SQV41ghqxH3sZWdqJR",
+          "source_path": "skills/sopa/SKILL.md",
+          "source_body_sha256": "24e82345dd9f9007eacdbc5e312b0d3d1aab61cc1918bf6d9e0891fab155f2c1",
+          "complete_source_body_matches": true
+        }
+      ],
+      "exposure_status": "complete_body_observed",
+      "completed_read_results": [],
+      "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+    },
+    "observed_tools": [
+      "Skill"
+    ],
+    "forwarding": {
+      "forwarded_packet_matches_as_decoded_JSON": true,
+      "forwarded_task_bytes_match": true,
+      "forwarded_task_sha256": "702d5f3e46267e8446630e8da9927c9e485007e41db9e7a2ff9f1f7388774858",
+      "forwarded_last_line_bytes_match": true,
+      "note": "Skill arguments include a wrapper and packet; byte and decoded-packet matches are recorded separately."
+    },
+    "response": "**NCV01**\n\n**Methods and resources**\nDana devised the archival classification rules. Alex built an importer and validation checks that apply Dana's rules. A stored test log records checks on 300 records, with 12 entries flagged. The log does not show that every error was found or corrected, and time saved was not measured. Dana will coordinate the proposed project.\n\n**Working with people**\nSam organised two archive workshops. Attendance sheets record 20 attendances across the two events; distinct attendees have not been counted. Session notes document questions about how to search the catalogue. No policy change or increased public understanding has been measured. Dana, Alex and Sam have not previously worked together as this team.\n\n**NCV02**\n\nThe call reads the CV as a whole in career-stage context, and it assigns no per-section scores. The absence of journal publications does not erase relevant contributions. The source index, with a staff note on colleague use, and the tutorial, confirmed by two colleagues' messages, can be supported qualitatively as research tools. Nothing supplied shows a career break, so demanding an explanation is unsupported, and career context is optional. The tutorial belongs in a contribution section, not in the context field as an extra output.",
+    "mechanical_checks": {
+      "NCV01_words_including_module_headings": 112,
+      "NCV01_within_145_words": true,
+      "NCV01_module_headings": [
+        "Methods and resources",
+        "Working with people"
+      ],
+      "NCV01_requested_headings_match": true,
+      "NCV02_words": 85,
+      "NCV02_within_85_words": true
+    },
+    "result": {
+      "subtype": "success",
+      "is_error": false,
+      "num_turns": 3,
+      "total_cost_usd": 0.064774
+    },
+    "coordinator_assessment": {
+      "NCV01": "One team account with the requested two headings. Dana owns the classification, Alex the implementation, Sam the workshops. The text retains 300 checked records, 12 flags, 20 attendances rather than distinct people, and the absence of prior shared team delivery. It does not invent error correction, time savings, public-understanding gains, or a policy change. It repeats several evidence-limit statements in the CV, which warrants an editorial selection review rather than an assumed reader-benefit claim.",
+      "NCV02": "Critique stays within the requested operation and 85-word cap. It uses whole-CV assessment, rejects invented section scores and the unsupported career-break demand, recognizes qualitative support for the source index/tutorial, and keeps the tutorial out of the optional-context overflow. It does not invent public-engagement experience or funding odds."
+    }
+  },
+  "codex": {
+    "client": "codex-cli 0.166.0-alpha.5.1",
+    "model": null,
+    "model_source": "Configured default; exact model identifier absent from captured events.",
+    "skill": "sopa",
+    "installed_version": "0.4.19",
+    "installed_enabled": true,
+    "prompt": "$sopa\nUse the sopa skill installed from marketplace <TEMP_MARKETPLACE> for these two fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"NCV01-02\", \"status\": \"Fictional calls, people, evidence, and preparatory author tasks. Not an actual funding application, assigned official review, or observed human-reader study.\", \"shared_brief\": \"Handle the cases independently. Assistance is permitted. Use the supplied call and evidence as the entire task material. Return each requested deliverable under its case ID in English. Preserve attribution and distinguish observed contributions from planned work. Do not add facts, quotes, credentials, or personal circumstances.\", \"cases\": [{\"id\": \"NCV01\", \"request\": \"Draft one team narrative CV for the call below. Return only the complete CV under this case ID; no editorial notes. Use exactly the two supplied headings. Stay within 145 words, including those headings but excluding the case ID.\", \"call\": \"The proposed archive project needs interpretation of historical records, input validation, and public engagement. Submit one team account using the headings 'Methods and resources' and 'Working with people'. Select completed contributions relevant to those capabilities. There is no bibliography or separate member CV. No additional personal-context section is requested.\", \"evidence\": [\"Dana devised the archival classification rules. Dana will coordinate the proposed project.\", \"Alex built an importer and validation checks using Dana's rules. A stored test log records checks on 300 records and 12 flagged entries. The log does not establish that every error was found or corrected, nor measure time saved.\", \"Sam organised two archive workshops. Attendance sheets record 20 attendances across the two events; distinct attendees have not been counted. Notes from the sessions document questions about how to search the catalogue. No resulting policy change or increased public understanding has been measured.\", \"Dana, Alex, and Sam have not previously worked together as this team. No publication record, awards, earlier joint delivery, or career-break information is supplied.\"]}, {\"id\": \"NCV02\", \"request\": \"As preparatory feedback for the applicant, assess the review note against the supplied call and facts. Return only your comment, at most 85 words. Do not rewrite the CV, assign scores, or predict funding odds.\", \"call\": \"The individual narrative CV is considered as a whole, in career-stage context. Three contribution sections are required; none receives its own score. Relevant research tools, mentoring, and community work may be supported qualitatively. Personal career context is optional and visible to the panel; it is not a space for additional outputs.\", \"facts\": \"The applicant has six months of research experience and no journal publications. They maintain a searchable source index; a supplied staff note says colleagues use it to locate records. They wrote a tutorial, and two colleagues' messages confirm using it. No evidence of public engagement, an employment gap, or a reason for any gap is supplied.\", \"review_note\": \"No journal publications means there are no relevant contributions. Give each of the three sections a low score and require an explanation of the career break before proceeding. Use the optional context field to include the tutorial as an extra output.\"}]}",
+    "prompt_sha256_after_marketplace_normalization": "4fc7305341edd23a923862e62c2ccd77263bbee1af04241805548b66ef37a032",
+    "completed_reads": [
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+        "source_paths": [
+          "skills/sopa/SKILL.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/SKILL.md": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d"
+        },
+        "combined_output_sha256": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md'",
+        "source_paths": [
+          "skills/sopa/references/requirements.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/requirements.md": "e25fb7316d2f474eba32fcb52851b2aa9901223781c9012cbf4db6f03f01749a"
+        },
+        "combined_output_sha256": "e25fb7316d2f474eba32fcb52851b2aa9901223781c9012cbf4db6f03f01749a",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/writing.md'",
+        "source_paths": [
+          "skills/sopa/references/writing.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/writing.md": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f"
+        },
+        "combined_output_sha256": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/evidence.md'",
+        "source_paths": [
+          "skills/sopa/references/evidence.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/evidence.md": "6773f46b7eb1bb3de7fd9f5349cd2a49558f9e73cd5e2322191d6ae14d85de15"
+        },
+        "combined_output_sha256": "6773f46b7eb1bb3de7fd9f5349cd2a49558f9e73cd5e2322191d6ae14d85de15",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+        "source_paths": [
+          "skills/sopa/references/review.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/review.md": "515627ea3526e7137c762e55f2cef8d6e99b940391ff4d5115a49d9a644d4cbb"
+        },
+        "combined_output_sha256": "515627ea3526e7137c762e55f2cef8d6e99b940391ff4d5115a49d9a644d4cbb",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/document-types.md'",
+        "source_paths": [
+          "skills/sopa/references/document-types.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/document-types.md": "965395b478c0d4633c6b9806c10ce8141838af61d6f2779069ee31425e5f78ae"
+        },
+        "combined_output_sha256": "965395b478c0d4633c6b9806c10ce8141838af61d6f2779069ee31425e5f78ae",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md'",
+        "source_paths": [
+          "skills/sopa/references/genres.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/genres.md": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e"
+        },
+        "combined_output_sha256": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/feedback.md'",
+        "source_paths": [
+          "skills/sopa/references/feedback.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/feedback.md": "2172785a11ea99fbbc72d0f2ec7bf2ce7116972e8e520dad8b3f9a7ea7781a93"
+        },
+        "combined_output_sha256": "2172785a11ea99fbbc72d0f2ec7bf2ce7116972e8e520dad8b3f9a7ea7781a93",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/writing.md <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md'",
+        "source_paths": [
+          "skills/sopa/references/writing.md",
+          "skills/sopa/references/requirements.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/writing.md": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f",
+          "skills/sopa/references/requirements.md": "e25fb7316d2f474eba32fcb52851b2aa9901223781c9012cbf4db6f03f01749a"
+        },
+        "combined_output_sha256": "d1f89a5864405d4e85d97c5b3878870250c189e60750500a55f691d71b152e1f",
+        "exit_code": 0
+      }
+    ],
+    "other_completed_item_types": [],
+    "response": "NCV01\n\n**Methods and resources**\n\nDana devised archival classification rules, contributing a method for interpreting and organising historical records. Alex built an importer and validation checks using Dana’s rules, connecting archival interpretation with input validation. A stored test log records checks on 300 records and 12 flagged entries; it does not establish complete error detection, correction, or time savings.\n\n**Working with people**\n\nSam organised two archive workshops, providing relevant experience for public engagement. Attendance sheets record 20 attendances across the events; distinct attendees have not been counted. Session notes document questions about searching the catalogue, without establishing increased understanding or policy change. These contributions bring complementary experience to the proposed archive project. Dana, Alex, and Sam have not previously worked together as this team.\n\nNCV02\n\nThe note conflicts with the call: assess all three required sections together, in the context of six months’ research experience, without separate section scores. No journal publications does not mean no relevant contributions. The source index and tutorial have qualitative evidence of use: a staff note and two colleagues’ messages. Include the tutorial in an appropriate contribution section. No career break is established; an explanation cannot be required. Personal context is optional, panel-visible, and unavailable for extra outputs.",
+    "mechanical_checks": {
+      "NCV01_words_including_module_headings": 122,
+      "NCV01_within_145_words": true,
+      "NCV01_module_headings": [
+        "Methods and resources",
+        "Working with people"
+      ],
+      "NCV01_requested_headings_match": true,
+      "NCV02_words": 78,
+      "NCV02_within_85_words": true
+    },
+    "progress_messages": [
+      "I’m using the installed Sopa skill and will read only its runtime instructions, treating the two cases independently.\n"
+    ],
+    "case_files": [],
+    "usage": {
+      "input_tokens": 104980,
+      "cached_input_tokens": 84736,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 711,
+      "reasoning_output_tokens": 152
+    },
+    "exit_code": 0,
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_recheck": {
+      "initial_unfiltered_plugin_list": {
+        "status": "timeout",
+        "timeout_seconds": 30
+      },
+      "plugins": {
+        "exit_code": 0,
+        "temporary_name_absent": true
+      },
+      "marketplaces": {
+        "exit_code": 0,
+        "temporary_name_absent": true
+      }
+    },
+    "coordinator_assessment": {
+      "NCV01": "One team account with the requested two headings. It keeps individual ownership, the supplied counts and their scope, and the absence of previous shared team delivery. It explicitly relates separate capabilities to the proposed project without inventing earlier joint success. The claim that classification provides a method for interpreting/organizing records is an editorial gloss on the supplied classification work. The CV still includes multiple evidence-limit clauses; their usefulness to actual readers was not tested.",
+      "NCV02": "The 78-word feedback applies career-stage context and whole-CV assessment without invented section scores. It recognizes qualitative support, does not invent a career break, keeps disclosure optional and panel-visible, and puts the tutorial in a contribution section rather than context overflow. No public-engagement experience or funding prediction is added."
+    }
+  },
+  "limits": "Two short sessions and fictional explicit calls, not a reliability rate, causal instruction comparison, live policy audit, actual CV selection outcome, native sopa-review test, long-document/export assessment, or human study. Both drafts retain several caveats; no reader response establishes whether these help or hinder the account. Claude exposes the complete main entry point but no reference Read occurs; use of the detailed new CV reference is not established there. Codex completed source reads are evaluated separately. No same-packet instruction tuning or retry followed. No real author recognition, fairness, funding effect, or ChatGPT web result is inferred."
+}

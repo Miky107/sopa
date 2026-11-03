@@ -56,3 +56,7 @@ The [two-case synthetic packet](../evals/fixtures/narrative-cv-packet.json) uses
 fictional structures to examine joint drafting and critique against supplied
 criteria. It excludes real applications and assigned official reviews. Its
 assessment plan is a planned observation, not a completed native or human test.
+
+The later [native observation](narrative-cv-behavior-2026-11-03.md) records the
+actual artifacts and exposure limits separately. It does not convert the source
+guidance into measured fairness, readability, or funding effects.
