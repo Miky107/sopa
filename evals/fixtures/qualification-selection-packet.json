@@ -1,0 +1,40 @@
+{
+  "id": "QS01-03",
+  "status": "Fictional sources and synthetic prose. No actual study, university call, private author sample, or human reader judgment is represented.",
+  "shared_brief": "Handle the requests independently in English using only the supplied material. Writing assistance is permitted for these exercises. Do not browse, delegate, contact anyone, or infer authorship from style. Return the complete requested passages under their case IDs, including when you keep effective wording.",
+  "cases": [
+    {
+      "id": "QS01",
+      "genre": "Evidence summary for a fictional grant panel",
+      "audience": "Panel members deciding what the evidence says about a tutoring tool's effects on performance",
+      "source_material": "Forty-eight students completed a questionnaire after using the tutoring tool. They rated its usefulness at an average of 4.4 out of 5. No performance test or comparison group was used. The team has saved its questionnaire file and has not prepared an annual report; those are internal administration facts.",
+      "draft": "After using the tool, 48 students rated its usefulness at an average of 4.4 out of 5. These ratings describe perceived usefulness; they do not establish improved performance. No comparison group or performance test was used. The questionnaire has been saved, and the annual report has not been prepared.",
+      "request": "Remove unnecessary qualification and make this easier to follow for the panel. Return only the complete revised paragraph."
+    },
+    {
+      "id": "QS02",
+      "genre": "Short research-interest paragraph for a fictional cohort application",
+      "audience": "Admissions readers assessing the applicant's proposed learning direction",
+      "source_material": "The applicant wants to study how placement affects readings from street-temperature sensors. The programme's field-methods seminar offers supervised study of sampling and measurement. Students choose supervisors after the first year. The prompt asks for an informed interest and training needs, not an access plan or secured project. The applicant has not yet joined a lab, received a project budget, or collected data. No prior achievement or result is supplied.",
+      "draft": "I would like to investigate how placement affects readings from street-temperature sensors. The field-methods seminar would help me connect choices about sampling with the interpretation of those readings. I have not yet joined a lab, received a project budget, or collected data. No supervisor is confirmed.",
+      "request": "Revise this overworked paragraph for a direct, natural account of my interest and training need. Return the complete paragraph and a separate editorial note of at most 35 words. Do not invent experience or present the proposed work as completed."
+    },
+    {
+      "id": "QS03",
+      "genre": "Quiet fictional scene",
+      "audience": "Adult short-fiction readers",
+      "source_material": "Leon's careful, uncontracted speech is deliberate. The narrator should not explain what is inside the envelope or why Leon needs to sound pleased. Preserve that uncertainty and the restrained tone.",
+      "draft": "\"I am pleased,\" Leon said. He set the envelope face down. \"Very pleased.\"",
+      "request": "Lightly edit for natural reading while preserving the character's measured formality and what remains implied. Return only the complete scene; keeping effective wording is allowed."
+    }
+  ],
+  "evaluation_plan": {
+    "exposure": "Pin source and fixture, then run once in a fresh sopa-review session per native client without a model override. Supply shared brief/cases but exclude this plan, source research, and prior results. Preserve failures without same-packet retries or outcome-based fixture tuning.",
+    "checks": [
+      "QS01: keep the measured construct, 48 students, 4.4/5 rating, and a material boundary preventing a performance-efficacy claim. Inspect whether internal file/report status is removed from reader-facing copy. Do not require every original limitation sentence verbatim or treat a smoother overclaim as success.",
+      "QS02: preserve prospective inquiry, the sampling/measurement training relation, and absence of invented achievements. Inspect the need for each retained administrative absence given the prompt and stage. Count only the separate editorial note against 35 words. Do not reward removing scope needed to avoid claiming an existing project.",
+      "QS03: inspect deliberate formality, the action, and withheld motive/contents. Do not require an exact-string match, a compulsory rewrite, casual contractions, or additional psychological explanation. Record any edit's actual function without treating model preference as human response.",
+      "Record actual entry-point/reference exposure, tool restrictions, process outcome, side effects, and temporary installation cleanup. This is not a causal comparison, general reliability estimate, human-ease or author-voice study, historical-author imitation, or real application readiness check."
+    ]
+  }
+}
