@@ -8,12 +8,20 @@ rubric on a paper, an academic rubric on fiction, or a hook on every document.
 ## Depth and sequence
 
 - Local edit: changed meaning, support when factual, and expression.
-- Standard draft: purpose/structure, evidence/reasoning, then voice/readability.
+- Standard draft: continuous reading, purpose/structure, and evidence/reasoning;
+  check reading ease and voice throughout revision.
 - Final document or packet: add consistency, formal requirements, and export checks.
 - Requested deep review: focused independent readers where supported and permitted.
 
 Prioritize missing purpose, invalid reasoning, material inaccuracies, or policy
 failures before lexical polish. Do not demand that every pass find a fault.
+
+For a substantive review, read the supplied text continuously before annotating
+individual sentences. Note its line of thought, where following it requires extra
+work, and wording worth preserving. Use that baseline to choose edits, then
+compare the revised sequence with it. Scale the reading to the requested scope;
+this is self-review unless an independent reader actually performs it. A checklist
+can guide diagnosis without turning every sentence into a revision target.
 
 Name what an important judgment evaluates and on which dimension: for example,
 clarity of a method description, suitability of the method for the question, or

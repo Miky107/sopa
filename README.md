@@ -29,6 +29,7 @@ Use it for papers, essays, applications, proposals, reports, and narrative proje
 | “Prepare my application.” | Current requirements, relevant experience, and the case for this opportunity. |
 | “Review this manuscript.” | Contribution, citations, methods, results, and the scope of its conclusions. |
 | “Does this still sound like me?” | Voice, meaning, and changes to your position or certainty. |
+| “It's correct, but I don't want to keep reading.” | The line of thought, unnecessary reading effort, rhythm, and what gives this audience a reason to continue. |
 
 > **Your ideas and judgments remain yours. Every edit should help you express them.**
 
