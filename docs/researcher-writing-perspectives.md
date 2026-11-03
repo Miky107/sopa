@@ -70,3 +70,7 @@ No source count, polished narrative, model rating, or prestigious byline proves
 that the research is valid or that an application will succeed. The next useful
 validation is an actual text/figure/source consistency task, not another score
 from the model that drafted the prose.
+
+The later [lab feedback comparison](lab-feedback-and-style-research.md) adds
+researcher-described revision routines and public teaching alternatives. It
+distinguishes those examples from adopted revisions or measured reader benefit.

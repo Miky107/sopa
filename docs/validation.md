@@ -695,3 +695,11 @@ were extracted; the one-page commitment PDF was extracted and rendered for
 inspection. No form was completed or signed, no portal or individual capacity
 verified, and no native writing or human-reader trial conducted. Existing runtime
 criteria already cover the transferable distinctions; no version changed.
+
+## Lab feedback and teaching revisions: version 0.4.15 unchanged
+
+The [lab feedback comparison](lab-feedback-and-style-research.md) inspects
+selected researcher-authored guidance, including original/comment/alternative
+teaching passages. No underlying student revision history, response study,
+book, script, or embedded video was audited. No native trial or independent
+reader result was added, and no personal house style became a runtime rule.
