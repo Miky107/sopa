@@ -68,6 +68,24 @@ This is an additional public feedback case, separate from the eleven ARIES
 relationships. The final article is not evidence of the original submitted text,
 and publication does not establish that a particular edit caused acceptance.
 
+## Reader ratings and authorship labels in poetry
+
+[Porter and Machery (2024)](https://doi.org/10.1038/s41598-024-76900-1)
+studied US Prolific samples of 1,634 and 696 participants. The first compared
+100 poems from ten human poets and GPT-3.5 generations; the second rated a
+ten-poem subset under randomized authorship labels. Non-expert ratings favored
+AI poems on several dimensions, while human labels raised evaluations. These
+were judgments, not objective comprehension or reading-time tests. Accessibility
+as the explanation remains an author interpretation; nonsignificant originality
+differences do not establish equivalence.
+
+Methods, results, and discussion were read from the
+[Notre Dame-hosted article PDF](https://pls.nd.edu/assets/610943/ai_poetry.pdf).
+Publisher access redirected, PMC showed a browser challenge, and direct downloading
+returned 403. Chosen English poems, few rating stimuli, and the historical model
+constrain transfer. No data/code reproduction or figure audit was performed.
+These findings do not establish universal preferences or detection from clarity.
+
 ## Consequences for editorial work
 
 Treat ease as its own criterion, alongside reasoning, correctness, and voice.

@@ -60,6 +60,23 @@ The existing runtime already handles these distinctions. These sources add
 counterexamples and scope, without new institution-specific switches or an
 assumption that a more detailed or more promotional essay is always stronger.
 
+## Complementary statements and operation-specific authorship
+
+Further official sources inspected on 3 November 2026 UTC:
+
+| Source and inspected scope | Consequential distinction | Boundary |
+| --- | --- | --- |
+| [Michigan Rackham statements/CV](https://rackham.umich.edu/admissions/applying/statements-curriculum-vitae-resume/), complete substantive instructions | Academic preparation/goals/fit, a separate 500-word personal journey, and a CV have complementary jobs. Academic-statement length is program-specific; the page gives document-header/margin instructions. | Do not transfer the personal cap to the academic statement, duplicate the same essay, or manufacture adversity. The general page does not establish every track's current requirements. |
+| [Rackham GenAI guidance](https://rackham.umich.edu/admissions/applying/guidance-and-policies-related-to-use-of-genai-for-rackham-applicants/), substantive guidance and attestation sections | Permits application-process guidance, grammar/spelling review, and assistance with translation of words/phrases. Excludes AI outlines, substantive drafting/prose replacement, and substantial translation. Requires applicant sole authorship. | Check permissions before planning, not only before final prose. An AI-use disclosure does not make a restricted operation compliant. No real essay was outlined, drafted, translated, signed, or submitted here. |
+| [Rackham holistic review](https://rackham.umich.edu/faculty-and-staff/resources-for-directors/holistic-admissions/holistic-admissions-best-practices/), review categories and selected program examples | Describes full-file indicators of preparation, research potential, and persistence rather than one universal numerical ranking. Examples emphasize different material in Applied Physics, Creative Writing, EEB, and PIBS. | These are institutional explanations, not a measured acceptance formula or exemption from formal eligibility. Listed background information is not a mandate to collect sensitive details; the cited outcome literature was not audited. |
+| [Northwestern TGS essays](https://www.tgs.northwestern.edu/admission/application-procedures/application-requirements/essays.html), both substantive prompts | Requires distinct academic and personal statements, with respective stated ranges of 500–1000 and 125–250 words. Research-focused applicants address scholarly questions and aligned faculty. | Follow the actual prompt rather than imposing a universal name quota or trauma narrative. Optional topics within a required personal statement are not all compulsory subquestions. |
+| [Northwestern Kellogg–Economics dual applications](https://www.tgs.northwestern.edu/admission/application-procedures/help-applicants/dual-application-help-page.html), route, statements, and FAQ | One personal statement and one academic statement serve a specified first-/second-choice route; additional second-choice rationale is included in the same academic file. Secondary review is conditional and space-dependent. | Do not automatically generate two independent packets or promise simultaneous offers. The page varies between last-page and 1–2-page addition wording; exact pagination requires clarification. It identifies a December 2026 deadline, not every Northwestern program. |
+
+Public HTML sections were retrieved directly. No authenticated application,
+attestation interface, committee decision, or independent reader was inspected.
+The Northwestern essays page alone did not establish a full AI-assistance policy.
+General page headings and copyright years do not date every program rule.
+
 ## Access limits and excluded leads
 
 - Imperial Materials and Bioengineering public-page fetches returned 403. Indexed
