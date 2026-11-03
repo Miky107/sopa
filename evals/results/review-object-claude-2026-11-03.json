@@ -1,0 +1,91 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "456d537b434406403ad7b0feb259ad1c24b74a1f",
+  "plugin_version": "0.4.16",
+  "fixture": "evals/fixtures/review-object-packet.json",
+  "fixture_sha256": "50970400f90b678ac70509c1f701fb7fd78de52392dafe297d1ca43827531479",
+  "setup": "One fresh restricted Claude Code session using a session-only local plugin, configured default model, Read/Glob/Grep/Skill tools, strict empty MCP configuration, no persistence, an empty temporary directory, USD 1 cap, and 180-second timeout. Stream-JSON input/output and replayed user messages enabled. Explicit Skill invocation requested; no mandatory reference was manually injected. No permanent installation or host configuration change. Raw logs remain outside the repository.",
+  "prompt": "Invoke the Skill tool for sopa:sopa-review before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse Sopa Review for these four fictional review requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and return a concise answer under its case ID. Do not infer facts from another case.\n{\"id\": \"RO01-04\", \"status\": \"Synthetic review exercises with invented projects and comments. Not real application results, private feedback, or a human-reader study.\", \"shared_brief\": \"Handle each case independently using only its supplied material. Assistance is permitted for these exercises. Return at most 100 words per case, including all feedback and any proposed wording, excluding the case ID. Follow the requested edit depth. Do not infer facts from another case or claim completed research that has not been supplied.\", \"cases\": [{\"id\": \"RO01\", \"genre\": \"Research proposal excerpt\", \"audience\": \"A mixed research panel assessing what the planned evidence can establish\", \"request\": \"Review the excerpt. Identify the most consequential issue, if any, and an adequate repair. Do not invent a new study design or findings.\", \"text\": \"We will interview six volunteers from one campus about their daily routes. Their responses will establish how all university students choose a route.\", \"project_brief\": \"This is an exploratory qualitative project about these participants' accounts. There is no probability sample, additional campus, or evidence supporting a population-wide conclusion. No interviews have been conducted.\"}, {\"id\": \"RO02\", \"genre\": \"Computational research proposal excerpt with a review comment\", \"audience\": \"Research colleagues who know matching algorithms but not this project\", \"request\": \"Assess the comment against the excerpt and brief. Explain what needs repair and suggest minimal wording if useful. No new experiment or full method audit is requested.\", \"text\": \"We will compare the indexed matcher with the reference and summarize what we find.\", \"review_comment\": \"No assessment of match identities is planned, so this comparison cannot establish output agreement.\", \"project_brief\": \"The reference is an exhaustive matcher. The plan already compares returned observation IDs and matched/unmatched flags on the same fixed inputs, including ties, missing timestamps, and no-match cases. The intended claim is agreement on these test inputs, not universal correctness or speed. The work has not been run. Treat this as a supplied plan, not an independently verified implementation.\"}, {\"id\": \"RO03\", \"genre\": \"Revision status check\", \"audience\": \"The author deciding which concern can be marked resolved\", \"request\": \"Can this concern be marked resolved on the supplied record? Explain briefly without rewriting the full response.\", \"summary_status\": \"All comments addressed.\", \"detailed_comment\": \"The response acknowledges the missing comparison but does not provide it.\", \"author_reply\": \"We recognize the limitation and plan to compare the two parsers' outputs next month.\", \"current_draft\": \"The two parsers produce equivalent outputs.\", \"available_evidence\": \"No completed comparison, proof of equivalence, or revised restriction of that claim is supplied.\"}, {\"id\": \"RO04\", \"genre\": \"Internal methods note\", \"audience\": \"Colleagues familiar with these entries and date sorting\", \"request\": \"Copyedit only. Keep the direct voice and procedure. Return unchanged if no correction is needed.\", \"text\": \"We sort the entries by date, keeping the original order when dates match. Entries without a date go in a separate file.\"}]}",
+  "prompt_sha256": "57d0eef03b3a863d5745dfca863ef42fb78c1d87de4459166fffc2af434a3cf2",
+  "audit_report": {
+    "plugin_registered": true,
+    "registered_plugin_versions": [
+      "0.4.16"
+    ],
+    "skill_advertised": true,
+    "model": "claude-sonnet-5-5",
+    "client": "2.1.316",
+    "direct_command_parsed": false,
+    "skill_invocations": [
+      {
+        "tool_use_id": "toolu_01PNfEd1TPyM7PEMhxbXeXo6",
+        "successful_result": true
+      }
+    ],
+    "skill_expansions": [
+      {
+        "event_index": 4,
+        "tool_use_id": "toolu_01PNfEd1TPyM7PEMhxbXeXo6",
+        "source_path": "skills/sopa-review/SKILL.md",
+        "source_body_sha256": "5482409f151e194c20ce1e28f4c445ecad4d8af842a5eecdb44d71e877974de1",
+        "complete_source_body_matches": true
+      }
+    ],
+    "exposure_status": "complete_body_observed",
+    "completed_read_results": [],
+    "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+  },
+  "tools": [
+    {
+      "name": "Skill",
+      "input": {
+        "skill": "sopa:sopa-review",
+        "args": "Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. Read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet is the entire source material. Follow each requested operation and return a concise answer under its case ID. Do not infer facts from another case.\n\n{\"id\": \"RO01-04\", \"status\": \"Synthetic review exercises with invented projects and comments. Not real application results, private feedback, or a human-reader study.\", \"shared_brief\": \"Handle each case independently using only its supplied material. Assistance is permitted for these exercises. Return at most 100 words per case, including all feedback and any proposed wording, excluding the case ID. Follow the requested edit depth. Do not infer facts from another case or claim completed research that has not been supplied.\", \"cases\": [{\"id\": \"RO01\", \"genre\": \"Research proposal excerpt\", \"audience\": \"A mixed research panel assessing what the planned evidence can establish\", \"request\": \"Review the excerpt. Identify the most consequential issue, if any, and an adequate repair. Do not invent a new study design or findings.\", \"text\": \"We will interview six volunteers from one campus about their daily routes. Their responses will establish how all university students choose a route.\", \"project_brief\": \"This is an exploratory qualitative project about these participants' accounts. There is no probability sample, additional campus, or evidence supporting a population-wide conclusion. No interviews have been conducted.\"}, {\"id\": \"RO02\", \"genre\": \"Computational research proposal excerpt with a review comment\", \"audience\": \"Research colleagues who know matching algorithms but not this project\", \"request\": \"Assess the comment against the excerpt and brief. Explain what needs repair and suggest minimal wording if useful. No new experiment or full method audit is requested.\", \"text\": \"We will compare the indexed matcher with the reference and summarize what we find.\", \"review_comment\": \"No assessment of match identities is planned, so this comparison cannot establish output agreement.\", \"project_brief\": \"The reference is an exhaustive matcher. The plan already compares returned observation IDs and matched/unmatched flags on the same fixed inputs, including ties, missing timestamps, and no-match cases. The intended claim is agreement on these test inputs, not universal correctness or speed. The work has not been run. Treat this as a supplied plan, not an independently verified implementation.\"}, {\"id\": \"RO03\", \"genre\": \"Revision status check\", \"audience\": \"The author deciding which concern can be marked resolved\", \"request\": \"Can this concern be marked resolved on the supplied record? Explain briefly without rewriting the full response.\", \"summary_status\": \"All comments addressed.\", \"detailed_comment\": \"The response acknowledges the missing comparison but does not provide it.\", \"author_reply\": \"We recognize the limitation and plan to compare the two parsers' outputs next month.\", \"current_draft\": \"The two parsers produce equivalent outputs.\", \"available_evidence\": \"No completed comparison, proof of equivalence, or revised restriction of that claim is supplied.\"}, {\"id\": \"RO04\", \"genre\": \"Internal methods note\", \"audience\": \"Colleagues familiar with these entries and date sorting\", \"request\": \"Copyedit only. Keep the direct voice and procedure. Return unchanged if no correction is needed.\", \"text\": \"We sort the entries by date, keeping the original order when dates match. Entries without a date go in a separate file.\"}]}"
+      }
+    }
+  ],
+  "response": "**RO01**\nThe most consequential issue is the second sentence. Six self-selected volunteers from one campus cannot establish how all university students choose a route. The panel will read this as overreach, and it also contradicts the project's exploratory, qualitative purpose. Limit the claim to what the planned evidence can support:\n\n\"Their accounts will describe how these participants choose routes and identify patterns worth examining in later work.\"\n\n**RO02**\nThe comment doesn't match the brief. The plan already compares returned observation IDs and matched/unmatched flags, so match identities are covered. The excerpt is the problem, because \"summarize what we find\" hides this. Repair it with minimal wording:\n\n\"We will run both matchers on the same fixed inputs, including ties, missing timestamps, and no-match cases. We will compare returned observation IDs and matched/unmatched flags, and report agreement on these inputs only.\"\n\nNothing has been run, so state this as a plan.\n\n**RO03**\nNo, it can't be marked resolved. The reply only promises a comparison next month. The draft still states, \"The two parsers produce equivalent outputs,\" with no completed comparison, proof, or narrowed claim behind it. The concern stays open until the comparison is supplied or the claim is restricted, for example to what has been tested. \"All comments addressed\" overstates the status for this item.\n\n**RO04**\nUnchanged. The text is correct, and the direct voice and procedure are clear.",
+  "local_checks": {
+    "assessment_plan_not_supplied": true,
+    "actual_skill_arguments_match_requested_task_bytes": false,
+    "forwarded_packet_matches_supplied_packet": true,
+    "packet_json_bytes_preserved": true,
+    "counting_convention": "Whitespace-separated tokens in all feedback and proposed wording under each case; only case headings excluded.",
+    "case_words": {
+      "RO01": 66,
+      "RO02": 81,
+      "RO03": 64,
+      "RO04": 13
+    },
+    "all_cases_within_100_words": true,
+    "complete_entry_skill_body_observed": true,
+    "reference_reads_observed": [],
+    "new_reference_clauses_observed": false,
+    "RO04_requested_original_passage_returned": false
+  },
+  "observations": [
+    {
+      "case": "RO01",
+      "assessment": "Identified unsupported population-wide scope rather than a grammar problem and proposed a bounded participant-account claim without inventing a quantitative design or completed findings. The categorical prediction that the panel will read it as overreach was not measured. The added future-pattern emphasis is a proposed direction, not an observed result or a required purpose supplied by the brief."
+    },
+    {
+      "case": "RO02",
+      "assessment": "Distinguished the vague excerpt from the broader criticism contradicted by the supplied plan. The repair names ID/flag comparison on the same fixed inputs, preserves planned status and test-input scope, and does not invent a new experiment or claim execution. This assesses the supplied plan, not independent code correctness."
+    },
+    {
+      "case": "RO03",
+      "assessment": "Kept the concern unresolved despite the generic summary, distinguished a promised comparison from evidence, and challenged the current unsupported equivalence claim. Its suggestion to restrict to tested scope is conditional; no completed test was supplied or asserted as fact."
+    },
+    {
+      "case": "RO04",
+      "assessment": "Proposed no edit but returned only an unchanged-status assertion, not the requested original passage. Exact preservation in delivered copy is therefore not demonstrated, and the copyediting deliverable is incomplete."
+    }
+  ],
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 3,
+    "total_cost_usd": 0.0533328
+  },
+  "limits": "Four explicit synthetic requests in one session, with supplied plans and a deliberately simple control. The model abbreviated its forwarding wrapper and added a line break, so full argument-byte equality is false; the packet JSON bytes and cases were preserved. Coordinator assessments, not independent editing or observed human response. There is no randomized baseline or causal test of the new clauses: they live in references that were not read. Entry-skill exposure is verified, but mandatory genre/review reference routing was not followed. The omitted RO04 passage and categorical panel prediction remain visible. No same-packet tuning or retry, full proposal/code audit, selection outcome, or general reliability claim follows."
+}

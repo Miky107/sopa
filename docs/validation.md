@@ -738,3 +738,11 @@ builds pass. Claude's default plugin validation passes while reporting a missing
 license as a public-directory submission gate and a raster listing-icon warning.
 That is not directory-profile approval; the private repository marketplace and
 existing soup SVG are separate from public-directory submission requirements.
+
+The [native review-object observation](review-object-behavior-2026-11-03.md)
+exposes the complete review entry point and preserves the four supplied cases
+when forwarded. It identifies scope/description/status distinctions within all
+length limits, but reads no references and omits the requested unchanged passage
+in the control. A categorical panel-reaction prediction is also unmeasured.
+These failures remain in the exact record; the response does not establish use
+or benefit of the new reference clauses. No same-case retry or tuning followed.
