@@ -852,3 +852,12 @@ original review history, varied self-reported practices from causal productivity
 evidence, and vendor diagnostics from reader measurements. Source hashes and
 uninspected material remain explicit. Existing runtime criteria already cover the
 transferable checks; no new native/human test or version change is claimed.
+
+## Francophone research-writing materials
+
+The [source comparison](francophone-writing-research.md) inspects selected
+French-language Basel, Geneva, and Toulouse guidance plus a blank evaluation
+form's XML. Rendered PDF pages confirm selected argument/criteria and transcript
+conventions. Edition scope, a form/guide tension, uninspected governing rules,
+and a rate-limited discovery lead remain explicit. The source pass is not an
+observed student revision, verified grading outcome, or native-client trial.
