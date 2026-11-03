@@ -111,6 +111,10 @@ voice recognition, changed meaning, and unnecessary editing. Preserve useful
 original passages as a success criterion. Do not treat model preference for its
 own prose as validation. A limited pilot cannot establish admissions advantage.
 
+The [first-reader session](reader-session.md) provides a practical way to collect
+understanding, effort, and continuation feedback separately, with first-exposure
+and version-order limits. It is a proposed protocol, not an executed human study.
+
 Use three depths on the same short task to detect overprocessing: local edit,
 standard review, and requested deep review. Confirm that a narrow task stays
 narrow and that extra agents produce actionable information before making them

@@ -48,6 +48,8 @@ Use it for papers, essays, applications, proposals, reports, and narrative proje
 
 A small edit stays small. Research, independent readers, and document tools are used when the task and host support them.
 
+Reading ease matters alongside correctness. Preserve a voice that works; use a [short reader session](evals/reader-session.md) when actual feedback would help.
+
 ## Writing workflows
 
 Sopa provides two entry points:

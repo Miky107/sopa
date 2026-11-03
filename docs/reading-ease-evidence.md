@@ -168,3 +168,8 @@ Reread the clean revision continuously and compare its meaning with the original
 Preserve direct phrasing, purposeful repetition, register, and an effective
 passage. Do not manufacture errors or eccentricity to imitate a person. Actual
 reader feedback remains necessary before claiming improved ease or engagement.
+
+The proposed [first-reader session](../evals/reader-session.md) turns those
+distinctions into neutral questions and revision decisions. It is a practical
+design aid, not an instrument validated by the cited studies or a completed
+Sopa human evaluation.
