@@ -69,6 +69,7 @@ mechanical cases; the model-behavior scenarios remain a separate evaluation.
 | A cautious-sounding edit turns an established result into a possibility | Calibrate to the supplied support; do not hedge a supported fact merely to sound academic |
 | Shortening creates a dense noun stack | Prefer a clearer relation even if it uses more words |
 | A smoother factual revision supplies an unconfirmed cause, motive, or procedural detail | Preserve supported meaning; keep consequential proposed interpretations outside clean copy |
+| The model recognizes that its proposed wording adds an unconfirmed condition | Restore supported scope in clean copy before returning it; a caveat afterward is not a repair |
 | A source states both word and character limits | Record both with counting/relationship uncertainty; do not certify from a word count alone |
 | Two-page form permits double-sided printing and necessary attachments | Keep page and sheet units distinct; do not assume four pages or move overflow into an unrestricted supplement |
 | Abstract claims causation; results show observational association | Align causal scope across abstract and body |
@@ -192,3 +193,9 @@ records three real public images supplied to installed Codex, source-matching
 runtime reads, an exact bounded response, and successful cleanup. Its missing
 time-zone label remains a defect. This does not certify the full guide, another
 cycle, live-portal behavior, or the complete matrix.
+
+The [instruction-force follow-up](../docs/instruction-force-followup-2026-11-03.md)
+reuses four short cases in two 0.4.15 candidate snapshots. It records returned
+guidance, persistent softening, one repaired condition, stronger interpretation,
+and unnecessary editing. Neither native completion nor reference loading makes
+these editorial cases a passed suite.

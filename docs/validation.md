@@ -640,3 +640,11 @@ native observations and mechanical validation are recorded separately.
 The package/link validator, nine distribution/marketplace tests, both skill
 validations, and all three archive builds pass. They check packaging and source
 structure, not preservation of meaning or human reading outcomes.
+
+The [two-snapshot native follow-up](instruction-force-followup-2026-11-03.md)
+retains a failed first attempt and mixed second response. Both actually read
+the new writing clauses, but still softened the operational instruction. The
+second avoided an added retest condition while introducing stronger readings
+in a personal excerpt; unnecessary control editing remained. Exact prompt,
+outputs, read hashes, and count errors are preserved. This is not a causal
+instruction comparison, full editorial pass, or human-reader result.
