@@ -15,6 +15,13 @@ rubric on a paper, an academic rubric on fiction, or a hook on every document.
 Prioritize missing purpose, invalid reasoning, material inaccuracies, or policy
 failures before lexical polish. Do not demand that every pass find a fault.
 
+Name what an important judgment evaluates and on which dimension: for example,
+clarity of a method description, suitability of the method for the question, or
+evidence that execution occurred. An unclear explanation can warrant a description
+repair without establishing unsound underlying work. Conversely, a fluent account
+can reveal a substantive flaw. Choose the repair for the demonstrated problem;
+do not substitute more polished wording for missing evidence or valid reasoning.
+
 For an excerpt, distinguish what is absent from the visible passage from what is
 missing from the complete document. Evaluate the supplied brief and source facts
 as provided, recording their provenance; an inline brief is not absent merely

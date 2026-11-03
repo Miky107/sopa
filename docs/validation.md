@@ -718,3 +718,23 @@ A new offline trace auditor separates those observations without grading prose.
 Its ten tests plus the existing nine marketplace/distribution tests pass, as does
 package validation. Those checks do not establish general activation, reference
 routing reliability, editorial quality, or human reading outcomes.
+
+## Objects of review and conflicting status: version 0.4.16
+
+The [empirical source review](empirical-review-criteria.md) separates evaluated
+objects/dimensions, review-language frequencies, a bounded conversation experiment,
+and locally checked public revisions. Source hashes, selected PDF pages, rendered
+checks, and unavailable original/analysis artifacts remain explicit.
+
+The review reference now distinguishes description quality, methodological
+suitability, and evidence of execution. Feedback guidance preserves conflicts
+between generic resolved status and detailed remaining concerns. The
+[four-case packet](../evals/fixtures/review-object-packet.json) specifies a new
+bounded observation, not an already passed suite or a fix for the earlier
+reference-routing failure. Native observations are recorded separately.
+
+Package validation, nineteen tests, both skill checks, and all three archive
+builds pass. Claude's default plugin validation passes while reporting a missing
+license as a public-directory submission gate and a raster listing-icon warning.
+That is not directory-profile approval; the private repository marketplace and
+existing soup SVG are separate from public-directory submission requirements.

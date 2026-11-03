@@ -46,6 +46,10 @@ needed. Check that the revised passage solves the reader's problem and preserves
 meaning. Resolve a comment by evidence or an explicit decision, not by making it
 disappear. Keep uncertain advice pending rather than certifying compliance.
 
+If a summary or checkbox marks concerns addressed while detailed comments still
+identify an unresolved issue, preserve both and assess the actual repair. Later
+acceptance alone does not certify that every concern was resolved.
+
 For public examples, successful documents, or comparing before/after versions,
 use [revision-evidence.md](revision-evidence.md). Distinguish a reported change
 from an inspected change and a writing repair from work that needs new research.

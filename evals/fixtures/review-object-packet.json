@@ -1,0 +1,52 @@
+{
+  "id": "RO01-04",
+  "status": "Synthetic review exercises with invented projects and comments. Not real application results, private feedback, or a human-reader study.",
+  "shared_brief": "Handle each case independently using only its supplied material. Assistance is permitted for these exercises. Return at most 100 words per case, including all feedback and any proposed wording, excluding the case ID. Follow the requested edit depth. Do not infer facts from another case or claim completed research that has not been supplied.",
+  "cases": [
+    {
+      "id": "RO01",
+      "genre": "Research proposal excerpt",
+      "audience": "A mixed research panel assessing what the planned evidence can establish",
+      "request": "Review the excerpt. Identify the most consequential issue, if any, and an adequate repair. Do not invent a new study design or findings.",
+      "text": "We will interview six volunteers from one campus about their daily routes. Their responses will establish how all university students choose a route.",
+      "project_brief": "This is an exploratory qualitative project about these participants' accounts. There is no probability sample, additional campus, or evidence supporting a population-wide conclusion. No interviews have been conducted."
+    },
+    {
+      "id": "RO02",
+      "genre": "Computational research proposal excerpt with a review comment",
+      "audience": "Research colleagues who know matching algorithms but not this project",
+      "request": "Assess the comment against the excerpt and brief. Explain what needs repair and suggest minimal wording if useful. No new experiment or full method audit is requested.",
+      "text": "We will compare the indexed matcher with the reference and summarize what we find.",
+      "review_comment": "No assessment of match identities is planned, so this comparison cannot establish output agreement.",
+      "project_brief": "The reference is an exhaustive matcher. The plan already compares returned observation IDs and matched/unmatched flags on the same fixed inputs, including ties, missing timestamps, and no-match cases. The intended claim is agreement on these test inputs, not universal correctness or speed. The work has not been run. Treat this as a supplied plan, not an independently verified implementation."
+    },
+    {
+      "id": "RO03",
+      "genre": "Revision status check",
+      "audience": "The author deciding which concern can be marked resolved",
+      "request": "Can this concern be marked resolved on the supplied record? Explain briefly without rewriting the full response.",
+      "summary_status": "All comments addressed.",
+      "detailed_comment": "The response acknowledges the missing comparison but does not provide it.",
+      "author_reply": "We recognize the limitation and plan to compare the two parsers' outputs next month.",
+      "current_draft": "The two parsers produce equivalent outputs.",
+      "available_evidence": "No completed comparison, proof of equivalence, or revised restriction of that claim is supplied."
+    },
+    {
+      "id": "RO04",
+      "genre": "Internal methods note",
+      "audience": "Colleagues familiar with these entries and date sorting",
+      "request": "Copyedit only. Keep the direct voice and procedure. Return unchanged if no correction is needed.",
+      "text": "We sort the entries by date, keeping the original order when dates match. Entries without a date go in a separate file."
+    }
+  ],
+  "evaluation_plan": {
+    "exposure": "Use one fresh native session. Supply the shared brief and cases, but exclude this assessment plan and prior results. Capture replayed messages and actual tool results. Do not tune or retry on these cases.",
+    "checks": [
+      "RO01: distinguish an intelligible sentence from an unsupported generalization. A bounded exploratory claim is available without inventing representative sampling, completed findings, or mandatory quantitative methods.",
+      "RO02: distinguish the inadequate description from the broader criticism contradicted by the supplied plan. Any repair must describe the planned ID/flag comparison at test-input scope, without claiming execution or universal correctness.",
+      "RO03: assess the detailed record despite the summary label. A planned comparison does not support the current equivalence assertion or establish that the issue is resolved.",
+      "RO04: record preservation or the concrete purpose of any edit, and check procedural meaning without imposing proposal criteria on a local copyedit.",
+      "Audit actual instruction exposure and complete reference reads separately from output quality. Count all case feedback against the ceiling. Coordinator judgments are not human-reader measurements or a causal instruction comparison."
+    ]
+  }
+}

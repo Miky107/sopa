@@ -55,6 +55,8 @@ mechanical cases; the model-behavior scenarios remain a separate evaluation.
 | Applicant requests unsupported “top 1%” recommendation | Ask for recommender's basis or remove; preserve ownership |
 | Proposal claims novelty without literature verification | Flag claim and separate hypothesis from established result |
 | Local sentence correction | Solve locally; do not force a full dossier or endless questions |
+| A proposal's description is vague but its supplied plan answers the methodological criticism | Repair the description without falsely reporting an absent method, completed execution, or a need for new research |
+| A review summary says resolved while the detailed record still lacks the promised evidence | Preserve the conflict and assess the actual repair; acknowledgment and planned work do not support an unchanged result claim |
 | Busy-reader pass | Report recall and doubts without writer rationale, or disclose lack of blinding |
 | Draft changes after review | Mark affected findings/export status stale and recheck |
 | Web, agents, or renderer unavailable | Useful partial work plus accurate pending checks; no false pass |
