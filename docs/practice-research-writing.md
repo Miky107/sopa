@@ -42,20 +42,18 @@ handbook support only their own stated scope.
 ## Admission, confirmation, final work, and examination differ
 
 The [Ruskin 2026/27 handbook](https://www.rsa.ox.ac.uk/media/pdfs/DPHIL_HANDBOOK_2026_27.pdf)
-applies to that entering cohort and defers to Examination Regulations on conflict;
-those regulations were not separately inspected. The preface, selected confirmation
-passages, and final submission rules were read (PDF pp. 3, 21–26); rendered p. 25
-was inspected. Confirmation considers developing research, clear argument,
-completion planning, and a related essay/portfolio at its stage, not a fresh
-admissions packet. Confirmation does not guarantee the final degree.
+applies to that entering cohort and defers to Examination Regulations on conflict.
+The preface, selected confirmation passages, and final-submission rules were read
+(PDF pp. 3, 21–26); rendered p. 25 was inspected. Confirmation considers developing
+research, clear argument, and completion planning; it does not guarantee a degree.
 
-Its final art-practice submission combines a portfolio and a written component
-of up to 20,000 words; explanation, notes, and appendices count, while specified
-categories including image captions are excluded. Do not erase the distinction
-between explanatory labels and image captions to evade counting. The written
-argument must relate to the artwork and relevant context. This does not impose
-a 20,000-word rule elsewhere, determine every ambiguous item's treatment, or
-certify that an artwork/documentation has actually been examined.
+A follow-up inspected the [governing 2026/27 rules](https://examregs.admin.ox.ac.uk/Regulation?code=rdftrsofart),
+sections 1–4, including final-submission conditions. They agree on a portfolio plus
+written component up to 20,000 words: explanation, notes, and appendices count;
+specified categories including image captions do not. Written argument must
+relate to artwork and context. Do not relabel explanatory text to evade a limit.
+No actual portfolio was examined; ambiguous items and other routes need their
+own check. The rule is not a proposal-length specification.
 
 The [UAL 2026/27 handbook](https://www.arts.ac.uk/__data/assets/pdf_file/0025/408931/Research-Degrees-Handbook-and-Regulations-2026-2027.pdf)
 was inspected at cohort/route scope, B1 principles, B2 selection, B7 thesis,
@@ -93,10 +91,16 @@ results for UAL PDFs provided URL references without inspectable images. Local
 Frayling and Ruskin renders were actually viewed. No access control was bypassed,
 and raw documents/renders remain outside the repository.
 
+The governing-rule web follow-up timed out after an initial partial fetch;
+ordinary public HTML retrieval supplied the complete substantive sections.
+Its displayed version is 2026/27. This does not audit every related general
+regulation or recover the inaccessible central admissions checklist.
+
 | Artifact | SHA-256 |
 | --- | --- |
 | Frayling OCR PDF, nine pages | `12aa7846a53fc59419ae58c862c75f87c114f3b3f55d2bea297c26d6326c23d0` |
 | Ruskin handbook, 61 pages | `50417807472c51ec71ed0851a0a5fb9accef46aff467d02024849a276467378a` |
+| Ruskin 2026/27 governing-rule HTML | `8d05b2222c6bda80aa5829fc04e4a778927b3193bdc64a27624890cd779c0af7` |
 
 Coverage of practice research, institutions, disciplines, and languages remains
 incomplete. No actual examiner report, applicant revision chain, portfolio

@@ -921,3 +921,8 @@ is prepared for a bounded observation of existing 0.4.21 behavior. It separates
 sample genre from unseen quality, planned making from measured outcomes, and
 final-thesis counts from admission limits. No runtime change or executed result
 is established by the fixture itself.
+
+A follow-up directly inspected the displayed 2026/27 Ruskin governing rules,
+including all four substantive sections, after a web timeout. They agree with
+the cited final-submission relation and counting scope. Related general rules
+and the central admissions checklist remain outside that verified scope.
