@@ -79,3 +79,28 @@ effects here. Deferring experiments to a later manuscript version must not
 override the actual venue's evidential requirements. A clear story cannot establish
 an unsupported result. Its writing-first order and picture prescription remain
 options. No linked recording, original experiment, or cited anecdote was verified.
+
+## Mathematical detail and economical prose
+
+Terence Tao's author-hosted pages on
+[appropriate detail](https://terrytao.wordpress.com/advice-on-writing-papers/give-appropriate-amounts-of-detail/)
+and [accurate results](https://terrytao.wordpress.com/advice-on-writing-papers/describe-the-results-accurately/)
+were read, excluding sidebars/comments. They distinguish what a field's readers
+know from what is merely familiar to the author. Give crucial or obscure
+dependencies enough explanation; routine arguments can be compressed for the
+intended audience. State the limitations of results and unsupported assertions
+honestly. This does not require reproving every standard lemma, converting an
+unproved assertion into evidence, or writing every manuscript in English. The
+Littlewood excerpt is a quotation within the page, not a full textbook inspection.
+
+[Savage and Yeh's 2019 McCarthy column](https://media.nature.com/original/magazine-assets/d41586-019-02918-5/d41586-019-02918-5.pdf)
+was extracted and both pages rendered, distinguishing its continuation from the
+adjacent Illingworth article. It compiles editing advice attributed to McCarthy
+with the authors' own thoughts, rather than presenting a controlled study or
+historical draft pair. Selective emphasis, concrete language, and removing
+redundant explanation are useful leads. Its punctuation, repetition, short-sentence,
+and equation preferences remain contextual; changing a technical term to avoid
+repetition or deleting a necessary qualification can make a paper worse. The
+column itself uses and recommends dashes, which is no authorship diagnostic.
+Its predictions about engagement are practitioner judgments. No underlying edited
+scientific manuscript or readership effect was independently audited.
