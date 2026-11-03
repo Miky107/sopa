@@ -146,3 +146,9 @@ contrasts valid compression with a qualification-losing rewrite in two elementar
 excerpts. The mathematical verdicts were sound; unnecessary expansion advice
 remained. No full proof-review suite, formal verifier, or human reading assessment
 was run.
+
+The [drafting-flow observation](../docs/drafting-flow-behavior-2026-11-03.md)
+records actual writing guidance loading and four short drafting/editing outputs.
+It retains softened instruction, unnecessary splitting, and unsupported
+clarification concerns. It is not a passed naturalness benchmark or a human
+preference result.

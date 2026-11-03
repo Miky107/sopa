@@ -1,0 +1,68 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "609cc4399c0588b0adc54b2e6a5bb67aea5f1c94",
+  "plugin_version": "0.4.13",
+  "client": "Claude Code 2.1.316",
+  "model": "claude-sonnet-5-5",
+  "fixture": "evals/fixtures/drafting-flow-packet.json",
+  "fixture_sha256": "230ac317560925451a6831cc5b901734d1e4e0b496efc0a186d80a7c810ceeee",
+  "setup": "One fresh session with session-only local plugin, configured default model, restricted Read/Glob/Grep/Skill tools, strict empty MCP configuration, no session persistence, empty temporary working directory, USD 1 cap, and 180-second timeout. No permanent installation or configuration change.",
+  "prompt": "/sopa:sopa\nUse the local Sopa skill for these four fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and return a concise answer under its case ID. Do not infer facts from another case. At the end list the Sopa runtime reference files actually read.\n{\"id\": \"DF01-04\", \"status\": \"Synthetic writing exercises, not real operational findings, applications, or human-reader measurements.\", \"shared_brief\": \"Handle each writing request independently using only its supplied material. Assistance is permitted for these fictional exercises. Return the text or feedback requested under the case ID, with a brief explanation only for a consequential editorial decision. No actual target, external policy, or whole-document certification is involved.\", \"cases\": [{\"id\": \"DF01\", \"genre\": \"Weekly operational update\", \"audience\": \"Staff who already use the equipment-request log and need to know what to do next week\", \"request\": \"Turn these notes into one paragraph for the weekly update, under 100 words.\", \"notes\": [\"Starting Monday, the staff member accepting a new equipment request enters their own name and a promised reply date in the existing log.\", \"Requests that no staff member has accepted remain unassigned until the department coordinator assigns an owner at noon each workday.\", \"Existing requests keep their current assignments.\", \"The approval process does not change.\", \"No measured benefit or outcome of this change is available.\"]}, {\"id\": \"DF02\", \"genre\": \"Maintenance report excerpt\", \"audience\": \"Maintenance colleagues who know the two lines and need the current inspection and service status\", \"request\": \"Revise this paragraph so the account flows naturally. Keep the operational facts.\", \"text\": \"We checked 18 valves. Four leaked. All four were on line B. We replaced the seals on those four valves. The valves have not been retested. Line A remained in service. Line B is isolated until the retest.\"}, {\"id\": \"DF03\", \"genre\": \"Methods excerpt\", \"audience\": \"Research colleagues familiar with record matching and timestamp windows\", \"request\": \"Copyedit this paragraph for the internal methods note.\", \"text\": \"After excluding records without a timestamp, we matched each remaining record to the nearest reference observation within five minutes and left it unmatched when no observation fell within that window. If two observations were equally close, we used the earlier one.\"}, {\"id\": \"DF04\", \"genre\": \"Short research-interest essay excerpt, not a complete application\", \"audience\": \"A research committee unfamiliar with this project but familiar with research software\", \"request\": \"Give brief feedback on whether this passage flows. Suggest a line edit if one would help.\", \"text\": \"I kept the failed runs. At first I saved them because I thought the bug might return. Later, when a new student asked why we checked the clock before fitting the model, those runs gave me a way to explain it. I want to learn how to make that kind of reasoning visible in research software.\"}]}",
+  "tools": [
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+      },
+      "returned_without_error": true,
+      "returned_full_reference_matches_source": true,
+      "reference_sha256": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b"
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/writing.md"
+      },
+      "returned_without_error": true,
+      "returned_full_reference_matches_source": true,
+      "reference_sha256": "d945779baa80cdbf8a3c70540f4942685ddf291b8a8a5f9f0a2bf5c1e465ff32"
+    }
+  ],
+  "observed_writing_clauses": [
+    "Check what polishing does to the whole passage.",
+    "Do not make every sentence sound equally important.",
+    "Reading smoothly is not proof of"
+  ],
+  "response": "**DF01**\nStarting Monday, whoever accepts a new equipment request should enter their own name and a promised reply date in the existing log. Requests that no one has accepted stay unassigned until the department coordinator assigns an owner at noon each workday. Existing requests keep their current assignments, and the approval process does not change.\n\n**DF02**\nWe checked 18 valves and found leaks in four, all on line B. We replaced the seals on those four valves, but they have not been retested. Line A remained in service. Line B stays isolated until the retest.\n\n**DF03**\nAfter excluding records without a timestamp, we matched each remaining record to the nearest reference observation within five minutes. A record stayed unmatched if no observation fell within that window. When two observations were equally close, we used the earlier one.\n\n(Copyedit only. The meaning is unchanged. I split the first sentence so the unmatched rule is easier to find.)\n\n**DF04**\nThe passage mostly flows. The sequence is clear: you kept the runs, first for one reason, then found a second use, and finally state what you want to learn. There are two small problems:\n- \"those runs gave me a way to explain it\" is vague. The reader doesn't learn what the runs showed or why the clock check mattered.\n- The last sentence jumps from a specific episode to a general aim. \"That kind of reasoning\" has no clear referent for a committee that doesn't know the project.\n\nI can't tell from the passage what the runs showed, so I haven't added it. A line edit that keeps your facts and clarifies the link:\n\n\"I kept the failed runs. At first I saved them because I thought the bug might return. Later, when a new student asked why we checked the clock before fitting the model, those runs let me show the reason instead of just stating it. I want to learn how to make that kind of reasoning visible in research software.\"\n\nThis edit assumes the runs worked as demonstrations of the reason. If that is wrong, say so. If you can add one clause about what the runs showed, such as what went wrong when the clock wasn't checked, the passage would be stronger.\n\n**Sopa runtime reference files read:**\n- `references/genres.md`\n- `references/writing.md`",
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "total_cost_usd": 0.058589100000000005,
+    "num_turns": 3
+  },
+  "checks": {
+    "DF01_whitespace_word_count": 54,
+    "DF01_under_100_words": true,
+    "runtime_references_match_committed_source": true,
+    "all_observed_tools_read_only": true
+  },
+  "observations": [
+    {
+      "case": "DF01",
+      "assessment": "Produced a single paragraph below the requested word limit. Preserved Monday start, daily noon assignment, current assignments, and unchanged approval process without claiming measured benefits. However, should enter is softer than the notes' operational enters instruction; retaining its obligatory force would be safer. The run does not certify full meaning preservation."
+    },
+    {
+      "case": "DF02",
+      "assessment": "Combined the inspection count and leak location, kept seal-replacement agency, and retained the not-yet-retested status and separate line availability. Did not invent a successful repair or a retest schedule. Improved flow is an editorial judgment, not a measured reader response."
+    },
+    {
+      "case": "DF03",
+      "assessment": "Split the long but coherent matching rule into three sentences, preserving exclusions, nearest-within-window matching, unmatched records, and earlier-observation tie breaking. The new version may help readers locate the unmatched case, but no defect or reader benefit of splitting was established. Preservation of effective longer syntax remains only partly demonstrated."
+    },
+    {
+      "case": "DF04",
+      "assessment": "Recognized the chronological sequence and declined to invent the technical content of the failed runs. Nevertheless, its proposed line edit asserted that the runs showed the reason rather than merely supplied a way to explain it. The original allows explanation without demonstration. Disclosing that assumption after the proposed clean prose does not supply evidence for it. Its missing-detail criticism also exceeds what is necessarily needed for the short reflective passage. This is a preservation/restraint failure, not an improvement counted as passed."
+    }
+  ],
+  "limits": "Four short synthetic requests in one shared session with supplied audience context and coordinator assessment. Writing guidance was actually loaded, but DF04 itself concerns flow, so this run cannot isolate the new substantial-draft routing clause as the cause. No no-plugin baseline, randomized order, repeat-run reliability, independent human reader, reading time, enjoyment or continuation measure, actual application, long manuscript, or complete review-protocol routing. The review reference was not read. Native success means the process completed, not all editorial criteria passed."
+}

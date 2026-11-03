@@ -530,3 +530,11 @@ loading nor editorial behavior; native observations are recorded separately.
 
 The package validator, nine unit tests, both skill validations, and three archive
 builds pass. These mechanical checks do not measure reading ease or engagement.
+
+The [native drafting-flow observation](drafting-flow-behavior-2026-11-03.md)
+records an actual writing-reference read and four short outputs. The report
+retained operational uncertainty; the update softened an instruction, the methods
+control was split without established need, and the personal excerpt gained an
+unsupported demonstration claim. These limits remain visible rather than counting
+the process's successful completion as four passed editorial cases. No human
+reading result or isolated effect of the routing change was established.
