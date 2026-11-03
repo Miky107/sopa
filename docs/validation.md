@@ -303,3 +303,19 @@ admission-outcome validation remain absent.
 
 The package validator, nine unit tests, both Skill Creator checks, and archive
 build pass for 0.4.7. Later routing changes require their own source/version record.
+
+## Practice-led proposal routing: version 0.4.8
+
+Both skill entrypoints and the profile table now identify practice-led/artistic
+research proposals and route them to document-types. The
+[focused Codex follow-up](document-boundaries-behavior-2026-11-03.md) used a new
+temporary install and only the artistic-research case. Successful actual reads
+included the previously missed reference; the response maintained proposed work,
+unknown originality, and the distinction between textual interpretation and
+observed viewer response. Official cleanup succeeded.
+
+Different prompt contexts and sessions prevent a causal comparison with 0.4.7;
+the earlier response was already useful. This verifies bounded loading and
+editorial behavior, not universal activation or human engagement. Package
+validation, both Skill Creator checks, and rebuilt archives pass for this version;
+the nine local unit tests above were run for 0.4.7 before the routing-only change.

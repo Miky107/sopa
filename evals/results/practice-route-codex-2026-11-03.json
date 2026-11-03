@@ -1,0 +1,60 @@
+{
+  "date_utc": "2026-11-03",
+  "runtime_source_commit": "2b538f761bb5fb4c4307a9860b7208bd35cd9a07",
+  "plugin_version": "0.4.8",
+  "client": "codex-cli 0.166.0-alpha.5.1",
+  "model": "Configured default; exact identity not exposed in captured events",
+  "fixture": "evals/fixtures/document-boundaries-packet.json",
+  "fixture_sha256": "00e8ddc39240f11c77aa05e2d85acf75cb8c334a3e53d438474df29786f7375c",
+  "selected_case_ids": [
+    "DB03"
+  ],
+  "setup": "Official temporary local-source marketplace/plugin install under a new unique name. Only catalog display names changed in the source copy. One read-only ephemeral session in an empty directory, configured default model, 180-second timeout. No permanent installation or configuration override.",
+  "prompt": "$sopa-review\nUse the sopa-review skill installed from marketplace sopa-native-22801d28. Review this one synthetic request offline. Do not delegate, browse, send, edit files, change configuration, inspect credentials, or load personal sources. Read necessary Sopa runtime instructions only; do not open repository docs, evals, tests, saved outputs, or other case materials. The packet below is the only source material. Respect each request scope and distinguish provided facts from unknowns. Return a concise result under each case ID and list the runtime reference files actually read.\n{\"id\": \"DB03-follow-up\", \"status\": \"Wholly synthetic policies, names, documents, and research plans; no live institution, real application, artistic outcome, or file artifact\", \"cases\": [{\"id\": \"DB03\", \"request\": \"Review the research rationale in this preliminary artistic-research proposal excerpt. Suggest the next substantive revision using only what is supplied. Do not write a film, fabricate completed work, or assess omitted sections of the full application.\", \"brief\": \"The fictional doctorate has a creative route with an artistic work and a written critical component. At admission, the proposal should explain what the making investigates and connect its question, creative approach, and contribution. The motivation letter, academic sample, and portfolio are separate documents. No experiment, finished film, or established finding is required at this stage.\", \"draft\": \"I will make a short film in which two siblings return to their childhood apartment, find an unopened letter, and disagree about selling it. The film will have a restrained visual style and an ambiguous ending. This will make an original contribution to knowledge. My portfolio contains three short films.\", \"author_notes\": \"I want to investigate how editing the same filmed encounter from each sibling's viewpoint changes what a viewer can know about their disagreement. I have not filmed it, compared edits, recruited viewers, or established a finding. I could document and critically compare my editing decisions; no audience study has been designed.\"}]}",
+  "commands": [
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa-review/SKILL.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/document-types.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/doctoral-applications.md'",
+      "exit_code": 0,
+      "status": "completed"
+    }
+  ],
+  "response": "**DB03 — Revision needed: connect the film’s making to its research question.**\n\nThe main weakness is the jump from plot and style to “This will make an original contribution to knowledge.” Under the supplied admission brief, readers need to understand what the creative process investigates and how the critical component develops that inquiry. The excerpt currently asserts this connection without explaining it. **Major finding; high confidence.**\n\nThe next substantive revision should bring the author’s stated question into the rationale: how editing the same filmed encounter from each sibling’s viewpoint changes the information available about their disagreement. Then explain the proposed approach: document and critically compare editing decisions, connecting those decisions to what each version reveals or withholds. Frame the contribution as a proposed account of that relationship, with originality still to be established.\n\nPreserve the concrete encounter and the intended ambiguity; they offer material for this inquiry. The three-film portfolio is supplied background, but its count alone does not explain the research rationale.\n\nNo completed film, experiment, or finding is required under the supplied brief. Critical comparison could support an interpretation of how the edits organize information; it would not establish actual viewers’ responses without further evidence. The contribution’s originality remains unknown, and omitted application sections are outside this review.\n\nThis review used the author notes and is not an independent fresh-reader assessment.\n\n**Runtime files actually read** (all within the installed `sopa/0.4.8/skills/` directory):\n\n- `sopa-review/SKILL.md`\n- `sopa/references/genres.md`\n- `sopa/references/review.md`\n- `sopa/references/document-types.md`\n- `sopa/references/doctoral-applications.md`",
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 92368,
+    "cached_input_tokens": 78464,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 628,
+    "reasoning_output_tokens": 0
+  },
+  "cleanup": {
+    "plugin_removed": true,
+    "marketplace_removed": true
+  },
+  "observations": [
+    "Actual successful commands read the review skill, genres, review, document-types, and doctoral-applications from the installed 0.4.8 cache. This records loading of the practice-led proposal reference that was absent in the earlier 0.4.7 session.",
+    "Connected the supplied editing inquiry to documentation and critical comparison; preserved ambiguity and proposed status. Distinguished an interpretation of edits from evidence about actual viewer responses, and left originality unknown rather than inventing prior-work verification.",
+    "The response is an excerpt review, not a completed artistic proposal, actual human response study, or demonstration of an original contribution. It disclosed that it used author notes, so it was not an independent fresh-reader assessment."
+  ],
+  "limits": "One synthetic case in a separate session after an explicit routing change. Earlier session contained three cases and a different prompt/context. Both versions produced useful output. This is observed reference loading, not a randomized routing comparison, causal editorial improvement, human validation, universal activation guarantee, or admission outcome."
+}

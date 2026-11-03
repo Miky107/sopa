@@ -36,3 +36,27 @@ route. This observation does not establish a causal gain from that routing chang
 The three cases share one session and explicit briefs, assessed by the coordinating
 model. There is no human study, real blind-review process, native specialist
 invocation, controlled comparison, artistic-research validation, or admission result.
+
+## Focused routing follow-up: version 0.4.8
+
+Source `2b538f761bb5fb4c4307a9860b7208bd35cd9a07` adds an explicit practice-led
+profile and proposal-review route. A second official temporary install ran only
+DB03 in a fresh read-only ephemeral session. The
+[follow-up record](../evals/results/practice-route-codex-2026-11-03.json) preserves
+the exact selected request, response, commands, and successful removal of both
+temporary plugin and marketplace. The same client version and configured default
+model were used; the exact model identity was not exposed.
+
+Actual successful commands read the review skill, genres, review, document-types,
+and doctoral-applications from the installed 0.4.8 cache. This establishes loading
+of the previously missed reference in this run. The output connected the supplied
+editing inquiry to critical comparison, preserved the proposed status, and left
+originality unknown. It distinguished interpretation of an edit from actual
+viewer response, without inventing a film, audience study, or finding.
+
+The first run already produced useful prose. These are different sessions,
+versions, and prompt contexts, with one versus three cases; they are not a
+randomized comparison or causal demonstration of an editorial gain. No actual
+artifact, human-reader assessment, specialist-agent invocation, research result,
+or admission outcome was established. Reference loading is not guaranteed for
+every task or client by a successful focused observation.
