@@ -319,3 +319,24 @@ the earlier response was already useful. This verifies bounded loading and
 editorial behavior, not universal activation or human engagement. Package
 validation, both Skill Creator checks, and rebuilt archives pass for this version;
 the nine local unit tests above were run for 0.4.7 before the routing-only change.
+
+## Selective reading and visual claims: version 0.4.9
+
+The [researcher perspectives pass](researcher-writing-perspectives.md) inspects
+astronomy writing guides, a historical funding essay, visual guidance, and the
+small original experiment behind an AI-editing claim. Advice to exaggerate or
+postpone material caveats is not adopted. Runtime scholarly review now checks
+title/abstract/visual/conclusion scope, source values, scale, uncertainty labels,
+case selection, and the limits of unseen artifacts.
+
+The [native visual pilot](visual-claims-behavior-2026-11-03.md) attached an actual
+rendered synthetic chart to an installed Codex request. Its response identified
+the cropped bar-axis distortion, matched local arithmetic, retained a contrary
+case, corrected the run count/uncertainty label, and narrowed the summary. Actual
+commands loaded the scholarly reference, and temporary install cleanup succeeded.
+The chart was not redrawn, and neither human engagement nor research validity
+was established. The mixed text/image task does not isolate visual understanding.
+
+The package validator, nine unit tests, both Skill Creator checks, and distribution
+build pass. The tracked plotting script and source values are development-only
+synthetic fixtures; no personal document or real research result is distributed.

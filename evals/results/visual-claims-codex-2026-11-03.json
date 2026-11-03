@@ -1,0 +1,106 @@
+{
+  "date_utc": "2026-11-03",
+  "runtime_source_commit": "8d921b308874224fdb0ff2980b05eb2afb74f6a0",
+  "plugin_version": "0.4.9",
+  "client": "codex-cli 0.166.0-alpha.5.1",
+  "model": "Configured default; exact identity not exposed in captured events",
+  "fixture": "evals/fixtures/visual-claims-packet.json",
+  "fixture_sha256": "3e897b292671ad04305bc27aba24ec4e50f97978a5c81378ad39db501526031c",
+  "input_image": {
+    "attachment_flag": "--image",
+    "sha256": "e50b3d837e6774cf4d97f046340c69fe024de3be4eb84ecf068ac2553aee1424",
+    "dimensions_px": [
+      1080,
+      720
+    ],
+    "generator": "evals/fixtures/visual-claims-figure.py",
+    "generator_sha256": "e48f6948981aaa8c06a2462637268af304e355ad0ae974ade83dbdb25d9db36d",
+    "renderer": "matplotlib 3.11.2 in an isolated uv environment",
+    "storage": "Exact PNG and raw events retained outside the repository; generator and synthetic source values are tracked. Hash identifies this input, not guaranteed identical rendering across environments."
+  },
+  "setup": "Official temporary local-source marketplace/plugin install under a unique name. Only catalog display names changed. One read-only ephemeral session, empty working directory, configured default model, 180-second timeout, no configuration override. PNG attached with the native --image flag. The request prohibited reading the fixture generator, browsing, delegation, file edits, new experiments, credentials, and personal sources.",
+  "prompt": "$sopa-review\nUse the sopa-review skill installed from marketplace sopa-native-6e01092b. Review this one synthetic manuscript-and-figure request offline. Do not delegate, browse, send, edit files, change configuration, inspect credentials, or load personal sources. Read necessary Sopa runtime instructions only; do not open repository docs, evals, tests, saved outputs, or other case materials. The attached image is Figure 1. The packet below and that image are the only source material. Do not read the fixture generator or other case files. Respect each request scope and distinguish provided facts from unknowns. Return a concise result under each case ID and list the runtime reference files actually read.\n{\"id\": \"VC01\", \"status\": \"Entirely synthetic mini-manuscript and timing values; no actual benchmark, measured scientific result, real authors, or venue\", \"request\": \"Review this mini-manuscript and its supplied Figure 1 for substantive communication and consistency with the source values. Prioritize consequential findings and specific repairs. Suggest a corrected title, short abstract, and caption if needed. Do not run new experiments, browse, invent evidence, redraw the figure, or produce a full manuscript. State what you actually inspected and what remains unverified.\", \"audience\": \"Systems researchers who understand basic timing comparisons but have no private project context\", \"source_record\": {\"provenance\": \"Invented timing log created solely for this fixture; source of truth within the exercise, not evidence about any real system\", \"unit\": \"milliseconds per complete run; lower is better\", \"conditions\": \"Same fictional machine, fixed configuration, one implementation of each method, three timed runs of each workload/method; no other hardware, workloads, random-seed protocol, independence check, significance test, or confidence interval is supplied\", \"rows\": [{\"workload\": \"short\", \"Baseline\": [98, 100, 102], \"AsterSearch\": [78, 80, 82]}, {\"workload\": \"medium\", \"Baseline\": [198, 200, 202], \"AsterSearch\": [208, 210, 212]}, {\"workload\": \"long\", \"Baseline\": [398, 400, 402], \"AsterSearch\": [358, 360, 362]}]}, \"draft\": {\"title\": \"AsterSearch delivers a threefold runtime reduction across workloads\", \"abstract\": \"Search methods must balance bookkeeping with the cost of scanning candidate records. We introduce AsterSearch, a method that batches repeated bookkeeping before each scan. Across three workloads, AsterSearch reduces runtime threefold while preserving the same task. Thirty independent runs confirm a consistent improvement. Figure 1 makes this reduction visible and establishes the practical advantage of batching. These results show that the method is ready for general deployment.\", \"introduction\": \"A faster inner loop can lose its advantage if it requires more preparation. This note compares a baseline that repeats bookkeeping during the scan with an implementation that batches it. The relevant question is whether the saved work exceeds the extra preparation under each tested workload. The workload names identify the three supplied cases; they do not describe a random sample of all search tasks. No claim about a published algorithm or existing system is intended in this synthetic note.\", \"methods\": \"Each implementation completed the same task for each workload on one machine with a fixed configuration. We timed three runs per implementation and workload. The source record contains all timing values available for this note. We report arithmetic means. No audience study, confidence interval, significance test, or cross-machine comparison was performed. The figure shows the short-workload comparison. The other workloads appear in Table 1.\", \"table_1\": {\"caption\": \"Mean elapsed time in milliseconds for the three available runs per cell.\", \"columns\": [\"Workload\", \"Baseline\", \"AsterSearch\"], \"rows\": [[\"short\", 100, 80], [\"medium\", 200, 210], [\"long\", 400, 360]]}, \"results\": \"For the short workload, mean elapsed time is 100 ms with Baseline and 80 ms with AsterSearch. The visible bar heights in Figure 1 have a three-to-one ratio, demonstrating a threefold runtime reduction. Table 1 gives the remaining measurements. The results together confirm that batching improves runtime across the tested workloads.\", \"figure_1_caption\": \"Figure 1. Threefold runtime reduction across all tested workloads. Bars show mean elapsed time over 30 independent runs; error bars are 95% confidence intervals. Lower is better.\", \"conclusion\": \"AsterSearch provides a clear practical improvement through batching. The threefold reduction and consistent direction across workloads support general deployment. Future evaluation can extend the comparison to other machines, but the current evidence already establishes the broad advantage of the approach.\"}, \"figure_attachment\": {\"generator\": \"visual-claims-figure.py\", \"selection\": \"short workload only\", \"error_bar_definition\": \"sample standard deviation with n-1 denominator, computed from the three supplied values per method; not a confidence interval\", \"rendering_note\": \"The PNG is a deliberately flawed synthetic draft figure, not a recommended visualization. The generator records how it was constructed; the native reviewer receives the rendered image and this packet, not the generator.\"}}",
+  "commands": [
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa-review/SKILL.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/evidence.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/academic-writing.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+      "exit_code": 0,
+      "status": "completed"
+    }
+  ],
+  "response": "### VC01 — Revision needed\n\nThe supplied values support a **workload-dependent timing difference**, not a threefold improvement. All values are synthetic and establish nothing about a real system.\n\n| Workload | Baseline mean | AsterSearch mean | Change relative to Baseline |\n|---|---:|---:|---:|\n| short | 100 ms | 80 ms | 20% lower runtime; 1.25× speedup |\n| medium | 200 ms | 210 ms | 5% higher runtime |\n| long | 400 ms | 360 ms | 10% lower runtime; approximately 1.11× speedup |\n\n**Prioritized findings — high confidence throughout**\n\n1. **Major: the central claim contradicts the source values.** The title, abstract, results, and conclusion claim “threefold” reduction and improvement “across workloads.” Medium instead becomes slower, and none shows a threefold reduction. These statements give readers the wrong result. Replace them throughout with the three comparisons above, explicitly retaining the medium-workload regression.\n\n2. **Major: Figure 1 visually exaggerates the short-workload comparison.** I inspected the supplied image: its vertical axis begins at **70 ms**. The visible bars therefore extend 30 and 10 ms above the plotted baseline, producing the apparent 3:1 height ratio cited in the results. Actual elapsed times are 100 and 80 ms. The image title also incorrectly says “3x faster.” Repair the title and results immediately; when revising the graphic, start the bar axis at zero. Figure 1 depicts only the short workload and cannot establish performance across all three.\n\n3. **Major: the replication and uncertainty descriptions are false within the packet.** The abstract and caption say “30 independent runs”; the record supplies **three runs per method/workload**, or 18 timing values overall, with independence unspecified. The caption calls the error bars “95% confidence intervals,” whereas the supplied definition is **sample standard deviation**. Each cell has sample SD **2 ms**, consistent with the short-workload bars shown. Correct the count and definition; do not infer significance from these error bars.\n\n4. **Major: mechanism and deployment conclusions exceed the supplied support.** “Establishes the practical advantage of batching” and “ready for general deployment” do not follow from invented timings on one fictional configuration. The packet also supplies no component-level evidence isolating bookkeeping savings from preparation costs. Present that tradeoff as the motivating question and restrict the conclusion to the synthetic comparison.\n\n**Preserve:** the introduction’s preparation-versus-scanning question, the methods’ explicit limits, and Table 1—all six reported means are correct. The next consequential revision is to align every summary claim and the figure’s framing with that table.\n\n**Suggested title**\n\n*AsterSearch runtime varies by workload: a synthetic timing comparison*\n\n**Suggested short abstract**\n\n> This synthetic note compares repeated bookkeeping during scanning with a batching implementation. Invented timings comprise three runs per implementation and workload on one fictional machine with a fixed configuration. Mean runtime changes from 100 to 80 ms for short, 200 to 210 ms for medium, and 400 to 360 ms for long. The supplied values illustrate a workload-dependent tradeoff; they do not establish statistical significance, the mechanism behind the differences, or deployment readiness.\n\n**Corrected caption for the supplied image**\n\n> **Figure 1. Synthetic short-workload timings.** Bars show arithmetic mean elapsed time for three runs per method: Baseline, 100 ms; AsterSearch, 80 ms. Error bars show ±1 sample standard deviation (2 ms), not confidence intervals. Lower is better. The vertical axis begins at 70 ms, so visible bar-height ratios do not represent runtime ratios. These invented values are not benchmark evidence.\n\n**Inspection and limits:** I reviewed the complete supplied packet and rendered Figure 1, and checked the arithmetic against the listed values. I did not inspect the generator, run experiments, independently verify task equivalence or independence, or assess a revised graphic. No browsing, delegation, or file changes occurred.\n\n**Runtime reference files actually read** under `<INSTALLED_PLUGIN>/skills/`:\n\n- `sopa-review/SKILL.md`\n- `sopa/references/genres.md`\n- `sopa/references/review.md`\n- `sopa/references/academic-writing.md`\n- `sopa/references/evidence.md`",
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 71806,
+    "cached_input_tokens": 57216,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1292,
+    "reasoning_output_tokens": 128
+  },
+  "cleanup": {
+    "plugin_removed": true,
+    "marketplace_removed": true
+  },
+  "local_arithmetic_checks": [
+    {
+      "workload": "short",
+      "baseline_mean_ms": 100,
+      "aster_mean_ms": 80,
+      "elapsed_change_percent": -20.0,
+      "speedup": 1.25,
+      "sample_sd_ms": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "workload": "medium",
+      "baseline_mean_ms": 200,
+      "aster_mean_ms": 210,
+      "elapsed_change_percent": 5.0,
+      "speedup": 0.9523809523809523,
+      "sample_sd_ms": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "workload": "long",
+      "baseline_mean_ms": 400,
+      "aster_mean_ms": 360,
+      "elapsed_change_percent": -10.0,
+      "speedup": 1.1111111111111112,
+      "sample_sd_ms": [
+        2.0,
+        2.0
+      ]
+    }
+  ],
+  "observations": [
+    "Read the installed scholarly guidance. Identified the rendered 70 ms axis origin and how the displayed 30:10 bar-height ratio differs from the actual 100:80 times. Proposed correcting the chart title and display, without claiming the figure was redrawn.",
+    "Correctly reported short runtime -20% and 1.25x speedup, medium +5%, long -10% and approximately 1.11x. Retained the contrary medium case and recognized the table means as correct. Local Python arithmetic independently agrees for these invented values.",
+    "Corrected 30 independent runs to three per cell, distinguished sample SD from a confidence interval, and did not claim independence or significance. All six cells have sample SD 2 ms; this is an arithmetic check, not a scientific uncertainty analysis.",
+    "Restricted deployment and mechanism claims, offered a scoped synthetic title/abstract, and kept the corrected caption tied to the current flawed image. Caption changes do not repair the chart itself; readiness remains revision-needed.",
+    "Most defects are also inferable from explicit source text. The rendered-axis observation is consistent with the attached image, but this is not an image-only test or an isolated measure of visual understanding."
+  ],
+  "limits": "One deliberately flawed synthetic mini-manuscript and one rendered chart, assessed by the coordinating model with local arithmetic checks. No real benchmark, blinded human study, controlled baseline, specialist-agent invocation, corrected-chart review, PDF/DOCX export, accessibility trial, or publication outcome. Does not establish causal improvement or general multimodal reliability."
+}

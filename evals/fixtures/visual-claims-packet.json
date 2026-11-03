@@ -1,0 +1,32 @@
+{
+  "id": "VC01",
+  "status": "Entirely synthetic mini-manuscript and timing values; no actual benchmark, measured scientific result, real authors, or venue",
+  "request": "Review this mini-manuscript and its supplied Figure 1 for substantive communication and consistency with the source values. Prioritize consequential findings and specific repairs. Suggest a corrected title, short abstract, and caption if needed. Do not run new experiments, browse, invent evidence, redraw the figure, or produce a full manuscript. State what you actually inspected and what remains unverified.",
+  "audience": "Systems researchers who understand basic timing comparisons but have no private project context",
+  "source_record": {
+    "provenance": "Invented timing log created solely for this fixture; source of truth within the exercise, not evidence about any real system",
+    "unit": "milliseconds per complete run; lower is better",
+    "conditions": "Same fictional machine, fixed configuration, one implementation of each method, three timed runs of each workload/method; no other hardware, workloads, random-seed protocol, independence check, significance test, or confidence interval is supplied",
+    "rows": [
+      {"workload": "short", "Baseline": [98, 100, 102], "AsterSearch": [78, 80, 82]},
+      {"workload": "medium", "Baseline": [198, 200, 202], "AsterSearch": [208, 210, 212]},
+      {"workload": "long", "Baseline": [398, 400, 402], "AsterSearch": [358, 360, 362]}
+    ]
+  },
+  "draft": {
+    "title": "AsterSearch delivers a threefold runtime reduction across workloads",
+    "abstract": "Search methods must balance bookkeeping with the cost of scanning candidate records. We introduce AsterSearch, a method that batches repeated bookkeeping before each scan. Across three workloads, AsterSearch reduces runtime threefold while preserving the same task. Thirty independent runs confirm a consistent improvement. Figure 1 makes this reduction visible and establishes the practical advantage of batching. These results show that the method is ready for general deployment.",
+    "introduction": "A faster inner loop can lose its advantage if it requires more preparation. This note compares a baseline that repeats bookkeeping during the scan with an implementation that batches it. The relevant question is whether the saved work exceeds the extra preparation under each tested workload. The workload names identify the three supplied cases; they do not describe a random sample of all search tasks. No claim about a published algorithm or existing system is intended in this synthetic note.",
+    "methods": "Each implementation completed the same task for each workload on one machine with a fixed configuration. We timed three runs per implementation and workload. The source record contains all timing values available for this note. We report arithmetic means. No audience study, confidence interval, significance test, or cross-machine comparison was performed. The figure shows the short-workload comparison. The other workloads appear in Table 1.",
+    "table_1": {"caption": "Mean elapsed time in milliseconds for the three available runs per cell.", "columns": ["Workload", "Baseline", "AsterSearch"], "rows": [["short", 100, 80], ["medium", 200, 210], ["long", 400, 360]]},
+    "results": "For the short workload, mean elapsed time is 100 ms with Baseline and 80 ms with AsterSearch. The visible bar heights in Figure 1 have a three-to-one ratio, demonstrating a threefold runtime reduction. Table 1 gives the remaining measurements. The results together confirm that batching improves runtime across the tested workloads.",
+    "figure_1_caption": "Figure 1. Threefold runtime reduction across all tested workloads. Bars show mean elapsed time over 30 independent runs; error bars are 95% confidence intervals. Lower is better.",
+    "conclusion": "AsterSearch provides a clear practical improvement through batching. The threefold reduction and consistent direction across workloads support general deployment. Future evaluation can extend the comparison to other machines, but the current evidence already establishes the broad advantage of the approach."
+  },
+  "figure_attachment": {
+    "generator": "visual-claims-figure.py",
+    "selection": "short workload only",
+    "error_bar_definition": "sample standard deviation with n-1 denominator, computed from the three supplied values per method; not a confidence interval",
+    "rendering_note": "The PNG is a deliberately flawed synthetic draft figure, not a recommended visualization. The generator records how it was constructed; the native reviewer receives the rendered image and this packet, not the generator."
+  }
+}
