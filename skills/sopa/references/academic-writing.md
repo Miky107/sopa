@@ -56,6 +56,22 @@ is false. Preserve a justified narrower or unresolved conclusion rather than
 manufacturing a decisive answer. These are relevant reasoning checks, not a
 required section plan or a claim to have formally verified the argument.
 
+For source-based interpretation, check who created the source, for whom, when,
+for what purpose, and how the inspected version reached the author, where these
+affect the claim. Authenticity does not establish the truth of every statement.
+Separate a source's assertion, a narrator's or participant's perspective, and
+the researcher's inference. Ground a close reading in particular features and
+context; a quotation or plot summary does not explain an interpretation by itself.
+Compare relevant conflicting evidence. Do not equate a surviving record with a
+representative population or silence in a source with proof that nothing occurred.
+Explain the inference and its limits rather than inventing consensus or events.
+
+For fieldwork, check how the setting, interlocutors, access, and researcher
+relationships affect what can be learned, when consequential to the argument.
+Do not replace this reasoning with a methods label or demand autobiographical
+disclosure. Keep intended access and ethics review distinct from secured access,
+approved activity, and completed work; use the actual stage and applicable rules.
+
 ## Literature and citations
 
 Search authoritative repositories, publisher pages, and the original sources for
