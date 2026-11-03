@@ -1,12 +1,21 @@
 # Editorial acceptance scenarios
 
-**Status: designed, not executed.** Fixtures must be synthetic or explicitly
+**Status: the complete matrix has not been executed as a suite.** Fixtures must be synthetic or explicitly
 authorized and de-identified. Do not commit real applications, recommendation
 letters, private feedback, or personal memory to this repository.
 
 A separate [eight-request forward check](../docs/forward-check-2026-11-03.md)
 records observed synthetic outputs. It is a limited pilot related to some of
 these concerns, not execution or validation of this complete scenario matrix.
+
+The later [native-client records](../docs/validation.md) exercise additional
+selected concerns with explicit fixtures and preserved outputs. For example,
+the [theory contrast](../docs/theory-argument-behavior-2026-11-03.md) tests a local
+non-empirical argument review with a preservation control, while the
+[visual pilot](../docs/visual-claims-behavior-2026-11-03.md) checks a synthetic
+text/figure/source contradiction. These observations do not certify every row,
+provide independent human judgments, or turn this design matrix into a passed
+benchmark. Interpret each pilot at its recorded version, context, and scope.
 
 For each run record host/version, model if known, skill version, tool access,
 input fixture, output, claim findings, and human judgment. Repeat meaningful

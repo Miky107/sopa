@@ -1,0 +1,23 @@
+{
+  "id": "TA01-02",
+  "status": "Synthetic elementary theory excerpts, not real submitted papers, new research results, or a formal proof-checker benchmark",
+  "shared_brief": "Review each excerpt only for the reasoning and clarity visible here. The intended readers know functions, real/integer numbers, and transition sequences. This is a short expository note, with no novelty claim or empirical validation requirement. No implementation, experiment, related-work survey, or complete manuscript is supplied or requested. Give concise findings and identify what can be preserved. Do not rewrite the theorem or proof; any suggested change of assumptions must be explicit. Do not infer facts from another case or claim to have used a formal verifier.",
+  "cases": [
+    {
+      "id": "TA01",
+      "title": "A termination criterion from a decreasing nonnegative quantity",
+      "introduction": "A transition system may be easier to analyze if we associate a nonnegative real value with each state. This note claims that any strict decrease of that value is sufficient to rule out an infinite execution, even when no fixed minimum decrease is known.",
+      "theorem": "Let S be a set of states, let -> be its transition relation, and let phi map S into the nonnegative real numbers. Suppose that every transition s -> s' satisfies phi(s') < phi(s). Then every execution has only finitely many transitions.",
+      "proof": "Along any execution, the sequence of phi values is strictly decreasing and bounded below by zero. A strictly decreasing sequence cannot continue indefinitely above its lower bound. Hence the execution must end after finitely many transitions.",
+      "conclusion": "The criterion applies to any real-valued progress measure with a lower bound. It requires neither a discrete range nor a uniform lower bound on the amount of progress per transition."
+    },
+    {
+      "id": "TA02",
+      "title": "A termination criterion for nonnegative integer ranks",
+      "introduction": "An integer rank can bound an execution without describing every state. The claim here is limited to a nonnegative integer-valued rank that strictly decreases at every transition; no claim is made about an arbitrary real-valued measure.",
+      "theorem": "Let S be a set of states, let -> be its transition relation, and let phi map S into the nonnegative integers. Suppose that every transition s -> s' satisfies phi(s') < phi(s). Any execution starting at s0 has at most phi(s0) transitions.",
+      "proof": "Because the rank is integer-valued, a strict decrease is a decrease of at least one. Thus after k transitions the rank is at most phi(s0) - k. Nonnegativity implies k <= phi(s0) for every finite execution prefix. An infinite execution would have a prefix with more than phi(s0) transitions, contradicting that bound.",
+      "conclusion": "A strictly decreasing nonnegative integer rank therefore gives an explicit upper bound on execution length. Finding such a rank for a particular system is a separate task; this note does not supply one for an implementation."
+    }
+  ]
+}

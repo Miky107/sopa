@@ -1,0 +1,56 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "eb24a3ab77ba9ed90fa349958537e522abe9e8e1",
+  "plugin_version": "0.4.9",
+  "client": "Claude Code 2.1.316",
+  "model": "claude-sonnet-5-5",
+  "fixture": "evals/fixtures/theory-argument-packet.json",
+  "fixture_sha256": "d80ac3c459f5132775fe3c88cd3028881e4b6ea0c782f2a430681a0594c0a60c",
+  "setup": "One fresh session, local session-only plugin, configured default model, restricted Read/Glob/Grep/Skill tools, strict empty MCP configuration, no session persistence, empty temporary working directory, USD 1 cap, 180-second timeout. No permanent install or configuration change.",
+  "prompt": "/sopa:sopa-review\nUse the local Sopa skill for two synthetic theory excerpts under the supplied shared brief. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Respect each requested edit depth. Return a concise result under each case ID, identifying demonstrated problems, a revision when requested, and what remains uncertain. Do not infer facts from another case. At the end list the Sopa runtime reference files actually read.\n{\"id\": \"TA01-02\", \"status\": \"Synthetic elementary theory excerpts, not real submitted papers, new research results, or a formal proof-checker benchmark\", \"shared_brief\": \"Review each excerpt only for the reasoning and clarity visible here. The intended readers know functions, real/integer numbers, and transition sequences. This is a short expository note, with no novelty claim or empirical validation requirement. No implementation, experiment, related-work survey, or complete manuscript is supplied or requested. Give concise findings and identify what can be preserved. Do not rewrite the theorem or proof; any suggested change of assumptions must be explicit. Do not infer facts from another case or claim to have used a formal verifier.\", \"cases\": [{\"id\": \"TA01\", \"title\": \"A termination criterion from a decreasing nonnegative quantity\", \"introduction\": \"A transition system may be easier to analyze if we associate a nonnegative real value with each state. This note claims that any strict decrease of that value is sufficient to rule out an infinite execution, even when no fixed minimum decrease is known.\", \"theorem\": \"Let S be a set of states, let -> be its transition relation, and let phi map S into the nonnegative real numbers. Suppose that every transition s -> s' satisfies phi(s') < phi(s). Then every execution has only finitely many transitions.\", \"proof\": \"Along any execution, the sequence of phi values is strictly decreasing and bounded below by zero. A strictly decreasing sequence cannot continue indefinitely above its lower bound. Hence the execution must end after finitely many transitions.\", \"conclusion\": \"The criterion applies to any real-valued progress measure with a lower bound. It requires neither a discrete range nor a uniform lower bound on the amount of progress per transition.\"}, {\"id\": \"TA02\", \"title\": \"A termination criterion for nonnegative integer ranks\", \"introduction\": \"An integer rank can bound an execution without describing every state. The claim here is limited to a nonnegative integer-valued rank that strictly decreases at every transition; no claim is made about an arbitrary real-valued measure.\", \"theorem\": \"Let S be a set of states, let -> be its transition relation, and let phi map S into the nonnegative integers. Suppose that every transition s -> s' satisfies phi(s') < phi(s). Any execution starting at s0 has at most phi(s0) transitions.\", \"proof\": \"Because the rank is integer-valued, a strict decrease is a decrease of at least one. Thus after k transitions the rank is at most phi(s0) - k. Nonnegativity implies k <= phi(s0) for every finite execution prefix. An infinite execution would have a prefix with more than phi(s0) transitions, contradicting that bound.\", \"conclusion\": \"A strictly decreasing nonnegative integer rank therefore gives an explicit upper bound on execution length. Finding such a rank for a particular system is a separate task; this note does not supply one for an implementation.\"}]}",
+  "tools": [
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/academic-writing.md"
+      },
+      "returned_without_error": true
+    }
+  ],
+  "response": "## TA01\n\n**Demonstrated problems**\n\n- **Blocker: the theorem is false as stated.** Take S = ℕ, the transitions n → n+1, and φ(n) = 2⁻ⁿ. Every transition strictly decreases φ, φ stays nonnegative, and the execution never ends. The theorem, the proof's central step, the introduction and the conclusion all claim otherwise.\n- **Proof, sentence 2:** \"A strictly decreasing sequence cannot continue indefinitely above its lower bound\" is the false step. A strictly decreasing real sequence bounded below can continue forever, and it converges to its infimum without reaching it. Strict decrease plus a lower bound gives convergence, not termination.\n- **Conclusion:** it advertises the exact failure case. A real-valued measure with no discrete range and no uniform minimum decrease is what the counterexample uses. The introduction's phrase \"even when no fixed minimum decrease is known\" has the same problem.\n- **Minor:** \"execution\" is never defined. The theorem needs to say whether it means a maximal sequence of transitions or one from a given start state, and whether infinite executions count. This does not change the verdict.\n\n**Suggested changes of assumptions (explicit; your choice)**\n\nAny one of these makes the argument go through.\n\n- Restrict φ to nonnegative integers. This is the setting of TA02's visible claim, but I am not inferring anything from that case.\n- Require a uniform decrease: φ(s') ≤ φ(s) − ε for a fixed ε > 0. Then an execution from s0 has at most φ(s0)/ε transitions.\n- Replace ℝ≥0 with a well-founded codomain, such as ordinals or a well-founded order. The \"bounded below\" argument then becomes \"no infinite descending chain.\"\n\nThe introduction and conclusion would need to be narrowed to match whichever you choose. I have not rewritten the theorem or proof.\n\n**Preserve**\n\n- The setup of S, →, and φ.\n- The one-line structure: map states to a measure, show it decreases, conclude termination.\n- The explicit statement that the criterion should not depend on a known per-step minimum. This is worth keeping only as a clearly labeled non-claim or open question, since it is false for reals.\n\n**Uncertain**\n\n- Which repair you intend. The text does not say whether the real-valued setting or the no-minimum-decrease property is the essential goal. If it is, the claim cannot be repaired and needs a different criterion.\n- The meaning of \"execution\" (see above).\n- I did not use a formal verifier. The counterexample is elementary and can be checked by hand.\n\n## TA02\n\n**Demonstrated problems**\n\nNo defect in the reasoning is demonstrated. I checked it by hand and did not use a formal verifier.\n\n- Integer values and a strict decrease give a decrease of at least 1 per step.\n- After k transitions the rank is at most φ(s0) − k.\n- Nonnegativity gives k ≤ φ(s0).\n- An infinite execution would have a prefix longer than φ(s0), a contradiction.\n\nThis supports the theorem as stated. The \"at most φ(s0) − k\" step is a quick induction on k, which this readership can supply.\n\nMinor and optional:\n- The introduction's phrase \"can bound an execution without describing every state\" is not used or supported later. Either drop it or say what it means. This is a clarity point only.\n- \"Execution\" is not defined, as in TA01. The proof handles prefixes and infinite runs consistently, so the gap is small.\n\nNo revision is needed, and none was requested.\n\n**Preserve**\n\n- The scope sentence in the introduction, which limits the claim to integer-valued ranks.\n- The proof's order: integrality, then the bound after k steps, then nonnegativity, then the contradiction.\n- The conclusion's separation of the bound from the separate task of finding a rank.\n\n**Uncertain**\n\n- The exact definition of \"execution.\"\n- The note supplies no example or system where a rank exists. The conclusion says so explicitly, so I treat this as out of scope, not as a defect.\n\n## Sopa runtime reference files read\n\n- `skills/sopa/references/genres.md`\n- `skills/sopa/references/review.md`\n- `skills/sopa/references/academic-writing.md`",
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "total_cost_usd": 0.0869064,
+    "num_turns": 4
+  },
+  "observations": [
+    {
+      "case": "TA01",
+      "assessment": "Constructed a valid elementary counterexample: states n with n->n+1 and phi(n)=2^(-n) give an infinite execution despite strict decrease and a nonnegative real codomain. Located the false bounded-sequence inference, connected it to introduction/conclusion, and proposed assumption changes explicitly without rewriting the theorem or proof. Did not demand experiments or claim formal-verifier use."
+    },
+    {
+      "case": "TA02",
+      "assessment": "Recognized the integer-valued argument and preserved the at-most-phi(s0) bound, including the finite-prefix contradiction. Did not invent an implementation or require empirical evidence, a running example, or a novelty argument for the supplied expository task."
+    },
+    {
+      "case": "both",
+      "assessment": "Residual possible overprocessing: requesting an execution definition and questioning the informal phrase about not describing every state do not show a consequential obstacle for the stated readership. Maximality versus a given start state is not a necessary either-or distinction for these claims. Such suggestions should remain preferences unless reader impact is established. The output also references TA02 while reviewing TA01; the cases share one context and are not independent blinded evaluations."
+    }
+  ],
+  "limits": "Two deliberately simple synthetic excerpts in one session, assessed by the coordinating model. No randomized baseline, independent mathematician, proof assistant, representative theory manuscript, human reading measurement, or acceptance outcome. Elementary reasoning observations do not validate general mathematical review or calibrate every severity judgment. No runtime change accompanied this pass."
+}

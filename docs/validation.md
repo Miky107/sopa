@@ -340,3 +340,20 @@ was established. The mixed text/image task does not isolate visual understanding
 The package validator, nine unit tests, both Skill Creator checks, and distribution
 build pass. The tracked plotting script and source values are development-only
 synthetic fixtures; no personal document or real research result is distributed.
+
+## Technical mentors and theory control: version 0.4.9 unchanged
+
+The [technical mentor comparison](technical-writing-mentors.md) adds directly
+inspected faculty notes, author-linked slides, and a rendered three-page essay.
+Most relevant functions were already present; no additional compulsory template
+or runtime change was added from their differing prescriptions.
+
+The [Claude theory pilot](theory-argument-behavior-2026-11-03.md) contrasts two
+elementary synthetic arguments in one fresh session. Actual reads loaded the
+scholarly guidance. It found a counterexample to the real-valued claim, preserved
+the correct integer bound, and requested neither experiments nor an implementation.
+It also made terminology suggestions whose benefit for this audience was not
+demonstrated. Those remain visible in the record rather than being counted as
+extra defects. No proof assistant, independent mathematician, human-reader study,
+or causal comparison was used. Package/link checks pass; this source/evaluation
+pass does not change the distributed 0.4.9 content.
