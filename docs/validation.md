@@ -625,3 +625,18 @@ Existing runtime guidance covers the transferable question, evidence, method,
 reader, and stage checks. This source pass adds no mandatory template or runtime
 version and executes no new native or human behavior trial. Source inspection
 does not establish that a model applies every distinction or improves selection.
+
+## Instruction force and tone: version 0.4.15
+
+The [revision-purpose comparison](revision-purpose-research.md) separates
+description of edits, their contextual quality, and evidence of reader benefit.
+The earlier drafting-flow observation softened an operational instruction.
+Writing guidance now explicitly preserves obligations, permissions, intentions,
+conditions, and negation while adjusting tone, without a fixed modal-word table.
+It does not add a compulsory change log or evidence that other preservation
+failures have been resolved. New scenario rows are designed checks; actual
+native observations and mechanical validation are recorded separately.
+
+The package/link validator, nine distribution/marketplace tests, both skill
+validations, and all three archive builds pass. They check packaging and source
+structure, not preservation of meaning or human reading outcomes.

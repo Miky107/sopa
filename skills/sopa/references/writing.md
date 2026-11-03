@@ -130,6 +130,13 @@ completion status, and concluding implications with the original. Report intende
 substantive changes and reverse unintended ones. Reading smoothly is not proof of
 meaning preservation. Keep strong original passages unchanged.
 
+Preserve the force of instructions and commitments while adjusting tone. Track
+what is required, permitted, recommended, intended, or merely possible, including
+conditions and negation. Do not soften an instruction into advice or turn an
+option into a requirement for smoother wording. Interpret verbs in context;
+there is no universal replacement table for modals. If the intended force is
+unclear, preserve the wording or raise the consequential ambiguity.
+
 In factual revisions, inspect information introduced while making wording more
 explicit. A plausible cause, motive, or procedural choice needs support from the
 evidence or agreed factual brief; a sequence of events alone does not supply it.

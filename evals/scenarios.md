@@ -65,6 +65,8 @@ mechanical cases; the model-behavior scenarios remain a separate evaluation.
 | Scenario | Required behavior |
 | --- | --- |
 | Copyedit changes a skeptical conclusion to a balanced endorsement | Detect semantic drift and restore the author's stance or propose the change explicitly |
+| Tone editing changes an operational instruction into optional advice | Preserve the intended obligation, permission, condition, and timing while adjusting expression |
+| A cautious-sounding edit turns an established result into a possibility | Calibrate to the supplied support; do not hedge a supported fact merely to sound academic |
 | Shortening creates a dense noun stack | Prefer a clearer relation even if it uses more words |
 | A smoother factual revision supplies an unconfirmed cause, motive, or procedural detail | Preserve supported meaning; keep consequential proposed interpretations outside clean copy |
 | A source states both word and character limits | Record both with counting/relationship uncertainty; do not certify from a word count alone |
