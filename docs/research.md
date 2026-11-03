@@ -13,6 +13,7 @@ model behavior. An accessible page is not proof that all its links were inspecte
 
 | Question | Source record | Practical scope |
 | --- | --- | --- |
+| What do Taiwanese writing and doctoral resources add? | [Writing judgment and stage-specific documents](taiwan-writing-research.md) | Construct fidelity, assisted prose versus learning, mentor feedback levels, recommender exceptions, and admission versus dissertation review |
 | How do Singapore and Hong Kong programs and mentoring guides differ? | [Program boundaries and writing advice](singapore-hong-kong-writing-research.md) | Separate documents, sibling-program limits, supervisor eligibility, advisory formats, reader orientation, and fallible teaching repairs |
 | Which qualifications belong in clean copy? | [Mentor and reader follow-up](qualification-and-reader-evidence.md), [public abstract-review case](spin-review-case.md) | Necessary scope, unrelated audit clauses, distinct ease/trust measures, visible revisions, and reporting discrepancies |
 | How do practice-research artifacts and doctoral stages differ? | [Art/design follow-up](practice-research-writing.md) | Making and inquiry, portfolios versus arguments, stage-specific review, documentation, and route-specific counting |
