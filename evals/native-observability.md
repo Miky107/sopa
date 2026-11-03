@@ -1,6 +1,6 @@
 # Native skill exposure and reference use
 
-**Status: evaluation protocol, not a completed activation test.** Assess the
+**Status: evaluation protocol; observations are recorded separately.** Assess the
 client's evidence before interpreting a response as Sopa-guided behavior.
 
 ## Separate the observations
@@ -43,3 +43,18 @@ This is an instrumentation check, not a controlled comparison of writing quality
 or a retry to obtain better prose. Preserve any observed editorial defects. If
 the stream does not expose expansion, report exposure as unverified; do not
 invent a successful activation or immediately tune Sopa against the response.
+
+## Explicit-invocation control
+
+After the replay probe, if only command parsing is visible, run one fresh control
+that explicitly requests the model's `Skill` tool for `sopa:sopa`. Pass the same
+AE01 writing request as the skill arguments, preserving the earlier wrapper after
+its leading slash command. Keep runtime, tool restrictions, and measurement setup
+unchanged. The control changes invocation instructions; it is not an identical
+prompt or a causal comparison of writing quality.
+
+Inspect the successful invocation result and any following instruction message.
+Check whether the complete skill body, excluding frontmatter and host framing,
+matches the pinned source; then inspect separate reference reads. Preserve a
+failure or missing body rather than assuming tool success means full exposure.
+Do not retry this control or change runtime wording to obtain a preferred edit.
