@@ -126,3 +126,9 @@ three exact-file counts and one supplied page inventory against installed 0.4.11
 The observed counts/decisions match their fictional rules, including a passing
 control. No real portal or exported PDF was checked, and the entire matrix has
 not been executed.
+
+The [multi-file drafting pilot](../docs/multifile-writing-behavior-2026-11-03.md)
+records one fictional nine-file workspace, a created statement/review pair, source
+conflict disposition, and unchanged-input hashes. Explicit source hierarchy and
+obvious conflicts limit generalization. It does not mark the full matrix passed
+or establish human preference, complete routing, or admission readiness.

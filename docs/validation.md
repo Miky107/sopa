@@ -442,3 +442,22 @@ kept four supplied pages distinct from two duplex sheets. Actual runtime read
 output matches the pinned commit, and both temporary installations were removed.
 This exercises four selected cases, not every counter, a real application portal,
 a rendered PDF, or the whole scenario suite. Package and link checks pass.
+
+## Finnish sources and multi-file drafting: version 0.4.11 unchanged
+
+The [Finnish route/CV comparison](nordic-doctoral-research.md) adds Aalto Science,
+its linked plan template and later DPSP, Helsinki SciDoc/form instructions, and
+TENK CV guidance. It distinguishes admission from employment, current versus later
+requirements, signed/funded plans, character fields, optional disclosures, and
+truthful stage-appropriate merits. No institution-specific runtime rule was added.
+
+The [installed multi-file pilot](multifile-writing-behavior-2026-11-03.md) used nine
+fictional input files and actually wrote a 202-word statement plus separate review
+notes. The output reconciled obvious stale claims using the brief's explicit
+current-source hierarchy, retained individual attribution and unrun-work limits,
+and supplied criterion/source/passage links and AI disclosure. All input hashes
+were unchanged; only two authorized case outputs were created. Temporary plugin
+and marketplace removal succeeded. Writing/state references were not read; reader
+response and comprehensive reference routing are not established. This is a small
+fictional workflow observation, not an actual university application or a human
+assessment. Package/link and fixture-provenance checks pass.
