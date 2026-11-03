@@ -796,3 +796,15 @@ references; Codex reads the entry point and five relevant references completely.
 These local results and failures do not establish reader pleasure or naturalness.
 The proposed human-reader session remains unexecuted. Package validation,
 nineteen tests, both skill checks, and three archive builds pass for 0.4.18.
+
+## Canadian teaching examples and actual proposal rubrics
+
+The [Canadian source comparison](canadian-writing-research.md) adds Toronto's
+illustrated organization alternatives, UBC Zoology's current handbook links and
+two complete PDFs, McGill external-funding advice, and three rubrics from
+Duvenaud's historical Toronto course. Rendered UBC table pages were inspected
+to preserve category alignment. Source scope, local process consequences,
+wording tensions, and uninspected artifacts remain explicit. These are not
+admitted-essay outcomes, observed student revisions, or human-reader results.
+Existing runtime rules already address the transferable criteria; this source
+pass does not change the plugin version or claim new behavioral validation.
