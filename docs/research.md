@@ -1,0 +1,98 @@
+# Research basis and limits
+
+Updated 2 November 2026. This is a focused review of writing research and tooling,
+not a systematic review, detector benchmark, or study of publication/admission
+outcomes. Public sources are recorded here; private documents are not part of the
+repository's evidence corpus. No study was reproduced in this work.
+
+## Requested writing research
+
+| Source and status | Observation within its studied setting | Design response and limit |
+| --- | --- | --- |
+| [Abdulhai et al., How LLMs Distort Our Written Language, arXiv v1](https://arxiv.org/html/2603.18161v1), preprint | A user study and editing comparisons report changes to voice, stance, and meaning, including under minimal-edit instructions. | Compare original and revised stance/scope/uncertainty. The procedure is a proposed safeguard, not a proven remedy. |
+| [Clark, Martin, and Mahowald, Why is AI-generated language so hard to understand?, arXiv v1](https://arxiv.org/html/2610.29162v1), preprint | English chat, code, and essay analyses examine processing-related features; effects vary by model and setting. Compression training is investigated with a proxy experiment. | Inspect ambiguity, noun stacks, long dependencies, and unconventional wording; do not assume shorter is clearer or infer actual reading difficulty from every feature. |
+| [O'Sullivan, Stylometric comparisons of human versus AI-generated creative writing](https://www.nature.com/articles/s41599-025-05986-3), published article, 2025 | Frequent-word stylometry and clustering separate many prompted short-fiction samples while human texts show broader variation. | Preserve author variation; corpus clusters are not individual authorship proof. Limited prompts, samples, and tested models constrain transfer. |
+| [Russell et al., StoryScope v6](https://arxiv.org/html/2604.03136v6), preprint | In its fiction corpus, discourse/narrative features carry signal beyond wording, including explicit themes and tidy narrative choices. | Inspect narrative function, not just surface tics. Its detection metrics are not calibrated to manuscripts, essays, or applications. |
+
+For the three arXiv works, inspected the linked full-text HTML, relevant methods,
+results, and discussion/limitations or scope. For O'Sullivan, the direct open hit
+a publisher access redirect; indexed full publisher text supplied methodology,
+findings, and limitations. The publisher PDF and author repository were also
+located. Do not describe the access redirect as a clean direct fetch.
+
+Important methodological cautions: randomized access to AI in the first study
+does not make self-selected heavy-use comparisons a separately randomized
+intervention. Its institutional review analysis relies on inferred AI involvement
+and is not a randomized institutional experiment. Processing proxies in the second
+paper are not a controlled reading-time experiment for every model output.
+StoryScope uses automatically extracted features and a particular prompt/corpus
+setup; its feature space is not a universal theory of good storytelling.
+
+## Institutional guide
+
+[Westcliff Writing Center, Avoiding AI-Like Writing](https://writingcenter.westcliff.edu/wp-content/uploads/2025/11/Avoiding-AI-Like-Writing.pdf),
+a two-page practice handout. Both pages were retrieved and inspected. It recommends
+attention to repeated rhythm, generic wording, weak synthesis, mechanical framing,
+transitions, voice, and citation integration. It is advice, not a peer-reviewed
+validation of AI detection or a measured prevalence study.
+
+Adopt specificity, synthesis, cohesion, and purposeful variation as contextual
+editorial checks. Do not treat flawless grammar, short paragraphs, a standard
+transition, or absence of errors as suspicious. Do not manufacture errors. Some
+of the handout's suggested rewrites can themselves sound generic; evaluate the
+actual reader effect instead of copying its substitutions as templates.
+
+## Earlier empirical sources retained
+
+- [Reinhart et al., Do LLMs write like humans?, PNAS 2025 / arXiv v2](https://arxiv.org/html/2410.16107v2): parallel-corpus grammatical/rhetorical variation; full text was consulted in the initial review. Tested models/genres do not establish a universal blacklist.
+- [Doshi and Hauser, Science Advances 2024](https://doi.org/10.1126/sciadv.adn5290): AI ideas improved some individual short-fiction evaluations while reducing collective variation; abstract and study description consulted. This does not establish admissions or manuscript outcomes.
+- [Saha and Feizi, Findings of ACL 2025](https://aclanthology.org/2025.findings-acl.1303/): abstract reports detector difficulty with lightly AI-polished text.
+- [Tufts, Zhao, and Li, Findings of NAACL 2025](https://aclanthology.org/2025.findings-naacl.271/): abstract reports out-of-domain/adversarial detector limitations.
+
+These findings justify avoiding a universal detector-based quality gate. They do
+not imply all detectors fail in every setting or that every revision loses voice.
+
+## Community observations
+
+[Community review](community-research.md) records three opened Reddit discussions
+and how their anecdotes informed candidate diagnostics. Promotional claims,
+self-reported success percentages, and explanations of model internals were not
+adopted as evidence. Community comments are useful for identifying recurring
+reader complaints and negative tests, not establishing frequency or causation.
+
+## Writing practice and genre
+
+| Source | Applicable observation | Limit |
+| --- | --- | --- |
+| [MIT BE: Journal article introduction](https://mitcommlab.mit.edu/be/commkit/journal-article-introduction/) | Motivate a question with relevant prior work and connect the actual contribution to it. | Institutional practice guidance; adapt by discipline and article type. |
+| [MIT/Broad: Journal article discussion](https://mitcommlab.mit.edu/broad/commkit/journal-article-discussion/) | Relate interpretation to the question, earlier work, and limitations. | Not causal evidence of acceptance advantage. |
+| [MIT BE: Statement of purpose](https://mitcommlab.mit.edu/be/commkit/graduate-school-personal-statement/) | Explain contribution and relevance to a particular program. | STEM admissions context, subordinate to the actual prompt. |
+| [UNC: Application essays](https://writingcenter.unc.edu/tips-and-tools/application-essays/) | Research audience/target, select concrete material, and revise for a reader. | General guidance, not a universal structure. |
+| [Harvard MCS: PhD resumes and cover letters](https://careerservices.fas.harvard.edu/resources/resumes-cover-letters-for-phd-students/) | CV/resume format and emphasis depend on audience. | US/PhD context; no universal length. |
+| [MIT BE: Recommendation materials](https://mitcommlab.mit.edu/be/2021/07/20/asking-for-and-writing-recommendation-letters/) | Give recommenders relevant concrete observations and useful materials. | The opportunity's authorship and confidentiality rules control. |
+| [NSF: Broader impacts](https://www.nsf.gov/funding/learn/broader-impacts) | Credible outcomes, a plan, assessment, qualifications, and resources matter to this funder. | Do not impose the rubric on other funders. |
+
+## Product and host sources
+
+- [OpenAI plugin architecture](https://developers.openai.com/plugins/concepts/plugins) and [packaging](https://developers.openai.com/plugins/build/plugins): skills-only core and optional host capabilities.
+- [OpenAI conversion guidance](https://developers.openai.com/plugins/guides/submit-claude-plugin): native Claude agents/hooks are not a portable web runtime.
+- [ChatGPT skill upload example](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide) and [Build skills](https://learn.chatgpt.com/docs/build-skills?product=breeze): documented upload/invocation routes; account availability still needs checking.
+- [OpenAI plugin quickstart](https://developers.openai.com/plugins/quickstart): demonstrates a remote MCP plugin used in ChatGPT Work on the web. It is not evidence that local scripts or folders are available there.
+- [Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents), [Claude manifests](https://code.claude.com/docs/en/plugins-reference), [Claude subagents](https://code.claude.com/docs/en/sub-agents), and [Claude hooks](https://code.claude.com/docs/en/hooks): distinct host mechanisms; inspect current versions before release.
+
+## What this evidence does not establish
+
+The subsequent [public review study](public-review-study.md) inspects actual
+comment-linked revisions from ARIES, institutional annotated admissions examples,
+and weaker community accounts. Its case index preserves source versions and
+separates inspected edits, pedagogical annotations, reported changes, and outcomes.
+Its small purposive sample supports diagnostic examples, not prevalence estimates
+or causal claims about acceptance.
+
+There is no complete or permanent list of AI-writing patterns, no validated rule
+that one phrase proves authorship, and no evidence here that removing tics alone
+creates good writing. The 24-family catalog mixes clearly labeled research,
+practice advice, anecdotes, and proposed diagnostics. Profiles, reverse outlines,
+feedback triage, and brief-reader exercises are design choices requiring behavior
+evaluation. No live web installation, cross-host editorial benchmark, or research
+reproduction is claimed by source review alone.

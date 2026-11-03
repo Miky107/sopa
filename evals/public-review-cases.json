@@ -1,0 +1,228 @@
+{
+  "access_date": "2026-11-02",
+  "selection": "Purposive variety, not prevalence estimation",
+  "dataset": "https://github.com/allenai/aries",
+  "files": [
+    "edit_labels_test.jsonl",
+    "review_comments.jsonl",
+    "paper_edits.jsonl",
+    "s2orc.tar.gz"
+  ],
+  "paragraph_indexing": "pdf_parse.body_text followed by pdf_parse.back_matter, matching the official ARIES loader",
+  "screened_comment_count": 196,
+  "screened_document_count": 42,
+  "deep_comparison_count": 11,
+  "deep_document_count": 9,
+  "cases": [
+    {
+      "case_id": "R01",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "o2UwRc8fbXI",
+      "comment_id": 0,
+      "review_id": "2I31kLMnm8c",
+      "source_pdf_id": "jLPxR50Zq3",
+      "target_pdf_id": "Vc2tetE2ZF",
+      "inspected_edit_ids": [
+        11,
+        12
+      ],
+      "review_url": "https://openreview.net/forum?id=o2UwRc8fbXI&noteId=2I31kLMnm8c",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=jLPxR50Zq3",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=Vc2tetE2ZF",
+      "principle": "Explain unfamiliar background at the point where readers need it.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    },
+    {
+      "case_id": "R02",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "uB12zutkXJR",
+      "comment_id": 2,
+      "review_id": "63rwv9BXF84",
+      "source_pdf_id": "Pz8MOyHbG6f",
+      "target_pdf_id": "dGQ7WtZ2B",
+      "inspected_edit_ids": [
+        7,
+        41
+      ],
+      "review_url": "https://openreview.net/forum?id=uB12zutkXJR&noteId=63rwv9BXF84",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=Pz8MOyHbG6f",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=dGQ7WtZ2B",
+      "principle": "Narrow a comparison to what the evaluated baselines support.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    },
+    {
+      "case_id": "R03",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "l-kqekaFvI9",
+      "comment_id": 0,
+      "review_id": "jJIfpLzpogE",
+      "source_pdf_id": "tJblbw5stG",
+      "target_pdf_id": "jdblcSaFd",
+      "inspected_edit_ids": [
+        8,
+        9
+      ],
+      "review_url": "https://openreview.net/forum?id=l-kqekaFvI9&noteId=jJIfpLzpogE",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=tJblbw5stG",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=jdblcSaFd",
+      "principle": "Explain concrete differences from the nearest related method.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    },
+    {
+      "case_id": "R04",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "l-kqekaFvI9",
+      "comment_id": 5,
+      "review_id": "jJIfpLzpogE",
+      "source_pdf_id": "tJblbw5stG",
+      "target_pdf_id": "jdblcSaFd",
+      "inspected_edit_ids": [
+        5
+      ],
+      "review_url": "https://openreview.net/forum?id=l-kqekaFvI9&noteId=jJIfpLzpogE",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=tJblbw5stG",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=jdblcSaFd",
+      "principle": "Distinguish validation work from the contribution it validates.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    },
+    {
+      "case_id": "R05",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "QJc4HWzF7FW",
+      "comment_id": 1,
+      "review_id": "OFawg_glp5_",
+      "source_pdf_id": "g-E0WC1hXy",
+      "target_pdf_id": "x4h3r5fCcU",
+      "inspected_edit_ids": [
+        12,
+        21
+      ],
+      "review_url": "https://openreview.net/forum?id=QJc4HWzF7FW&noteId=OFawg_glp5_",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=g-E0WC1hXy",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=x4h3r5fCcU",
+      "principle": "Make the missing mathematical transition explicit.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    },
+    {
+      "case_id": "R06",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "KPEFXR1HdIo",
+      "comment_id": 0,
+      "review_id": "51Zk-4Bn9Vp",
+      "source_pdf_id": "c5neAgcvU9",
+      "target_pdf_id": "H-1LlNRW5",
+      "inspected_edit_ids": [
+        37
+      ],
+      "review_url": "https://openreview.net/forum?id=KPEFXR1HdIo&noteId=51Zk-4Bn9Vp",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=c5neAgcvU9",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=H-1LlNRW5",
+      "principle": "Correct an unsupported criticism of earlier work.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    },
+    {
+      "case_id": "R07",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "5fbUEUTZEn7",
+      "comment_id": 6,
+      "review_id": "W1Gnt4MYiPt",
+      "source_pdf_id": "J-gldyovi",
+      "target_pdf_id": "EwuRCAJLtM",
+      "inspected_edit_ids": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "review_url": "https://openreview.net/forum?id=5fbUEUTZEn7&noteId=W1Gnt4MYiPt",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=J-gldyovi",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=EwuRCAJLtM",
+      "principle": "Support efficiency with conditions and measurements, not only adjectives.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    },
+    {
+      "case_id": "R08",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "xP37gkVKa_0",
+      "comment_id": 4,
+      "review_id": "hv18XLj64NL",
+      "source_pdf_id": "1JiuGxkIOP",
+      "target_pdf_id": "zDYKQwB0lg",
+      "inspected_edit_ids": [
+        53
+      ],
+      "review_url": "https://openreview.net/forum?id=xP37gkVKa_0&noteId=hv18XLj64NL",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=1JiuGxkIOP",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=zDYKQwB0lg",
+      "principle": "Simplify the main presentation while retaining detailed uncertainty elsewhere.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    },
+    {
+      "case_id": "R09",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "fmOOI2a3tQP",
+      "comment_id": 2,
+      "review_id": "RQmm50Xo4a5",
+      "source_pdf_id": "ZgCvjwu8x",
+      "target_pdf_id": "kEoc3cMRkU",
+      "inspected_edit_ids": [
+        9
+      ],
+      "review_url": "https://openreview.net/forum?id=fmOOI2a3tQP&noteId=RQmm50Xo4a5",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=ZgCvjwu8x",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=kEoc3cMRkU",
+      "principle": "Explain what an assumption buys and what relaxing it changes.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    },
+    {
+      "case_id": "R10",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "B1x8anVFPr",
+      "comment_id": 0,
+      "review_id": "SJxoWm9qdr",
+      "source_pdf_id": "rJfSmvQDH",
+      "target_pdf_id": "HkDEkw5oS",
+      "inspected_edit_ids": [
+        222,
+        223
+      ],
+      "review_url": "https://openreview.net/forum?id=B1x8anVFPr&noteId=SJxoWm9qdr",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=rJfSmvQDH",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=HkDEkw5oS",
+      "principle": "A competing explanation can require new experiments rather than rewriting.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    },
+    {
+      "case_id": "R11",
+      "source": "ARIES expert-annotated test split",
+      "doc_id": "xP37gkVKa_0",
+      "comment_id": 2,
+      "review_id": "hv18XLj64NL",
+      "source_pdf_id": "1JiuGxkIOP",
+      "target_pdf_id": "zDYKQwB0lg",
+      "inspected_edit_ids": [
+        43,
+        69,
+        70,
+        71,
+        72
+      ],
+      "review_url": "https://openreview.net/forum?id=xP37gkVKa_0&noteId=hv18XLj64NL",
+      "source_pdf_url": "https://openreview.net/references/pdf?id=1JiuGxkIOP",
+      "target_pdf_url": "https://openreview.net/references/pdf?id=zDYKQwB0lg",
+      "principle": "Replace inherited-setup shorthand with documented resources and hyperparameters.",
+      "evidence_access": "ARIES S2ORC parses and manual alignment labels; not a fresh rendered-PDF diff",
+      "same_episode_decision": "not independently verified"
+    }
+  ]
+}
