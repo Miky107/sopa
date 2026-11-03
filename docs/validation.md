@@ -414,5 +414,13 @@ isolation, not factual editing behavior or an authenticated application's limits
 
 A first 0.4.11 repeat of the same ease packet retained the disputed team-level
 interpretation. This prompted a specific distinction between learning a lesson
-and diagnosing an outcome's cause. Both snapshots retain version 0.4.11 while
-this unpublished release is developed; run records identify exact commits.
+and diagnosing an outcome's cause. Both snapshots use version 0.4.11 during
+development before its first push; run records identify exact commits.
+
+The [two-snapshot follow-up](whole-passage-followup-2026-11-03.md) retains that
+failure and the next response, which separated the unknown cause from the stated
+lesson. Actual read results contain the respective new clauses, and normalized
+prompts match the earlier run. Overconfident effort judgments and a remaining
+lesson-wording concern are recorded. This is not randomized evidence of improved
+human experience or reliable semantic preservation. Distribution archives were
+rebuilt after the final runtime clarification.
