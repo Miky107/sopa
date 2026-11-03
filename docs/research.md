@@ -15,6 +15,7 @@ model behavior. An accessible page is not proof that all its links were inspecte
 | --- | --- | --- |
 | How do research applications differ? | [Original institutional/PI map](doctoral-writing-research.md), [international extension](international-doctoral-research.md), [program/lab differences](program-and-lab-research.md) | Admission routes, department exceptions, recruitment stages, fit, and dated instructions |
 | What makes a research proposal assessable? | [Proposal design](proposal-design-research.md), [scholarly criteria](scholarly-reporting-research.md) | Question–method–inference links, dependencies, article stage, and reporting limits |
+| When do delivery, evaluation, and reviewer roles differ? | [Funding review follow-up](funding-review-research.md) | Submission versus assessment, visible materials, scoped criteria, capability, and operation permissions |
 | What do researcher-authored writing guides add? | [Publishing perspectives](researcher-writing-perspectives.md) | Selective reading, visual claims, edition scope, conflicting advice, and empirical follow-through |
 | Which technical-writing prescriptions should remain optional? | [Technical writing mentors](technical-writing-mentors.md) | Contribution, intuition, evidence, early drafts, and disagreements about templates |
 | How should a recommender's evidence be used? | [Recommendation writing](recommendation-writing-research.md) | Direct observations, assessments, comparison context, ownership, and translation scope |
