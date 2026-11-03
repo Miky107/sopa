@@ -56,6 +56,13 @@ responses. Record allocation, reader background, exclusions, and exposure.
 Small convenience samples remain local feedback, not population estimates.
 No fixed sample size or invented significance threshold is prescribed here.
 
+For factual comparisons, write a short private interpretation key before the
+session: what the evidence supports, whose/which cases it covers, and which
+uncertainty changes the takeaway. Use only distinctions relevant to the reader's
+task. Keep it out of the first encounter, then compare the reader's account with
+it. A necessary qualification can add effort while preventing an unsupported
+inference; record both outcomes instead of treating ease alone as success.
+
 Keep understanding, reported effort, interest, and author recognition separate.
 A smoother revision that changes the claim needs correction even if preferred.
 One with fewer words may require more inference. An original that works can win.

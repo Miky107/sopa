@@ -952,3 +952,9 @@ Experienced ease, perceived trust, inference, and study scope remain separate.
 One local book page was rendered; supplement DOCX layout and the extracted slides
 were not verified visually. Existing runtime instructions remain unchanged at
 0.4.21; no new native observation, course completion, or human benefit is claimed.
+
+The proposed [reader session](../evals/reader-session.md) now includes a private,
+task-relevant interpretation key prepared before exposure. It separates retained
+claim boundaries from reported ease, including tradeoffs when a necessary
+qualification adds effort. This is a protocol refinement, not an executed or
+validated human instrument; it authorizes no participant contact.
