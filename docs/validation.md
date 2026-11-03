@@ -842,3 +842,13 @@ and successful narrower absence check are preserved. Both drafts include several
 audit-like caveats, whose editorial value remains unmeasured. These observations
 do not establish persuasive quality or human benefit. Package validation,
 nineteen tests, both skill checks, and all three archive builds pass for 0.4.19.
+
+## Annotated essay, writing practices, and diagnostic scope
+
+The [ANU and Sword follow-up](academic-writing-practices-research.md) records
+selected text reading, annotation-object extraction, and two rendered page checks.
+It distinguishes a reported grade and retrospective teaching commentary from
+original review history, varied self-reported practices from causal productivity
+evidence, and vendor diagnostics from reader measurements. Source hashes and
+uninspected material remain explicit. Existing runtime criteria already cover the
+transferable checks; no new native/human test or version change is claimed.

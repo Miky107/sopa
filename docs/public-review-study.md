@@ -13,6 +13,10 @@ An annotated successful document is useful for rhetorical analysis but is not a
 historical review exchange. Self-reported success without the actual document is
 context only. These evidence types are kept separate.
 
+The later [ANU annotation inspection](academic-writing-practices-research.md)
+adds a separate undergraduate teaching example. It is outside the ARIES sample
+and does not change the counts or supply a historical revision chain below.
+
 We screened metadata and comment excerpts for 196 records across 42 documents in the expert-annotated
 ARIES test split and purposively inspected 11 comment-to-edit relationships across
 nine papers for different failure/repair mechanisms. This was a qualitative
