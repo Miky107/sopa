@@ -15,6 +15,7 @@ model behavior. An accessible page is not proof that all its links were inspecte
 | --- | --- | --- |
 | How do research applications differ? | [Original institutional/PI map](doctoral-writing-research.md), [international extension](international-doctoral-research.md), [program/lab differences](program-and-lab-research.md) | Admission routes, department exceptions, recruitment stages, fit, and dated instructions |
 | What makes a research proposal assessable? | [Proposal design](proposal-design-research.md), [scholarly criteria](scholarly-reporting-research.md) | Question–method–inference links, dependencies, article stage, and reporting limits |
+| What do researcher-authored writing guides add? | [Publishing perspectives](researcher-writing-perspectives.md) | Selective reading, visual claims, edition scope, conflicting advice, and empirical follow-through |
 | How should a recommender's evidence be used? | [Recommendation writing](recommendation-writing-research.md) | Direct observations, assessments, comparison context, ownership, and translation scope |
 | What does a writing sample demonstrate? | [Writing samples](writing-sample-research.md), [philosophical writing](philosophical-writing-research.md) | Sustained reasoning, fair objections, selection, excerpts, attribution, and local requirements |
 | How do historical and ethnographic arguments use sources? | [Source-based writing](source-based-writing-research.md) | Primary-source criticism, close reading, historiography, fieldwork, and document stages |
