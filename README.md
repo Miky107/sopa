@@ -48,7 +48,10 @@ Use it for papers, essays, applications, proposals, reports, and narrative proje
 
 A small edit stays small. Research, independent readers, and document tools are used when the task and host support them.
 
-Reading ease matters alongside correctness. Preserve a voice that works; use a [short reader session](evals/reader-session.md) when actual feedback would help.
+Reading ease matters alongside correctness. A grammatical revision can still
+feel stiff or bury the point. Preserve a voice that works, explain what this
+reader needs, and leave effective wording alone. Use a
+[short reader session](evals/reader-session.md) when actual feedback would help.
 
 ## Writing workflows
 

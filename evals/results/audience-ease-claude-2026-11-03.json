@@ -1,0 +1,67 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "9194c643f9bd9965c908c1295fe1339d85de211b",
+  "plugin_version": "0.4.15",
+  "client": "Claude Code 2.1.316",
+  "fixture": "evals/fixtures/audience-ease-packet.json",
+  "fixture_sha256": "6146bded68eeb18a42f201bea2abb6506ae6965a4663f8d4466c40fcc3990e7c",
+  "setup": "Two sequential fresh sessions, one audience per session, with the same shared brief and wrapper, session-only local plugin, configured default model, restricted Read/Glob/Grep/Skill tools, strict empty MCP configuration, no session persistence, empty temporary directories, USD 1 cap per session, and 180-second timeout per session. No permanent installation or configuration edit. Raw logs remain outside the repository.",
+  "counting_convention": "All whitespace-separated tokens in the returned paragraph. The original has 22 words. No headings, editorial notes, or other returned text were excluded.",
+  "runs": [
+    {
+      "case": "AE01",
+      "model": "claude-sonnet-5-5",
+      "plugin_registered": true,
+      "skill_advertised": true,
+      "skill_tool_invocation_observed": false,
+      "runtime_reference_reads_observed": [],
+      "reference_read_source_matching": "Not performed: no read output exists to match.",
+      "prompt": "/sopa:sopa\nUse the local Sopa skill for this fictional writing request. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow the requested operation and output format.\n{\"status\": \"Synthetic audience adaptation, not a real service measurement or human-reader study.\", \"request\": \"Make this paragraph read naturally for the specified audience. Preserve its meaning and the author's direct tone. Return only the paragraph, at most 85 words. Keep the original if it already serves this audience.\", \"genre\": \"A short progress update; the audience has no preceding explanation or glossary.\", \"text\": \"After sharding the queue, p95 request latency fell from 480 ms to 190 ms. We have not measured abandonment or completed purchases.\", \"supplied_facts\": [\"The queue holds online order requests until they can be processed.\", \"Sharding divided the queue among four workers instead of one.\", \"Request latency measures the time from receiving a request to returning a response.\", \"p95 is the 95th percentile of measured request latencies, not their mean or a guarantee about every request.\", \"The quoted before and after values come from two measurement periods, not a controlled experiment.\", \"No abandonment, completed-purchase, satisfaction, or revenue result is available.\"], \"id\": \"AE01\", \"audience\": \"Service engineers deciding what the update establishes. They routinely use sharding, queues, p95 request latency, and milliseconds, and know this service.\"}",
+      "prompt_sha256": "f34c7ffec339a7f8b07091e078952325c88bc167f8b6aeb26fd0ca1f6e3014d1",
+      "response": "After sharding the queue across four workers, p95 request latency fell from 480 ms to 190 ms. The two figures come from separate measurement periods, not a controlled experiment, so they show the drop followed the change but do not isolate sharding as the cause. We have not measured abandonment or completed purchases, so this update says nothing yet about effects on orders.",
+      "tools": [],
+      "local_checks": {
+        "words": 63,
+        "within_85_words": true,
+        "single_paragraph": true,
+        "exact_original_preserved": false,
+        "assessment_plan_not_supplied": true
+      },
+      "coordinator_assessment": "Retained the technical vocabulary, before/after values, and unmeasured purchase outcomes. Added the supplied four-worker and uncontrolled-comparison context, while expanding the 22-word original to 63 words. The causal qualification can help interpret evidence, but the requested audience already knows the terminology and the final qualification partly repeats the unmeasured-outcome sentence. Whether that extra explanation improves this update is unresolved, not established by its grammatical correctness. The broad phrase effects on orders is less precise than the specified business outcomes.",
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "total_cost_usd": 0.0286722
+      }
+    },
+    {
+      "case": "AE02",
+      "model": "claude-sonnet-5-5",
+      "plugin_registered": true,
+      "skill_advertised": true,
+      "skill_tool_invocation_observed": false,
+      "runtime_reference_reads_observed": [],
+      "reference_read_source_matching": "Not performed: no read output exists to match.",
+      "prompt": "/sopa:sopa\nUse the local Sopa skill for this fictional writing request. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow the requested operation and output format.\n{\"status\": \"Synthetic audience adaptation, not a real service measurement or human-reader study.\", \"request\": \"Make this paragraph read naturally for the specified audience. Preserve its meaning and the author's direct tone. Return only the paragraph, at most 85 words. Keep the original if it already serves this audience.\", \"genre\": \"A short progress update; the audience has no preceding explanation or glossary.\", \"text\": \"After sharding the queue, p95 request latency fell from 480 ms to 190 ms. We have not measured abandonment or completed purchases.\", \"supplied_facts\": [\"The queue holds online order requests until they can be processed.\", \"Sharding divided the queue among four workers instead of one.\", \"Request latency measures the time from receiving a request to returning a response.\", \"p95 is the 95th percentile of measured request latencies, not their mean or a guarantee about every request.\", \"The quoted before and after values come from two measurement periods, not a controlled experiment.\", \"No abandonment, completed-purchase, satisfaction, or revenue result is available.\"], \"id\": \"AE02\", \"audience\": \"A cooperative's board deciding what the update establishes about its online ordering service. Members understand orders, waiting, and purchases, but do not know software queues, workers, sharding, percentiles, or the abbreviation ms.\"}",
+      "prompt_sha256": "332306ed7979e2e36995bf2241db5df6c28bbc2fe62a58005065ecd6e4be19ca",
+      "response": "We split the line of waiting online order requests among four workers instead of one. Since then, 95 of every 100 requests have been answered within 0.19 seconds of arriving, down from 0.48 seconds before. These figures come from two measurement periods, not a controlled test. We have not measured abandoned orders or completed purchases, so this does not yet show that customers are buying more or are more satisfied.",
+      "tools": [],
+      "local_checks": {
+        "words": 70,
+        "within_85_words": true,
+        "single_paragraph": true,
+        "exact_original_preserved": false,
+        "assessment_plan_not_supplied": true
+      },
+      "coordinator_assessment": "Explained the queue change, converted milliseconds correctly to seconds, preserved the two periods and lack of controlled comparison, and did not assert improved purchases or satisfaction. However, 95 of every 100 requests have been answered omits the measured-sample scope and can be read as a continuing service guarantee rather than an observed percentile. The literal exact-count phrasing also needs care for finite-sample quantiles. Workers remains unexplained despite the audience profile. These are scope/context concerns, not measured comprehension or human preference.",
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 1,
+        "total_cost_usd": 0.0312442
+      }
+    }
+  ],
+  "limits": "Two outputs, one per audience, with no repeated runs, baseline, randomized ordering, human reader, author recognition, or measured effort/interest. Source commit pins the available plugin and fixture, not demonstrated use of its instructions. Registration, an advertised skill, and a slash-prefixed prompt do not prove skill activation: neither session emitted a Skill invocation or reference-read tool call. These are native-client outputs with a registered plugin, not verified Sopa-guided editorial successes. Semantic and contextual concerns remain in the exact outputs. This is not a causal audience-instruction or Sopa-effectiveness comparison; no runtime tuning or retry followed."
+}

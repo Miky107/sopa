@@ -672,3 +672,15 @@ access, a rejected mismatching identifier, and limits on causal/individual-text
 interpretation. No corpus, statistical analysis, detector, or native behavior
 test was run, and no human benefit of Sopa was established. No new runtime
 version, word blacklist, detector score, or automatic style intervention follows.
+
+## Audience adaptation: version 0.4.15 unchanged
+
+The [two-audience observation](audience-ease-behavior-2026-11-03.md) sends the same
+synthetic update to separate fresh native-client sessions. Both outputs meet the
+paragraph/length format, but the specialist version expands a concise original
+and the nonspecialist version loses measured-sample scope in its percentile
+paraphrase. Context and meaning concerns remain explicit. Plugin registration
+and skill availability were observed; skill invocation and reference reads were
+not. These outputs do not establish Sopa instruction execution, editorial
+reliability, easier reading, or actual human interest. No runtime change or
+same-case retry followed.
