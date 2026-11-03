@@ -230,3 +230,18 @@ The package validator, nine unit tests, both Skill Creator checks, and archive
 build pass. No reference or source document contains private applicant material;
 the preserved essay packet and source note are explicitly synthetic. Broader
 human and cross-client editorial evaluation remains pending.
+
+## Native Codex sample observation: version 0.4.4
+
+The [Codex sample pilot](codex-sample-behavior-2026-11-03.md) used an official
+temporary marketplace/plugin install and one fresh read-only ephemeral task.
+Actual commands read the sample reference and other relevant runtime files.
+The output met the synthetic 380-word convention at a locally verified 376 words
+and preserved the central conditions and fictional attribution. Plugin and
+marketplace cleanup succeeded. No runtime change accompanied this observation.
+
+This is a second client's bounded editorial observation, not a controlled
+cross-model comparison, human evaluation, universal reference-loading guarantee,
+or full execution of the designed scenario sets. Earlier 0.4.4 notes about the
+absence of a subsequent native check are historical; this later run establishes
+only the specific behavior recorded here.
