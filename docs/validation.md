@@ -284,3 +284,22 @@ causal validation, and those observations do not establish reliable calibration.
 Package validation, nine unit tests, both Skill Creator checks, and archive build
 pass. Native Codex behavior for this addition, specialist-agent execution, and
 human review of actual scholarly work remain untested.
+
+## Document identity and artistic research: version 0.4.7
+
+The [regional source pass](regional-application-research.md) inspects additional
+Latin American/South African program instructions and an official cover template.
+Requirements now track identity rules by document and stage, retaining required
+names and attribution. Proposal guidance adds the relation between creative
+making, a question, reflection/documentation, and a proposed contribution.
+
+The [installed Codex pilot](document-boundaries-behavior-2026-11-03.md) records
+three synthetic cases, five successful runtime reads, and official temporary
+install/removal. It kept distinct anonymity rules separate and did not claim to
+inspect actual PDFs. It produced a bounded creative rationale but did not load
+the new document-types guidance. That routing limitation is retained rather than
+counting the response as proof of using the new reference. Human, artifact, and
+admission-outcome validation remain absent.
+
+The package validator, nine unit tests, both Skill Creator checks, and archive
+build pass for 0.4.7. Later routing changes require their own source/version record.

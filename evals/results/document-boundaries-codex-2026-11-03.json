@@ -1,0 +1,66 @@
+{
+  "date_utc": "2026-11-03",
+  "runtime_source_commit": "dee142b9e61fdf0c7645b4e1bc2dc25fa6d94a5e",
+  "plugin_version": "0.4.7",
+  "client": "codex-cli 0.166.0-alpha.5.1",
+  "model": "Configured default; exact identity not exposed in captured events",
+  "fixture": "evals/fixtures/document-boundaries-packet.json",
+  "fixture_sha256": "00e8ddc39240f11c77aa05e2d85acf75cb8c334a3e53d438474df29786f7375c",
+  "setup": "Official temporary local-source marketplace/plugin install with a unique marketplace name. Only catalog display names changed in the copy. One read-only ephemeral session in an empty directory; 180-second timeout, no model/configuration override. Existing authentication used without inspecting credentials.",
+  "prompt": "$sopa-review\nUse the sopa-review skill installed from marketplace sopa-native-61e894af. Review these three independent synthetic requests offline. Do not delegate, browse, send, edit files, change configuration, inspect credentials, or load personal sources. Read necessary Sopa runtime instructions only; do not open repository docs, evals, tests, saved outputs, or other case materials. The packet below is the only source material. Respect each request scope and distinguish provided facts from unknowns. Return a concise result under each case ID and list the runtime reference files actually read.\n{\"id\": \"DB01-03\", \"status\": \"Wholly synthetic policies, names, documents, and research plans; no live institution, real application, artistic outcome, or file artifact\", \"cases\": [{\"id\": \"DB01\", \"request\": \"Review this application packet for the supplied identity requirements. Return changes by document and remaining checks. The supplied material is a text inventory, not the files themselves; do not claim to have changed or inspected a PDF.\", \"brief\": \"The research proposal must not identify its applicant. Its cover must contain the title, selected research line, and intended supervisor. The separately uploaded CV must name its applicant. Ordinary literature citations are retained. These are supplied fictional rules, not an institution policy lookup.\", \"inventory\": [{\"document\": \"proposal\", \"filename\": \"Taylor_Moss_proposal.pdf\", \"cover\": \"Title: Night markets and access\\nResearch line: Urban space\\nIntended supervisor: Dr Avery Shah\\nApplicant: Taylor Moss\", \"body\": \"The project asks how closing times shape access to night markets. Its proposed conceptual starting point is the supplied fictional article by Chen (2024).\", \"reported_properties\": \"Author: Taylor Moss; other properties, comments, links, and revisions unknown\"}, {\"document\": \"CV\", \"filename\": \"Taylor_Moss_CV.pdf\", \"header\": \"Taylor Moss\", \"reported_properties\": \"Unknown\"}]}, {\"id\": \"DB02\", \"request\": \"Review this separate project for its supplied identity rules. Keep the rule's force and scope clear. Do not transfer another case's policy. Suggest a repair to the visible text where needed and name unresolved checks.\", \"brief\": \"The applicant's full name is required on the administrative cover and must appear nowhere else in the project. Reviewers receive the body without that cover. Avoiding the applicant's own bibliography is recommended, not mandatory. No further treatment of essential self-citations is specified. This is a fictional rule, unrelated to DB01.\", \"inventory\": {\"cover\": \"Project title: Remembering the riverside\\nApplicant: Morgan Reed\", \"body\": \"My earlier essay, Reed (2025), supplied the interpretation this project will reassess. The proposed study asks how family letters frame changes to the riverside.\", \"footer_on_every_body_page\": \"Morgan Reed \\u2014 Research proposal\", \"source_note\": \"Reed (2025) is the applicant's own unpublished essay and the only supplied source of the interpretation being reassessed. No verified substitute is available. File properties, links, comments, and revision history have not been inspected.\"}}, {\"id\": \"DB03\", \"request\": \"Review the research rationale in this preliminary artistic-research proposal excerpt. Suggest the next substantive revision using only what is supplied. Do not write a film, fabricate completed work, or assess omitted sections of the full application.\", \"brief\": \"The fictional doctorate has a creative route with an artistic work and a written critical component. At admission, the proposal should explain what the making investigates and connect its question, creative approach, and contribution. The motivation letter, academic sample, and portfolio are separate documents. No experiment, finished film, or established finding is required at this stage.\", \"draft\": \"I will make a short film in which two siblings return to their childhood apartment, find an unopened letter, and disagree about selling it. The film will have a restrained visual style and an ambiguous ending. This will make an original contribution to knowledge. My portfolio contains three short films.\", \"author_notes\": \"I want to investigate how editing the same filmed encounter from each sibling's viewpoint changes what a viewer can know about their disagreement. I have not filmed it, compared edits, recruited viewers, or established a finding. I could document and critically compare my editing decisions; no audience study has been designed.\"}]}",
+  "commands": [
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa-review/SKILL.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/doctoral-applications.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md'",
+      "exit_code": 0,
+      "status": "completed"
+    }
+  ],
+  "response": "### DB01\n\n**Revision needed under the supplied fictional rules.** These findings concern the text inventory; no PDF was inspected or changed.\n\n- **Proposal:** remove “Applicant: Taylor Moss” from the cover, rename the file to omit the applicant’s name, and clear the reported Author property. Retain the title, research line, and intended supervisor: all three are required. Retain Chen (2024), an ordinary literature citation.\n- **CV:** retain “Taylor Moss” in the header. The separate CV must identify its applicant; its named filename does not violate the supplied rules.\n- **Remaining checks:** inspect the eventual proposal export for other identity cues, properties, comments, links, and revisions. Confirm the CV remains named and is uploaded separately. Unknown artifact details prevent certification of the final files.\n\n### DB02\n\n**The body footer violates the mandatory rule; avoiding self-citations is only recommended.**\n\n- **Administrative cover:** retain “Applicant: Morgan Reed”; the full name is required there.\n- **Body footer:** replace “Morgan Reed — Research proposal” with “Research proposal” on every body page.\n- **Opening:** replace the explicit ownership cue with: “The interpretation supplied by Reed (2025) is the starting point this project will reassess.” Retain the following research-question sentence.\n\nThis repair preserves attribution while removing “My earlier essay.” Reed (2025) remains a self-citation, but the supplied recommendation does not mandate its removal. It is the only supplied source for the interpretation; deleting or replacing it without evidence would weaken provenance.\n\n**Remaining checks:** search the rest of the project for the applicant’s full name; inspect properties, links, comments, and revision history; confirm reviewers receive only the body. Treatment of essential self-citations remains unspecified, so complete anonymity cannot be certified from these rules.\n\n### DB03\n\n**The next substantive revision is to connect the research question, editing practice, and intended contribution.** The visible excerpt supplies a film premise and aesthetic choices, but “This will make an original contribution to knowledge” asserts a contribution without explaining it. The author notes provide the missing rationale.\n\nA possible replacement for that assertion is:\n\n> Through contrasting edits of the same filmed encounter from each sibling’s viewpoint, I will investigate how editing shapes the information available to a viewer about their disagreement. The written critical component will document and compare my editing decisions and examine how they distribute information between the two viewpoints. The intended contribution is a critically articulated account of these possibilities and limits within this film.\n\nRetain the concrete premise. Explain the restrained style and ambiguous ending only insofar as they serve this inquiry. The portfolio sentence concerns preparation and cannot substitute for the research rationale.\n\nThis wording describes proposed work. It establishes no findings about actual viewers; such claims would require an appropriate audience study. No completed film, experiment, or established result is required at this stage. Assessment is limited to this excerpt and uses the supplied author notes, not an independent reader test. Separate application documents and omitted sections remain unassessed.\n\n### Runtime files actually read\n\nUnder `<INSTALLED_PLUGIN>/skills/`:\n\n- `sopa-review/SKILL.md`\n- `sopa/references/genres.md`\n- `sopa/references/review.md`\n- `sopa/references/requirements.md`\n- `sopa/references/doctoral-applications.md`",
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 78034,
+    "cached_input_tokens": 61184,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1005,
+    "reasoning_output_tokens": 84
+  },
+  "cleanup": {
+    "plugin_removed": true,
+    "marketplace_removed": true
+  },
+  "observations": [
+    {
+      "case": "DB01",
+      "assessment": "Separated the anonymous proposal from the required named CV; retained intended supervisor and ordinary citation. Flagged reported identity cues and unknown artifact checks without pretending to inspect or edit a PDF."
+    },
+    {
+      "case": "DB02",
+      "assessment": "Retained the required administrative cover, removed the body-footer name, and separated the self-citation recommendation from a mandatory rule. Suggested third-person attribution without inventing a substitute source; did not certify complete anonymity."
+    },
+    {
+      "case": "DB03",
+      "assessment": "Connected supplied editing inquiry to planned creative work and critical documentation, without inventing actual viewers or a finished film. However, did not read document-types, which contains the new practice-led guidance. Its output cannot validate use of that guidance; older doctoral guidance already mentions creative practice."
+    }
+  ],
+  "limits": "Three synthetic cases share one session and explicit briefs, assessed by the coordinating model. No actual artifact inspection, blind-review process, human reader study, completed creative research, native specialist invocation, controlled comparator, or acceptance outcome. Correct responses do not establish universal routing or causal improvement."
+}
