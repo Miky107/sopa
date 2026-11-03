@@ -71,6 +71,13 @@ hard. Ask where a reader must reread, hold an unresolved reference, reconstruct
 a relationship, or wait for a point. Locate the cause before changing the prose.
 Do not label smoothness, formality, or correctness as proof of artificial authorship.
 
+Separate understanding, experienced ease, and a reason to continue. A paragraph
+can be easy to decode yet offer only repeated abstractions. Check what each step
+adds for this reader: useful information, a developing argument, an experience,
+or a consequential question. Locate a loss of movement before proposing a repair.
+Methods, routine instructions, quiet description, and deliberate withholding can
+serve their purpose without a dramatic hook. Do not force suspense into them.
+
 When useful, inspect a short sequence: what is already available to the reader;
 what new idea arrives; what makes that idea relevant; and what the next sentence
 does with it. Put orientation before a demanding new concept when it helps.

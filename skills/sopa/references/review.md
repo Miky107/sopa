@@ -30,6 +30,7 @@ pending without erasing the supplied context.
 | Requirements | Does it meet the actual brief, prompt, venue, limits, and assistance policy? |
 | Voice and meaning | Is the author's position preserved? Do expressions suit this author and genre? |
 | Reader effort | Where must the intended reader reread or supply unavailable context? Does polish obscure a clear thought or flatten this author's voice? |
+| Interest and movement | Even if easy to understand, does the passage develop something useful for this reader? Where does it stall, repeat abstractions, or postpone its purpose without benefit? |
 | Whole document | Do sections and related documents agree and avoid redundant work? |
 | Artifact | Did the final export actually pass the necessary format checks? |
 

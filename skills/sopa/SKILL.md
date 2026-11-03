@@ -40,7 +40,7 @@ success criteria, evidence rules, opening, structure, and appropriate review.
   [doctoral-applications.md](references/doctoral-applications.md).
 - Research manuscript, literature synthesis, or response to reviewers:
   [academic-writing.md](references/academic-writing.md).
-- Argument, opening, transitions, ending, or voice:
+- Argument, reading ease, interest, opening, transitions, ending, or voice:
   [writing.md](references/writing.md).
 - Reader knowledge, unexplained references, or missing context:
   [audience.md](references/audience.md).
