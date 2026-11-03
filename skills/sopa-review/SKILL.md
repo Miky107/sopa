@@ -25,8 +25,12 @@ Read [genres](../sopa/references/genres.md) and the shared
 [pattern review](../sopa/references/patterns.md).
 
 For reading ease, natural voice, or excessive polishing, read
-[writing](../sopa/references/writing.md). Compare the passage as a whole: correct
-or elegant sentences do not establish low reader effort or a reason to continue.
+[writing](../sopa/references/writing.md). Treat ease for the intended reader and
+fidelity to the author's voice as criteria alongside correctness. Identify the
+reading burden a stylistic edit repairs; keep effective original wording. Reread
+the clean passage continuously: local polish can bury the point or slow the
+sequence. Natural prose can retain technical precision and a formal register.
+Editorial judgments do not establish actual reader effort or interest.
 
 For a practice-led or artistic research proposal, read the proposal section in
 [document-types](../sopa/references/document-types.md). Keep its research purpose

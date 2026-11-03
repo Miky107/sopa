@@ -771,3 +771,18 @@ deliveries, not a causal instruction effect or human-reader improvement.
 Package validation, nineteen tests, both skill checks, and all three archive
 builds pass for 0.4.17. Those mechanical checks do not establish editorial
 reliability, universal reference routing, or selection outcomes.
+
+## Reader-first revision criteria: version 0.4.18
+
+Both entry points now state the core reading criterion directly: ease for the
+intended reader and fidelity to voice matter alongside correctness. A stylistic
+edit needs an identifiable purpose; effective original wording can remain.
+Continuous reading checks the sequence, while technical precision and a formal
+register remain compatible with natural prose. Detailed writing guidance and
+reference-loading requirements are unchanged.
+
+The [bilingual reader-first packet](../evals/fixtures/reader-first-packet.json)
+adds a concrete version comparison, an edit preserving a technical estimand,
+and a restrained fictional opening. Its assessment plan separates observed
+wording/scope from predictions of reader response. At this point it specifies
+a bounded native observation, not a passed human-reading benchmark.

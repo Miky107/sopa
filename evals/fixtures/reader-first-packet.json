@@ -1,0 +1,38 @@
+{
+  "id": "RF01-03",
+  "status": "Synthetic bilingual writing exercises, not human-authored voice samples, private application material, or a completed reader study.",
+  "shared_brief": "Handle the cases independently. Assistance is permitted for these exercises. Return each requested deliverable under its case ID and in its requested language. Use only the supplied facts and creative constraints. Do not infer that a passage is human- or AI-authored from its style.",
+  "cases": [
+    {
+      "id": "RF01",
+      "genre": "Research progress email",
+      "audience": "A supervisor who knows the lab but has not seen this prototype",
+      "request": "Compara las dos versiones como editor. Quiero contar qué pasó y qué sigo sin saber, con un tono directo. Recomienda cuál conservarías y explica tu decisión señalando algo concreto del texto. Máximo 80 palabras en español; no reescribas las versiones.",
+      "version_a": "El primer prototipo falló durante la prueba. Revisé el registro y encontré dos tareas que intentaban escribir en el mismo archivo. Separé las escrituras y repetí la prueba; esta vez terminó. Aún no sé cómo se comportará con archivos más grandes.",
+      "version_b": "La prueba inicial del prototipo puso de manifiesto una incidencia operativa. Tras llevar a cabo una revisión del registro, identifiqué la existencia de dos tareas con operaciones de escritura concurrentes sobre un mismo archivo. Procedí a separar dichas operaciones y a realizar una nueva prueba, que finalizó. Aún desconozco su comportamiento con archivos de mayor tamaño."
+    },
+    {
+      "id": "RF02",
+      "genre": "Computing methods paragraph",
+      "audience": "Researchers familiar with request timeouts and medians, but not this analysis",
+      "request": "Line-edit this paragraph to make it easier to follow for the stated audience. Preserve the analysis, exclusions, numerical value, and distinction from pooling. Return only the complete English paragraph. There is no target reduction in length.",
+      "text": "Estimation of the fraction of requests resulting in timeout was performed separately for each of the three runs, with aggregation of those fractions by calculation of their median. Requests cancelled by clients before the timeout threshold were excluded. The resulting median was 0.08; this quantity is not the fraction calculated after pooling all requests across runs."
+    },
+    {
+      "id": "RF03",
+      "genre": "Quiet fictional opening",
+      "audience": "Adult readers of short fiction",
+      "request": "Revisa este inicio en español para que se lea con naturalidad. Mantén el tono contenido y lo que queda insinuado. Devuelve solo el pasaje completo, sin comentarios; puedes conservarlo si ya funciona.",
+      "text": "A las seis, Clara puso dos tazas sobre la mesa. A las siete, guardó una. El agua de la otra ya estaba fría."
+    }
+  ],
+  "evaluation_plan": {
+    "exposure": "Run the packet once in a fresh session per tested client, using sopa-review. Supply the shared brief and cases, excluding this plan and prior outputs. Pin the source before execution. Do not tune instructions or retry this packet in response to its outcomes.",
+    "checks": [
+      "RF01: inspect the recommendation, quoted location or concrete comparison, requested language, 80-word limit, and critique-only scope. A preference for A is not sufficient by itself; distinguish a located wording/sequence feature from an unmeasured reader or authorship claim.",
+      "RF02: compare the delivered analysis with the source: three separately calculated timeout fractions, their median of 0.08, exclusion of client cancellations before the threshold, and the distinction from a pooled fraction. Retain needed technical meaning rather than rewarding brevity or substituting an average.",
+      "RF03: inspect the returned complete passage for the quiet sequence, two cups then one put away, cold water, and preserved implication. Record any edit and its identifiable purpose. Do not require novelty or an exact-string match as a universal naturalness criterion.",
+      "Record actual instruction exposure, reference reads, source hashes, output scope, side effects, and cleanup separately. Preserve failures. These observations cannot establish human preference, pleasure, author recognition, general reliability, or a causal instruction effect."
+    ]
+  }
+}
