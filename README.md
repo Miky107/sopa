@@ -176,6 +176,10 @@ decisions and remaining overediting problems. The
 [recommendation review](docs/recommendation-writing-research.md) distinguishes
 observed evidence, the purpose of the reference, and target-specific authorship rules.
 
+[Proposal design research](docs/proposal-design-research.md) compares doctoral
+planning guidance with publicly annotated fellowship examples, including the
+difference between a promised artifact and the question it helps answer.
+
 ---
 
 <div align="center">

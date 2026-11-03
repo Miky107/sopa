@@ -85,6 +85,25 @@ corpora, interpretive frameworks, or a scholarly intervention rather than an
 experimental hypothesis. Creative practice may require a practice component and
 critical commentary. Follow the discipline and call.
 
+When reviewing a substantive proposal, select the consequential links rather
+than demanding every possible detail:
+
+- Why can this evidence and approach answer this question, rather than merely
+  produce a dataset, artifact, or report? A tool may itself be the contribution;
+  explain what its assessment would establish at the claimed scope.
+- Which aim depends on another, on access, or on an untested assumption? Would
+  a failure stop the whole plan, and does a proposed alternative still address
+  the question with available resources? Do not invent access or collaborators.
+- What could an alternative, null, ambiguous, or contrary finding mean for the
+  proposed inference? In interpretive work, consider source selection, competing
+  readings, and warrants rather than imposing experimental controls.
+
+Keep procedure, interpretation, deliverables, scholarly contribution, and hoped-for
+impact distinct. Explain why the approach is appropriate, not just its name.
+Match missing-detail findings to the actual stage and space: an initial proposal
+may demonstrate planning while leaving training or implementation detail open.
+Do not invent a hypothetical outcome and then present it as preliminary evidence.
+
 ## Establish fit as a supported relationship
 
 For each central fit claim, connect:

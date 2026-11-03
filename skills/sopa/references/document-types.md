@@ -89,6 +89,12 @@ mechanism and assessment; “benefits society” is insufficient. Do not copy NS
 criteria into unrelated funders. Record permissions, ethics, data or collaboration
 dependencies where they affect feasibility, without inventing approvals.
 
+For a substantive proposal, use the question-to-inference and aim-dependency
+checks in [doctoral-applications.md](doctoral-applications.md), adapted to the
+actual call. They do not require a doctoral admission route, one type of evidence,
+or a finished protocol. Keep project outputs distinct from the knowledge or
+practical outcome they are meant to support.
+
 ## Packet coherence and exports
 
 Assign each document a job. Maintain a common factual account while allowing

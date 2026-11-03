@@ -166,3 +166,19 @@ Runtime guidance remains institution-agnostic. The review protocol now asks for
 a benefit and meaning/grammar check on proposed repairs. Neither subsequent
 change has a new native-behavior comparison. Package validation, nine tests, both
 Skill Creator checks, and distribution build pass for 0.4.1.
+
+## Proposal design update: version 0.4.2
+
+The [proposal source review](proposal-design-research.md) adds ANU, UNSW, UCL
+Bartlett, Glasgow, and Toronto guidance plus two publicly annotated MIT fellowship
+proposals. Both wide PDF pages were rendered and inspected; original PDFs and
+images remain outside the repository. These are pedagogical annotations, not
+original panel reviews or draft–revision histories. Historical examples do not
+verify current eligibility, scientific claims, or format requirements.
+
+Runtime checks now distinguish approach justification, inference, outputs, aim
+dependencies, alternatives, and relevant contrary outcomes at appropriate depth.
+Both application and doctoral references link these checks. The offline validator,
+nine distribution/marketplace tests, both Skill Creator checks, and archive build
+pass. Mechanical checks do not establish improved proposal quality; any native
+behavioral pilot is reported separately with its exact source version and inputs.

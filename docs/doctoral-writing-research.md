@@ -24,6 +24,10 @@ uneven: US STEM and English-language guidance are overrepresented. It does not
 cover all major research systems or disciplines.
 There is no claim that these are the only or objectively highest-ranked schools.
 
+Later [proposal research](proposal-design-research.md) adds ANU, UNSW, UCL
+Bartlett, and Glasgow perspectives, Toronto proposal guidance, and annotated
+fellowship cases. It separately labels admission and enrolled-student milestones.
+
 Source classes:
 
 - **Requirements:** the issuing program's rules at the observed date/scope.
