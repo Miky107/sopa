@@ -63,7 +63,7 @@ reader complaints and negative tests, not establishing frequency or causation.
 ## Writing practice and genre
 
 The expanded [doctoral writing review](doctoral-writing-research.md) maps official
-guidance across 22 universities, named researcher perspectives, and three
+guidance across 33 universities with its [international extension](international-doctoral-research.md), named researcher perspectives, and three
 disciplinary genre studies with explicit access limits. It supplies conditional
 admission-route, evidence, fit, and supervisor-contact checks rather than a
 universal SOP template. The survey and its behavioral validation remain open.

@@ -14,6 +14,8 @@ Record actual rules separately from genre advice and model preferences.
 Record one actionable requirement per entry:
 
 - ID, opportunity, exact cycle and applicant track.
+- Decision/stage being assessed: admission, funding, recruitment, nomination,
+  or a milestone after enrollment. A rubric for one stage does not govern another.
 - Requirement text or faithful paraphrase; category and affected document.
 - Mandatory / preferred / inferred editorial advice. Never promote inference to policy.
 - Original URL, page title, section or page locator, access date, and short excerpt
@@ -26,6 +28,13 @@ time zones, required documents, exact questions, word/character/page limits,
 format and file size, references and submission ownership, funding conditions,
 evaluation criteria, AI/translation/editing policies, and allowed supplements.
 Record absence of a policy as unknown, not as permission or a prohibition.
+
+For an official rubric, keep criterion, descriptor, weight, minimum threshold,
+and elimination rule distinct. Map evidence and missing information to each
+applicable criterion; do not let an aggregate score conceal an elimination rule.
+Record an ambiguous or apparently copied descriptor instead of silently repairing
+it. Check source-language precedence and dates for translations; do not resolve
+conflicts by preferring whichever wording helps the application.
 
 For research degrees, use [doctoral-applications.md](doctoral-applications.md).
 Verify whether admission, lab appointment, supervisor approval, and funding are

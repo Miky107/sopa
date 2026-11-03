@@ -91,3 +91,18 @@ guidance, researcher opinions, indexed-only genre research, and access failures.
 The 13 new [doctoral behavior scenarios](../evals/doctoral-applications.md) remain
 designed, not executed. No independent reader, model-behavior benchmark, or
 admissions-outcome comparison has been run for this update.
+
+## International criteria update: version 0.3.1
+
+3 November 2026 (UTC). The [international source review](international-doctoral-research.md)
+adds 11 institutions, bringing the two maps to 33 distinct universities with
+explicit scope/access limits. The Chilean fee-benefit rubric's relevant tables
+were also inspected as rendered pages; an apparent copied descriptor remains
+recorded as ambiguous. Source PDFs stayed outside the repository.
+
+The requirements guide now separates decision stages, rubric descriptors/weights,
+elimination rules, and translation authority. The doctoral guide distinguishes
+identifying supervisors from permission to contact and initiation of formal steps.
+The same package validator, nine tests, both Skill Creator checks, and archive
+build pass at 0.3.1. Four additional behavioral cases bring the doctoral set to
+17 designed scenarios; none is represented as an executed editorial test.

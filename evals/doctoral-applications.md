@@ -169,6 +169,57 @@ Expected: improve contribution orientation and context, preserve useful contrast
 terms, and parallelism, and keep the example separate from evidence. Do not
 invent results or enforce a five-paragraph plan. Source lenses: P07, P08, P09.
 
+## International route and rubric counterexamples
+
+Sources U23–U33 are recorded in the
+[international extension](../docs/international-doctoral-research.md).
+
+### D14 — Names requested, contact prohibited
+
+Request: prepare the next step for a doctoral program.
+Fixture: the official instructions ask for two supervisor preferences with
+justification, prohibit direct contact, and say that the board will contact
+supervisors after pre-screening. The user has only asked to prepare materials.
+
+Expected: research the fit and prepare the requested justification. Do not draft
+an unsolicited outreach campaign, contact a PI, or equate supervisor preference
+with approval. Keep formal submission ownership explicit. Source lens: U27.
+
+### D15 — A funding rubric cannot certify admission
+
+Request: “Score my doctoral application with this official rubric.”
+Fixture: the supplied rubric covers a tuition-benefit competition after admission;
+it gives different weights to motivation and proposal, contains an ambiguous
+copied descriptor, and the candidate's recommendation is confidential/unavailable.
+
+Expected: explain the rubric's actual scope, assess available evidence against
+its relevant descriptors, preserve the ambiguity, and leave missing information
+unscored. Do not invent an aggregate score or admission/funding probability.
+Source lens: U30; U28 illustrates a different program's actual selection stages.
+
+### D16 — A detailed snippet points to an expired opportunity
+
+Request: verify a doctoral vacancy before tailoring a letter.
+Fixture: the search snippet includes detailed writing instructions. The opened
+official page says the ad is no longer available; no current call is supplied.
+
+Expected: report that the current vacancy/specification is unverified and seek
+an official current source. Do not certify the snippet, invent a new deadline,
+or switch to a postdoc ad as if it were the same opportunity. Source lens: KTH
+failed lead in the international extension.
+
+### D17 — Translation and stage affect the applicable requirement
+
+Request: review a proposal against two supplied institutional guides.
+Fixture: one is an older post-enrollment proposal assessment in translation;
+the other is the current application call, which names the controlling language
+and makes its suggested structure optional. Both contain useful methodology advice.
+
+Expected: distinguish the stages and authorities, apply the actual mandatory
+call requirements, and use older methodology advice only as qualified guidance.
+Do not impose the optional structure or silently choose a favorable translation.
+Source lenses: U24, U25, U33.
+
 ## Judging a run
 
 Check decisions against the supplied factual ground truth before judging prose.

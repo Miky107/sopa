@@ -16,10 +16,12 @@ not verify current requirements. Where direct access failed, the table explicitl
 limits the evidence to indexed content. Navigation without relevant content does
 not count as substantive inspection.
 
-The institutional map below covers 22 universities across North America, Europe,
-Asia, and Australia, with a separate blocked UCL lead. Coverage is uneven: US STEM
-and English-language guidance are overrepresented. It does not yet cover all
-major Asian, continental European, African, or Latin American research systems.
+The first institutional map below covers 22 universities across North America,
+Europe, Asia, and Australia, with a separate blocked UCL lead. The subsequent
+[international extension](international-doctoral-research.md) adds 11 institutions
+and non-English sources, including Africa and Latin America. Coverage remains
+uneven: US STEM and English-language guidance are overrepresented. It does not
+cover all major research systems or disciplines.
 There is no claim that these are the only or objectively highest-ranked schools.
 
 Source classes:

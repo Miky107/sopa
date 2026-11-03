@@ -22,6 +22,9 @@ These routes can overlap. Determine whether pre-application contact is required,
 encouraged, optional, or discouraged; whether supervision is secured before or
 after admission; and whether funding has a separate selection process. If unknown,
 preserve that uncertainty instead of assigning a route from country alone.
+Determine who initiates each formal step. A request to identify or justify a
+supervisor does not itself authorize direct contact. A proposal guide for an
+enrolled student's milestone may not specify initial application requirements.
 
 For substantial drafting, check the current assistance policy by document and
 operation: brainstorming, drafting, editing/translation, citation help, and
