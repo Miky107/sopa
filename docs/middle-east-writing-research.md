@@ -1,0 +1,101 @@
+# Middle Eastern examples: document, program, and stage
+
+Accessed 3 November 2026 UTC. These selected official sources extend the
+[institutional map](doctoral-writing-research.md). They are not a regional ranking,
+complete policy audit, or evidence of admissions advantage. Retrieved sections,
+source authority, and unresolved applicability are distinguished below. No private
+application, referee, portal account, or institutional contact was used.
+
+## KAUST: preparation and referee ownership
+
+The live [entry-requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements)
+was read, including degree entry, CV, statement, and reference sections. Its SOP
+guidance is approximately 750 words, connecting past work, preparation, plans,
+career objectives, and reasons for the program. Approximate guidance is not an
+inspected portal's hard cap. The CV includes pending qualifications as well as
+completed ones; its requested personal fields are local requirements, not a
+universal CV template.
+
+Three referees submit directly. Requests begin when details are entered, rather
+than waiting for application submission. Comparison examples do not authorize
+inventing a percentile; retain the recommender's actual basis. The page permits
+professional referees under its stated time-since-study condition. Its visible
+requirements distinguish master's and doctoral entry. No complete calendar,
+program exception, assistance policy, or authenticated counter was audited.
+
+## MBZUAI: the statement and research statement do different work
+
+The NLP concentration's live [PhD page](https://mbzuai.ac.ae/academics/phd-programs/phd-in-ai-natural-language-processing)
+was inspected in its admissions sections, not as a complete course-content audit.
+The SOP is 500–1,000 words on motivation, preparation/projects, achievements,
+student goals, and career direction. The separate research statement situates a
+gap in literature, connects the applicant's preparation, and includes a timeline
+and references; its methods component is marked optional. Expected outcomes are
+prospective, not completed findings. Independent writing is required, with no
+faculty drafting help promised. This does not specify every permitted AI operation.
+
+The admissions table identifies a September 2026 opening and December 2026 deadline
+with 2027 decisions. No statement page cap was found in the inspected section.
+The older [admission-policy PDF](https://mbzuai.ac.ae/wp-content/uploads/2024/07/Admission-Policy.pdf)
+was indexed but direct retrieval timed out. Its indexed 1–3-page statement guidance
+and revision-date label do not establish the current program's limit or policy.
+
+## MBZUAI Computational Biology: recorded material has its own rules
+
+The [Computational Biology PhD page](https://mbzuai.ac.ae/node/325) was read in its
+admissions sections. It asks for separate 90-second personal and research videos,
+with the speaker's face visible throughout, no post-processing, and no AI-generated
+content or AI enhancement. These video instructions do not automatically describe
+every written document or another concentration. A generated script would supply
+AI-generated video content; disclosure would not itself authorize it.
+
+The page also repeats research-statement blocks: one timeline refers to two MSc
+years, another to four PhD years. Preserve this copied-descriptor ambiguity rather
+than silently changing the source or treating the MSc duration as doctoral policy.
+Its SOP section separately gives 500–1,000 words. No portal duration counter, complete
+video workflow, current policy interpretation, or actual recording was verified.
+
+## Weizmann: admission is not every later writing milestone
+
+The [PhD application page](https://www.weizmann.ac.il/wsos/admissions/how-apply-0)
+was read. It requires prior arrangements with a potential advisor and a support
+letter before application review. Its external-candidate instructions distinguish
+the MSc advisor's reference, academic records, thesis title page, and CV/publication
+list. The visible checklist does not list an SOP; this is not proof that no field,
+department, or later stage can request one. Certified translations and official
+document rules are local to this process. No authenticated form, lab availability,
+or complete eligibility decision was inspected.
+
+The [central progress-report page](https://www.weizmann.ac.il/wsos/academics/phd-research-proposal)
+was read in its proposal, schedule, and contribution sections. The regular-track
+proposal is a month-12 milestone; the direct track lists it as a precondition.
+Central guidance gives ten pages excluding pictures, graphs, and bibliography,
+with a science-teaching language exception. A Life Science-headed contribution
+section asks who collected/analyzed data, including panel-level differences. Its
+broad all-reports wording does not settle applicability beyond that heading.
+The source does not identify an application cycle.
+
+## Weizmann Science Teaching: an explicit local override
+
+The department's [academic-report guidance](https://www.weizmann.ac.il/ScienceTeaching/academics/research-student-program)
+was read, including its stated precedence over conflicting central requirements.
+Its PhD proposal permits 30 pages, excluding references/supplements; Hebrew or
+English is accepted, with English preferred. Preliminary results are optional.
+Reports must remain understandable without supplements or earlier reports.
+It requests an AI-assistance declaration. This is a milestone-specific source,
+not an initial admissions essay rubric or blanket permission for all AI uses.
+No current-cycle notice or actual report export was verified.
+
+## Transfer to Sopa
+
+The reusable checks are already represented in requirements, evidence,
+document-type, and doctoral guidance: identify the artifact and stage; separate
+preference from obligation; preserve qualifiers and source ambiguity; determine
+authority locally; keep future results prospective; and check ownership and
+assistance by operation. These examples do not justify hardcoding institutions,
+durations, page caps, referee percentiles, or another compulsory essay structure
+into the runtime. Version 0.4.13 remains unchanged by this source pass.
+
+The [scope-comparison request](../evals/fixtures/department-scope-request.json)
+defines a bounded live-web check of the two Weizmann report pages. The request's
+presence alone is not evidence that retrieval or comparison succeeded.

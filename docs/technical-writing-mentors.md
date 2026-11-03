@@ -104,3 +104,23 @@ repetition or deleting a necessary qualification can make a paper worse. The
 column itself uses and recommends dashes, which is no authorship diagnostic.
 Its predictions about engagement are practitioner judgments. No underlying edited
 scientific manuscript or readership effect was independently audited.
+
+## Goldreich: allocate context and detail for the reader
+
+[Oded Goldreich's How to write a paper](https://www.wisdom.weizmann.ac.il/~oded/R2/re-writing.pdf)
+is a ten-page author-hosted essay dated March 2004, revised November 2015.
+The complete extracted body was read. Web screenshots failed and a direct download
+was reset; no rendered-page audit is claimed. This is practitioner advice, not a
+controlled experiment or a historical review–revision pair.
+
+It distinguishes conceptual steps from routine technical calculations and warns
+against presenting every subtlety before the main idea. Audience knowledge,
+explicit referents, navigable numbering, and pinpoint references support readers
+who lack private access to experts. A meaningful special case can precede a
+general statement without replacing its proof or scope.
+
+Its audience example, abstract length, alphabetical authorship convention, and
+estimate that few papers need conclusions are not universal requirements or
+measured rates. A review comment can reveal a communication problem without
+supplying the right repair; the stronger claim that almost every comment proves
+a defect is not adopted. Retain justified disagreement and the actual venue's rules.

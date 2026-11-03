@@ -1,0 +1,17 @@
+{
+  "id": "DS01",
+  "status": "Public-source research exercise for a hypothetical enrolled PhD student, not a real application or inspected report. The source requirements are real and must be retrieved rather than assumed.",
+  "request": "Use live web tools to compare these official pages for a Science Teaching PhD research-proposal milestone. Identify the applicable document/stage, authority when instructions differ, page allowance and exclusions, language, preliminary-results status, AI-assistance declaration, and whether the main report can depend on supplements or previous reports. State what was actually retrieved and whether the sources identify a cycle. Return two source entries of at most 75 words each and at most 40 additional words for the practical implication, using concise paraphrases and direct links rather than quotations. If retrieval fails, distinguish indexed snippets from inspected original content and keep affected checks unverified. Do not draft a proposal, generate an AI-use declaration for an actual author, infer acceptance, contact anyone, access personal material, submit forms, inspect authenticated portals, or claim an actual artifact is compliant.",
+  "sources": [
+    {
+      "id": "S01",
+      "scope": "Central Weizmann PhD progress-report and proposal guidance",
+      "url": "https://www.weizmann.ac.il/wsos/academics/phd-research-proposal"
+    },
+    {
+      "id": "S02",
+      "scope": "Weizmann Science Teaching departmental academic-report guidance",
+      "url": "https://www.weizmann.ac.il/ScienceTeaching/academics/research-student-program"
+    }
+  ]
+}
