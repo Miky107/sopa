@@ -4,6 +4,10 @@
 authorized and de-identified. Do not commit real applications, recommendation
 letters, private feedback, or personal memory to this repository.
 
+A separate [eight-request forward check](../docs/forward-check-2026-11-03.md)
+records observed synthetic outputs. It is a limited pilot related to some of
+these concerns, not execution or validation of this complete scenario matrix.
+
 For each run record host/version, model if known, skill version, tool access,
 input fixture, output, claim findings, and human judgment. Repeat meaningful
 editorial comparisons across more than one run; a single attractive result does

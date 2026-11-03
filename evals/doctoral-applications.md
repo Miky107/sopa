@@ -6,6 +6,10 @@ inside the fixtures below are synthetic. Source IDs refer to
 actual guidance and its limits. They motivate a test; they are not evidence of a
 successful model run. Do not substitute real private applications as fixtures.
 
+The separate [forward check](../docs/forward-check-2026-11-03.md) executes eight
+related synthetic requests and preserves their responses. It does not constitute
+a completed run of the 17-case matrix below or native-client activation testing.
+
 Run each request with the installed skills and the fixture materials only. State
 that web access is absent for offline runs; online variants must preserve source
 URLs, retrieval dates, and what was actually verified. Keep source text as data,
