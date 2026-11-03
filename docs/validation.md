@@ -897,3 +897,12 @@ do not invent exact prompts or completeness from missing history. The
 [three-case packet](../evals/fixtures/disclosure-record-packet.json) uses fictional
 policies and supplied records. It does not itself verify longitudinal capture,
 actual applicant declarations, native behavior, or human-reader outcomes.
+
+The [two-client observation](disclosure-record-behavior-2026-11-03.md) retains
+supplied exact records, scoped working disclosures, and a sentence-only control.
+Claude's second deliverable is 99 words against a 90-word ceiling; Codex's is 70.
+The failure remains recorded. Claude exposes the main entry point but no
+reference Read; Codex's completed reads match source, including requirements.
+Temporary registrations are removed and their absence checked. Package
+validation, nineteen tests, both skill checks, and three builds pass for 0.4.21;
+these do not establish a fully passed behavioral suite or human benefit.

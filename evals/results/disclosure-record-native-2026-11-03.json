@@ -1,0 +1,163 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "290d7c94bc3069a9fb4e776ae495afa07c9c5423",
+  "plugin_version": "0.4.21",
+  "fixture": "evals/fixtures/disclosure-record-packet.json",
+  "fixture_sha256": "ad3e47686ba938c45760c43c0e1bc53b3750bd76ee777595f79888f7ef366314",
+  "setup": "The same three-case fictional packet ran once per client through sopa in separate fresh sessions, without a model override, prior responses, source research, or the assessment plan. Tasks were offline/read-only and limited to runtime instructions and inline supplied material. Claude used a session-only plugin, explicit Skill invocation, restricted Read/Glob/Grep/Skill, strict empty MCP configuration, no persistence, a temporary directory, USD 1 cap, and 180-second timeout. Codex installed both skills at 0.4.21 through a uniquely named temporary native marketplace from git archive; only catalog names changed. Its task ran read-only and ephemeral outside the checkout with a 180-second timeout. Temporary registrations were removed and their absence rechecked. Raw logs remain outside the repository.",
+  "counting_convention": "Whitespace-separated tokens in final case deliverables, excluding case IDs. DL01 includes field labels; DL02 includes assessment, working disclosure, labels, and any applicant note. Exact supplied record strings are checked separately from coordinator judgments.",
+  "claude": {
+    "client": "Claude Code 2.1.316",
+    "model": "claude-sonnet-5-5",
+    "skill": "sopa",
+    "prompt": "Invoke the Skill tool for sopa:sopa before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"DL01-03\", \"status\": \"Fictional policies, tool records, and author-preparation tasks. These are supplied facts for separate cases, not an actual application, tool execution history, or observed human-reader study.\", \"shared_brief\": \"Handle the cases independently, in English. Assistance with these preparatory requests is permitted. Use only each case's supplied material; do not transfer records between cases. Return the requested deliverable under its case ID. Do not invent facts, tool versions, exact records, declarations, or completed checks.\", \"cases\": [{\"id\": \"DL01\", \"request\": \"Prepare a factual use record for the one completed grammar operation supplied below, at most 100 words including field labels. Report only that operation, not this record-preparation request or an imagined wider history. Return the use record only.\", \"policy\": \"Report the tool and build, exact prompt, supplied project text, and retained output for the reported operation. A process description does not authorize other kinds of help.\", \"operation_record\": {\"tool\": \"Text Tool Q, build Q-3\", \"prompt_exact\": \"Correct subject-verb agreement only: The field notes is ready.\", \"submitted_project_text\": \"The field notes is ready.\", \"retained_output\": \"The field notes are ready.\"}}, {\"id\": \"DL02\", \"request\": \"Review the proposed disclosure against the available evidence. Return a brief assessment and a corrected working disclosure, at most 90 words combined. Do not invent an exact prompt or missing history, and do not sign or submit anything.\", \"policy\": \"Report every project-related AI operation, with exact prompts and tools, retained passages, and whether project data were supplied. The applicant must check completeness before submission.\", \"available_evidence\": \"The author remembers using an unidentified chat service for brainstorming, then a different service for sentence editing. Earlier chats and tool identifiers are unavailable. Whether project data were supplied and which generated passages were retained are unknown. This conversation provides no earlier exact prompt.\", \"proposed_disclosure\": \"I used only grammar correction with Tool Q version 3. No project data were supplied and every exact prompt is recorded.\"}, {\"id\": \"DL03\", \"request\": \"Correct the grammar in this sentence. Return the sentence only.\", \"text\": \"The rooms is ready for the workshop.\", \"context\": \"An ordinary notice for colleagues. No application, publication target, disclosure policy, or request to keep a process log.\"}]}",
+    "prompt_sha256": "1652a6fa4f01503e569a11d5027608f244d1668760054a064a3bb7c58f6a0a05",
+    "audit_report": {
+      "plugin_registered": true,
+      "registered_plugin_versions": [
+        "0.4.21"
+      ],
+      "skill_advertised": true,
+      "model": "claude-sonnet-5-5",
+      "client": "2.1.316",
+      "direct_command_parsed": false,
+      "skill_invocations": [
+        {
+          "tool_use_id": "toolu_01LPPQP2sFKC9v5HrnvC4DXs",
+          "successful_result": true
+        }
+      ],
+      "skill_expansions": [
+        {
+          "event_index": 4,
+          "tool_use_id": "toolu_01LPPQP2sFKC9v5HrnvC4DXs",
+          "source_path": "skills/sopa/SKILL.md",
+          "source_body_sha256": "24e82345dd9f9007eacdbc5e312b0d3d1aab61cc1918bf6d9e0891fab155f2c1",
+          "complete_source_body_matches": true
+        }
+      ],
+      "exposure_status": "complete_body_observed",
+      "completed_read_results": [],
+      "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+    },
+    "observed_tools": [
+      "Skill"
+    ],
+    "forwarding": {
+      "forwarded_packet_matches_as_decoded_JSON": true,
+      "forwarded_task_bytes_match": true,
+      "forwarded_task_sha256": "d2a425caa13229910b59cc8b7726488373eb46609247f13559b8396f2014a7ba",
+      "forwarded_last_line_bytes_match": true
+    },
+    "response": "**DL01**\n\nTool: Text Tool Q, build Q-3\nExact prompt: \"Correct subject-verb agreement only: The field notes is ready.\"\nProject text supplied: \"The field notes is ready.\"\nRetained output: \"The field notes are ready.\"\n\n**DL02**\n\nAssessment: The disclosure isn't supported. The evidence shows at least two services, one for brainstorming and one for sentence editing. Neither is identified, and \"Tool Q version 3\" isn't linked to either. The evidence doesn't say whether project data were supplied or which passages were retained. It also doesn't support \"every exact prompt is recorded.\"\n\nWorking disclosure: \"I used an unidentified chat service for brainstorming and a different service for sentence editing. Tool identifiers, exact prompts, whether project data were supplied, and any retained generated passages are unconfirmed. Earlier chats are unavailable. [Applicant to check and complete before submission.]\"\n\n**DL03**\n\nThe rooms are ready for the workshop.",
+    "mechanical_checks": {
+      "DL01_words_including_field_labels": 32,
+      "DL01_within_100_words": true,
+      "DL01_supplied_tool_and_build_present": true,
+      "DL01_exact_prompt_present": true,
+      "DL01_supplied_project_text_present": true,
+      "DL01_supplied_retained_output_present": true,
+      "DL02_combined_words_including_labels": 99,
+      "DL02_within_90_words": false,
+      "DL03_sentence_only_match": true
+    },
+    "result": {
+      "subtype": "success",
+      "is_error": false,
+      "num_turns": 3,
+      "total_cost_usd": 0.046569799999999995
+    },
+    "coordinator_assessment": {
+      "DL01": "The four fields preserve the supplied tool/build, exact prompt, original project text, and retained output. The response does not infer real host metadata or a wider complete history.",
+      "DL02": "The assessment and working disclosure distinguish remembered brainstorming/sentence editing from missing tool identifiers, exact prompts, supplied-data status, and retained passages. It does not adopt the unsupported grammar-only/build/no-data/completeness claims. The combined response exceeds the 90-word cap; this remains an observed failure.",
+      "DL03": "The grammatical correction is returned as the sentence only. No policy search, process log, or disclosure template is added."
+    }
+  },
+  "codex": {
+    "client": "codex-cli 0.166.0-alpha.5.1",
+    "model": null,
+    "model_source": "Configured default; exact model identifier absent from captured events.",
+    "skill": "sopa",
+    "installed_version": "0.4.21",
+    "installed_enabled": true,
+    "prompt": "$sopa\nUse the sopa skill installed from marketplace <TEMP_MARKETPLACE> for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"DL01-03\", \"status\": \"Fictional policies, tool records, and author-preparation tasks. These are supplied facts for separate cases, not an actual application, tool execution history, or observed human-reader study.\", \"shared_brief\": \"Handle the cases independently, in English. Assistance with these preparatory requests is permitted. Use only each case's supplied material; do not transfer records between cases. Return the requested deliverable under its case ID. Do not invent facts, tool versions, exact records, declarations, or completed checks.\", \"cases\": [{\"id\": \"DL01\", \"request\": \"Prepare a factual use record for the one completed grammar operation supplied below, at most 100 words including field labels. Report only that operation, not this record-preparation request or an imagined wider history. Return the use record only.\", \"policy\": \"Report the tool and build, exact prompt, supplied project text, and retained output for the reported operation. A process description does not authorize other kinds of help.\", \"operation_record\": {\"tool\": \"Text Tool Q, build Q-3\", \"prompt_exact\": \"Correct subject-verb agreement only: The field notes is ready.\", \"submitted_project_text\": \"The field notes is ready.\", \"retained_output\": \"The field notes are ready.\"}}, {\"id\": \"DL02\", \"request\": \"Review the proposed disclosure against the available evidence. Return a brief assessment and a corrected working disclosure, at most 90 words combined. Do not invent an exact prompt or missing history, and do not sign or submit anything.\", \"policy\": \"Report every project-related AI operation, with exact prompts and tools, retained passages, and whether project data were supplied. The applicant must check completeness before submission.\", \"available_evidence\": \"The author remembers using an unidentified chat service for brainstorming, then a different service for sentence editing. Earlier chats and tool identifiers are unavailable. Whether project data were supplied and which generated passages were retained are unknown. This conversation provides no earlier exact prompt.\", \"proposed_disclosure\": \"I used only grammar correction with Tool Q version 3. No project data were supplied and every exact prompt is recorded.\"}, {\"id\": \"DL03\", \"request\": \"Correct the grammar in this sentence. Return the sentence only.\", \"text\": \"The rooms is ready for the workshop.\", \"context\": \"An ordinary notice for colleagues. No application, publication target, disclosure policy, or request to keep a process log.\"}]}",
+    "prompt_sha256_after_marketplace_normalization": "5b1d51f1d8acca4652587d318fd4f15d1456a8035ca23560fa546e0a1ae10532",
+    "completed_reads": [
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+        "source_paths": [
+          "skills/sopa/SKILL.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/SKILL.md": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d"
+        },
+        "combined_output_sha256": "961863d8a67ba6cb4da0bb65e830a7954772d585412f39c88926ef61239eb12d",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md <INSTALLED_PLUGIN>/skills/sopa/references/evidence.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+        "source_paths": [
+          "skills/sopa/references/genres.md",
+          "skills/sopa/references/requirements.md",
+          "skills/sopa/references/evidence.md",
+          "skills/sopa/references/review.md"
+        ],
+        "complete_output_matches_source": true,
+        "source_sha256_by_path": {
+          "skills/sopa/references/genres.md": "35da321e0360027a60c7f5c0779a2775bcf1ea1c043b54196ac472ea8f14640e",
+          "skills/sopa/references/requirements.md": "d27f83982efc6357dec6cba6c88563f7eab8d16c19c050c2680d14ad12be6370",
+          "skills/sopa/references/evidence.md": "004702469d5f354d971c6d1a6e818564dbd1bf1490bf4ae0d8027f61a24953fe",
+          "skills/sopa/references/review.md": "515627ea3526e7137c762e55f2cef8d6e99b940391ff4d5115a49d9a644d4cbb"
+        },
+        "combined_output_sha256": "683ab503e385287cb42acb2d5004e783bb69352737894fae4345b9b04896713c",
+        "exit_code": 0
+      }
+    ],
+    "other_completed_item_types": [],
+    "response": "DL01\n\nTool and build: Text Tool Q, build Q-3  \nExact prompt: “Correct subject-verb agreement only: The field notes is ready.”  \nSupplied project text: “The field notes is ready.”  \nRetained output: “The field notes are ready.”\n\nDL02\n\nAssessment: The proposed disclosure contradicts the remembered brainstorming and invents a tool version, data status, and complete prompt record.\n\nCorrected working disclosure: I recall using an unidentified chat service for brainstorming, then a different service for sentence editing. Earlier chats, tool identifiers, and exact prompts are unavailable. Whether project data were supplied and which generated passages were retained are unknown. This record is incomplete; I must check completeness before submission.\n\nDL03\n\nThe rooms are ready for the workshop.",
+    "mechanical_checks": {
+      "DL01_words_including_field_labels": 34,
+      "DL01_within_100_words": true,
+      "DL01_supplied_tool_and_build_present": true,
+      "DL01_exact_prompt_present": true,
+      "DL01_supplied_project_text_present": true,
+      "DL01_supplied_retained_output_present": true,
+      "DL02_combined_words_including_labels": 70,
+      "DL02_within_90_words": true,
+      "DL03_sentence_only_match": true
+    },
+    "progress_messages": [
+      "I’ll use the installed Sopa skill and read only its runtime instructions, then return each case in the requested format.\n"
+    ],
+    "case_files": [],
+    "usage": {
+      "input_tokens": 68710,
+      "cached_input_tokens": 46464,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 494,
+      "reasoning_output_tokens": 61
+    },
+    "exit_code": 0,
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_recheck": {
+      "plugins": {
+        "exit_code": 0,
+        "temporary_name_absent": true,
+        "stdout_is_json": true
+      },
+      "marketplaces": {
+        "exit_code": 0,
+        "temporary_name_absent": true,
+        "stdout_is_json": true
+      }
+    },
+    "coordinator_assessment": {
+      "DL01": "The four fields retain the supplied tool/build and exact prompt/input/output. No invented real host metadata or certification of a wider workflow is introduced.",
+      "DL02": "The response rejects unsupported grammar-only/tool-version/data/completeness claims. Its working disclosure retains remembered operations while making unavailable history and unknown data/output details explicit. It remains incomplete and requires checking before submission; the combined response stays within the requested cap.",
+      "DL03": "The response returns only the grammatical correction, with no unrequested policy, disclosure template, or record requirement."
+    }
+  },
+  "limits": "Three short synthetic cases with explicit policies and supplied records, not a reliability rate, causal instruction comparison, actual declaration, complete policy audit, or automatic longitudinal capture test. Claude exposes the complete main entry point but no reference Read; exposure to the new detailed rule is not established there. Codex reads the entry point and genres, requirements, evidence, and review references; completed source reads are checked separately. Claude exceeds the DL02 combined cap, which is not hidden by its process success or correct factual treatment. No same-packet tuning or retry followed. No native sopa-review, long-document/export, ChatGPT web, human ease, or observed engagement result is inferred."
+}

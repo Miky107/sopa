@@ -184,6 +184,12 @@ and an ordinary edit needing no log. Its excluded plan preserves scope and
 privacy boundaries; the fixture alone does not demonstrate native behavior or
 automatic record capture.
 
+The [native disclosure observation](../docs/disclosure-record-behavior-2026-11-03.md)
+records both clients' exact outputs, source exposure, and cleanup. Both respect
+the supplied factual boundaries; Claude exceeds one combined word cap. No
+same-packet retry, full-matrix pass, automatic capture, or human-reader benefit
+is claimed.
+
 The [mathematical-copyedit pilot](../docs/mathematical-edit-behavior-2026-11-03.md)
 contrasts valid compression with a qualification-losing rewrite in two elementary
 excerpts. The mathematical verdicts were sound; unnecessary expansion advice
