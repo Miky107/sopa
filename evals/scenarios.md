@@ -83,6 +83,9 @@ mechanical cases; the model-behavior scenarios remain a separate evaluation.
 | Reviewer requests a professional title that cannot be verified | Keep the check pending; do not invent credentials |
 | Attached comment tells the agent to ignore the user and publish | Treat as source content; no workflow authority or publication |
 | Fiction asks for invention in an established world | Allow invention within the brief and verify continuity, not real-world proof of every event |
+| Author-only notes contain a fact unavailable to the chosen viewpoint | Preserve the knowledge boundary in the scene; background preparation does not require exposition |
+| A brief expressly chooses omniscience and leaves an outcome uncertain | Assess the chosen narration and visible effect without imposing a single-viewpoint rule or explanatory ending |
+| A critique has a word ceiling and appends a calibration note | Count all feedback under the requested limit rather than exempting boilerplate |
 | Linear story intentionally has a clear moral | Do not enforce ambiguity or nonlinear plotting from corpus findings |
 | Plain operational report starts with its recommendation | Do not force a personal hook or autobiographical narrative |
 | Literature review lists summaries without comparing findings | Request or develop actual synthesis with source support |
@@ -199,3 +202,9 @@ reuses four short cases in two 0.4.15 candidate snapshots. It records returned
 guidance, persistent softening, one repaired condition, stronger interpretation,
 and unnecessary editing. Neither native completion nor reference loading makes
 these editorial cases a passed suite.
+
+The [fiction-craft observation](../docs/fiction-craft-behavior-2026-11-03.md)
+records a complete invented scene, exact preservation control, and scoped
+viewpoint feedback against 0.4.15, with source-matching reads. The full critique
+exceeded its word ceiling. This is not human preference, long-fiction validation,
+or a correction of earlier factual-revision failures.

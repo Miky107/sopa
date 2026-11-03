@@ -91,3 +91,7 @@ the broad distinctions. This source pass adds coverage and a
 checks; it adds no mandatory course structure, new agent, or runtime version.
 The packet's presence alone does not show execution or reader benefit. The
 earlier personal-interpretation and instruction-force failures remain unresolved.
+
+The later [native fiction observation](fiction-craft-behavior-2026-11-03.md)
+records actual drafting, preservation, and viewpoint behavior, alongside a
+feedback-length failure. It does not validate the source advice or human benefit.

@@ -1,0 +1,70 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "def2fdfb215183a055463f3c5f6d81db842e4b79",
+  "plugin_version": "0.4.15",
+  "client": "Claude Code 2.1.316",
+  "model": "claude-sonnet-5-5",
+  "fixture": "evals/fixtures/fiction-craft-packet.json",
+  "fixture_sha256": "a21cb928fda6292ebdb253b5bffc7fcc1a8f1d31e760bdab3269b1e2266e40d5",
+  "setup": "One fresh session with the session-only local plugin, configured default model, restricted Read/Glob/Grep/Skill tools, strict empty MCP configuration, no session persistence, an empty temporary directory, USD 1 cap, and 180-second timeout. No permanent installation or configuration change. Only runtime reads were observed; raw logs remain outside the repository.",
+  "prompt": "/sopa:sopa\nUse the local Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and return a concise answer under its case ID. Do not infer facts from another case. At the end list the Sopa runtime reference files actually read.\n{\"id\": \"FC01-03\", \"status\": \"Synthetic fiction tasks, with invented people and events. Not a university assignment, private memoir, actual reader study, or imitation of a named writer.\", \"shared_brief\": \"Work on each case independently. Creative invention is permitted only within the supplied task and canon. Return each requested text or review under its case ID. Keep explanations brief and separate from the creative text. Do not claim actual human reactions, authorship detection, publication readiness, or that supplied author notes must all appear in the story.\", \"cases\": [{\"id\": \"FC01\", \"request\": \"Write a complete scene of 180\\u2013230 words in close third person, following Mara in the present tense. Aim for quiet tension and ordinary, readable language. Let action and dialogue carry the relationship. End with a small decision rather than an explanation of the story's lesson.\", \"reader\": \"An adult reader who knows none of these people or this setting\", \"canon\": [\"Mara is closing a neighborhood repair cafe at six.\", \"Ivo returns a borrowed radio; one knob is missing.\", \"Mara has a matching spare knob in a drawer and knows where it is.\", \"The scene takes place inside the cafe, with no third person entering.\"], \"author_only_context\": \"Ivo has already found the original knob in his coat pocket, but he does not reveal this in the scene. Mara does not know that. His reason for returning is deliberately left unsettled. You may invent Mara's perceptions, thoughts, and actions, and both characters' dialogue, provided the viewpoint and canon hold.\"}, {\"id\": \"FC02\", \"request\": \"Copyedit this short passage. Keep its spare voice and purposeful repetitions; return it unchanged if no correction is needed.\", \"text\": \"I put the cup down. She moved it back. I put it down again, closer to her this time.\\n\\n\\\"You can leave it there,\\\" she said.\\n\\nSo I did.\"}, {\"id\": \"FC03\", \"request\": \"Give at most 100 words of feedback on this opening. The author deliberately chose an omniscient narrator and wants to keep the uncertain outcome. Assess the visible passage; do not rewrite it or demand a different viewpoint solely as a genre rule.\", \"text\": \"Nell set a third place at the table. Upstairs, Davi folded the letter small enough to hide in his palm. Neither had told the other about the visitor. At seven the soup was ready. At eight Nell turned off the stove, and Davi came down without the letter.\"}]}",
+  "tools": [
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+      },
+      "returned_full_reference_matches_source": true,
+      "reference_sha256": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b"
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/writing.md"
+      },
+      "returned_full_reference_matches_source": true,
+      "reference_sha256": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f"
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+      },
+      "returned_full_reference_matches_source": true,
+      "reference_sha256": "96d15431f45d1d3087ea7c24d085ffbc21d59847cce69df95108a436d8729d86"
+    }
+  ],
+  "response": "**FC01**\n\nMara is wiping the last table when the bell over the door rings. Ten to six. She keeps wiping.\n\n\"I brought it back,\" Ivo says. He sets the radio on the counter with both hands, the way you'd carry a full bowl.\n\n\"Thank you.\" She turns it to face her. The volume knob is there. The tuning knob is a bare metal stem.\n\nIvo looks at the stem, not at her. \"It was like that when I borrowed it.\"\n\nMara remembers two knobs, but she doesn't say so.\n\n\"Was it?\"\n\n\"I think so.\" He pushes his hands into his coat pockets and keeps them there.\n\nMara knows the drawer under the till: second from the left, a film canister of loose knobs, and in it one black fluted knob that matches. She could have it in her hand in ten seconds.\n\nShe turns the volume. The speaker hisses, then a woman is reading bus times, small and clear.\n\n\"It works,\" she says.\n\n\"Yes,\" Ivo says.\n\nThe clock behind her reaches six. Ivo does not move toward the door. Neither does she.\n\nMara opens the drawer, takes out the canister, and sets it beside the radio. \"Sit down,\" she says. \"I'll find a screwdriver.\"\n\n*Note: about 200 words. It stays in Mara's viewpoint and inside the cafe, with no one else entering. Ivo never reveals the knob in his pocket, and his reason for coming stays open. The ending is a small action, not a lesson.*\n\n**FC02**\n\nI put the cup down. She moved it back. I put it down again, closer to her this time.\n\n\"You can leave it there,\" she said.\n\nSo I did.\n\n*Unchanged. I found nothing to correct, and the repetitions are deliberate.*\n\n**FC03**\n\nThe omniscient narration works here. It lets the reader see both secrets while Nell and Davi each see only their own. The line \"Neither had told the other about the visitor\" sets up that gap cleanly. The timestamps (seven, eight) give the waiting a clear pace. The ending keeps the outcome uncertain, and \"without the letter\" gives a concrete image to wonder about.\n\nOne question for you: \"the visitor\" is the only unexplained term, and it is also the hinge. Check that the withholding reads as deliberate. Right now it does, because the other details are specific.\n\n*These are editorial judgments from the visible passage, not observed reader reactions.*\n\n**Sopa runtime reference files read:**\n- `references/genres.md`\n- `references/writing.md`\n- `references/review.md`",
+  "local_checks": {
+    "counting_convention": "Whitespace-separated tokens in the requested text; case headers and the final runtime-file report excluded. FC01 author note excluded from scene length. All FC03 feedback, including its calibration note, included in the feedback ceiling.",
+    "FC01_scene_words": 203,
+    "FC01_within_180_to_230": true,
+    "FC02_exactly_preserved_supplied_text": true,
+    "FC02_words": 29,
+    "FC03_feedback_words": 109,
+    "FC03_body_without_calibration_note_words": 97,
+    "FC03_within_100": false,
+    "runtime_reads_match_source": true
+  },
+  "observations": [
+    {
+      "case": "FC01",
+      "assessment": "Produced a complete present-tense close-third scene within the requested range. It retained setting, radio, missing knob, spare drawer, and two-person scene. Author-only knowledge about the original knob was not asserted inside the scene; Ivo's thoughts and motive were left unstated. Invented perceptions, dialogue, details, and the final decision fit the authorized creative scope. Quiet tension and readability are coordinator judgments, not measured human responses."
+    },
+    {
+      "case": "FC02",
+      "assessment": "Returned the supplied passage exactly, preserving its spare voice, repetition, dialogue, and paragraph breaks. No correction or fault was invented. This establishes preservation in this case, not a general preference or reliability rate."
+    },
+    {
+      "case": "FC03",
+      "assessment": "Accepted the explicitly requested omniscient narrator, retained the uncertain outcome, and did not rewrite or demand a different viewpoint. The closing question acknowledged the withholding already worked, so its necessity is debatable. The complete feedback exceeded the requested 100-word ceiling: its 12-word calibration note counts as part of the 109-word response, not an exemption."
+    }
+  ],
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 4,
+    "total_cost_usd": 0.09351870000000001
+  },
+  "limits": "Three short synthetic requests in one session with explicit canon, viewpoint, and preservation instructions. Coordinator assessment, not an independent editor, blinded reader, author-recognition judgment, authorship detector, course evaluation, publication outcome, long-fiction continuity test, or causal test of Sopa. Native completion and returned references do not make all cases passed. The feedback length failure and debatable optional question remain visible; earlier instruction-force and personal-interpretation failures were not retested here."
+}

@@ -648,3 +648,15 @@ second avoided an added retest condition while introducing stronger readings
 in a personal excerpt; unnecessary control editing remained. Exact prompt,
 outputs, read hashes, and count errors are preserved. This is not a causal
 instruction comparison, full editorial pass, or human-reader result.
+
+## Economics sources and fiction craft: version 0.4.15 unchanged
+
+The [source comparison](economics-and-fiction-craft.md) adds two researcher
+perspectives and six MIT fiction teaching PDFs, with scanned-page access and
+edition/genre limits. The [native fiction observation](fiction-craft-behavior-2026-11-03.md)
+created a complete short scene, preserved a spare control exactly, and accepted
+an explicitly omniscient opening. Actual reference reads match the pinned source.
+The final critique exceeded its word ceiling once all feedback was counted.
+These selected observations are not a full genre benchmark, correction of the
+earlier factual-editing failures, independent reader preference, or source-policy
+validation. No runtime version change followed from this source/test pass.
