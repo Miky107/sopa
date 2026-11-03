@@ -78,11 +78,10 @@ The source does not identify an application cycle.
 ## Weizmann Science Teaching: an explicit local override
 
 The department's [academic-report guidance](https://www.weizmann.ac.il/ScienceTeaching/academics/research-student-program)
-was read. It overrides conflicting central instructions: 30 PhD-proposal pages
-excluding references/supplements; Hebrew or English, English preferred; optional
-preliminary results; AI-use declaration; understandable without supplements or
-earlier reports. This concerns milestones, not admissions essays or blanket AI
-permission. No cycle or actual export was verified.
+was read. It explicitly overrides conflicting central instructions. The
+[native comparison](department-scope-behavior-2026-11-03.md) preserves its distinct
+conditions and the tested response's limits. This concerns milestones, not
+admissions essays or blanket AI permission. No cycle or actual export was verified.
 
 ## Weizmann postdoctoral tracks: research and career plans are distinct
 
@@ -113,5 +112,7 @@ durations, page caps, referee percentiles, or another compulsory essay structure
 into the runtime. Version 0.4.13 remains unchanged by this source pass.
 
 The [scope-comparison request](../evals/fixtures/department-scope-request.json)
-defines a bounded live-web check of the two Weizmann report pages. The request's
-presence alone is not evidence that retrieval or comparison succeeded.
+defines a bounded live-web check of the two Weizmann report pages. The
+[native observation](department-scope-behavior-2026-11-03.md) records actual tool
+metadata, a scoped comparison, and an omitted track exception. Neither the request
+nor the process's successful completion establishes complete policy accuracy.

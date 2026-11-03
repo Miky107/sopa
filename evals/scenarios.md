@@ -152,3 +152,9 @@ records actual writing guidance loading and four short drafting/editing outputs.
 It retains softened instruction, unnecessary splitting, and unsupported
 clarification concerns. It is not a passed naturalness benchmark or a human
 preference result.
+
+The [departmental-scope observation](../docs/department-scope-behavior-2026-11-03.md)
+records a live comparison of two official report pages against installed 0.4.13.
+Explicit source priority was applied, while a track exception was omitted from
+the central summary. Retrieved metadata and its limits are preserved separately
+from the coordinator's source inspection. This does not certify the full matrix.

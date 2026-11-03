@@ -538,3 +538,18 @@ control was split without established need, and the personal excerpt gained an
 unsupported demonstration claim. These limits remain visible rather than counting
 the process's successful completion as four passed editorial cases. No human
 reading result or isolated effect of the routing change was established.
+
+## Middle Eastern sources and departmental scope: version 0.4.13 unchanged
+
+The [regional source comparison](middle-east-writing-research.md) adds KAUST,
+MBZUAI, and Weizmann document/stage examples, with postdoctoral roles and unresolved
+source ambiguity. The [Goldreich follow-up](technical-writing-mentors.md#goldreich-allocate-context-and-detail-for-the-reader)
+adds contextual guidance and limits from an author-hosted essay. These source
+records add no institution-specific runtime rules or new universal style template.
+
+The [installed Codex observation](department-scope-behavior-2026-11-03.md) records
+two successful installed-reference reads and two completed native web actions.
+The response resolved explicit source priority but omitted a track exception.
+Native web metadata does not reproduce full returned bodies. The exact response,
+provenance, local response counts, and successful temporary-install cleanup are
+retained; no complete policy audit, real report, or human-reader result is claimed.

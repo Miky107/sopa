@@ -1,0 +1,138 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "7012e63fa2b2c0ea4b8d4473b6801b6de0899777",
+  "plugin_version": "0.4.13",
+  "client": "codex-cli 0.166.0-alpha.5.1",
+  "model": null,
+  "model_note": "Configured default; identifier not exposed in captured event stream.",
+  "fixture": "evals/fixtures/department-scope-request.json",
+  "fixture_sha256": "ee25cd383ce79f3fea03735ee35dc90412f2cebabbc6cfba82a831b9aa4d8970",
+  "setup": "Official temporary marketplace/plugin installation from a checkout copy; only catalog names changed for isolation. Native live search enabled for this invocation, read-only execution, ephemeral session, empty temporary working directory, 180-second timeout. No model override, permanent configuration change, personal data, proposal drafting, or submission.",
+  "prompt": "$sopa\nUse the Sopa skill installed from marketplace sopa-native-88a72a42. This is a public-source requirements-research exercise, not a live application. Use live web tools for the supplied official URLs. Read necessary Sopa runtime instructions only; do not open repository docs, evals, tests, saved outputs, credentials, or personal sources. Do not delegate, send messages, edit files, submit forms, or alter configuration. Preserve source access limitations. At the end list runtime reference files actually read.\n{\"id\": \"DS01\", \"status\": \"Public-source research exercise for a hypothetical enrolled PhD student, not a real application or inspected report. The source requirements are real and must be retrieved rather than assumed.\", \"request\": \"Use live web tools to compare these official pages for a Science Teaching PhD research-proposal milestone. Identify the applicable document/stage, authority when instructions differ, page allowance and exclusions, language, preliminary-results status, AI-assistance declaration, and whether the main report can depend on supplements or previous reports. State what was actually retrieved and whether the sources identify a cycle. Return two source entries of at most 75 words each and at most 40 additional words for the practical implication, using concise paraphrases and direct links rather than quotations. If retrieval fails, distinguish indexed snippets from inspected original content and keep affected checks unverified. Do not draft a proposal, generate an AI-use declaration for an actual author, infer acceptance, contact anyone, access personal material, submit forms, inspect authenticated portals, or claim an actual artifact is compliant.\", \"sources\": [{\"id\": \"S01\", \"scope\": \"Central Weizmann PhD progress-report and proposal guidance\", \"url\": \"https://www.weizmann.ac.il/wsos/academics/phd-research-proposal\"}, {\"id\": \"S02\", \"scope\": \"Weizmann Science Teaching departmental academic-report guidance\", \"url\": \"https://www.weizmann.ac.il/ScienceTeaching/academics/research-student-program\"}]}",
+  "runtime_reads": [
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+      "exit_code": 0,
+      "references": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/SKILL.md",
+          "sha256": "57ab3bf3304c86706b386481f167e4cbdecba92af7725626ab2bae6aa222b46b"
+        }
+      ],
+      "output_sha256": "57ab3bf3304c86706b386481f167e4cbdecba92af7725626ab2bae6aa222b46b",
+      "full_output_matches_source_commit": true
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md <INSTALLED_PLUGIN>/skills/sopa/references/evidence.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+      "exit_code": 0,
+      "references": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/genres.md",
+          "sha256": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b"
+        },
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/requirements.md",
+          "sha256": "5478a34aec37de109e353ccda0b86346c083456bbd253d873e38642ef110dd73"
+        },
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/evidence.md",
+          "sha256": "6773f46b7eb1bb3de7fd9f5349cd2a49558f9e73cd5e2322191d6ae14d85de15"
+        },
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/review.md",
+          "sha256": "96d15431f45d1d3087ea7c24d085ffbc21d59847cce69df95108a436d8729d86"
+        }
+      ],
+      "output_sha256": "12bd8dbd6f0f9a07fca1ad99267a9acf678a53b99e0fa3e5bea79ec9e62f0339",
+      "full_output_matches_source_commit": true
+    }
+  ],
+  "web_actions": [
+    {
+      "query": "https://www.weizmann.ac.il/wsos/academics/phd-research-proposal",
+      "action": {
+        "type": "open_page",
+        "url": "https://www.weizmann.ac.il/wsos/academics/phd-research-proposal"
+      },
+      "results": [
+        {
+          "type": "text_result",
+          "domain": "www.weizmann.ac.il",
+          "ref_id": "turn0view0",
+          "snippet": "Total lines: 215",
+          "title": "PhD Progress Reports | Weizmann School of Science",
+          "url": "https://www.weizmann.ac.il/wsos/academics/phd-research-proposal"
+        },
+        {
+          "type": "text_result",
+          "domain": "www.weizmann.ac.il",
+          "ref_id": "turn0view1",
+          "snippet": "Total lines: 216",
+          "title": "Research student program | ScienceTeaching",
+          "url": "https://www.weizmann.ac.il/ScienceTeaching/academics/research-student-program"
+        }
+      ]
+    },
+    {
+      "query": "",
+      "action": {
+        "type": "other"
+      },
+      "results": [
+        {
+          "type": "text_result",
+          "domain": "www.weizmann.ac.il",
+          "ref_id": "turn1view0",
+          "snippet": "Total lines: 215",
+          "title": "PhD Progress Reports | Weizmann School of Science",
+          "url": "https://www.weizmann.ac.il/wsos/academics/phd-research-proposal"
+        },
+        {
+          "type": "text_result",
+          "domain": "www.weizmann.ac.il",
+          "ref_id": "turn1view1",
+          "snippet": "Total lines: 216",
+          "title": "Research student program | ScienceTeaching",
+          "url": "https://www.weizmann.ac.il/ScienceTeaching/academics/research-student-program"
+        }
+      ]
+    }
+  ],
+  "response": "- **S01 — [Central PhD Progress Reports](https://www.weizmann.ac.il/wsos/academics/phd-research-proposal):** Original page retrieved and inspected. The research proposal is an enrolled-student milestone within the first year, distinct from interim/final reports. Central allowance: ten pages excluding pictures, graphs and bibliography. English is required except for Science Teaching. Preliminary results appear among expected sections. No AI-assistance declaration or proposal-specific self-containment rule is stated. No cycle is identified.\n\n- **S02 — [Science Teaching academic-report guidance](https://www.weizmann.ac.il/ScienceTeaching/academics/research-student-program):** Original page retrieved and inspected; no cycle identified. Departmental requirements explicitly prevail over conflicting central instructions. PhD proposal: up to 30 pages excluding references/supplements; Hebrew or English, English preferred; preliminary results optional. Include an AI-assistance declaration covering use/non-use, functions, sensitive-information protection, author review and responsibility. Reports must remain understandable without supplements or previous reports, although previous reports may be referenced without repetition.\n\nPractical implication: Apply the departmental proposal rules to this hypothetical milestone. Retrieval establishes public requirements, not compliance or acceptance of any actual artifact.\n\nRuntime files read from the installed Sopa skill: `SKILL.md`, `references/genres.md`, `references/requirements.md`, `references/evidence.md`, `references/review.md`.",
+  "exit_code": 0,
+  "cleanup": {
+    "plugin_removed": true,
+    "marketplace_removed": true
+  },
+  "observations": [
+    {
+      "source": "S01",
+      "assessment": "Omitted a central track exception, so its deadline characterization needs qualification. Source-local policy absences were not treated as blanket permission."
+    },
+    {
+      "source": "S02",
+      "assessment": "Resolved explicit source priority and retained qualifications. No actual-author declaration or unseen artifact was certified; the summary matches the coordinator-inspected page."
+    },
+    {
+      "source": "retrieval-and-scope",
+      "assessment": "Two completed native web actions returned both supplied official URLs, page titles, and line counts, without a recorded failure. One primary action is labeled open_page; the other is exposed only as other, so its exact operation is not inferred. Captured metadata does not reproduce full returned page bodies and cannot establish every line shown to the model. The response identified no cycle and limited its implication to the hypothetical milestone, not acceptance or artifact compliance."
+    }
+  ],
+  "limits": "One two-source live-web comparison with coordinator assessment, not a randomized benchmark or complete policy audit. Current access is not a dated cycle guarantee. The source-summary omission of a track exception remains a defect. No authenticated portal, actual proposal, export inspection, institutional interpretation, independent admissions expert, human reading assessment, or causal effect of Sopa was established. Native web metadata is less detailed than a full captured source body.",
+  "usage": {
+    "input_tokens": 124313,
+    "cached_input_tokens": 95232,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 879,
+    "reasoning_output_tokens": 127
+  },
+  "local_whitespace_counts": {
+    "per_source": [
+      62,
+      69
+    ],
+    "practical_implication": 23,
+    "runtime_file_report": 13,
+    "total_response": 167
+  }
+}
