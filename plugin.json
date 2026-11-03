@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sopa",
+  "version": "0.2.1",
+  "description": "Develop and review substantive writing with traceable evidence, preserved authorial intent, and genre-specific criteria.",
+  "author": {
+    "name": "Miky107",
+    "url": "https://github.com/Miky107"
+  },
+  "repository": "https://github.com/Miky107/sopa"
+}
