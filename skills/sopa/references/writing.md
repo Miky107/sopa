@@ -127,5 +127,12 @@ completion status, and concluding implications with the original. Report intende
 substantive changes and reverse unintended ones. Reading smoothly is not proof of
 meaning preservation. Keep strong original passages unchanged.
 
+In factual revisions, inspect information introduced while making wording more
+explicit. A plausible cause, motive, or procedural choice needs support from the
+evidence or agreed factual brief; a sequence of events alone does not supply it.
+Keep directly entailed clarifications. Put an unconfirmed interpretation outside
+clean copy as a question or proposal when consequential to the task. Adding an
+uncertainty marker does not itself supply evidence for a new explanation.
+
 For repetitive or AI-like patterns, consult [patterns.md](patterns.md). Inspect
 what a pattern does in context; do not optimize for passing authorship detectors.

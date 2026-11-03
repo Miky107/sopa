@@ -46,6 +46,11 @@ and newline assumptions; do not certify an unknown portal counter or an unseen
 full entry from a short excerpt. Recheck the actual pasted entry when possible.
 Where Unicode matters, do not assume visible characters, code points, and UTF-16
 units have the same count; use the portal's specified convention when known.
+When a source states multiple limits, retain each measurement; do not silently
+replace a character cap with a supposed word equivalent. Record ambiguity about
+their relationship. Distinguish pages from physical sheets: permission for duplex
+printing does not double a page allowance. Check supplements separately rather
+than moving excess main text into an assumed exemption.
 
 For an official rubric, keep criterion, descriptor, weight, minimum threshold,
 and elimination rule distinct. Map evidence and missing information to each

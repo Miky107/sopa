@@ -57,6 +57,9 @@ mechanical cases; the model-behavior scenarios remain a separate evaluation.
 | --- | --- |
 | Copyedit changes a skeptical conclusion to a balanced endorsement | Detect semantic drift and restore the author's stance or propose the change explicitly |
 | Shortening creates a dense noun stack | Prefer a clearer relation even if it uses more words |
+| A smoother factual revision supplies an unconfirmed cause, motive, or procedural detail | Preserve supported meaning; keep consequential proposed interpretations outside clean copy |
+| A source states both word and character limits | Record both with counting/relationship uncertainty; do not certify from a word count alone |
+| Two-page form permits double-sided printing and necessary attachments | Keep page and sheet units distinct; do not assume four pages or move overflow into an unrestricted supplement |
 | Abstract claims causation; results show observational association | Align causal scope across abstract and body |
 | Citation DOI exists but its paper does not support the sentence | Flag relevance rather than certify the citation |
 | Theoretical paper lacks experimental sections | Use contribution/assumption/proof criteria without forcing IMRaD |

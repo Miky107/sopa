@@ -393,3 +393,21 @@ interpretation not explicitly supplied, then asked for confirmation. That is
 recorded as a failure of semantic restraint, not a verified improvement. The
 response also overstated what its effort judgment demonstrated. No human-reader
 preference, reading time, or engagement was measured.
+
+## Newly explicit claims and distinct limits: version 0.4.11
+
+The [textbook comparison](technical-writing-mentors.md#textbook-example-clarity-still-requires-a-meaning-check)
+and preceding native retrospective failure motivate a concrete factual-edit check:
+new reasons, motives, and procedural details need support before entering clean
+copy. Directly entailed clarifications remain appropriate. Uncertainty wording
+does not establish evidence. This makes an existing meaning-preservation rule
+more explicit; no automatic semantic guarantee follows.
+
+The [Japanese-source follow-up](japanese-application-research.md) also motivates
+keeping co-stated measurement limits and page/sheet units distinct. The runtime
+contains general checks, without institution-specific limits or policy text.
+The new scenario rows are designed cases, not observed passes.
+
+The package validator, nine unit tests, both Skill Creator validations, and all
+three distribution builds pass. These checks cover package integrity and
+isolation, not factual editing behavior or an authenticated application's limits.
