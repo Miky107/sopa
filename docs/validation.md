@@ -482,3 +482,8 @@ checks; their presence does not establish behavior or human benefit.
 The package validator, nine unit tests, both Skill Creator validations, and all
 three distribution builds pass. They establish package integrity and isolation,
 not the newly requested editorial or policy behavior.
+
+The first assistance-scope pilot declined an outline but offered tailored planning
+questions, exceeding the fictional brief's procedure/grammar scope. A follow-up
+clarification covers indirect planning prompts and templates. Both unpublished
+candidate snapshots use 0.4.12; exact runtime commits identify each observation.

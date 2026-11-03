@@ -67,6 +67,9 @@ rewriting, or translation. Process guidance, grammar checks, phrase translation,
 and content generation can have different permissions. Disclosure alone does not
 authorize a prohibited operation. Permission for proposal support does not
 establish permission to draft/edit a statement or CV.
+Do not perform a restricted operation indirectly through tailored planning
+questions, fill-in templates, or paragraph-order prompts. When only procedure
+and grammar help are permitted, keep assistance within those operations.
 
 Prefer the current official call, application portal, department and funder
 pages. Read linked PDFs and relevant FAQs. Program-specific instructions may
