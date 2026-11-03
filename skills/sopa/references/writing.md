@@ -98,6 +98,9 @@ notes. Can the intended reader identify what happens, why it matters, and how th
 thought develops? Check a supported example or relationship before adding more
 adjectives. Keep an already effective passage. A readability score, reading aloud,
 or model's preference can suggest a question; none measures reader engagement.
+A larger word count does not itself demonstrate greater reading effort or show
+which register the audience prefers. Distinguish editorial prediction from actual
+reader feedback without filling the clean text with hedges.
 
 Check what polishing does to the whole passage. Ceremonial wording, an explanation
 after every implication, or an equally conclusive ending for every paragraph can

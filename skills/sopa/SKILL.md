@@ -57,6 +57,10 @@ success criteria, evidence rules, opening, structure, and appropriate review.
 
 Do not browse for an ordinary prose edit that needs no current facts. Research
 external requirements or factual claims when the requested task needs them.
+For target-bound applications and writing samples, check assistance policy before
+substantive planning or drafting. Use [requirements.md](references/requirements.md)
+to distinguish permitted operations: grammar feedback does not itself permit an
+outline, rewrite, or substantial translation.
 For factual writing, connect brief/requirements → evidence → claims → passages.
 For fiction, connect creative brief → world/character constraints → choices →
 reader effects; invention is appropriate within the agreed creative scope.

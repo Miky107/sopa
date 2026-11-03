@@ -62,8 +62,11 @@ conflicts by preferring whichever wording helps the application.
 For research degrees, use [doctoral-applications.md](doctoral-applications.md).
 Verify whether admission, lab appointment, supervisor approval, and funding are
 separate steps; determine the actual pre-contact rules. Check assistance policy
-by document and operation before substantial drafting. Permission for proposal
-support does not establish permission to draft/edit a statement or CV.
+by document and operation before substantive planning, outlining, drafting,
+rewriting, or translation. Process guidance, grammar checks, phrase translation,
+and content generation can have different permissions. Disclosure alone does not
+authorize a prohibited operation. Permission for proposal support does not
+establish permission to draft/edit a statement or CV.
 
 Prefer the current official call, application portal, department and funder
 pages. Read linked PDFs and relevant FAQs. Program-specific instructions may

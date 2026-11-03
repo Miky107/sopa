@@ -461,3 +461,24 @@ and marketplace removal succeeded. Writing/state references were not read; reade
 response and comprehensive reference routing are not established. This is a small
 fictional workflow observation, not an actual university application or a human
 assessment. Package/link and fixture-provenance checks pass.
+
+## Reader-response calibration and assistance scope: version 0.4.12
+
+The [Michigan/Northwestern comparison](program-and-lab-research.md#complementary-statements-and-operation-specific-authorship)
+adds complementary statement prompts, a scoped dual-application route, holistic
+review descriptions, and operation-specific authorship guidance. The explicit
+restriction on AI outlines motivates checking permissions before substantive
+planning, not only before a final draft. Disclosure does not authorize a restricted
+operation; grammar and limited phrase assistance can remain separate.
+
+The [poetry follow-up](reading-ease-evidence.md#reader-ratings-and-authorship-labels-in-poetry)
+distinguishes actual ratings, authorship framing, and a proposed accessibility
+explanation. Previous native reviews repeatedly overstated evidence of effort
+and audience preference. The review/writing guidance now separates an inspected
+feature from a predicted response, attributes actual feedback, and keeps critique
+direct. No readership or authorship score was added. New scenario rows are designed
+checks; their presence does not establish behavior or human benefit.
+
+The package validator, nine unit tests, both Skill Creator validations, and all
+three distribution builds pass. They establish package integrity and isolation,
+not the newly requested editorial or policy behavior.

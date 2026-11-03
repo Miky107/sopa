@@ -77,6 +77,13 @@ impact, severity, confidence, and a specific fix or question. Treat ambiguous
 feedback through [feedback.md](feedback.md). Distinguish a demonstrated problem
 from a possible reader interpretation and a preference. Preserve valid disagreement.
 
+Separate the inspected feature from the predicted response. Word count, repeated
+wording, or an unresolved reference is visible; increased effort, boredom, and an
+audience's preferred register are not measured by that inspection. Give reasoned
+editorial judgments without presenting them as observed human responses or reading
+times. Attribute actual reader feedback and keep its context and scope. State the
+evidence basis once when sufficient; keep the critique direct.
+
 - Blocker: material factual, logical, policy, or mandatory-check failure preventing
   the declared readiness; for fiction, judge invented content within its brief.
 - Major: the central purpose, argument, contribution, or narrative is weakened.
