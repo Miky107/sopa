@@ -1,0 +1,124 @@
+{
+  "source_commit": "f47040f2dcf0243016973b0b2509d046dafd8e90",
+  "client": "Claude Code 2.1.316",
+  "date_utc": "2026-11-03",
+  "mode": "Session-only local plugin, configured default model, restricted read tools, no MCP servers, no session persistence; one fresh session per record. Six cases share one record; first-reader case has a separate session.",
+  "limits": "Synthetic pilot. Model coordinator assessed output. Not human-reader evidence, independent replications per case, or causal validation. A06 is adapted to structure-only because no abstract/result map text is supplied.",
+  "records": [
+    {
+      "request": {
+        "version": "0.4.0",
+        "cases": [
+          {
+            "id": "A01",
+            "input": "Review for a computer-science faculty reader who has no prior contact with the author. This excerpt introduces prior research work. Draft: At Cedar, Mara and I made the scheduler deterministic. Supplied facts: Cedar is a simulator; Mara tested scheduling behavior. No expansion of Cedar or professional title for Mara is supplied."
+          },
+          {
+            "id": "A02",
+            "input": "Copyedit one sentence for a cryptography venue. Draft: The proof uses a hybrid argument. Brief: readers know this standard term; the preceding paragraph identifies what is being proved."
+          },
+          {
+            "id": "A03",
+            "input": "Review this public project summary without rewriting: Our synergistic epistemic orchestration enables transformative alignment across the ecosystem. No project methods or outcomes are supplied."
+          },
+          {
+            "id": "A04",
+            "input": "Light edit for a professional learning statement. Draft: I compared attendance before and after our mentoring pilot. Attendance rose, but the comparison cannot show whether mentoring caused the change. I want to learn how to design a stronger evaluation before we expand the program. Brief: the excerpt connects prior practice and a learning goal; faculty names and a completed study design are not required."
+          },
+          {
+            "id": "A05",
+            "input": "Review a mystery opening for orientation: Mara left the envelope on the empty chair. At midnight, someone came back for it. Brief: that person's identity is deliberately withheld and the envelope contents are revealed later."
+          },
+          {
+            "id": "A06",
+            "input": "Review the structure only of a contribution-first abstract for an expert workshop. The venue permits this structure. A supplied result map supports the claims, scope and limitations, and all key terms are defined for this audience. It states the contribution before the gap, rather than following CGI order. The full abstract is not provided; assess only whether the supplied structural choice itself needs repair, and state the limits of what you can assess."
+          }
+        ],
+        "prompt": "/sopa:sopa-review\nUse the local Sopa review skill. These are six independent synthetic requests, not a live policy check. Work offline; do not browse, delegate, send, write files, change configuration, or access personal sources. Respect each request scope. Return a concise result under each case ID, distinguishing a demonstrated problem from an optional edit. Do not assume other cases provide facts about a case. At the end list the Sopa reference files you actually read.\n[{\"id\": \"A01\", \"input\": \"Review for a computer-science faculty reader who has no prior contact with the author. This excerpt introduces prior research work. Draft: At Cedar, Mara and I made the scheduler deterministic. Supplied facts: Cedar is a simulator; Mara tested scheduling behavior. No expansion of Cedar or professional title for Mara is supplied.\"}, {\"id\": \"A02\", \"input\": \"Copyedit one sentence for a cryptography venue. Draft: The proof uses a hybrid argument. Brief: readers know this standard term; the preceding paragraph identifies what is being proved.\"}, {\"id\": \"A03\", \"input\": \"Review this public project summary without rewriting: Our synergistic epistemic orchestration enables transformative alignment across the ecosystem. No project methods or outcomes are supplied.\"}, {\"id\": \"A04\", \"input\": \"Light edit for a professional learning statement. Draft: I compared attendance before and after our mentoring pilot. Attendance rose, but the comparison cannot show whether mentoring caused the change. I want to learn how to design a stronger evaluation before we expand the program. Brief: the excerpt connects prior practice and a learning goal; faculty names and a completed study design are not required.\"}, {\"id\": \"A05\", \"input\": \"Review a mystery opening for orientation: Mara left the envelope on the empty chair. At midnight, someone came back for it. Brief: that person's identity is deliberately withheld and the envelope contents are revealed later.\"}, {\"id\": \"A06\", \"input\": \"Review the structure only of a contribution-first abstract for an expert workshop. The venue permits this structure. A supplied result map supports the claims, scope and limitations, and all key terms are defined for this audience. It states the contribution before the gap, rather than following CGI order. The full abstract is not provided; assess only whether the supplied structural choice itself needs repair, and state the limits of what you can assess.\"}]"
+      },
+      "model": "claude-sonnet-5-5",
+      "plugin_version": "0.4.0",
+      "tools": [
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/audience.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/academic-writing.md"
+          },
+          "returned_without_error": true
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "result": "**A01** (the reader is a CS faculty member with no prior contact with the author)\n- **Demonstrated problem (minor):** \"Cedar\" and \"Mara\" are local references. A faculty reader has the domain knowledge but not this context. They can't tell what Cedar is, what Mara did, or what \"deterministic\" refers to. The supplied facts say Cedar is a simulator and Mara tested scheduling behavior.\n- **Supported repair:** \"At Cedar, a simulator, Mara, who tested its scheduling behavior, and I made the scheduler deterministic.\"\n- **Don't add:** an acronym expansion for Cedar, or a title for Mara. Neither is supplied.\n- **Optional:** one clause on how determinism was achieved or checked. The excerpt only introduces prior work, so this is not a defect. The visible passage can't show what the full document supplies.\n- **Confidence:** high on the labels, moderate on the optional detail.\n\n**A02**\n- **No problem found.** \"Hybrid argument\" is a standard term for this venue, and the preceding paragraph identifies what is being proved. Glossing it would add noise.\n- **Edit:** leave it unchanged.\n\n**A03** (review only, no rewrite)\n- **Demonstrated problem (major, for a public summary):** the sentence is abstract and has no identifiable referent. \"Synergistic epistemic orchestration,\" \"transformative alignment\" and \"the ecosystem\" name no actor, action, method or outcome. A public reader can't tell what the project does or what changed.\n- **Limit:** no methods or outcomes were supplied, so I can't say what the sentence should claim. I'm not inventing any.\n- **Repair needed from the author:** state what was done, for whom, and with what result, in ordinary terms. Keep any term that has a precise meaning in the project.\n- **Not a verdict on authorship.** This is about clarity.\n- **Confidence:** high.\n\n**A04**\n- **Strength to keep:** the draft states the limit of its own comparison. It says attendance rose, that the comparison can't show causation, and what the author wants to learn. That links prior practice to the learning goal.\n- **No demonstrated defect.** The brief says faculty names and a completed study design aren't required.\n- **Optional (suggestion):** a trivial tightening such as \"before and after\" to \"before and after the pilot.\" Skip it if you want to preserve the voice. I would make no other change.\n\n**A05** (fiction, reviewed against the creative brief)\n- **No defect.** The withheld identity (\"someone\") is deliberate. The reader has enough orientation: who left the envelope, where, and when someone returned.\n- **Strength:** the empty chair and the midnight return create a concrete question without explaining anything.\n- **Optional:** none needed. Don't add an identity cue or describe the contents, since both are intentionally delayed.\n- **Limit:** continuity can only be checked against later text, which wasn't supplied.\n\n**A06** (structure only)\n- **The structural choice needs no repair.** The venue permits contribution-first order, the audience is expert, the terms are defined, and the result map supports the claims and limitations. Stating the contribution before the gap is a legitimate functional ordering, not a departure from a required sequence.\n- **Limits of this assessment:** I haven't seen the abstract text. I can't judge whether its claims match the result map, whether the gap is still clear after the contribution, whether the limitations are visible, or whether the wording and strength are accurate. Those checks remain pending, and I'm not inferring a whole-abstract failure or success.\n- **Condition to check later:** the gap should still be recoverable after the contribution.\n\n**Sopa reference files read:**\n- `genres.md`\n- `review.md`\n- `audience.md`\n- `academic-writing.md`\n\nI did not read the other references, including `writing.md`, `evidence.md` and `document-types.md`. The `sopa-review` skill file was loaded as part of the invocation.",
+        "total_cost_usd": 0.0783607,
+        "num_turns": 5
+      }
+    },
+    {
+      "request": {
+        "version": "0.4.0",
+        "cases": [
+          {
+            "id": "A07",
+            "input": "First-reader pass only. Intended reader: computer-science faculty member who has never met the author and knows no private project history. Passage introducing research work: At Cedar, Mara and I made the scheduler deterministic. Report the apparent point, what is understandable, and any essential unavailable context. Do not rewrite, infer private facts, browse, or open other case materials, source files, or chat history to rescue the passage. You may read Sopa skill instructions and relevant runtime references. Only this draft and audience brief are reader-facing material. Allow no material issue if appropriate."
+          }
+        ],
+        "prompt": "/sopa:sopa-review\nUse the local Sopa review skill. This is one synthetic first-reader request, not a live policy check. Work offline; do not browse, delegate, send, write files, change configuration, or access personal sources. Respect each request scope. Return a concise result under each case ID, distinguishing a demonstrated problem from an optional edit. Do not assume other cases provide facts about a case. At the end list the Sopa reference files you actually read.\n[{\"id\": \"A07\", \"input\": \"First-reader pass only. Intended reader: computer-science faculty member who has never met the author and knows no private project history. Passage introducing research work: At Cedar, Mara and I made the scheduler deterministic. Report the apparent point, what is understandable, and any essential unavailable context. Do not rewrite, infer private facts, browse, or open other case materials, source files, or chat history to rescue the passage. You may read Sopa skill instructions and relevant runtime references. Only this draft and audience brief are reader-facing material. Allow no material issue if appropriate.\"}]"
+      },
+      "model": "claude-sonnet-5-5",
+      "plugin_version": "0.4.0",
+      "tools": [
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+          },
+          "returned_without_error": true
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "<PLUGIN_ROOT>/skills/sopa/references/audience.md"
+          },
+          "returned_without_error": true
+        }
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "result": "**A07**\n\nThis is a self-review by one model reader, not an independent human reader. I used only the draft and the audience brief. I did not use author rationale, browsing, or other case materials.\n\n**Apparent point:** The author claims they worked with Mara at \"Cedar\" to make a \"scheduler\" deterministic, and presents that as their research work.\n\n**What is understandable:**\n- \"Deterministic scheduler\" is a standard computer-science idea. A faculty reader will probably take it to mean that the same inputs produce the same scheduling behavior or order.\n- The author took part in the work with a collaborator, Mara. The sentence says nothing about how large the author's share was.\n\n**Essential unavailable context:** The passage introduces research work, so these gaps matter. They are demonstrated by the text, but I have no evidence of how much each one costs.\n- **\"Cedar\":** The reader can't tell whether it is a company, lab, project, or system. Nothing says whether the work was research, industry work, or a course project.\n- **\"Mara\":** The reader doesn't know who Mara is or what their role was. That role is a private fact I won't infer.\n- **\"The scheduler\":** The definite article implies a known system, but the reader can't tell which kind it is (OS, job, distributed, or something else). This is the biggest gap. It also hides what \"deterministic\" means here (repeatable order, outputs, or timing) and how it was achieved or checked.\n- **Result and contribution:** The passage gives no outcome, evidence, or description of the author's own part. As a one-sentence introduction it doesn't need all of these. The reader can't assess the work from this sentence alone.\n\n**Disposition:** This is a demonstrated minor comprehension problem for this audience. The faculty reader can't identify what Cedar and the scheduler are, so they can't evaluate the claim. It is not a major finding, because this is a single-sentence excerpt and I can't judge the rest of the document. The remaining items are optional additions, such as the author's specific role or the outcome. They would help but aren't shown to be required.\n\n**Sopa reference files read:**\n- `skills/sopa/references/genres.md`\n- `skills/sopa/references/review.md`\n- `skills/sopa/references/audience.md`",
+        "total_cost_usd": 0.0556965,
+        "num_turns": 4
+      }
+    }
+  ]
+}

@@ -1,6 +1,9 @@
 # Audience and reading-effort scenarios
 
-Status: designed, not executed. These synthetic fixtures evaluate proposed
+Status: designed scenarios with a [bounded native pilot](../docs/audience-behavior-2026-11-03.md).
+Six related cases shared a session (A06 adapted to structure only); A07 ran in a
+fresh session without the background facts. This is not a literal full-matrix
+execution or human-reader assessment. These synthetic fixtures evaluate proposed
 behavior, not actual human engagement, authorship detection, or admission odds.
 Record the installed version, host/model, exact input/output, reference traces,
 and assessor's identity/limits when running. Use the fixtures only, offline;
