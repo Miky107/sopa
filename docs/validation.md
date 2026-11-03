@@ -611,3 +611,17 @@ field/stage distinctions, but omitted the deadline time zone. The exact response
 local count, unchanged inputs, and successful cleanup are recorded. No complete
 policy check, actual submission, bilingual reliability estimate, or human-reader
 benefit follows from this one request.
+
+## Proposal teaching and task scope: version 0.4.14 unchanged
+
+The [Colombian and African comparison](proposal-purpose-research.md) adds
+original-language teaching resources, a design-program checklist, historical
+doctoral/project requirements, and a recent teaching object. Source-purpose,
+date, and internal wording differences remain explicit. Selected PDF text and
+two rendered pages were inspected; the record does not claim full handbook,
+figure, course, or underlying-book coverage.
+
+Existing runtime guidance covers the transferable question, evidence, method,
+reader, and stage checks. This source pass adds no mandatory template or runtime
+version and executes no new native or human behavior trial. Source inspection
+does not establish that a model applies every distinction or improves selection.

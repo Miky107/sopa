@@ -53,3 +53,8 @@ These are proposed editorial checks, not effects demonstrated by the source page
 Coverage remains uneven, including within these regions. Existing route, source
 authority, cycle, and evidence checks remain useful; institutional names and
 closed-cycle limits belong in research records rather than runtime switches.
+
+The later [proposal-purpose comparison](proposal-purpose-research.md) adds
+Uniandes teaching resources, KNUST design criteria, Ghanaian doctoral stages,
+and a UNISA teaching object. It retains conflicting advice, historical scope,
+and access limits without claiming representative regional coverage.
