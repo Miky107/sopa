@@ -77,6 +77,10 @@ version, or fallen outside the captured alignment.
 
 ## Institutionally published successful applications
 
+An additional [public readability review](reading-ease-evidence.md) records a
+separate journal case with a decision letter, response, and visible final wording.
+It is outside the ARIES sample and does not change the counts above.
+
 [MIT CEE's resource page](https://mitcommlab.mit.edu/cee/commkit/statement-of-purpose/)
 identifies both examples below as statements associated with admission to its
 PhD program. The annotations are instructional explanations of rhetorical
