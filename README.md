@@ -70,6 +70,10 @@ Or:
 
 You can also ask for application research, a revision of an essay, or feedback on narrative continuity. Sopa adjusts its review to the document and the sources you provide.
 
+CV work includes academic and role-focused formats, plus individual or team
+narrative CVs. Use the actual call's structure and connect selected contributions
+to the capability it asks you to demonstrate.
+
 ## Getting started
 
 ### Claude Code

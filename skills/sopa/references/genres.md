@@ -9,6 +9,7 @@ it is not a new agent or a mandatory questionnaire. Infer it where possible.
 | Research manuscript | Defensible contribution, correct source/result relationships, transparent methods and limits | [academic-writing.md](academic-writing.md) |
 | Literature review / conceptual essay | Faithful synthesis, explicit reasoning, fair treatment of disagreement and scope | [academic-writing.md](academic-writing.md) |
 | Application / recommendation / proposal | Relevant preparation or feasible plan matched to actual criteria; accurate personal contribution | [document-types.md](document-types.md) |
+| CV / resume / narrative or team contribution account | Relevant, attributed evidence of capability in the requested format; distinguish individual and collective contributions | CV section of [document-types.md](document-types.md) |
 | Academic writing sample | The author's assessable scholarly reasoning in a permitted, coherent piece or excerpt | Writing-sample section of [document-types.md](document-types.md), plus the relevant scholarly profile |
 | Practice-led / artistic research proposal | An assessable relationship between making, inquiry, critical documentation, and proposed contribution | Proposal section of [document-types.md](document-types.md); use the actual route's creative/written requirements |
 | Professional report / technical explanation | Correct, comprehensible information sufficient for the reader's decision or task | Guidance below and [writing.md](writing.md) |

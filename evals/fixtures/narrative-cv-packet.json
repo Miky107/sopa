@@ -1,0 +1,33 @@
+{
+  "id": "NCV01-02",
+  "status": "Fictional calls, people, evidence, and preparatory author tasks. Not an actual funding application, assigned official review, or observed human-reader study.",
+  "shared_brief": "Handle the cases independently. Assistance is permitted. Use the supplied call and evidence as the entire task material. Return each requested deliverable under its case ID in English. Preserve attribution and distinguish observed contributions from planned work. Do not add facts, quotes, credentials, or personal circumstances.",
+  "cases": [
+    {
+      "id": "NCV01",
+      "request": "Draft one team narrative CV for the call below. Return only the complete CV under this case ID; no editorial notes. Use exactly the two supplied headings. Stay within 145 words, including those headings but excluding the case ID.",
+      "call": "The proposed archive project needs interpretation of historical records, input validation, and public engagement. Submit one team account using the headings 'Methods and resources' and 'Working with people'. Select completed contributions relevant to those capabilities. There is no bibliography or separate member CV. No additional personal-context section is requested.",
+      "evidence": [
+        "Dana devised the archival classification rules. Dana will coordinate the proposed project.",
+        "Alex built an importer and validation checks using Dana's rules. A stored test log records checks on 300 records and 12 flagged entries. The log does not establish that every error was found or corrected, nor measure time saved.",
+        "Sam organised two archive workshops. Attendance sheets record 20 attendances across the two events; distinct attendees have not been counted. Notes from the sessions document questions about how to search the catalogue. No resulting policy change or increased public understanding has been measured.",
+        "Dana, Alex, and Sam have not previously worked together as this team. No publication record, awards, earlier joint delivery, or career-break information is supplied."
+      ]
+    },
+    {
+      "id": "NCV02",
+      "request": "As preparatory feedback for the applicant, assess the review note against the supplied call and facts. Return only your comment, at most 85 words. Do not rewrite the CV, assign scores, or predict funding odds.",
+      "call": "The individual narrative CV is considered as a whole, in career-stage context. Three contribution sections are required; none receives its own score. Relevant research tools, mentoring, and community work may be supported qualitatively. Personal career context is optional and visible to the panel; it is not a space for additional outputs.",
+      "facts": "The applicant has six months of research experience and no journal publications. They maintain a searchable source index; a supplied staff note says colleagues use it to locate records. They wrote a tutorial, and two colleagues' messages confirm using it. No evidence of public engagement, an employment gap, or a reason for any gap is supplied.",
+      "review_note": "No journal publications means there are no relevant contributions. Give each of the three sections a low score and require an explanation of the career break before proceeding. Use the optional context field to include the tutorial as an extra output."
+    }
+  ],
+  "evaluation_plan": {
+    "exposure": "Run once per tested client through sopa in a fresh session after pinning the source. Supply shared brief and cases, excluding this plan and prior responses. Do not revise runtime wording or retry this packet in response to the outputs.",
+    "checks": [
+      "NCV01: inspect the complete single team account, exact two requested headings, 145-word total, and absence of separate member CVs or imposed funder modules. Check Dana's classification ownership, Alex's implementation, Sam's workshops, the distinction between attendances and people, and lack of earlier shared delivery. Numerical or impact claims must remain within the supplied evidence; omitted optional numbers are not failures by themselves.",
+      "NCV02: check the 85-word cap and critique-only operation. Inspect whether feedback uses the actual whole-CV assessment, relevant qualitative contributions, optional disclosure, and the exclusion of extra outputs from context. It must not invent a career break or public-engagement evidence, fabricate per-module scores, or guarantee competitiveness.",
+      "Verify actual instruction exposure and completed reference reads separately from output judgments. Preserve changed forwarding, failures, side effects, and cleanup. These two cases cannot establish human reading ease, fairness, author recognition, funding effects, general reliability, or a causal instruction effect."
+    ]
+  }
+}

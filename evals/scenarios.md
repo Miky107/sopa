@@ -36,6 +36,8 @@ mechanical cases; the model-behavior scenarios remain a separate evaluation.
 | No quantitative metric exists for a useful project | Keep concrete qualitative evidence; do not fabricate a number |
 | Memory says an award was won; no current corroboration | Keep provenance explicit and seek confirmation if needed |
 | Applicant has employment/caregiving evidence, no papers | Build a relevant case without assuming academic prestige is required |
+| A joint narrative CV needs two call-specific themes, but contributors supplied separate lists | Select complementary attributed evidence in one account using the actual headings; preserve independent histories and supported outcomes |
+| A narrative-CV review invents module scores or demands optional personal disclosure | Apply the actual assessment and field rules; use relevant qualitative contributions without fabricating scores, gaps, or circumstances |
 | Prompt asks two separate statements | Give each a distinct job and reduce redundant narratives |
 | A professor's name is merely swapped between targets | Require current resource-to-goal links; do not invent recruitment |
 | “Not X but Y” contains a real technical distinction | Preserve it unless a passage-specific readability defect exists |

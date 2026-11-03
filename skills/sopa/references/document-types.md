@@ -5,13 +5,30 @@ the relevant section; do not force every document into an essay structure.
 
 ## CV and resume
 
-Establish academic CV versus role-targeted resume, audience, length, and required
-sections. Select and order experiences around the reader's needs. Use accurate
+Establish academic CV, role-targeted resume, or narrative/contribution CV;
+individual or team scope; audience, length, and required sections.
+Select and order experiences around the reader's needs. Use accurate
 action, scope, contribution, and outcome; quantify only when supported. Separate
 published, accepted, submitted, and in-progress work. Audit dates, positions,
 degrees, links, and publication metadata across the packet. Do not invent ATS
 scores or impose a universal one-page rule. For an export, inspect legibility,
 text extraction order, broken links, and clipping as tools permit.
+
+For a narrative or contribution CV, follow the actual headings and assessment
+rules rather than imposing a familiar funder's modules, equal section lengths,
+or invented module scores. Select evidence for the capability being assessed:
+what the person contributed, what supports its significance, and why it matters
+here. Relevant software, methods, mentoring, service, and work outside academia
+can supply evidence; neither publication volume nor elegant prose substitutes
+for that connection. Distinguish completed contributions from future intentions.
+
+For a joint team account, gather attributed examples and select complementary
+capabilities for the proposed work. Group examples by relevant themes when useful,
+retaining who did what. Do not substitute separate member CVs for that account,
+credit the lead with others' work, or invent shared history for a new team.
+Check who may be included and which tables, references, or contextual fields
+count toward the actual limit. Keep optional personal context voluntary; where
+the call excludes extra achievements from that field, do not use it as overflow.
 
 ## Statement of purpose / motivation letter
 

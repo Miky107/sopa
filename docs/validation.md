@@ -819,3 +819,16 @@ power while preserving the valid fixed-intensity mass conclusion. This is
 coordinator source analysis, not a Sopa response or a physical-model validation.
 Advice scope, procedural-role differences, and contradictory policy wording
 remain explicit. No runtime version change or new native/human outcome is claimed.
+
+## Narrative and joint-team CVs: version 0.4.19
+
+The [source review](narrative-cv-research.md) inspects current UKRI guidance and
+its actual PDF template, two dated Oxford guides, and selected passages of a
+research-assessment perspective. Access, edition, layout, and evidential limits
+remain explicit. No source establishes comparative reader or funding outcomes.
+
+CV discovery/routing and the shared document reference now cover narrative and
+joint-team contribution accounts. Actual headings, attribution, complementary
+capabilities, optional context, and counting rules control the work. The new
+[synthetic packet](../evals/fixtures/narrative-cv-packet.json) specifies drafting
+and critique checks with fictional calls; it is not yet an observed result.

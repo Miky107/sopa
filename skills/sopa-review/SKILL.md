@@ -1,6 +1,6 @@
 ---
 name: sopa-review
-description: Review substantive writing for purpose, evidence, reasoning, reader comprehension, voice, and genre conventions. Use for manuscripts, essays, applications, reports, proposals, or narrative drafts.
+description: Review substantive writing for purpose, evidence, reasoning, reader comprehension, voice, and genre conventions. Use for CVs, manuscripts, essays, applications, reports, proposals, or narrative drafts.
 ---
 
 # sopa review
