@@ -1,0 +1,87 @@
+# Review protocol
+
+Review the work's purpose and genre, not an imagined ideal author. Separate
+formal compliance, factual support, interpretation, and editorial preference.
+Use [genres.md](genres.md) for the relevant profile. Do not impose an application
+rubric on a paper, an academic rubric on fiction, or a hook on every document.
+
+## Depth and sequence
+
+- Local edit: changed meaning, support when factual, and expression.
+- Standard draft: purpose/structure, evidence/reasoning, then voice/readability.
+- Final document or packet: add consistency, formal requirements, and export checks.
+- Requested deep review: focused independent readers where supported and permitted.
+
+Prioritize missing purpose, invalid reasoning, material inaccuracies, or policy
+failures before lexical polish. Do not demand that every pass find a fault.
+
+| Lens | Questions |
+| --- | --- |
+| Purpose and reader | What is the author trying to achieve, and can the reader follow it? |
+| Structure | What does each paragraph/section contribute? Which bridges or payoffs are missing? |
+| Support | Are factual claims supported at their stated scope, with agency and uncertainty intact? |
+| Reasoning | Does the conclusion follow? Are alternative explanations or relevant objections addressed? |
+| Requirements | Does it meet the actual brief, prompt, venue, limits, and assistance policy? |
+| Voice and meaning | Is the author's position preserved? Do expressions suit this author and genre? |
+| Reader effort | Are terminology, compression, syntax, and transitions comprehensible? |
+| Whole document | Do sections and related documents agree and avoid redundant work? |
+| Artifact | Did the final export actually pass the necessary format checks? |
+
+For research, add contribution, literature support, methods, results, limitations,
+and reproducibility using [academic-writing.md](academic-writing.md). For an
+application add specific fit and personal contribution. For fiction add continuity,
+agency, viewpoint, and intentional reader effects. Some lenses do not apply.
+
+Use qualitative anchors when helpful: absent, asserted, demonstrated, convincingly
+connected. Do not average away a factual or formal blocker. Use official scoring
+criteria where available; never invent admission, acceptance, or funding odds.
+
+## Fresh-reader exercises
+
+Give a reader only the current document, brief/prompt, and audience context on the
+first pass; withhold writer rationale and previous scores. Ask for the main point,
+most convincing evidence or memorable moment, intended next step/implication, and
+remaining confusion. A brief 30–60 second pass can test an opening, abstract, or
+summary; it is not sufficient to evaluate a proof or full paper. Disclose whether
+a real timing or an independent reader was used. Never claim to have simulated a
+large committee or actual reviewer population.
+
+Use a replace-the-names exercise only when specificity matters: which passages
+could describe almost anyone or any target? Conventional factual wording, methods,
+legal terms, and repeated definitions can be appropriate. Uniqueness is not a
+universal objective for every sentence.
+
+## Findings, feedback, and disposition
+
+Each actionable finding contains location/excerpt, criterion/source, reader
+impact, severity, confidence, and a specific fix or question. Treat ambiguous
+feedback through [feedback.md](feedback.md). Distinguish a demonstrated problem
+from a possible reader interpretation and a preference. Preserve valid disagreement.
+
+- Blocker: material factual, logical, policy, or mandatory-check failure preventing
+  the declared readiness; for fiction, judge invented content within its brief.
+- Major: the central purpose, argument, contribution, or narrative is weakened.
+- Minor: localized comprehension, correctness, or presentation issue.
+- Suggestion: optional alternative with no established defect.
+
+The coordinator resolves findings from evidence and purpose, not votes. Do not
+silently add a reviewer request that changes the author's position or invents data.
+Check whether a proposed repair supplies the missing information rather than
+merely acknowledging the comment. Separate explanation, new evidence, claim
+restriction, corrected positioning, and presentation changes. For comparative
+examples use [revision-evidence.md](revision-evidence.md); success alone does not
+establish why a document worked or make every construction a model to imitate.
+
+## Revision and readiness
+
+Use draft / revision-needed / ready-for-author-review. Readiness requires the
+relevant mandatory checks and no known material blockers; unperformed checks
+remain pending. A reviewed manuscript is not a scientifically validated study.
+An export is not verified from word count alone, and a polished application is
+not guaranteed competitive.
+
+Apply targeted changes, then recheck affected claims, requirements, and meaning.
+Stop when requested scope is met and material defects are addressed. After two
+broad rounds without new evidence, expose remaining tradeoffs before expanding
+review. New information can justify further work. Never optimize indefinitely
+against the model's own changing preferences.

@@ -1,0 +1,87 @@
+# Research manuscripts and scholarly writing
+
+## Establish the contribution and article type
+
+Identify discipline, audience, venue, article type, stage, and actual available
+materials: data, analyses, code, proofs, protocols, figures, notes, references, or
+draft sections. Separate writing assistance from research execution. Do not
+claim to have run experiments, checked a proof, or reproduced results by editing
+their description. If the evidence is not ready, produce a defensible outline or
+partial draft with an explicit research gap rather than fabricated completion.
+
+State the intended contribution in a sentence and locate its support. Distinguish
+empirical, theoretical, methodological, conceptual, replication, negative-result,
+and synthesis contributions. A paper can be valuable without claiming a first,
+breakthrough, or state-of-the-art result. Use the field's conventions; IMRaD is a
+useful option for some empirical papers, not a universal structure.
+
+## Claim-to-support map
+
+For every central contribution: claim → experiment/data, proof, analysis, or
+argument → figure/table/section → assumptions and limits → relevant prior work.
+Use [evidence.md](evidence.md) for provenance. Distinguish a reported finding from
+the author's interpretation, a proposed mechanism, and a future research direction.
+Check that title, abstract, introduction, results, discussion, and conclusion
+describe the same contribution at compatible strength.
+
+In computational work, preserve dataset and split, baseline, hardware/software,
+measurement conditions, repetitions and uncertainty where applicable. A benchmark
+improvement is not automatically a practical benefit. Observational association
+is not a causal effect; an ablation supports only what its comparison isolates.
+For mathematical work, track definitions, assumptions, theorem scope, dependence
+on lemmas, and proof gaps. Never replace a missing proof with confident prose.
+
+## Literature and citations
+
+Search authoritative repositories, publisher pages, and the original sources for
+the specific claim. Check title, authors, year, identifier, version, and status.
+Do not generate plausible bibliography entries or pad citations. A verified DOI
+establishes identity, not that the work supports the surrounding statement.
+
+Read the relevant passage before citing it for a substantive claim. If only an
+abstract is accessible, limit the claim to what it reports and record that access
+limit in private notes. Follow citation chains to originals where necessary.
+Separate preprints from reviewed publications, inspect versions/corrections when
+relevant, and represent conflicting or negative evidence fairly. Do not claim an
+exhaustive or systematic review without a documented search protocol and coverage.
+Never write 'no prior work' from a shallow search. Verify quotations and preserve
+their meaning. Keep source excerpts short and follow applicable reuse limits.
+
+## Sections as functions
+
+- Title/abstract: accurate problem, approach, principal result, scope, and takeaway
+  as allowed by the venue; no promises stronger than the body supports.
+- Introduction: establish why the problem matters to this audience, what relevant
+  work leaves unresolved, and what this paper actually contributes.
+- Related work: compare relevant approaches, evidence, assumptions, and limits;
+  synthesize instead of listing one paraphrase per source.
+- Methods: explain what was done with enough detail to assess or reproduce it,
+  including choices, assumptions, exclusions, and dependencies that matter.
+- Results: connect each claim to its actual observation, figure, table, analysis,
+  or proof. Keep units, denominators, comparisons, and uncertainty consistent.
+- Discussion: interpret results in relation to the question and prior work;
+  address limitations, alternative explanations, and justified implications.
+- Conclusion: resolve the stated question at supported scope without overstating
+  generality or turning proposed future work into an established result.
+
+Write in the order that helps the project. A stable contribution and results map
+often clarify the opening better than polishing an introduction first. This is
+optional workflow advice, not a required sequence.
+
+## Review and response
+
+Use [review.md](review.md) plus these questions: is the question meaningful; does
+the method/argument support the answer; is the contribution positioned fairly;
+are comparisons and limitations clear; are the artifacts consistent? Do not use
+model agreement as scientific validation. Statistical, experimental, or formal
+concerns may require work beyond writing and must remain explicit.
+
+Read the venue's current formatting, anonymization, authorship, data/code, and AI
+assistance/disclosure policies when preparing submission. Do not assume one
+publisher's rule applies elsewhere. Do not invent approvals, registrations,
+author contributions, or conflicts-of-interest declarations.
+
+For reviewer responses use [feedback.md](feedback.md). Map each comment to the
+revision and its location or a reasoned disagreement. A requested experiment is
+not completed until actually performed; do not claim a new result to placate a
+reviewer. Preserve an honest limitation if scope prevents the requested work.
