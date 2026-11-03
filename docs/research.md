@@ -13,6 +13,7 @@ model behavior. An accessible page is not proof that all its links were inspecte
 
 | Question | Source record | Practical scope |
 | --- | --- | --- |
+| How do Brazilian writing, admission, and funding examples differ? | [Portuguese-language follow-up](brazilian-writing-research.md) | Reader orientation, alternative structures, actual evaluation stages, distinct CV schemas, disclosure records, and community limits |
 | How do research applications differ? | [Original institutional/PI map](doctoral-writing-research.md), [international extension](international-doctoral-research.md), [program/lab differences](program-and-lab-research.md) | Admission routes, department exceptions, recruitment stages, fit, and dated instructions |
 | What makes a research proposal assessable? | [Proposal design](proposal-design-research.md), [scholarly criteria](scholarly-reporting-research.md) | Question–method–inference links, dependencies, article stage, and reporting limits |
 | What do observed reviews and public responses establish? | [Empirical review criteria](empirical-review-criteria.md) | Objects versus dimensions, mention frequencies versus weights, conversational experiments, and checked local revisions |

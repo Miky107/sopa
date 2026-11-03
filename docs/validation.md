@@ -879,3 +879,12 @@ evidence-reference paragraph; a causal effect is not established. Full exposed
 source matches, prompt forwarding, cleanup, and exact outputs are retained.
 Package validation, nineteen tests, both skill checks, and three archive builds
 pass for 0.4.20. This is not a human reading-ease or general-reliability result.
+
+## Brazilian writing and doctoral/funding sources
+
+The [Portuguese-language follow-up](brazilian-writing-research.md) records selected
+researcher/editor guidance, a historical doctoral call, funder requirements, and
+two community reports. Three legible rendered pages confirm selected text; one
+glyph-box render remains unverified visually. Local rules, inconsistent dates,
+uninspected amendments, and unverified reported outcomes stay explicit. This is
+source research, not a completed reader experiment or native behavior result.
