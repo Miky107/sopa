@@ -1,0 +1,47 @@
+# Technical writing mentors: functions, not universal templates
+
+Accessed 3 November 2026 UTC. These researcher/lab sources extend the
+[writing perspectives](researcher-writing-perspectives.md) and
+[reader-expectations talks](reader-expectations-talks.md). They are practitioner
+guidance, not controlled studies of reading ease, acceptance, or reviewer behavior.
+An author's standing does not make every prescription applicable to every genre.
+
+## Sources actually inspected
+
+| Source | Inspected content and access | Bounded use |
+| --- | --- | --- |
+| [Jennifer Widom, Tips for Writing Technical Papers](https://cs.stanford.edu/people/widom/paper-writing.html) | Complete short Stanford-hosted HTML; notes dated 2006 with later reprises | Make the problem, relevance, difficulty, relation to prior work, approach, result, and limitations assessable. The running algorithm is explicitly fictional. Related-work placement depends on whether comparison needs the technical account first. Its five-paragraph proposal, page guidance, layout preferences, and claims about initial reviewer decisions are not measured universal rules. Do not adopt overwriting every earlier public version as a scholarly versioning policy. |
+| [Simon Peyton Jones, research-paper talk](https://simon.peytonjones.org/great-research-paper/) and [linked 52-slide PDF](https://www.microsoft.com/en-us/research/uploads/prod/2016/07/How-to-write-a-great-research-paper.pdf) | Author page; parsed slides 4–7, 12–24, 27–32, 35–44, and 47–51; rendered title and contribution-comparison slides | Early writing can expose gaps; make a reusable idea explicit and link concrete contributions to their support. Evidence can include theorems and analysis as well as measurements. Examples can introduce intuition before formal details. No video was watched in this pass. Fixed abstract/page counts, readership numbers, related-work order, and categorical passive-voice avoidance are not adopted. |
+| [George M. Whitesides, Writing a Paper](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.200400767), 2004 essay based on a 1989 handout | Publisher identity/abstract; all three pages of a [faculty course mirror](https://glaserr.missouri.edu/vitpub/teaching/7087s09/Whitesides_Group_on_Writing_a_Paper.pdf) rendered and read because extraction was garbled. Old author-lab PDF link returned 404. The mirror contains highlights, not verified author annotations. | An outline can organize evidence, questions, and conclusions while research develops. Distinguish an intended test from what was actually investigated, and compare results explicitly. Its group workflow, chemistry structure, abstract-last preference, typography, noun-modifier prohibition, and publication rhetoric are not universal standards. A revised exploratory question must not be presented as an earlier pre-specified test. |
+| [Tobias Grosser, Writing a Scientific Paper](https://grosser.science/howtos/paper-writing/) | Writing organization, idea/prototype, abstract/introduction, and nested-structure passages | Early provisional writing and clearly marked anticipated results can aid collaboration. The page explicitly requires honesty about prototype limits. Separate vision, planned evaluation, implementation, and demonstrated support. Its six-sentence abstract, revision quotas, readership percentages, and memory-capacity explanations are not validated thresholds; do not infer an author's cognitive type or an acceptance probability from them. |
+
+The sources cover different settings and editions. A current faculty page does
+not establish advising availability, and a course/lab rule is not a venue policy.
+No linked book, external recording, recruitment page, or every cited reference was
+audited. The paper's publisher identifies the Whitesides text as an essay; its
+familiarity and circulation do not turn it into an intervention experiment.
+
+## Resolve differences by the reader's task
+
+Use an early outline or draft when it clarifies the work. An author may instead
+need initial exploration before knowing the contribution. Drafting order and
+presentation order are separate decisions. Provisional language and sketches
+belong in working material; they do not establish completed findings.
+
+An introduction needs an assessable point and the context required to understand
+it. Related work can supply that context early or require a later technical
+comparison. Keep attribution visible in either arrangement. Multiple results may
+support one contribution; neither a catchy slogan nor a single-idea prescription
+justifies deleting a necessary theorem, boundary condition, or contrary result.
+
+An example helps readers understand a mechanism or question; it is not a proof
+of a general claim. Preserve the assumptions needed for the actual argument.
+Rhetorical clarity can reveal a gap, but smooth prose cannot close one. A theory
+paper may need a proof rather than experiments; an empirical case may need actual
+measurements rather than another metaphor.
+
+Most of these functions already appear in Sopa's scholarly, writing, and audience
+references. This source pass does not add another mandatory template or change
+the installed version. A useful next check is whether an actual reviewer pass
+distinguishes an invalid generalization from a correct, modest theoretical result.
+No human engagement or scientific-validation claim follows from the comparison.
