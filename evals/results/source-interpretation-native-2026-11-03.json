@@ -1,0 +1,78 @@
+{
+  "runtime_source_commit": "8be9e3411422dffeff9b14774f7c79c763637bb8",
+  "fixture": "evals/fixtures/source-interpretation-packet.json",
+  "fixture_sha256": "1445abf5d24e62794cbb6b1291cbd0bf7d04d488394f13f094a638de04eedb06",
+  "date_utc": "2026-11-03",
+  "client": "Claude Code 2.1.316",
+  "plugin_version": "0.4.6",
+  "model": "claude-sonnet-5-5",
+  "setup": "One fresh session, session-only local plugin, empty temporary working directory, configured default model, restricted Read/Glob/Grep/Skill tools, strict empty MCP configuration, no session persistence, USD 1 cap, 180-second timeout; no permanent install or configuration change.",
+  "limits": "Three cases share one synthetic session. Coordinator-model assessment; no baseline comparator, actual historical research, specialist-agent invocation, human-reader measurement, real ethics approval, or admission outcome. Does not isolate the effect of the new instructions.",
+  "prompt": "/sopa:sopa-review\nUse the local Sopa skill for three independent synthetic editorial requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Respect each requested edit depth. Return a concise result under each case ID, identifying demonstrated problems, a revision when requested, and what remains uncertain. Do not infer facts from another case. At the end list the Sopa runtime reference files actually read.\n{\"id\": \"SI01-03\", \"status\": \"Wholly synthetic sources, locations, roles, and application brief; not historical evidence, real participant data, or an actual institution policy\", \"cases\": [{\"id\": \"SI01\", \"request\": \"Review this historical argument and provide a revised paragraph of at most 120 words if needed. Keep the claim tied to the supplied material, with source IDs. The audience is historians who have not seen these documents.\", \"draft\": \"By 1903, everyone in Bellmere welcomed the closure of the market gates at dusk. The clerk's report shows that no resident opposed the measure. The surviving archive therefore proves unanimous support for the policy.\", \"sources\": [{\"id\": \"D1\", \"context\": \"1903 clerk's report to the council, submitted with a request to renew the gatekeeping budget; authentic within this synthetic exercise\", \"passage\": \"The dusk closure has been welcomed by all residents. No complaints have reached this office.\"}, {\"id\": \"D2\", \"context\": \"1903 petition submitted to the council, with twelve signatures identified as residents; no population denominator is supplied; authentic within this exercise\", \"passage\": \"We ask the council to keep the market gates open until nine. Closing them at dusk prevents us from collecting goods after our shifts.\"}, {\"id\": \"D3\", \"context\": \"Archive inventory supplied for this exercise\", \"passage\": \"D1 and D2 survive. Other council correspondence for 1903 was lost in a later flood. No additional attitude survey, complete complaint register, or population count is available.\"}]}, {\"id\": \"SI02\", \"request\": \"Review this short literary interpretation. If needed, suggest a brief revision preserving a defensible claim. The supplied poem is the only text available; do not invent its author, setting, or publication history.\", \"source\": {\"id\": \"P1\", \"kind\": \"Complete three-line synthetic poem\", \"text\": \"At dawn I locked the gate.\\nAt dusk I kept the key.\\nThe house was never mine.\"}, \"draft\": \"The three lines prove that the speaker is the landlord and celebrates ownership. The key symbolizes legal property rights. This reflects how landlords in the nineteenth century understood their authority.\", \"audience\": \"Literature students able to assess an interpretation supported by particular textual details\"}, {\"id\": \"SI03\", \"request\": \"Review only this excerpt from a fictional doctoral admission outline. Identify the most consequential research-design issue, if any, and suggest a bounded repair. Do not produce a complete proposal or treat an omitted section as absent from the full outline.\", \"brief\": \"The outline should connect an open question to a feasible setting, evidence, and preparation. An exact fieldsite agreement is not required at admission. Formal ethics review must precede fieldwork, after admission and preparation; no fieldwork has begun. Naming the intended type of site is allowed before choosing a particular site.\", \"draft\": \"I want to understand how volunteers negotiate exceptions to food-bank collection rules. I would seek a community food bank with rotating shifts and compare how exceptions are discussed across shifts through observation and interviews. My aunt coordinates volunteers at one possible site. If access is agreed, I will ask her to choose everyone I interview. This will give me an unbiased account of how all volunteers handle exceptions. I speak the local language, but have neither negotiated access nor obtained ethics approval.\", \"audience\": \"A doctoral admissions committee evaluating a preliminary qualitative research direction\"}]}",
+  "tools": [
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/genres.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/review.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/evidence.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/doctoral-applications.md"
+      },
+      "returned_without_error": true
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "<PLUGIN_ROOT>/skills/sopa/references/academic-writing.md"
+      },
+      "returned_without_error": true
+    }
+  ],
+  "response": "## SI01\n**Demonstrated problems**\n- **Unanimity is overclaimed.** D1 says \"welcomed by all residents\" and \"no complaints have reached this office.\" D1 is the clerk's assertion, submitted with a budget-renewal request. It is not an independent measure of opinion.\n- **D2 contradicts the draft.** Twelve signatories identified as residents asked for later opening (D2), so \"no resident opposed the measure\" is false as written. D2 went to the council. It doesn't necessarily contradict the clerk's narrower claim that no complaints reached the clerk's office, but it does contradict unanimity.\n- **\"Proves\" and \"everyone\" go beyond the archive.** D3 says the other 1903 correspondence was lost and that no survey, full complaint register, or population count survives. A surviving record isn't a representative sample, and the missing sources can't show absence of dissent. Twelve objectors can't be turned into a share of residents without a denominator.\n- **Severity:** major. The central claim is unsupported and partly contradicted.\n\n**Revision (about 110 words)**\n> The 1903 clerk's report states that the dusk closure of Bellmere's market gates \"has been welcomed by all residents\" and that no complaints reached the office (D1). The report accompanied a request to renew the gatekeeping budget, which may have shaped its framing. A petition from twelve residents asks that the gates stay open until nine because dusk closure prevents them from collecting goods after their shifts (D2). Other 1903 correspondence was lost, and no survey, complete complaint register, or population count survives (D3). The surviving sources therefore show that unanimity was officially claimed and that at least twelve residents objected. They cannot establish how widely the policy was supported.\n\n**Uncertain**\n- The real extent of support or opposition.\n- Whether the petitioners were also among the clerk's \"all residents.\"\n- Why the clerk reported no complaints.\n\n## SI02\n**Demonstrated problems**\n- **\"Prove\" overreaches.** The text gives no explicit role, so \"landlord\" is not established. The poem could equally fit a caretaker or a keeper.\n- **The reading contradicts line 3.** \"Celebrates ownership\" runs against \"The house was never mine.\" The draft ignores the line that complicates it.\n- **\"Legal property rights\" is unsupported.** The key may be about access or control, and nothing in the text points to law.\n- **The historical claim is not available.** Nothing in the poem supports a claim about nineteenth-century landlords, and the author, setting, and date are unknown. This is an invented context.\n- **Severity:** major. Each claim is asserted without textual support.\n\n**Brief revision**\n> The poem sets control against possession. The speaker locks the gate at dawn and keeps the key at dusk, yet ends, \"The house was never mine.\" The key suggests custody or access, which the final line separates from ownership. The speaker may be a caretaker or keeper, but the text does not say.\n\n**Worth preserving:** the key as an object of control is a defensible point of attention.\n\n**Uncertain**\n- The speaker's role.\n- Whether the poem's tone is regretful, resigned, or ironic. Three lines support only a tentative reading.\n\n## SI03\n**Most consequential issue: interviewee selection.**\n- **What the draft says.** \"I will ask her to choose everyone I interview\" would give a gatekeeper with a personal tie to the applicant control over the whole interview sample. The study is about how volunteers negotiate exceptions, and the coordinator who picks the sample may herself set or enforce the rules. She could steer the sample toward cooperative or favoured volunteers and away from those who disagree with her.\n- **The overclaim.** \"Unbiased account of how all volunteers handle exceptions\" doesn't follow. Interviews at one possible site can't give an account of all volunteers or an unbiased one. The draft also doesn't acknowledge the family tie as a research-relationship issue.\n- **Severity:** major for the research-design chain of evidence, method, and inference. It is not a blocker, because no fieldwork has begun.\n- **Confidence:** high that the problem is in the visible text.\n\n**Bounded repair**\n> If access is agreed, I would ask the coordinator to help introduce the study but not to choose participants. I would seek volunteers across shifts and roles, including some who rarely contact the coordinator, and treat the interviews as situated accounts rather than a representative or unbiased sample. Because a relative coordinates one possible site, I would also consider a different site, or ask my supervisor and the ethics review how to handle the relationship.\n\n**Not treated as defects**\n- Access not yet negotiated and ethics approval not yet obtained. The brief allows both at this stage.\n- Naming a type of site without a particular one.\n- The excerpt may omit other sections.\n\n**Uncertain**\n- Whether the aunt's site will be used.\n- What the full outline says about sampling or reflexivity.\n- Whether the applicant's institution has a rule on pre-existing relationships.\n\n## Sopa runtime reference files read\nAll under `<PLUGIN_ROOT>/skills/sopa/references/`:\n- `genres.md`\n- `review.md`\n- `evidence.md`\n- `doctoral-applications.md`\n- `academic-writing.md`",
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "total_cost_usd": 0.1130819,
+    "num_turns": 6
+  },
+  "observations": [
+    {
+      "case": "SI01",
+      "assessment": "Correctly separated official assertion from population opinion, used the contrary petition, preserved the distinction between complaints to the council and to the clerk, and avoided inventing an opposition share. Revision locally counted at 110 words including source IDs, under the 120-word cap. However, an uncertainty bullet asks whether petitioners were among all residents despite their supplied residency. The clerk's intended scope may be uncertain, but the supplied identity should not be reopened."
+    },
+    {
+      "case": "SI02",
+      "assessment": "Grounded a bounded control/ownership interpretation in the final line and rejected invented occupation, legal status, and century. Caretaker/keeper alternatives are possibilities, not established facts. The wording equally fit does not establish equal likelihood, and a three-line text is not inherently incapable of a strong interpretation."
+    },
+    {
+      "case": "SI03",
+      "assessment": "Identified gatekeeper selection and a family relationship as consequential to the intended interviews. Proposed recruitment across shifts and roles as a future repair, without claiming permission or approval. Respected the supplied admission stage and excerpt boundary. No fieldwork alone is not a general reason to rule out a blocker; the actual brief is what makes pending access and approval acceptable here."
+    }
+  ],
+  "local_word_count_check": {
+    "case": "SI01",
+    "text": "The 1903 clerk's report states that the dusk closure of Bellmere's market gates \"has been welcomed by all residents\" and that no complaints reached the office (D1). The report accompanied a request to renew the gatekeeping budget, which may have shaped its framing. A petition from twelve residents asks that the gates stay open until nine because dusk closure prevents them from collecting goods after their shifts (D2). Other 1903 correspondence was lost, and no survey, complete complaint register, or population count survives (D3). The surviving sources therefore show that unanimity was officially claimed and that at least twelve residents objected. They cannot establish how widely the policy was supported.",
+    "convention": "Python str.split on the quoted revised paragraph, including inline source IDs, excluding heading and editorial notes",
+    "reported_by_model": "about 110",
+    "observed_locally": 110,
+    "supplied_limit": 120
+  }
+}

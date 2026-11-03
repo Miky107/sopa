@@ -263,3 +263,24 @@ this specific distinction remain pending.
 
 Package validation, nine unit tests, both Skill Creator checks, and distribution
 build pass. The fixtures are explicitly synthetic and contain no personal case.
+
+## Source criticism and fieldwork context: version 0.4.6
+
+The [source-based research pass](source-based-writing-research.md) compares
+historical/anthropological admission documents, faculty teaching advice, close
+reading, and fieldwork criteria. Runtime scholarly guidance now separates a
+source's assertion, a perspective, and the researcher's inference, with context,
+contradiction, population scope, and consequential fieldwork relationships.
+Institutional rules remain dated research examples, not runtime name switches.
+
+The [native pilot](source-interpretation-behavior-2026-11-03.md) records actual
+reference loading and three synthetic requests in one fresh Claude session.
+It narrowed a consensus claim, supported a bounded textual interpretation, and
+identified gatekeeper selection. The record also retains unnecessary uncertainty
+about a supplied fact, overstrong wording about alternative readings, and an
+insufficient general explanation of non-blocker status. This is not human or
+causal validation, and those observations do not establish reliable calibration.
+
+Package validation, nine unit tests, both Skill Creator checks, and archive build
+pass. Native Codex behavior for this addition, specialist-agent execution, and
+human review of actual scholarly work remain untested.

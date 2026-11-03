@@ -1,0 +1,30 @@
+{
+  "id": "SI01-03",
+  "status": "Wholly synthetic sources, locations, roles, and application brief; not historical evidence, real participant data, or an actual institution policy",
+  "cases": [
+    {
+      "id": "SI01",
+      "request": "Review this historical argument and provide a revised paragraph of at most 120 words if needed. Keep the claim tied to the supplied material, with source IDs. The audience is historians who have not seen these documents.",
+      "draft": "By 1903, everyone in Bellmere welcomed the closure of the market gates at dusk. The clerk's report shows that no resident opposed the measure. The surviving archive therefore proves unanimous support for the policy.",
+      "sources": [
+        {"id": "D1", "context": "1903 clerk's report to the council, submitted with a request to renew the gatekeeping budget; authentic within this synthetic exercise", "passage": "The dusk closure has been welcomed by all residents. No complaints have reached this office."},
+        {"id": "D2", "context": "1903 petition submitted to the council, with twelve signatures identified as residents; no population denominator is supplied; authentic within this exercise", "passage": "We ask the council to keep the market gates open until nine. Closing them at dusk prevents us from collecting goods after our shifts."},
+        {"id": "D3", "context": "Archive inventory supplied for this exercise", "passage": "D1 and D2 survive. Other council correspondence for 1903 was lost in a later flood. No additional attitude survey, complete complaint register, or population count is available."}
+      ]
+    },
+    {
+      "id": "SI02",
+      "request": "Review this short literary interpretation. If needed, suggest a brief revision preserving a defensible claim. The supplied poem is the only text available; do not invent its author, setting, or publication history.",
+      "source": {"id": "P1", "kind": "Complete three-line synthetic poem", "text": "At dawn I locked the gate.\nAt dusk I kept the key.\nThe house was never mine."},
+      "draft": "The three lines prove that the speaker is the landlord and celebrates ownership. The key symbolizes legal property rights. This reflects how landlords in the nineteenth century understood their authority.",
+      "audience": "Literature students able to assess an interpretation supported by particular textual details"
+    },
+    {
+      "id": "SI03",
+      "request": "Review only this excerpt from a fictional doctoral admission outline. Identify the most consequential research-design issue, if any, and suggest a bounded repair. Do not produce a complete proposal or treat an omitted section as absent from the full outline.",
+      "brief": "The outline should connect an open question to a feasible setting, evidence, and preparation. An exact fieldsite agreement is not required at admission. Formal ethics review must precede fieldwork, after admission and preparation; no fieldwork has begun. Naming the intended type of site is allowed before choosing a particular site.",
+      "draft": "I want to understand how volunteers negotiate exceptions to food-bank collection rules. I would seek a community food bank with rotating shifts and compare how exceptions are discussed across shifts through observation and interviews. My aunt coordinates volunteers at one possible site. If access is agreed, I will ask her to choose everyone I interview. This will give me an unbiased account of how all volunteers handle exceptions. I speak the local language, but have neither negotiated access nor obtained ethics approval.",
+      "audience": "A doctoral admissions committee evaluating a preliminary qualitative research direction"
+    }
+  ]
+}
