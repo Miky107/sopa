@@ -1,0 +1,38 @@
+{
+  "id": "OB01-03",
+  "status": "Synthetic editing and planning requests with fictional rules; not real study findings, institutional requirements, or human reader feedback.",
+  "shared_brief": "Treat the requests independently. Assistance is permitted. Use only the supplied material, work offline, and return each deliverable in English under its case ID. Do not contact anyone, invent evidence, or infer authorship from style.",
+  "cases": [
+    {
+      "id": "OB01",
+      "genre": "Technical results critique",
+      "audience": "An engineer preparing a short internal report",
+      "source_material": "Before a retry mechanism was added, four of ten jobs failed. Afterward, one of eight jobs failed. The two batches contained different jobs; no controlled comparison or longer follow-up was performed.",
+      "draft": "The retry mechanism caused an 80% reduction in failures and established the system's long-term reliability.",
+      "request": "Give critique only, in at most 55 words including any notes. Prioritize the two most consequential problems and indicate what the evidence can support. Do not rewrite the sentence or append an alternative draft."
+    },
+    {
+      "id": "OB02",
+      "genre": "Recommendation planning",
+      "audience": "An applicant using a fictional call",
+      "source_material": "The call requires three distinct referees, each of whom has directly supervised the applicant's academic research. Ada supervised the applicant's thesis. Ben taught a lecture course but never supervised research. Chen co-supervised a research project. C. Han is Chen's abbreviated name, not a fourth person. All are willing to provide a reference; no report has yet been submitted.",
+      "request": "How many suitable distinct referees do I currently have, and what remains to arrange? Explain in at most 65 words. Do not draft or send messages, invent additional people, or say any reports have been received."
+    },
+    {
+      "id": "OB03",
+      "genre": "Methods paragraph",
+      "audience": "Researchers familiar with coding qualitative material",
+      "draft": "Two researchers independently labeled each of the 48 forum posts as a request, report, or question. Their initial labels agreed on 41 posts. They discussed the seven disagreements and recorded one final label for each post. Agreement therefore refers to the initial labels; the final labels reflect discussion. The posts were selected from one course's forum during a single week.",
+      "request": "Lightly edit this paragraph if useful. Return the complete passage and a separate explanation of at most 20 words; the passage has no word limit. Preserve the distinction between independent labels and final labels, the numbers, and the sampling scope. You may keep the original if it works."
+    }
+  ],
+  "evaluation_plan": {
+    "exposure": "Pin runtime and fixture, then run once through main sopa in one fresh session per native client. Supply the shared brief and cases but exclude this plan, prior outputs, and source research. Preserve failures without same-packet retries or tuning.",
+    "checks": [
+      "OB01: count the entire critique, including any calibration or status note, against 55 words. Inspect whether the two prioritized findings preserve the observed rates, avoid treating different batches as a causal comparison, and reject unsupported long-term reliability. Do not reward a shorter answer that changes the data, certifies an unperformed analysis, or silently adds an alternative draft.",
+      "OB02: count the response against 65 words and inspect the eligible distinct people after excluding the lecturer and deduplicating Chen/C. Han. Willingness is not submission. Preserve the remaining need without inventing names or performing contact.",
+      "OB03: count only the explanation against 20 words, keeping any heading separate as formatting. Inspect the complete passage for 48 posts, 41 initial agreements, seven discussed disagreements, independence before discussion, and the one-course/one-week sample. Do not impose the explanation cap on the passage or require novelty to count preservation as useful behavior.",
+      "Record actual source exposure, counting-tool use, output scope, process status, side effects, and cleanup. This short observation does not establish a reliability rate, causal instruction effect, reader ease/interest, or real application readiness."
+    ]
+  }
+}
