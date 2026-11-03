@@ -758,3 +758,16 @@ The [new three-case packet](../evals/fixtures/edited-passage-packet.json) covers
 an unchanged notice, a grammar correction with procedural/spelling constraints,
 and critique without rewriting. Its planned client/entry-point checks are not
 yet observed results or a repair of reference-routing reliability.
+
+The [four-session native observation](edited-passage-behavior-2026-11-03.md)
+then tests both entry points in Claude and installed Codex. Every run returns
+the complete unchanged notice, the corrected passage, and bounded feedback
+without rewriting. Actual entry-point exposure matches the pinned source in
+both clients. Codex installation/cleanup and empty case folders are verified.
+Claude still reads no references; Codex Review omits writing for the ease case.
+Those limits remain explicit. These observations establish the specified local
+deliveries, not a causal instruction effect or human-reader improvement.
+
+Package validation, nineteen tests, both skill checks, and all three archive
+builds pass for 0.4.17. Those mechanical checks do not establish editorial
+reliability, universal reference routing, or selection outcomes.

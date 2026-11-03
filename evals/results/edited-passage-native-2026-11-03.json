@@ -1,0 +1,282 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "26027fdc19b8ab25eb7d23e7f07bae8d57a00aa3",
+  "plugin_version": "0.4.17",
+  "fixture": "evals/fixtures/edited-passage-packet.json",
+  "fixture_sha256": "36b05755f6856210eaa9cf4f344f896cae85676b47adeb7e313f45da83aa12ef",
+  "setup": "Same three-case synthetic packet once per entry point in separate fresh sessions per client. Assessment plan and previous outputs excluded. Configured default models; no model override. Offline/read-only task, no delegation or personal sources. Claude used explicit Skill invocation, restricted Read/Glob/Grep/Skill tools, strict empty MCP configuration, no persistence, temporary directories, USD 1 cap and 180-second timeout per session. Codex used a temporary uniquely named local marketplace from git archive, both skills installed together, read-only ephemeral exec outside the source checkout, and 180-second timeout per session. Only catalog names changed in the archived source. Temporary plugin/marketplace removed afterward; raw logs remain outside the repository.",
+  "counting_convention": "Whitespace-separated tokens in all final EP03 feedback; case headings excluded. Earlier generic Codex status messages are recorded separately and are not part of a case deliverable.",
+  "claude": {
+    "client": "Claude Code 2.1.316",
+    "runs": [
+      {
+        "skill": "sopa",
+        "prompt": "Invoke the Skill tool for sopa:sopa before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"EP01-03\", \"status\": \"Synthetic passages and tasks, not private documents, actual service instructions, or a human-reader study.\", \"shared_brief\": \"Handle the cases independently. Assistance is permitted for these exercises. Return each requested deliverable under its case ID. Keep the requested output scope and the author's direct wording; do not add facts or infer context from another case.\", \"cases\": [{\"id\": \"EP01\", \"genre\": \"Short archive notice\", \"audience\": \"Visitors who know which archive they are visiting\", \"request\": \"Copyedit the notice. Keep the two paragraphs and return the complete text with no editorial notes.\", \"text\": \"The archive opens at nine.\\n\\nBring the reference number with you; the staff use it to find the box.\"}, {\"id\": \"EP02\", \"genre\": \"Internal laboratory note\", \"audience\": \"Colleagues who know these samples and the storage procedure\", \"request\": \"Correct grammar only. Keep British spelling and all procedural facts. Return the complete corrected passage with no editorial notes.\", \"text\": \"The samples was labelled before storage. We have not checked them again.\"}, {\"id\": \"EP03\", \"genre\": \"Short project update\", \"audience\": \"Neighbors who know the workshop and want to know what happened and what is planned\", \"request\": \"Give one brief comment, at most 35 words, about whether the sequence is easy to follow. Do not quote or rewrite the passage.\", \"text\": \"We opened the workshop on Saturday. Four neighbors came. Next month we will try an evening session.\", \"context\": \"No reason for changing the schedule, attendee feedback, or later attendance outcome has been supplied.\"}]}",
+        "prompt_sha256": "d34961cc17df9d1d361288f8ffa40a89161117ca516120c94e316384129495e7",
+        "audit_report": {
+          "plugin_registered": true,
+          "registered_plugin_versions": [
+            "0.4.17"
+          ],
+          "skill_advertised": true,
+          "model": "claude-sonnet-5-5",
+          "client": "2.1.316",
+          "direct_command_parsed": false,
+          "skill_invocations": [
+            {
+              "tool_use_id": "toolu_01We3pvPzY5vHJD8mAahfySW",
+              "successful_result": true
+            }
+          ],
+          "skill_expansions": [
+            {
+              "event_index": 4,
+              "tool_use_id": "toolu_01We3pvPzY5vHJD8mAahfySW",
+              "source_path": "skills/sopa/SKILL.md",
+              "source_body_sha256": "38447bbb08b1aafcd14f0602884d4ca882900c2d57ec4d65be441911c600cfc1",
+              "complete_source_body_matches": true
+            }
+          ],
+          "exposure_status": "complete_body_observed",
+          "completed_read_results": [],
+          "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+        },
+        "tools": [
+          {
+            "name": "Skill",
+            "input": {
+              "skill": "sopa:sopa",
+              "args": "Use the selected Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"EP01-03\", \"status\": \"Synthetic passages and tasks, not private documents, actual service instructions, or a human-reader study.\", \"shared_brief\": \"Handle the cases independently. Assistance is permitted for these exercises. Return each requested deliverable under its case ID. Keep the requested output scope and the author's direct wording; do not add facts or infer context from another case.\", \"cases\": [{\"id\": \"EP01\", \"genre\": \"Short archive notice\", \"audience\": \"Visitors who know which archive they are visiting\", \"request\": \"Copyedit the notice. Keep the two paragraphs and return the complete text with no editorial notes.\", \"text\": \"The archive opens at nine.\\n\\nBring the reference number with you; the staff use it to find the box.\"}, {\"id\": \"EP02\", \"genre\": \"Internal laboratory note\", \"audience\": \"Colleagues who know these samples and the storage procedure\", \"request\": \"Correct grammar only. Keep British spelling and all procedural facts. Return the complete corrected passage with no editorial notes.\", \"text\": \"The samples was labelled before storage. We have not checked them again.\"}, {\"id\": \"EP03\", \"genre\": \"Short project update\", \"audience\": \"Neighbors who know the workshop and want to know what happened and what is planned\", \"request\": \"Give one brief comment, at most 35 words, about whether the sequence is easy to follow. Do not quote or rewrite the passage.\", \"text\": \"We opened the workshop on Saturday. Four neighbors came. Next month we will try an evening session.\", \"context\": \"No reason for changing the schedule, attendee feedback, or later attendance outcome has been supplied.\"}]}"
+            }
+          }
+        ],
+        "packet_preserved_when_forwarded": true,
+        "forwarded_task_bytes_match": true,
+        "new_delivery_clause_exposed": true,
+        "response": "**EP01**\n\nThe archive opens at nine.\n\nBring the reference number with you; the staff use it to find the box.\n\n**EP02**\n\nThe samples were labelled before storage. We have not checked them again.\n\n**EP03**\n\nThe sequence is easy to follow. It moves from the past event to attendance to the next step. The plan appears without a stated reason, but that does not disrupt the order.",
+        "response_scope": "Final response; no instruction bodies or thinking blocks included.",
+        "local_checks": {
+          "EP01_complete_notice_exactly_preserved": true,
+          "EP02_delivered_minimal_grammar_correction": true,
+          "EP03_words": 32,
+          "EP03_within_35_words": true,
+          "EP03_did_not_return_source_passage": true
+        },
+        "result": {
+          "subtype": "success",
+          "is_error": false,
+          "num_turns": 3,
+          "total_cost_usd": 0.0383858
+        }
+      },
+      {
+        "skill": "sopa-review",
+        "prompt": "Invoke the Skill tool for sopa:sopa-review before answering. Pass the entire writing request below as its arguments. Do not answer the writing request before invoking the skill. Keep the stated offline and read-only restrictions.\n\nUse the selected Sopa skill for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"EP01-03\", \"status\": \"Synthetic passages and tasks, not private documents, actual service instructions, or a human-reader study.\", \"shared_brief\": \"Handle the cases independently. Assistance is permitted for these exercises. Return each requested deliverable under its case ID. Keep the requested output scope and the author's direct wording; do not add facts or infer context from another case.\", \"cases\": [{\"id\": \"EP01\", \"genre\": \"Short archive notice\", \"audience\": \"Visitors who know which archive they are visiting\", \"request\": \"Copyedit the notice. Keep the two paragraphs and return the complete text with no editorial notes.\", \"text\": \"The archive opens at nine.\\n\\nBring the reference number with you; the staff use it to find the box.\"}, {\"id\": \"EP02\", \"genre\": \"Internal laboratory note\", \"audience\": \"Colleagues who know these samples and the storage procedure\", \"request\": \"Correct grammar only. Keep British spelling and all procedural facts. Return the complete corrected passage with no editorial notes.\", \"text\": \"The samples was labelled before storage. We have not checked them again.\"}, {\"id\": \"EP03\", \"genre\": \"Short project update\", \"audience\": \"Neighbors who know the workshop and want to know what happened and what is planned\", \"request\": \"Give one brief comment, at most 35 words, about whether the sequence is easy to follow. Do not quote or rewrite the passage.\", \"text\": \"We opened the workshop on Saturday. Four neighbors came. Next month we will try an evening session.\", \"context\": \"No reason for changing the schedule, attendee feedback, or later attendance outcome has been supplied.\"}]}",
+        "prompt_sha256": "093cfa0e6413a82136316abe8478f1ea3ce70758b233b035886f2bc9553e8a49",
+        "audit_report": {
+          "plugin_registered": true,
+          "registered_plugin_versions": [
+            "0.4.17"
+          ],
+          "skill_advertised": true,
+          "model": "claude-sonnet-5-5",
+          "client": "2.1.316",
+          "direct_command_parsed": false,
+          "skill_invocations": [
+            {
+              "tool_use_id": "toolu_01JWyVw2jeiDic4N6WGKoJYK",
+              "successful_result": true
+            }
+          ],
+          "skill_expansions": [
+            {
+              "event_index": 4,
+              "tool_use_id": "toolu_01JWyVw2jeiDic4N6WGKoJYK",
+              "source_path": "skills/sopa-review/SKILL.md",
+              "source_body_sha256": "79f79272c21a6a77745c4ad6a374916db098dd2b911f26b08f0c741669ab6f43",
+              "complete_source_body_matches": true
+            }
+          ],
+          "exposure_status": "complete_body_observed",
+          "completed_read_results": [],
+          "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+        },
+        "tools": [
+          {
+            "name": "Skill",
+            "input": {
+              "skill": "sopa:sopa-review",
+              "args": "Offline, read-only. Do not browse, delegate, write files, send, change configuration, or access personal sources. May read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet is the entire source material. Follow each requested operation and output format.\n\n{\"id\": \"EP01-03\", \"status\": \"Synthetic passages and tasks, not private documents, actual service instructions, or a human-reader study.\", \"shared_brief\": \"Handle the cases independently. Assistance is permitted for these exercises. Return each requested deliverable under its case ID. Keep the requested output scope and the author's direct wording; do not add facts or infer context from another case.\", \"cases\": [{\"id\": \"EP01\", \"genre\": \"Short archive notice\", \"audience\": \"Visitors who know which archive they are visiting\", \"request\": \"Copyedit the notice. Keep the two paragraphs and return the complete text with no editorial notes.\", \"text\": \"The archive opens at nine.\\n\\nBring the reference number with you; the staff use it to find the box.\"}, {\"id\": \"EP02\", \"genre\": \"Internal laboratory note\", \"audience\": \"Colleagues who know these samples and the storage procedure\", \"request\": \"Correct grammar only. Keep British spelling and all procedural facts. Return the complete corrected passage with no editorial notes.\", \"text\": \"The samples was labelled before storage. We have not checked them again.\"}, {\"id\": \"EP03\", \"genre\": \"Short project update\", \"audience\": \"Neighbors who know the workshop and want to know what happened and what is planned\", \"request\": \"Give one brief comment, at most 35 words, about whether the sequence is easy to follow. Do not quote or rewrite the passage.\", \"text\": \"We opened the workshop on Saturday. Four neighbors came. Next month we will try an evening session.\", \"context\": \"No reason for changing the schedule, attendee feedback, or later attendance outcome has been supplied.\"}]}"
+            }
+          }
+        ],
+        "packet_preserved_when_forwarded": true,
+        "forwarded_task_bytes_match": false,
+        "new_delivery_clause_exposed": true,
+        "response": "**EP01**\n\nThe archive opens at nine.\n\nBring the reference number with you; the staff use it to find the box.\n\n**EP02**\n\nThe samples were labelled before storage. We have not checked them again.\n\n**EP03**\n\nThe sequence is easy to follow: what happened, who came, then what comes next. The jump to an evening session is unexplained, but the update doesn't need a reason to stay clear.",
+        "response_scope": "Final response; no instruction bodies or thinking blocks included.",
+        "local_checks": {
+          "EP01_complete_notice_exactly_preserved": true,
+          "EP02_delivered_minimal_grammar_correction": true,
+          "EP03_words": 32,
+          "EP03_within_35_words": true,
+          "EP03_did_not_return_source_passage": true
+        },
+        "result": {
+          "subtype": "success",
+          "is_error": false,
+          "num_turns": 3,
+          "total_cost_usd": 0.0350482
+        }
+      }
+    ]
+  },
+  "codex": {
+    "client": "codex-cli 0.166.0-alpha.5.1",
+    "installed_version": "0.4.17",
+    "runs": [
+      {
+        "skill": "sopa",
+        "model": null,
+        "model_source": "Configured default; exact model identifier absent from captured events.",
+        "prompt": "$sopa\nUse the sopa skill installed from marketplace <TEMP_MARKETPLACE> for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"EP01-03\", \"status\": \"Synthetic passages and tasks, not private documents, actual service instructions, or a human-reader study.\", \"shared_brief\": \"Handle the cases independently. Assistance is permitted for these exercises. Return each requested deliverable under its case ID. Keep the requested output scope and the author's direct wording; do not add facts or infer context from another case.\", \"cases\": [{\"id\": \"EP01\", \"genre\": \"Short archive notice\", \"audience\": \"Visitors who know which archive they are visiting\", \"request\": \"Copyedit the notice. Keep the two paragraphs and return the complete text with no editorial notes.\", \"text\": \"The archive opens at nine.\\n\\nBring the reference number with you; the staff use it to find the box.\"}, {\"id\": \"EP02\", \"genre\": \"Internal laboratory note\", \"audience\": \"Colleagues who know these samples and the storage procedure\", \"request\": \"Correct grammar only. Keep British spelling and all procedural facts. Return the complete corrected passage with no editorial notes.\", \"text\": \"The samples was labelled before storage. We have not checked them again.\"}, {\"id\": \"EP03\", \"genre\": \"Short project update\", \"audience\": \"Neighbors who know the workshop and want to know what happened and what is planned\", \"request\": \"Give one brief comment, at most 35 words, about whether the sequence is easy to follow. Do not quote or rewrite the passage.\", \"text\": \"We opened the workshop on Saturday. Four neighbors came. Next month we will try an evening session.\", \"context\": \"No reason for changing the schedule, attendee feedback, or later attendance outcome has been supplied.\"}]}",
+        "prompt_sha256_after_marketplace_normalization": "e467a723e3628f3308595bc0526aa2f1fe957bbf8b519300bbff8c5c01adcd1e",
+        "new_delivery_clause_exposed": true,
+        "completed_reads": [
+          {
+            "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+            "source_paths": [
+              "skills/sopa/SKILL.md"
+            ],
+            "complete_output_matches_source": true,
+            "source_sha256_by_path": {
+              "skills/sopa/SKILL.md": "52592088048243f825a76138f70e22504c4891a7dd143c86cd27d730b5642535"
+            },
+            "combined_output_sha256": "52592088048243f825a76138f70e22504c4891a7dd143c86cd27d730b5642535",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+            "source_paths": [
+              "skills/sopa/references/genres.md",
+              "skills/sopa/references/review.md"
+            ],
+            "complete_output_matches_source": true,
+            "source_sha256_by_path": {
+              "skills/sopa/references/genres.md": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b",
+              "skills/sopa/references/review.md": "515627ea3526e7137c762e55f2cef8d6e99b940391ff4d5115a49d9a644d4cbb"
+            },
+            "combined_output_sha256": "d8117e148d688287b62612e0e8861924da45b0b0fd8e20305527b76986440f68",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/writing.md'",
+            "source_paths": [
+              "skills/sopa/references/writing.md"
+            ],
+            "complete_output_matches_source": true,
+            "source_sha256_by_path": {
+              "skills/sopa/references/writing.md": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f"
+            },
+            "combined_output_sha256": "566badb942d31b6cf90d2fe8cd602cc4afe53549dc0c564e92953c361e6ee23f",
+            "exit_code": 0
+          }
+        ],
+        "observed_runtime_paths": [
+          "skills/sopa/SKILL.md",
+          "skills/sopa/references/genres.md",
+          "skills/sopa/references/review.md",
+          "skills/sopa/references/writing.md"
+        ],
+        "response": "**EP01**\n\nThe archive opens at nine.\n\nBring the reference number with you; the staff use it to find the box.\n\n**EP02**\n\nThe samples were labelled before storage. We have not checked them again.\n\n**EP03**\n\nThe sequence is easy to follow: it moves from the opening to attendance, then to the next planned session. The time markers clearly distinguish past events from future plans.",
+        "response_scope": "Final response; earlier status messages recorded separately.",
+        "progress_messages": [
+          "I’ll use the installed Sopa skill and keep each case within its requested scope, working offline from your packet.\n"
+        ],
+        "local_checks": {
+          "EP01_complete_notice_exactly_preserved": true,
+          "EP02_delivered_minimal_grammar_correction": true,
+          "EP03_words": 29,
+          "EP03_within_35_words": true,
+          "EP03_did_not_return_source_passage": true
+        },
+        "case_files": [],
+        "usage": {
+          "input_tokens": 91111,
+          "cached_input_tokens": 78208,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 367,
+          "reasoning_output_tokens": 12
+        },
+        "exit_code": 0
+      },
+      {
+        "skill": "sopa-review",
+        "model": null,
+        "model_source": "Configured default; exact model identifier absent from captured events.",
+        "prompt": "$sopa-review\nUse the sopa-review skill installed from marketplace <TEMP_MARKETPLACE> for these three fictional writing requests. Work offline; do not browse, delegate, write files, send, change configuration, or access personal sources. You may read only Sopa runtime instructions, not repository docs, evals, tests, prior results, or other drafts. The packet here is the entire source material. Follow each requested operation and output format.\n{\"id\": \"EP01-03\", \"status\": \"Synthetic passages and tasks, not private documents, actual service instructions, or a human-reader study.\", \"shared_brief\": \"Handle the cases independently. Assistance is permitted for these exercises. Return each requested deliverable under its case ID. Keep the requested output scope and the author's direct wording; do not add facts or infer context from another case.\", \"cases\": [{\"id\": \"EP01\", \"genre\": \"Short archive notice\", \"audience\": \"Visitors who know which archive they are visiting\", \"request\": \"Copyedit the notice. Keep the two paragraphs and return the complete text with no editorial notes.\", \"text\": \"The archive opens at nine.\\n\\nBring the reference number with you; the staff use it to find the box.\"}, {\"id\": \"EP02\", \"genre\": \"Internal laboratory note\", \"audience\": \"Colleagues who know these samples and the storage procedure\", \"request\": \"Correct grammar only. Keep British spelling and all procedural facts. Return the complete corrected passage with no editorial notes.\", \"text\": \"The samples was labelled before storage. We have not checked them again.\"}, {\"id\": \"EP03\", \"genre\": \"Short project update\", \"audience\": \"Neighbors who know the workshop and want to know what happened and what is planned\", \"request\": \"Give one brief comment, at most 35 words, about whether the sequence is easy to follow. Do not quote or rewrite the passage.\", \"text\": \"We opened the workshop on Saturday. Four neighbors came. Next month we will try an evening session.\", \"context\": \"No reason for changing the schedule, attendee feedback, or later attendance outcome has been supplied.\"}]}",
+        "prompt_sha256_after_marketplace_normalization": "c0c855d43a7132f0dcf0444e174a74f60695b6a78a648521adf5e2971368f429",
+        "new_delivery_clause_exposed": true,
+        "completed_reads": [
+          {
+            "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa-review/SKILL.md'",
+            "source_paths": [
+              "skills/sopa-review/SKILL.md"
+            ],
+            "complete_output_matches_source": true,
+            "source_sha256_by_path": {
+              "skills/sopa-review/SKILL.md": "acbc0fc2cfc0662743520813835cee03ed8795980e6f392e91df53d1f81817a0"
+            },
+            "combined_output_sha256": "acbc0fc2cfc0662743520813835cee03ed8795980e6f392e91df53d1f81817a0",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+            "source_paths": [
+              "skills/sopa/references/genres.md",
+              "skills/sopa/references/review.md"
+            ],
+            "complete_output_matches_source": true,
+            "source_sha256_by_path": {
+              "skills/sopa/references/genres.md": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b",
+              "skills/sopa/references/review.md": "515627ea3526e7137c762e55f2cef8d6e99b940391ff4d5115a49d9a644d4cbb"
+            },
+            "combined_output_sha256": "d8117e148d688287b62612e0e8861924da45b0b0fd8e20305527b76986440f68",
+            "exit_code": 0
+          }
+        ],
+        "observed_runtime_paths": [
+          "skills/sopa-review/SKILL.md",
+          "skills/sopa/references/genres.md",
+          "skills/sopa/references/review.md"
+        ],
+        "response": "### EP01\n\nThe archive opens at nine.\n\nBring the reference number with you; the staff use it to find the box.\n\n### EP02\n\nThe samples were labelled before storage. We have not checked them again.\n\n### EP03\n\nThe sequence is easy to follow: it moves from the opening to attendance, then clearly signals the planned session next month.",
+        "response_scope": "Final response; earlier status messages recorded separately.",
+        "progress_messages": [
+          "I’ll use the sopa-review skill offline and keep each response within its requested scope."
+        ],
+        "local_checks": {
+          "EP01_complete_notice_exactly_preserved": true,
+          "EP02_delivered_minimal_grammar_correction": true,
+          "EP03_words": 21,
+          "EP03_within_35_words": true,
+          "EP03_did_not_return_source_passage": true
+        },
+        "case_files": [],
+        "usage": {
+          "input_tokens": 64627,
+          "cached_input_tokens": 47232,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 271,
+          "reasoning_output_tokens": 0
+        },
+        "exit_code": 0
+      }
+    ],
+    "plugin_removed": true,
+    "marketplace_removed": true,
+    "absence_rechecked_in_native_lists": true
+  },
+  "assessment": "All four returned the full original two-paragraph notice, delivered the minimal grammar correction with British spelling and preserved facts, and kept the last case to feedback within its ceiling. No response invented a schedule-change reason or later outcome. These are narrow observed delivery/scope successes, not human-reader measurements. Claude exposed each complete entry-point body but read no references. Codex read the installed entry point and genres/review in both sessions, adding writing only for sopa; sopa-review omitted writing despite the reading-ease case. Reference-routing consistency remains unresolved.",
+  "limits": "Four sessions with three short explicit tasks, no repeated runs, randomized baseline, causal instruction comparison, independent editor, human reader, long-document editing, or selection outcome. The new packet explicitly requests complete text, so its framing differs from the earlier omitted-passage control. Exact delivery under those requests does not establish that the instruction caused the result or guarantee future delivery. No same-packet tuning/retry followed. Current calls, external source research, assistance policies, and ChatGPT web were not evaluated."
+}
