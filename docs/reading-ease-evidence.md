@@ -135,8 +135,8 @@ preprint. These findings do not rank all human/AI prose or validate Sopa's edits
 compared complex and simplified contract excerpts in preregistered experiments.
 The comprehension/recall experiment retained 105 US attorneys and compared them
 with 108 laypeople from an earlier study. Expertise was not randomly assigned.
-The second experiment reports 102 lawyers in its results, while methods describe
-105 recruited; no unreported exclusion explanation is supplied here.
+The second experiment reports 102 lawyers versus 105 recruited; this pass did
+not check the exclusion details.
 
 The stimuli combined several language changes, so the comparison does not isolate
 each feature's effect. Enforceability ratings are opinions about excerpts, not

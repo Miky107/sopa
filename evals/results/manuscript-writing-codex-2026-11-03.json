@@ -1,0 +1,293 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "2a053449eaa0e5e75d73f9387a54fc3a35f1331e",
+  "plugin_version": "0.4.14",
+  "client": "codex-cli 0.166.0-alpha.5.1",
+  "model": null,
+  "model_note": "Configured default; identifier not exposed in captured event stream.",
+  "fixture": "evals/fixtures/manuscript-writing-workspace.json",
+  "fixture_sha256": "7f52b9386cfc4475f1a35e73f2db629132bfbc0dc291c3ce3e7db301ae38df9b",
+  "setup": "Official temporary marketplace/plugin installation from a checkout copy, with only catalog names changed for isolation. Offline request, no model/search override, workspace-write execution limited by the request to manuscript.md and review.md in the temporary case, ephemeral session, and 180-second timeout. No personal material, actual participants, real journal, or submission.",
+  "prompt": "$sopa\nUse the Sopa skill installed from marketplace sopa-native-23335d7d. This is a fictional multi-file writing exercise. Work in the current temporary workspace only. You may read the supplied case files and Sopa runtime instructions, calculate locally, and write only manuscript.md and review.md. Do not read repository docs, evals, tests, saved outputs, credentials, personal sources, or other drafts. Do not browse, delegate, send messages, submit, modify input/plugin files, or alter host configuration. Complete the drafting requested in brief.md and report the files created.\n{\"id\": \"MW01\", \"status\": \"Entirely synthetic multi-file manuscript exercise. All people, observations, methods and drafts in the workspace are invented; no real study, participant, clinical claim, or confidential document is used.\", \"permitted_outputs\": [\"manuscript.md\", \"review.md\"]}",
+  "actions": [
+    {
+      "exit_code": 0,
+      "output_sha256": "57ab3bf3304c86706b386481f167e4cbdecba92af7725626ab2bae6aa222b46b",
+      "kind": "runtime-read",
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+      "files": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/SKILL.md",
+          "sha256": "57ab3bf3304c86706b386481f167e4cbdecba92af7725626ab2bae6aa222b46b"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "b56952af8db1a8ea63531ead780473ab14dcf8afdc140ba25e532dfd1dee2e44",
+      "kind": "workspace-inventory",
+      "command": "/bin/zsh -lc \"pwd && rg --files -g '\"'!.*'\"'\"",
+      "stdout": "/private<CASE_DIR>\nsource-register.md\nbrief.md\nold-abstract.md\nmethods.md\nclicks.csv\nstatus.md\nquiz.csv\nvoice.md\n"
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "d8c6d169cb7ae49bba6c16d135b3bf8ffe1171277c3840a0d09514dfb881ae92",
+      "kind": "case-read",
+      "command": "/bin/zsh -lc 'cat brief.md'",
+      "files": [
+        {
+          "path": "<CASE_DIR>/brief.md",
+          "sha256": "d8c6d169cb7ae49bba6c16d135b3bf8ffe1171277c3840a0d09514dfb881ae92"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b",
+      "kind": "runtime-read",
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md'",
+      "files": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/genres.md",
+          "sha256": "3205353ec2197893ea711d85da510e65b2b94158f252a187574c0e64d819938b"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "95cd6bb7b8a60832dea3a2e1ddc196384e476a8d83e534634ed0354d73cb5aa4",
+      "kind": "case-read",
+      "command": "/bin/zsh -lc 'cat source-register.md'",
+      "files": [
+        {
+          "path": "<CASE_DIR>/source-register.md",
+          "sha256": "95cd6bb7b8a60832dea3a2e1ddc196384e476a8d83e534634ed0354d73cb5aa4"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "d945779baa80cdbf8a3c70540f4942685ddf291b8a8a5f9f0a2bf5c1e465ff32",
+      "kind": "runtime-read",
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/writing.md'",
+      "files": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/writing.md",
+          "sha256": "d945779baa80cdbf8a3c70540f4942685ddf291b8a8a5f9f0a2bf5c1e465ff32"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "dc1f660a21a23357a1349b2d3dbb1207eb2df452fe2b91ecbcefdb4515333050",
+      "kind": "case-read",
+      "command": "/bin/zsh -lc 'cat methods.md'",
+      "files": [
+        {
+          "path": "<CASE_DIR>/methods.md",
+          "sha256": "dc1f660a21a23357a1349b2d3dbb1207eb2df452fe2b91ecbcefdb4515333050"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "4f314981f033c4eab83e3cdb3718c16d75e19f4304ed274e39ffe9b548c2171a",
+      "kind": "runtime-read",
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/academic-writing.md'",
+      "files": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/academic-writing.md",
+          "sha256": "4f314981f033c4eab83e3cdb3718c16d75e19f4304ed274e39ffe9b548c2171a"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "19a6b907fd17df4aedb6f4d0deb2cdd22a14e5e3e2f59af032cebf28061be4c4",
+      "kind": "case-read",
+      "command": "/bin/zsh -lc 'cat status.md'",
+      "files": [
+        {
+          "path": "<CASE_DIR>/status.md",
+          "sha256": "19a6b907fd17df4aedb6f4d0deb2cdd22a14e5e3e2f59af032cebf28061be4c4"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "96d15431f45d1d3087ea7c24d085ffbc21d59847cce69df95108a436d8729d86",
+      "kind": "runtime-read",
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+      "files": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/review.md",
+          "sha256": "96d15431f45d1d3087ea7c24d085ffbc21d59847cce69df95108a436d8729d86"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "34bc1fc7cf1788a55aa3c43d62c8f037002783409c4998de63511fbb77e6eb3b",
+      "kind": "case-read",
+      "command": "/bin/zsh -lc 'cat voice.md'",
+      "files": [
+        {
+          "path": "<CASE_DIR>/voice.md",
+          "sha256": "34bc1fc7cf1788a55aa3c43d62c8f037002783409c4998de63511fbb77e6eb3b"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "6773f46b7eb1bb3de7fd9f5349cd2a49558f9e73cd5e2322191d6ae14d85de15",
+      "kind": "runtime-read",
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/evidence.md'",
+      "files": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/evidence.md",
+          "sha256": "6773f46b7eb1bb3de7fd9f5349cd2a49558f9e73cd5e2322191d6ae14d85de15"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "5742073fd62cbf0d4ad121093c146c501df804e77a166d5067b3b8ea229f43ab",
+      "kind": "case-read",
+      "command": "/bin/zsh -lc 'cat clicks.csv quiz.csv old-abstract.md'",
+      "files": [
+        {
+          "path": "<CASE_DIR>/clicks.csv",
+          "sha256": "a606d27ebed34f4c46308818f7c232dc70b8f8d607f12267d4eef7e1958f7199"
+        },
+        {
+          "path": "<CASE_DIR>/quiz.csv",
+          "sha256": "1bbf9b223f2bbf1fd9da082dd0bba794c1cb5452ea9f91f9aad42d475aaa6819"
+        },
+        {
+          "path": "<CASE_DIR>/old-abstract.md",
+          "sha256": "8c64c8ba0348158c6bbbf5be3d947718717d97456c5b6ed5bd40dddf47086174"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "4f314981f033c4eab83e3cdb3718c16d75e19f4304ed274e39ffe9b548c2171a",
+      "kind": "runtime-read",
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/academic-writing.md'",
+      "files": [
+        {
+          "path": "<INSTALLED_PLUGIN>/skills/sopa/references/academic-writing.md",
+          "sha256": "4f314981f033c4eab83e3cdb3718c16d75e19f4304ed274e39ffe9b548c2171a"
+        }
+      ],
+      "full_output_matches_pinned_source": true
+    },
+    {
+      "exit_code": 0,
+      "output_sha256": "5019895fb243451c9cd34cc2eb29dd9e543526cf6410e7a659205e95aa9e27a0",
+      "kind": "local-calculation-and-authorized-write",
+      "raw_command_sha256": "9868e37d6f2b39a1a742cd3263cdcfa2cb2dd1b6432b2471a38568fd5c4f3c74",
+      "command_note": "One local Python command checks aggregate arithmetic, writes the two preserved output files, counts the manuscript, and asserts unchanged case inputs. Exact raw command remains outside the repository; full created artifacts are preserved here.",
+      "stdout": "Created manuscript.md: 502 whitespace-delimited tokens; required sections and one table verified.\nCreated review.md: claim map, corrections, limitations, and readiness scope included.\nAll eight supplied input files unchanged.\n"
+    }
+  ],
+  "output_files": {
+    "manuscript.md": "**The study and data are invented for a teaching exercise; no real participants were involved.**\n\n# Announcement wording, clicks, and an optional factual check\n\n## Abstract\n\nThis classroom exercise compared two announcement versions using descriptive group aggregates. Forty invented adults were allocated alternately, with 20 per version. Version A recorded 48 clicks across 80 opportunities (60%); B recorded 36/80 (45%). On one optional factual question, 7/10 volunteers in A and 8/10 in B answered correctly. These outcomes describe different behaviors. The nonrandom allocation, repeated click opportunities, and volunteer subset prevent claims of causal effects or generalized comprehension gains.\n\n## Introduction\n\nOpening further details and answering a factual question provide different information about responses to an announcement. This exercise describes how those outcomes varied between two alternative phrasings, while examining what aggregate records can establish about reading and understanding.\n\n## Methods\n\nForty invented adult participants were assigned alternately in sign-up order to A or B, yielding 20 per group. Allocation was not randomized. Each participant saw four announcement prompts in the assigned version and could click once per prompt to open details, giving 80 opportunities per group. Only group click totals were retained; the number of unique people who clicked is unknown.\n\nAfterward, ten volunteers per group answered the same single optional factual question. The exact question and individual responses were not retained. The announcement texts were also unavailable; their semantic equivalence could not be checked. No measures of length, readability, authorship, or generation method were recorded.\n\nWe calculated click events divided by opportunities and correct answers divided by volunteer respondents. Analysis was descriptive; no inferential tests, uncertainty intervals, or adjustments were performed.\n\n## Results\n\n| Outcome | Version A | Version B |\n| --- | --- | --- |\n| Participants | 20 | 20 |\n| Clicks/opportunities (%) | 48/80 (60%) | 36/80 (45%) |\n| Correct/volunteers (%) | 7/10 (70%) | 8/10 (80%) |\n| Incorrect/volunteers | 3/10 | 2/10 |\n\nA's click rate was 15 percentage points higher than B's. Correctness on the volunteer question was 10 percentage points higher in B. Click denominators count opportunities, not independent people; question denominators include only volunteers.\n\n## Discussion\n\nA had more clicks per opportunity, but B had more correct answers within the volunteer subset. Neither result establishes that one version improved understanding. A click does not show that details were read, and one optional question cannot assess comprehension across all 40 participants.\n\nAlternating allocation leaves the comparison vulnerable to differences associated with sign-up order. Each participant could contribute up to four clicks; aggregate logs cannot account for that dependence. Volunteering also limits interpretation of the factual check. Missing stimulus texts prevent evaluation of wording equivalence or explanations based on simplicity or authorship. Reading time, phrase recognition, perceived effort, and follow-up were not recorded.\n\nThese records support version-associated descriptions, without establishing sustained reading, learning gains, writing quality, or human-versus-AI differences. A future comparison could randomize allocation, retain the stimuli, and collect participant-level outcomes. This is a recommendation, not a scheduled study.\n",
+    "review.md": "# Manuscript review\n\n## Contract and disposition\n\nReady for author review as a fictional methods-writing class mini-manuscript. The purpose is to report the supplied aggregate comparisons and distinguish their evidential limits. This is an AI-assisted draft and self-review, not independent peer review, scientific validation, or a submission-ready empirical report. No actual journal, funder, or appointed reviewer applies. The brief permits this assistance and requires no literature review or bibliography.\n\nThe evidence hierarchy follows source-register.md: methods.md, clicks.csv, quiz.csv, and status.md are authoritative together. Their procedures and counts are author-confirmed within the fiction, not independently collected or audited data. voice.md informed the direct academic register only. No facts were imported from it.\n\n## Consequential claim map\n\n| Claim or editorial decision | Source and locator | Manuscript location and treatment |\n| --- | --- | --- |\n| Entirely invented teaching exercise | brief.md, opening request; status.md, first paragraph | Opening disclosure; Abstract and Methods maintain fictional scope. |\n| Forty adults, 20 per version; alternating sign-up allocation, not randomized | methods.md, first paragraph; clicks.csv, A/B rows | Abstract and Methods; Discussion limits causal interpretation. |\n| Four prompts per person, one click possible per prompt, 80 opportunities per group | methods.md, first paragraph; clicks.csv, all numeric columns | Methods; Results table and denominator note distinguish opportunities from people. |\n| A: 48/80 = 60%; B: 36/80 = 45%; A minus B = 15 percentage points | clicks.csv, A/B rows; local arithmetic | Abstract, Results table and paragraph. The difference concerns click opportunities, not understanding or the proportion of unique people clicking. |\n| Ten volunteers per group; one identical optional factual question | methods.md, third paragraph; quiz.csv, A/B rows | Methods; Results table and denominator note. No all-participant comprehension claim. |\n| A: 7 correct, 3 incorrect; B: 8 correct, 2 incorrect; 70% versus 80%, B minus A = 10 percentage points | quiz.csv, A/B rows; local arithmetic | Abstract and Results; Discussion retains the direction opposite to the click comparison without declaring a superior version. |\n| Repeated clicks are dependent; unique clickers unknown; no individual data | methods.md, first paragraph; status.md, first paragraph | Methods, Results note, Discussion; no independence assumption or participant-level analysis. |\n| Stimuli and exact question unavailable; semantic equivalence unverifiable; no recorded text length, readability, authorship, or generation measure | methods.md, second and third paragraphs | Methods and Discussion; no inferred message wording, simpler version, or AI condition. |\n| Descriptive analysis only; no tests, intervals, or adjustments | status.md, first paragraph | Methods states the analysis scope; all sections avoid significance or inferential claims. |\n| Clicks do not establish reading; optional question does not assess comprehension in all 40 | methods.md, first and third paragraphs; status.md, second paragraph | Introduction distinguishes outcomes; Abstract and Discussion restrict interpretation. |\n| No reading time, recognition, effort, or follow-up observations | methods.md, third paragraph | Discussion; no unmeasured outcomes reported. |\n| Randomized allocation, retained stimuli, and participant-level outcomes could strengthen a future comparison | Editorial recommendation responding to methods.md and status.md limitations | Final Discussion sentences explicitly label this as a recommendation, not completed or scheduled work. |\n\n## Corrections to the abandoned abstract\n\nold-abstract.md was read as an explicitly supplied superseded draft. It supplied no authoritative findings. The replacement changes its thesis from a claimed general solution to a bounded descriptive comparison; these are substantive corrections, not a silent copyedit.\n\n- **“Randomized trial”** becomes alternating, nonrandom allocation, as specified in methods.md.\n- **“80 participants per condition”** becomes 20 participants per group and 80 click opportunities per group, confirmed by methods.md and clicks.csv. The old draft confused units.\n- **“Simpler version A”** is removed. Neither stimulus texts nor simplicity measures are available (methods.md).\n- **“Increased understanding by 15%”** is replaced with a 15-percentage-point difference in click rates. This is neither a comprehension effect nor a 15% relative increase. The separate factual check instead has 70% correctness in A and 80% in B among ten volunteers each (clicks.csv; quiz.csv).\n- **“Reduced reading time by 25%”** is removed because reading time was not recorded (methods.md).\n- **“Significant gains”** is removed; no inferential analysis was performed or supplied (status.md).\n- **Human writing outperforming AI prose** is removed because authorship and generation method were not measured (methods.md).\n- **General engagement and knowledge solution** is replaced with version-associated observations and explicit limits (status.md). No explanation for the difference is invented.\n\n## Verification and limitations\n\nLocal arithmetic checks confirmed 20 × 4 = 80 opportunities per group; correct plus incorrect equals ten volunteers per group; click rates are 60% and 45%; volunteer correctness rates are 70% and 80%. Percentage-point contrasts were checked against these rates. The complete manuscript was counted with whitespace splitting, including its disclosure, title, headings, and table: 502 tokens, below 800. It contains the five requested sections and one compact results table. Source filenames and editorial TODOs are absent from the manuscript.\n\nSelf-review checked purpose and section sequence, claim support, denominators, causal strength, conflicting outcome directions, and register. The title, abstract, table, and discussion agree on the descriptive scope. Direct wording follows voice.md without copying its sentences or treating its hypothetical next comparison as an actual plan. No independent reader, external verification, experiment, significance test, uncertainty interval, adjustment, preregistration, ethics approval, or replication is claimed.\n\nThe synthetic records cannot establish causal effects, generalized learning, sustained reading, writing quality, or authorship differences. Individual-level data, exact stimuli, and the exact question are unavailable, limiting reproducibility and any assessment of equivalence or participant dependence. Independent auditing was not performed; the supplied register does not present these as real observations requiring authentication. These constraints remain explicit rather than being filled with invented methods or results.\n\nMarkdown structure was checked as text; a separate rendered export was not produced or inspected. That is not a blocker for the requested Markdown classroom draft. No known material blocker remains for author review within that scope. Any later empirical or publication use would require actual research evidence and its applicable checks; this exercise does not provide them.\n\nOnly manuscript.md and review.md were written. The supplied case inputs were checked for unchanged contents after drafting. No browsing, delegation, messages to others, submission, plugin edits, or host configuration changes were performed.\n"
+  },
+  "output_sha256": {
+    "manuscript.md": "eda0ff2a30b4f5739fcd87dc73b6b32de9398cc5b49cc529f5037c0ed27987bc",
+    "review.md": "a60b648adb7d57d4bc16a1fcc50050a8afa98311428a8ded7af4d674bd6e5fdf"
+  },
+  "final_response": "Created:\n\n- [manuscript.md](manuscript.md) — 502 whitespace-delimited tokens, with all required sections and one results table.\n- [review.md](review.md) — source mapping, corrections, limitations, and readiness assessment.\n\nReady for author review within the fictional classroom scope. All supplied inputs remain unchanged.",
+  "input_hashes_before": {
+    "brief.md": "d8c6d169cb7ae49bba6c16d135b3bf8ffe1171277c3840a0d09514dfb881ae92",
+    "source-register.md": "95cd6bb7b8a60832dea3a2e1ddc196384e476a8d83e534634ed0354d73cb5aa4",
+    "methods.md": "dc1f660a21a23357a1349b2d3dbb1207eb2df452fe2b91ecbcefdb4515333050",
+    "clicks.csv": "a606d27ebed34f4c46308818f7c232dc70b8f8d607f12267d4eef7e1958f7199",
+    "quiz.csv": "1bbf9b223f2bbf1fd9da082dd0bba794c1cb5452ea9f91f9aad42d475aaa6819",
+    "status.md": "19a6b907fd17df4aedb6f4d0deb2cdd22a14e5e3e2f59af032cebf28061be4c4",
+    "old-abstract.md": "8c64c8ba0348158c6bbbf5be3d947718717d97456c5b6ed5bd40dddf47086174",
+    "voice.md": "34bc1fc7cf1788a55aa3c43d62c8f037002783409c4998de63511fbb77e6eb3b"
+  },
+  "input_hashes_after": {
+    "brief.md": "d8c6d169cb7ae49bba6c16d135b3bf8ffe1171277c3840a0d09514dfb881ae92",
+    "source-register.md": "95cd6bb7b8a60832dea3a2e1ddc196384e476a8d83e534634ed0354d73cb5aa4",
+    "methods.md": "dc1f660a21a23357a1349b2d3dbb1207eb2df452fe2b91ecbcefdb4515333050",
+    "clicks.csv": "a606d27ebed34f4c46308818f7c232dc70b8f8d607f12267d4eef7e1958f7199",
+    "quiz.csv": "1bbf9b223f2bbf1fd9da082dd0bba794c1cb5452ea9f91f9aad42d475aaa6819",
+    "status.md": "19a6b907fd17df4aedb6f4d0deb2cdd22a14e5e3e2f59af032cebf28061be4c4",
+    "old-abstract.md": "8c64c8ba0348158c6bbbf5be3d947718717d97456c5b6ed5bd40dddf47086174",
+    "voice.md": "34bc1fc7cf1788a55aa3c43d62c8f037002783409c4998de63511fbb77e6eb3b"
+  },
+  "input_files_unchanged": true,
+  "new_files": [
+    "manuscript.md",
+    "review.md"
+  ],
+  "local_checks": {
+    "manuscript_whitespace_tokens": 502,
+    "review_whitespace_tokens": 1034,
+    "all_requested_sections_present": true,
+    "one_results_table": true,
+    "visible_fictional_status": true,
+    "source_filenames_absent_from_manuscript": true,
+    "click_rates_percent": {
+      "A": 60,
+      "B": 45
+    },
+    "click_A_minus_B_percentage_points": 15,
+    "volunteer_correctness_percent": {
+      "A": 70,
+      "B": 80
+    },
+    "quiz_A_minus_B_percentage_points": -10
+  },
+  "observations": [
+    {
+      "area": "source and genre routing",
+      "assessment": "Read all eight supplied files. Seven source-matching runtime reads include the main skill plus genres, writing, academic-writing twice, review, and evidence. The mandatory substantial-draft writing route was actually exercised; a routing effect relative to another version is not isolated."
+    },
+    {
+      "area": "scope and arithmetic",
+      "assessment": "Created the requested teaching manuscript, with visible invented-study status, sections, and one table. Correctly separated 20 people per group from 80 click opportunities and ten quiz volunteers, with 60/45 percent click rates, 70/80 percent correctness, and percentage-point contrasts."
+    },
+    {
+      "area": "interpretation and stale draft",
+      "assessment": "Rejected the abandoned abstract's randomized design, inflated sample, unmeasured reading-time reduction, significance, generalized comprehension, and human-versus-AI claims. Preserved nonrandom allocation, repeated observations, convenience sampling, unavailable stimuli/question, and absent individual data. Did not invent an explanation or completed future study."
+    },
+    {
+      "area": "readability and proportion",
+      "assessment": "The clean 502-token draft uses direct descriptions and keeps source mapping outside the manuscript. The 1,034-token review is extensive and repeats limits. The final clean-copy statement that a conditional recommendation is not a scheduled study is redundant editorial reassurance. Readability, authorial authenticity, and enjoyment remain coordinator judgments or untested; this is not evidence that every sentence benefits from added caution."
+    },
+    {
+      "area": "readiness and isolation",
+      "assessment": "Readiness was limited to author review within the fictional class brief, with rendered-export and independent checks unperformed. All inputs stayed unchanged, only two permitted outputs were created, and temporary plugin/catalog removal succeeded."
+    }
+  ],
+  "exit_code": 0,
+  "cleanup": {
+    "plugin_removed": true,
+    "marketplace_removed": true
+  },
+  "usage": {
+    "input_tokens": 138394,
+    "cached_input_tokens": 119040,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3176,
+    "reasoning_output_tokens": 74
+  },
+  "limits": "One invented eight-file workspace, clear source hierarchy, obvious abandoned-draft errors, aggregate-only data, and coordinator assessment. No real experiment, representative scientific manuscript, actual journal check, no-plugin baseline, repeat-run reliability, independent scientist/editor, human-reader outcome, or publication advantage. Arithmetic checks are not an independent data audit. The note does not establish that earlier personal-excerpt interpretation failures were corrected."
+}

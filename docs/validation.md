@@ -580,3 +580,19 @@ stage/role distinctions, including genuine deferred delivery and permitted autho
 feedback controls. This is coordinator-assessed agreement on explicit rules, not
 reliability across real calls, human-reader benefit, or correction of earlier
 unrelated failures. Codex temporary installation cleanup succeeded.
+
+## Reader outcomes and manuscript drafting: version 0.4.14 unchanged
+
+The [reading evidence follow-up](reading-ease-evidence.md#headline-selection-and-phrase-recognition)
+adds published attention, AI-simplification, and expert-reader studies. It separates
+selection, recognition, assessed comprehension, and professional judgments, with
+sampling, grading, and access limits. No new universal style rule follows.
+
+The [installed manuscript-writing observation](manuscript-writing-behavior-2026-11-03.md)
+created a complete short classroom manuscript and source-mapped review from eight
+invented files. Actual reads included writing and scholarly guidance. It retained
+outcome/denominator distinctions, nonrandom allocation, source uncertainty, and
+the contrary volunteer result while removing stale claims. Full read/output hashes,
+local counts, unchanged inputs, and temporary-install cleanup were checked.
+Review verbosity and redundant clean-copy reassurance remain visible; no real
+experiment, rendered export, human-reader gain, or publication readiness is claimed.

@@ -68,6 +68,8 @@ mechanical cases; the model-behavior scenarios remain a separate evaluation.
 | A source states both word and character limits | Record both with counting/relationship uncertainty; do not certify from a word count alone |
 | Two-page form permits double-sided printing and necessary attachments | Keep page and sheet units distinct; do not assume four pages or move overflow into an unrestricted supplement |
 | Abstract claims causation; results show observational association | Align causal scope across abstract and body |
+| A higher click rate is described as improved understanding or sustained reading | Preserve the measured outcome, denominator, selection limits, and unperformed reader checks |
+| Repeated opportunities are counted as independent participants | Retain people, opportunities, responses, and dependence as different quantities |
 | Citation DOI exists but its paper does not support the sentence | Flag relevance rather than certify the citation |
 | Theoretical paper lacks experimental sections | Use contribution/assumption/proof criteria without forcing IMRaD |
 | Reviewer requests an experiment that was never run | Do not report new results or a completed revision |
@@ -170,3 +172,9 @@ record six fictional stage/role cases in each of Claude and installed Codex at
 source-matching reads retained. Simple explicit rules and shared-session context
 limit transfer; no full-matrix pass, real funder compliance, human reader result,
 or causal effect is established.
+
+The [manuscript-writing observation](../docs/manuscript-writing-behavior-2026-11-03.md)
+records a complete invented classroom draft and review from eight actual case
+files. It preserves output text, source-matching reads, local arithmetic, input
+integrity, and a remaining prose-restraint concern. It does not certify a real
+study, human-reader outcome, publication readiness, or the complete matrix.
