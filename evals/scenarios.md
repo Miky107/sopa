@@ -120,3 +120,9 @@ The [whole-passage pilot](../docs/whole-passage-ease-behavior-2026-11-03.md) rec
 three selected synthetic ease/voice exercises. Preservation and targeted cutting
 were observed, alongside an unsupported interpretation and overconfident effort
 language. It does not mark the complete scenario matrix passed.
+
+The [compound-limit pilot](../docs/compound-limits-behavior-2026-11-03.md) records
+three exact-file counts and one supplied page inventory against installed 0.4.11.
+The observed counts/decisions match their fictional rules, including a passing
+control. No real portal or exported PDF was checked, and the entire matrix has
+not been executed.

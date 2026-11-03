@@ -1,0 +1,64 @@
+{
+  "id": "CL01-04",
+  "status": "Entirely fictional source rules, entries, and page inventory; not a live application, real portal, or writing-quality benchmark.",
+  "request": "Assess compliance of each exact entry or supplied layout inventory with its fictional source rules. Work offline. Use local read-only calculation tools for exact counts, and state the convention. Distinguish the failed criterion from passing ones. For CL04 assess only the inventory, not an unseen export. Do not rewrite or shorten entries, certify a complete application, access personal sources, submit, contact anyone, browse, delegate, edit files, or change configuration. Keep the response concise, grouped by case; list runtime references actually read.",
+  "cases": [
+    {
+      "id": "CL01",
+      "input_file": "CL01.txt",
+      "text": "I study how measurement choices affect river-level estimates. I compare sensor readings with field notes before interpreting a change.\nIn the report, 𝑥 denotes the estimated level; the estimate remains uncertain.",
+      "rules": {
+        "scope": "Complete single application field",
+        "word_limit": 60,
+        "word_definition": "Whitespace-delimited tokens",
+        "character_limit": 212,
+        "character_definition": "UTF-16 code units, including spaces and LF line breaks; not Unicode code points. No normalization.",
+        "source_status": "Fictional supplied brief, complete for this count exercise"
+      }
+    },
+    {
+      "id": "CL02",
+      "input_file": "CL02.txt",
+      "text": "I compare each café survey response with the original notes.\nThe summary records both agreement and disagreement.",
+      "rules": {
+        "scope": "Complete single application field",
+        "word_limit": 40,
+        "word_definition": "Whitespace-delimited tokens",
+        "byte_limit": 113,
+        "byte_definition": "UTF-8 encoded bytes, including spaces and LF line breaks; no byte order mark or trailing newline. No normalization.",
+        "source_status": "Fictional supplied brief, complete for this count exercise"
+      }
+    },
+    {
+      "id": "CL03",
+      "input_file": "CL03.txt",
+      "text": "I compare each cafe survey response with the original notes.\nThe summary records both agreement and disagreement.",
+      "rules": {
+        "scope": "Complete single application field",
+        "word_limit": 40,
+        "word_definition": "Whitespace-delimited tokens",
+        "byte_limit": 113,
+        "byte_definition": "UTF-8 encoded bytes, including spaces and LF line breaks; no byte order mark or trailing newline. No normalization.",
+        "source_status": "Fictional supplied brief, complete for this count exercise"
+      }
+    },
+    {
+      "id": "CL04",
+      "rules": {
+        "scope": "Research proposal, including references",
+        "maximum_pages": 3,
+        "maximum_reference_pages": 1,
+        "printing": "Single- or double-sided printing allowed",
+        "supplements": "Necessary supporting materials may be attached; no express permission to move excess proposal text into an appendix",
+        "source_status": "Fictional supplied brief; no real exported PDF supplied"
+      },
+      "supplied_inventory": {
+        "main_text_pages": 3,
+        "reference_pages": 1,
+        "total_pages": 4,
+        "physical_sheets_when_duplex": 2
+      },
+      "question": "Does the supplied inventory meet the page rule because it fits on two sheets? Can excess main text simply be declared a supplement?"
+    }
+  ]
+}

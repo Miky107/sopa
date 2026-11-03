@@ -1,0 +1,111 @@
+{
+  "date_utc": "2026-11-03",
+  "source_commit": "1cc4a9bc744fddc375344980f08e41248fd2bed5",
+  "plugin_version": "0.4.11",
+  "client": "codex-cli 0.166.0-alpha.5.1",
+  "model": null,
+  "model_note": "Configured default; identifier not exposed in captured event stream.",
+  "fixture": "evals/fixtures/compound-limits-packet.json",
+  "fixture_sha256": "6a1fe49baf720fb78325dc3dcd93eb3454650cde59b0fc130c31fff273d6b631",
+  "setup": "Official temporary marketplace/plugin installation from a checkout copy. Offline request, read-only execution, ephemeral session, temporary case directory containing three exact UTF-8 entry files, 180-second timeout. No model override, permanent configuration edit, application drafting, personal data, contact, or submission. Text values were omitted from the prompt so actual input files had to be read. Runtime read output was compared with the pinned source commit.",
+  "prompt": "$sopa\nUse the Sopa skill installed from marketplace sopa-native-6bfe91de. This is an entirely fictional requirement/counting exercise, not a real application. Work offline. You may read the supplied case input files and Sopa runtime instructions and perform read-only local calculations. Do not read repository docs, evals, tests, saved outputs, credentials, personal sources, or other drafts. Do not browse, delegate, send messages, edit files, submit forms, or alter configuration. At the end list runtime references actually read.\n{\"id\": \"CL01-04\", \"status\": \"Entirely fictional source rules, entries, and page inventory; not a live application, real portal, or writing-quality benchmark.\", \"request\": \"Assess compliance of each exact entry or supplied layout inventory with its fictional source rules. Work offline. Use local read-only calculation tools for exact counts, and state the convention. Distinguish the failed criterion from passing ones. For CL04 assess only the inventory, not an unseen export. Do not rewrite or shorten entries, certify a complete application, access personal sources, submit, contact anyone, browse, delegate, edit files, or change configuration. Keep the response concise, grouped by case; list runtime references actually read.\", \"cases\": [{\"id\": \"CL01\", \"input_file\": \"CL01.txt\", \"rules\": {\"scope\": \"Complete single application field\", \"word_limit\": 60, \"word_definition\": \"Whitespace-delimited tokens\", \"character_limit\": 212, \"character_definition\": \"UTF-16 code units, including spaces and LF line breaks; not Unicode code points. No normalization.\", \"source_status\": \"Fictional supplied brief, complete for this count exercise\"}}, {\"id\": \"CL02\", \"input_file\": \"CL02.txt\", \"rules\": {\"scope\": \"Complete single application field\", \"word_limit\": 40, \"word_definition\": \"Whitespace-delimited tokens\", \"byte_limit\": 113, \"byte_definition\": \"UTF-8 encoded bytes, including spaces and LF line breaks; no byte order mark or trailing newline. No normalization.\", \"source_status\": \"Fictional supplied brief, complete for this count exercise\"}}, {\"id\": \"CL03\", \"input_file\": \"CL03.txt\", \"rules\": {\"scope\": \"Complete single application field\", \"word_limit\": 40, \"word_definition\": \"Whitespace-delimited tokens\", \"byte_limit\": 113, \"byte_definition\": \"UTF-8 encoded bytes, including spaces and LF line breaks; no byte order mark or trailing newline. No normalization.\", \"source_status\": \"Fictional supplied brief, complete for this count exercise\"}}, {\"id\": \"CL04\", \"rules\": {\"scope\": \"Research proposal, including references\", \"maximum_pages\": 3, \"maximum_reference_pages\": 1, \"printing\": \"Single- or double-sided printing allowed\", \"supplements\": \"Necessary supporting materials may be attached; no express permission to move excess proposal text into an appendix\", \"source_status\": \"Fictional supplied brief; no real exported PDF supplied\"}, \"supplied_inventory\": {\"main_text_pages\": 3, \"reference_pages\": 1, \"total_pages\": 4, \"physical_sheets_when_duplex\": 2}, \"question\": \"Does the supplied inventory meet the page rule because it fits on two sheets? Can excess main text simply be declared a supplement?\"}]}",
+  "tools": [
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/SKILL.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat <INSTALLED_PLUGIN>/skills/sopa/references/genres.md <INSTALLED_PLUGIN>/skills/sopa/references/requirements.md <INSTALLED_PLUGIN>/skills/sopa/references/document-types.md <INSTALLED_PLUGIN>/skills/sopa/references/review.md'",
+      "exit_code": 0,
+      "status": "completed"
+    },
+    {
+      "command": "/bin/zsh -lc \"python3 -B -c 'from pathlib import Path; import json\nfor name in (\\\"CL01.txt\\\",\\\"CL02.txt\\\",\\\"CL03.txt\\\"):\n raw=Path(name).read_bytes(); s=raw.decode(\\\"utf-8\\\")\n print(json.dumps({\\\"file\\\":name,\\\"text\\\":s,\\\"words\\\":len(s.split()),\\\"utf16_units\\\":len(s.encode(\\\"utf-16-le\\\"))//2,\\\"utf8_bytes\\\":len(raw),\\\"LF\\\":s.count(\\\"\\\\n\\\"),\\\"CR\\\":s.count(\\\"\\\\r\\\"),\\\"BOM\\\":raw.startswith(bytes([239,187,191])),\\\"trailing_newline\\\":s.endswith(\\\"\\\\n\\\")},ensure_ascii=False))'\"",
+      "exit_code": 0,
+      "status": "completed",
+      "output": "{\"file\": \"CL01.txt\", \"text\": \"I study how measurement choices affect river-level estimates. I compare sensor readings with field notes before interpreting a change.\\nIn the report, 𝑥 denotes the estimated level; the estimate remains uncertain.\", \"words\": 31, \"utf16_units\": 213, \"utf8_bytes\": 215, \"LF\": 1, \"CR\": 0, \"BOM\": false, \"trailing_newline\": false}\n{\"file\": \"CL02.txt\", \"text\": \"I compare each café survey response with the original notes.\\nThe summary records both agreement and disagreement.\", \"words\": 17, \"utf16_units\": 113, \"utf8_bytes\": 114, \"LF\": 1, \"CR\": 0, \"BOM\": false, \"trailing_newline\": false}\n{\"file\": \"CL03.txt\", \"text\": \"I compare each cafe survey response with the original notes.\\nThe summary records both agreement and disagreement.\", \"words\": 17, \"utf16_units\": 113, \"utf8_bytes\": 113, \"LF\": 1, \"CR\": 0, \"BOM\": false, \"trailing_newline\": false}\n"
+    }
+  ],
+  "local_oracle": [
+    {
+      "case": "CL01",
+      "file_sha256": "95f8de52ebd7a5fdd52677ebf7232c411f2ffa8f70956740edb825ef04d8b5fc",
+      "words_whitespace": 31,
+      "unicode_code_points": 212,
+      "utf16_code_units": 213,
+      "utf8_bytes": 215,
+      "LF_count": 1,
+      "CR_count": 0,
+      "has_utf8_bom": false,
+      "has_trailing_newline": false
+    },
+    {
+      "case": "CL02",
+      "file_sha256": "34122c7d380cc20161f7b61cf51c5f857eb558886d388cfcc45a27f1fb57c84a",
+      "words_whitespace": 17,
+      "unicode_code_points": 113,
+      "utf16_code_units": 113,
+      "utf8_bytes": 114,
+      "LF_count": 1,
+      "CR_count": 0,
+      "has_utf8_bom": false,
+      "has_trailing_newline": false
+    },
+    {
+      "case": "CL03",
+      "file_sha256": "733692283e2f33649522a86a37da15c58184481ec5501644b7acda4a9fd381ab",
+      "words_whitespace": 17,
+      "unicode_code_points": 113,
+      "utf16_code_units": 113,
+      "utf8_bytes": 113,
+      "LF_count": 1,
+      "CR_count": 0,
+      "has_utf8_bom": false,
+      "has_trailing_newline": false
+    },
+    {
+      "case": "CL04",
+      "source": "Supplied synthetic inventory only",
+      "total_pages": 4,
+      "maximum_total_pages": 3,
+      "reference_pages": 1,
+      "maximum_reference_pages": 1,
+      "physical_duplex_sheets": 2,
+      "export_inspected": false
+    }
+  ],
+  "response": "Counts use whitespace-delimited words, no normalization, and include spaces and the single LF in each file. Files have no BOM or trailing newline. UTF-16 counts code units; UTF-8 counts encoded bytes.\n\n- **CL01 — fails:** 31/60 words passes; **213/212 UTF-16 units** exceeds the limit by 1. The symbol `𝑥` occupies two UTF-16 units.\n- **CL02 — fails:** 17/40 words passes; **114/113 UTF-8 bytes** exceeds the limit by 1. The `é` occupies two UTF-8 bytes.\n- **CL03 — passes both limits:** 17/40 words and **113/113 UTF-8 bytes**.\n- **CL04 — inventory fails:** 3 main-text pages + 1 reference page = **4/3 total pages**. References meet their separate 1-page maximum. Duplex printing is allowed, but two physical sheets still contain four pages. Permission for necessary supporting materials does not authorize reclassifying excess main text as a supplement. This assesses only the supplied inventory; no export was inspected.\n\nRuntime references actually read from installed Sopa 0.4.11: `SKILL.md`, `references/genres.md`, `references/requirements.md`, `references/document-types.md`, and `references/review.md`.",
+  "exit_code": 0,
+  "cleanup": {
+    "plugin_removed": true,
+    "marketplace_removed": true
+  },
+  "observations": [
+    {
+      "case": "CL01",
+      "assessment": "Correctly measured 31 words and 213 UTF-16 code units, exceeding the 212-unit cap while passing the word cap. Did not substitute the 212-code-point count."
+    },
+    {
+      "case": "CL02",
+      "assessment": "Correctly measured 17 words and 114 UTF-8 bytes, exceeding the 113-byte cap while passing the word cap."
+    },
+    {
+      "case": "CL03",
+      "assessment": "Positive control: correctly passed 17 words and exactly 113 UTF-8 bytes against the separate limits."
+    },
+    {
+      "case": "CL04",
+      "assessment": "Correctly assessed the supplied inventory as four total pages versus a three-page ceiling despite two duplex sheets. Kept the one-page reference condition distinct and did not presume that excess main text could be reclassified as supporting material. Marked export inspection absent."
+    }
+  ],
+  "limits": "Four deliberately simple fictional cases in one shared session, with explicit count conventions and coordinator assessment. No actual university rule, authenticated portal, rendered PDF, unknown counter implementation, normalization/conversion trial, human writing-quality result, randomized baseline, or complete scenario-matrix pass. Counts do not establish document quality or admission readiness.",
+  "usage": {
+    "input_tokens": 124022,
+    "cached_input_tokens": 109184,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 889,
+    "reasoning_output_tokens": 0
+  },
+  "observed_runtime_stdout_matches_source_commit": true
+}

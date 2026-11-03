@@ -424,3 +424,21 @@ prompts match the earlier run. Overconfident effort judgments and a remaining
 lesson-wording concern are recorded. This is not randomized evidence of improved
 human experience or reliable semantic preservation. Distribution archives were
 rebuilt after the final runtime clarification.
+
+## Additional prompts and measured limits: version 0.4.11 unchanged
+
+The [departmental comparison](program-and-lab-research.md#further-prompt-and-format-contrasts)
+adds directly inspected Duke and Edinburgh examples, with reference-count scope,
+field-specific self-assessment, authorship restrictions, and general-versus-track
+instructions kept distinct. Imperial and some Edinburgh access gaps remain
+unverified. The [Eisner follow-up](technical-writing-mentors.md#planning-prose-without-inventing-completed-work)
+adds early-draft advice without adopting acceptance claims or permitting invented
+results. These source additions do not change the runtime.
+
+The [installed compound-limit pilot](compound-limits-behavior-2026-11-03.md)
+measured exact synthetic entry files using local calculation. It distinguished
+word caps from UTF-16/UTF-8 limits, passed an exact-boundary positive control, and
+kept four supplied pages distinct from two duplex sheets. Actual runtime read
+output matches the pinned commit, and both temporary installations were removed.
+This exercises four selected cases, not every counter, a real application portal,
+a rendered PDF, or the whole scenario suite. Package and link checks pass.
