@@ -33,8 +33,8 @@ Read [genres.md](references/genres.md) to select the relevant genre profile.
 For a familiar local edit, use only the relevant part. The profile changes the
 success criteria, evidence rules, opening, structure, and appropriate review.
 
-- Application, recommendation, proposal, or academic writing-sample selection/
-  adaptation: [document-types.md](references/document-types.md). For a writing
+- Application, recommendation, proposal (including artistic research), or academic
+  writing-sample selection/adaptation: [document-types.md](references/document-types.md). For a writing
   sample, also use the relevant scholarly reasoning profile below.
 - Research-degree statement, doctoral position, or supervisor enquiry:
   [doctoral-applications.md](references/doctoral-applications.md).

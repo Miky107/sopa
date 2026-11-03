@@ -10,6 +10,7 @@ it is not a new agent or a mandatory questionnaire. Infer it where possible.
 | Literature review / conceptual essay | Faithful synthesis, explicit reasoning, fair treatment of disagreement and scope | [academic-writing.md](academic-writing.md) |
 | Application / recommendation / proposal | Relevant preparation or feasible plan matched to actual criteria; accurate personal contribution | [document-types.md](document-types.md) |
 | Academic writing sample | The author's assessable scholarly reasoning in a permitted, coherent piece or excerpt | Writing-sample section of [document-types.md](document-types.md), plus the relevant scholarly profile |
+| Practice-led / artistic research proposal | An assessable relationship between making, inquiry, critical documentation, and proposed contribution | Proposal section of [document-types.md](document-types.md); use the actual route's creative/written requirements |
 | Professional report / technical explanation | Correct, comprehensible information sufficient for the reader's decision or task | Guidance below and [writing.md](writing.md) |
 | Argumentative / personal nonfiction | A clear position or inquiry, evidence appropriate to its claims, identifiable author perspective | [writing.md](writing.md) and [evidence.md](evidence.md) |
 | Fiction / narrative / creative work | Intended reader experience, coherent viewpoint and world, consequential choices; invention within scope | Guidance below and [writing.md](writing.md) |

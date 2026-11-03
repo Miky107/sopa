@@ -11,7 +11,7 @@ for. Respect explicit user instructions, edit scope, and the author's language.
 Read [genres](../sopa/references/genres.md) and the shared
 [review protocol](../sopa/references/review.md). Load only relevant resources:
 [academic writing](../sopa/references/academic-writing.md),
-[applications and academic writing samples](../sopa/references/document-types.md),
+[applications, proposals, and academic writing samples](../sopa/references/document-types.md),
 [doctoral applications and supervisor enquiries](../sopa/references/doctoral-applications.md),
 [requirements](../sopa/references/requirements.md),
 [evidence](../sopa/references/evidence.md),
@@ -19,6 +19,10 @@ Read [genres](../sopa/references/genres.md) and the shared
 [audience and context](../sopa/references/audience.md),
 [feedback](../sopa/references/feedback.md), or
 [pattern review](../sopa/references/patterns.md).
+
+For a practice-led or artistic research proposal, read the proposal section in
+[document-types](../sopa/references/document-types.md). Keep its research purpose
+distinct from reviewing the artistic work alone.
 
 For comparative examples or confirming that comments were addressed, use
 [revision evidence](../sopa/references/revision-evidence.md).
