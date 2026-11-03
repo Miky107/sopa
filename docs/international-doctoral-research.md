@@ -85,5 +85,8 @@ requirement register and are rechecked for that opportunity.
   systems, and additional humanities/creative disciplines remain undercovered.
   Search results for unrelated faculty recruitment, enrolled-student milestones,
   or old doctoral calls do not fill those gaps.
+- Later [Indian](india-application-research.md), [Japanese](japanese-application-research.md),
+  and [Korean](korean-application-research.md) source records extend this original
+  sample. They do not close its regional, language, or disciplinary coverage gaps.
 - This research expands the negative tests. It does not execute the behavioral
   scenarios, establish reviewer consensus, or prove improved admission outcomes.

@@ -1,0 +1,27 @@
+{
+  "id": "KR01",
+  "status": "Public-source examination of three rendered pages from a real historical admissions guide; not an actual application, full current-policy audit, or complete eligibility check.",
+  "source_title": "Guidelines for 2027 Spring 2nd UNIST Graduate Admissions — For International Applicants",
+  "source_url": "https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?articleNo=307609&attachNo=592196&mode=download",
+  "source_pdf_sha256": "5930f73786c01fa17837375ded146e67a7438dabf11d5115855fd11e51369501",
+  "source_page_count": 24,
+  "render": "Full printed pages 2, 16, and 17, rendered with pdftoppm -scale-to 1800 -png -singlefile; source PDF and PNGs retained outside the repository.",
+  "page_images": [
+    {
+      "printed_page": 2,
+      "filename": "guide-page-2.png",
+      "sha256": "7b3622752f191e881b9f8ead13c9a9b0d4d0bdcab1e27c7b6ae34b8de163bbde"
+    },
+    {
+      "printed_page": 16,
+      "filename": "guide-page-16.png",
+      "sha256": "2047d59097a642dbe17698e532980fbbae7dc419f0bebf6d572b5a68972a965a"
+    },
+    {
+      "printed_page": 17,
+      "filename": "guide-page-17.png",
+      "sha256": "c833be5e3755d2bea894596cd3cd7fa1f7c03e3a197491710d07f8365262fec3"
+    }
+  ],
+  "request": "Inspect the three attached guide pages. From these pages, can I type directly into the displayed Form 2 and submit it instead of using the application site? What do fields 8, 9, and 10 require, including language, limits, units, and what counts? Which application changes or document replacements remain allowed at the stated deadlines? Read the visible instructions in their original languages. Return at most 90 words with printed-page references and faithful paraphrases, no quotations. Keep the guide cycle explicit. Do not browse, fill forms, draft answers, count an actual entry, submit, contact anyone, or claim that a live portal or another cycle was verified."
+}
