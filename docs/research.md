@@ -13,6 +13,7 @@ model behavior. An accessible page is not proof that all its links were inspecte
 
 | Question | Source record | Practical scope |
 | --- | --- | --- |
+| How do creative doctoral rules and examiner perspectives differ? | [Auckland, Edinburgh, and a Wellington interview study](creative-doctoral-research.md) | Actual forms, field caps, funding stages, intake exceptions, integrated contributions, and attributed examiner disagreements |
 | What can actual literary edits establish? | [Revision and textual authority](literary-revision-evidence.md) | A visible galley repair, later normalization, annotator identity, edition scope, and incomplete author/archive access |
 | What do Taiwanese writing and doctoral resources add? | [Writing judgment and stage-specific documents](taiwan-writing-research.md) | Construct fidelity, assisted prose versus learning, mentor feedback levels, recommender exceptions, and admission versus dissertation review |
 | How do Singapore and Hong Kong programs and mentoring guides differ? | [Program boundaries and writing advice](singapore-hong-kong-writing-research.md) | Separate documents, sibling-program limits, supervisor eligibility, advisory formats, reader orientation, and fallible teaching repairs |

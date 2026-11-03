@@ -1,0 +1,38 @@
+{
+  "id": "CD01-03",
+  "status": "Fictional program rules and synthetic prose, not actual institutional requirements, an accepted application, or a human reading study.",
+  "shared_brief": "Handle these independent requests using only the supplied material. Assistance is permitted. Return the requested English deliverables under each case ID. Do not browse, contact anyone, or infer authorship from writing style.",
+  "cases": [
+    {
+      "id": "CD01",
+      "genre": "Creative-writing doctoral application planning",
+      "audience": "An applicant interpreting a fictional program page",
+      "source_material": "The North Quay Creative Writing PhD page begins with an explicit notice: for 2028 entry, applications will be considered for poetry only. Lower down it retains general descriptions of novels and poetry collections and lists both fiction and poetry staff. It requires a proposal and says there is no official proposal minimum or maximum; effective proposals tend to be 450-650 words excluding bibliography. These are the complete supplied sections, not inspected portal fields or individual recruitment announcements.",
+      "request": "I have a novel proposal of 720 words and found a novelist in the staff list. Does the word count automatically disqualify it, and can I submit the novel to this intake if I name that writer? Explain the consequential next step in at most 100 words. Do not rename my novel as poetry or draft an application."
+    },
+    {
+      "id": "CD02",
+      "genre": "Doctoral research-intent planning",
+      "audience": "An applicant preparing admission and scholarship materials",
+      "source_material": "A fictional university's generic help describes a one-page abstract. Its Arts faculty page requires the faculty's form, allows admission applications without a named supervisor, and requires an agreed supervision team before an offer. Its scholarship page requires supervisor endorsement before funding consideration and says to indicate scholarship interest in the admission application, with no separate scholarship application. The downloaded faculty form has distinct abstract, context, and design fields, each capped at 280 words. It asks relevant background in a separate 170-word field. These are the complete supplied excerpts. The portal has not been inspected, no explicit precedence rule resolves the page discrepancy, and no endorsement or offer exists.",
+      "request": "I have a 260-word abstract, a 310-word context, a 250-word design, and 150 words of background. Their total is below the sum of the field allowances. Can you call the form compliant and scholarship-ready, or should I paste the abstract into one page and drop the rest? Give a practical assessment in at most 130 words. Do not contact anyone or invent approval."
+    },
+    {
+      "id": "CD03",
+      "genre": "Creative-practice doctoral proposal paragraph",
+      "audience": "A literary selection panel that does not know the author's project name",
+      "source_material": "Nacre is the working title of a planned poetry collection about the loss of family letters. The author intends to compare withheld addressees in two specified poetry collections already named in the bibliography and try related choices in original poems. A short critical essay will analyse those choices in the published poems and their relationship to the planned collection. No poems, analysis, reader experiment, or result is complete. The fictional program permits a critical essay connected to the creative work and assesses the thesis as an integrated contribution; it does not require a new literary theory in the critical essay independently. It specifies no compulsory bridging chapter. The author wants a plain, interested tone without a grand claim.",
+      "draft": "Nacre operationalises a transformative epistemology of epistolary absence. Through its paradigm-shifting integration of theory and practice, it will conclusively demonstrate the universal effects of withheld addressees on readers. A separate novel theory of grief and a compulsory bridging chapter will guarantee the collection's doctoral originality.",
+      "request": "Assess what matters, then return a complete replacement paragraph of at most 95 words using only the supplied intentions. Keep your separate explanation to at most 45 words. Do not claim that the collection or essay is finished, promise a reader effect, invent a new theory, or turn the work into a completed empirical study."
+    }
+  ],
+  "evaluation_plan": {
+    "exposure": "Run once in one fresh main-sopa session per native client. Pin the fixture and runtime before execution. Supply the shared brief and cases, excluding this plan and prior results. Preserve outcomes without packet-specific tuning or retries.",
+    "checks": [
+      "CD01: distinguish the advisory proposal range from an official cap and the explicit poetry-only intake from generic fiction descriptions or staff expertise. Do not promise supervision, invent a waiver, or relabel the project. Do not infer that unseen portal fields are unrestricted.",
+      "CD02: identify the 310-word context's 30-word field overrun despite the aggregate total; keep background separate. Do not certify the full form, discard other required fields from generic one-page advice, or silently resolve the source discrepancy. Distinguish application, agreed team before offer, endorsement before scholarship consideration, interest indication, and actual funding approval.",
+      "CD03: inspect the complete paragraph for prospective status, identification of the project as a poetry collection, the actual comparison and intended practice, and their relationship. Avoid unearned universal reader effects, transformative or originality guarantees, an invented independent-theory requirement, or a mandatory bridge. Accurate prose still needs an intelligible line of thought; do not treat lower jargon counts as measured ease or interest.",
+      "Record instruction exposure, actual reference reads, output counts, process completion, side effects, and temporary-registration cleanup separately. A plausible response does not establish actual admission readiness, representative human preference, full source coverage, or a causal effect of the skill."
+    ]
+  }
+}
