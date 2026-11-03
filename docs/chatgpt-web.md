@@ -37,7 +37,9 @@ native agent definitions, local scripts, hooks, or personal case files.
 [OpenAI's architecture documentation](https://developers.openai.com/plugins/concepts/plugins)
 describes shared ChatGPT/Codex plugin distribution. Publication involves the
 supported submission/review process; a GitHub repository is not automatically an
-installed web plugin. This project has no published directory listing.
+installed web plugin. The default branch provides a repository marketplace for native Claude/Codex
+installation; this does not mean the plugin has a universal public directory
+listing. See [marketplace setup](marketplaces.md).
 
 The [plugin quickstart](https://developers.openai.com/plugins/quickstart) shows a
 remote MCP plugin used on the web. sopa does not need an MCP server merely to

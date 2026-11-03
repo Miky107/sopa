@@ -69,26 +69,43 @@ You can also ask for application research, a revision of an essay, or feedback o
 
 ### Claude Code
 
-Clone this repository and load it as a local plugin:
+Add the marketplace and install Sopa:
 
 ```sh
-git clone https://github.com/Miky107/sopa.git
-claude --plugin-dir /absolute/path/to/sopa
+claude plugin marketplace add Miky107/sopa
+claude plugin install sopa@sopa
 ```
 
-Work in your own writing folder. Invoke `/sopa:sopa` or `/sopa:sopa-review` in the session. Three optional specialist agents are included for requirements, evidence, and fresh-reader feedback.
+Start a new session in your writing folder. Invoke `/sopa:sopa` or
+`/sopa:sopa-review`. The installation includes both skills, their references, and
+Claude's three optional specialist agents.
 
 ### Codex
 
-Use a local plugin installation method supported by your client, or copy both skill folders into your personal skills directory after checking for existing folders with the same names:
-
 ```sh
-mkdir -p ~/.agents/skills
-cp -R /absolute/path/to/sopa/skills/sopa ~/.agents/skills/sopa
-cp -R /absolute/path/to/sopa/skills/sopa-review ~/.agents/skills/sopa-review
+codex plugin marketplace add Miky107/sopa
+codex plugin add sopa@sopa
 ```
 
-Invoke `$sopa` or `$sopa-review`. Both source folders are needed because they share references. Optional native agent setup is described in [host compatibility](docs/compatibility.md).
+Start a new chat and invoke `$sopa` or `$sopa-review`. Both skills and their shared
+references install together; no manual copying or local build is needed.
+
+The marketplace lives on the default branch. There is no separate release branch
+to select. Sopa uses your client's existing tools and needs no additional service,
+API key, Python runtime, or server to run its writing workflows.
+
+**Repository access:** this repository is currently private, so installers need
+read access. If your GitHub access uses SSH, replace the first command for your
+client with the corresponding command below:
+
+```sh
+claude plugin marketplace add git@github.com:Miky107/sopa.git
+codex plugin marketplace add git@github.com:Miky107/sopa.git
+```
+
+Then run that client's install command above. On clients with a marketplace UI,
+add `Miky107/sopa` as a repository marketplace and choose **Sopa** where supported.
+See [marketplace setup](docs/marketplaces.md) for local development and updates.
 
 ### ChatGPT web
 
@@ -102,7 +119,7 @@ Where your account supports skill uploads, upload `dist/sopa-skill.zip` or `dist
 
 See [ChatGPT web setup](docs/chatgpt-web.md) for the documented upload route, account-dependent availability, and file-access limits. Native agents and local hooks are separate host capabilities.
 
-Sopa has no published marketplace listing. The host supplies browsing, file access, and document tools; Sopa identifies checks it cannot perform when those tools are unavailable.
+The repository marketplace is separate from the universal public plugin directory. The host supplies browsing, file access, and document tools; Sopa identifies checks it cannot perform when those tools are unavailable.
 
 ## What's inside
 
@@ -132,13 +149,14 @@ If Claude Code is installed, validate its plugin manifest with `claude plugin va
 Source landmarks:
 
 - [`skills`](skills) — writing workflows and shared references.
+- [`.claude-plugin`](.claude-plugin) and [`.agents/plugins`](.agents/plugins) — native marketplace catalogs.
 - [`agents`](agents) — optional Claude Code specialists.
 - [`adapters/codex`](adapters/codex) — optional Codex agent templates.
 - [`scripts`](scripts) — offline validation and reproducible distribution builds.
 - [`evals`](evals) — synthetic scenarios and public comparison provenance.
 - [`docs`](docs) — architecture, research, compatibility, and validation records.
 
-The package is an initial implementation. Structural checks and distribution tests pass; live host installation and editorial scenarios have separate pending checks. Read the [validation record](docs/validation.md) for the observed results and limits.
+The package is an initial implementation. Structural checks and distribution tests pass; native marketplace installation has also been checked in both clients. Editorial scenarios and ChatGPT web uploads have separate pending checks. Read the [validation record](docs/validation.md) for the observed results and limits.
 
 Further reading: [System design](docs/system-design.md) · [Writing research](docs/research.md) · [Public review study](docs/public-review-study.md) · [Community observations](docs/community-research.md).
 

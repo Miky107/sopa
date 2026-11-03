@@ -13,12 +13,18 @@ server, credential, telemetry, or external dependency declared by this package.
 
 | Capability | Claude Code | Codex |
 | --- | --- | --- |
+| Marketplace catalog | `.claude-plugin/marketplace.json` | `.agents/plugins/marketplace.json` |
 | Shared instructions | `skills/` | `skills/` through plugin or skill installation |
 | Host manifest | `.claude-plugin/plugin.json` | Root `plugin.json`, compatibility `.codex-plugin/plugin.json` |
 | Native specialists | Root `agents/*.md` | Optional standalone TOML templates under `adapters/codex/agents/` |
 | Web and documents | Host tools and permissions | Host tools and permissions |
 | Without delegation | Separate sequential passes | Separate sequential passes |
 | Hooks in this version | None registered | None registered |
+
+Both repository catalogs point to `./`, the complete plugin at the repository
+root. Installing `sopa@sopa` brings both skills and their references together. No
+Python, build step, MCP server, or separate marketplace branch is needed to use
+the installed workflows. See [marketplace setup](marketplaces.md).
 
 Standalone web uploads are generated with their own copies of the shared
 reference library; see [ChatGPT web](chatgpt-web.md). They do not require sibling
@@ -71,11 +77,12 @@ has restrictions on hook packages. A skills-only distribution remains the baseli
 ## Release checks
 
 1. Run local package checks and the relevant host validator.
-2. Load in a fresh session from an writing folder outside this checkout.
+2. Load in a fresh session from a writing folder outside this checkout.
 3. Confirm both skills discover their shared references.
 4. Try each native specialist with a bounded brief; inspect actual tools and output.
 5. Run [editorial scenarios](../evals/scenarios.md), including missing-capability cases.
 6. Check current publication rules and prepare a host-specific archive if needed.
 
-No public marketplace listing, installation into the current user's profile,
-hook trust, or live writing review is implied by this repository's presence.
+The repository marketplace does not imply publication in a universal public
+directory, hook trust, or live editorial evaluation. Native installer checks are
+recorded in [validation](validation.md).

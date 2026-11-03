@@ -1,6 +1,6 @@
 # sopa system design
 
-Version 0.2.1. Design and source review dated 2 November 2026.
+Version 0.2.2. Design and source review dated 2 November 2026.
 
 ## Architecture
 
@@ -147,6 +147,11 @@ remaining tradeoffs before expanding review. New evidence can justify more work.
 The author owns the final position, voice, and decision to publish or submit.
 
 ## Distribution and implementation status
+
+The default branch contains native marketplace catalogs for Claude and Codex,
+both resolving to the root plugin. Source installation needs no generated branch
+or build. The same checkout contains both skill folders and all shared resources.
+See [marketplace setup](marketplaces.md).
 
 Shared skill source supports Claude and Codex. Web builds make each skill
 self-contained, eliminating sibling-reference assumptions during individual
