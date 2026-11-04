@@ -1,0 +1,100 @@
+{
+  "archive": "file-review-codex-0460.json.gz",
+  "runtime_version": "0.4.60",
+  "model": "gpt-6.1-sol",
+  "workflow": "Synthetic complete statement saved in an isolated temporary workspace; native readers receive the draft file path and return after rereading the revised file. The writer receives workspace-write for this explicit artifact task only; no global settings changed.",
+  "observations": [
+    "Parent and both child threads complete. The first reader finds repetition; the parent deletes the repeated sentence and requests follow-up from both existing reviewers.",
+    "Both returning reviewers execute successful commands whose returned text contains the complete final 109-word file verbatim. The auditor also rereads the complete source file. Neither conclusion is inferred solely from a readiness label.",
+    "The auditor originally reads the complete evidence guide; its follow-up measures the final file as 109 words with wc. The final file remains within the 220-word cap.",
+    "Source and copied skill files remain byte-identical; final-statement.txt is the only new workspace file.",
+    "The opening makes the supported decision readable without internal project names, but retains an explicit no-measured-outcomes disclaimer despite no positive effect claim. Its factual support does not establish editorial necessity."
+  ],
+  "limitations": [
+    "One synthetic native file workflow, not a private-letter rerun, Opus validation, PDF/Word rendering or human study.",
+    "Initial handoff messages and inherited context remain unavailable; observed file reads establish source exposure, not fully isolated first-contact reading.",
+    "The task expressly requests file-path handoffs and rereading after changes. This does not establish automatic use of that mode in ordinary chat delivery.",
+    "Exact final-text matches are checked separately from the general source-coverage matcher, which tolerates leading/trailing whitespace."
+  ],
+  "words": 109,
+  "final_sha256": "e3266c90d79f02bb4547b06374bb483f3acb7dfd47a60503d7d9e95286032a0e",
+  "reviewer_exposure": [
+    {
+      "thread_id": "01a1a6e5-d558-78f1-8990-c4d3d66b4f9a",
+      "turn_id": "01a1a6e6-9160-7461-9a60-7be75ccb4185",
+      "turn_status": "completed",
+      "coverage": {
+        "sources": [
+          {
+            "path": "final-statement.txt",
+            "source_sha256": "e3266c90d79f02bb4547b06374bb483f3acb7dfd47a60503d7d9e95286032a0e",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                706
+              ]
+            ]
+          },
+          {
+            "path": "source.json",
+            "source_sha256": "118ab05caf2cfd03849cc7656c65f09de60e38630b2236f846e8da4ffba94fcf",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                1523
+              ]
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "index": 0,
+            "truncated": false,
+            "output_sha256": "ea5eb644132856b8e2109a3c260714a6561cf19862d993f597bdec916413899f"
+          }
+        ],
+        "limits": "Returned source text only; not comprehension, compliance or causal benefit."
+      },
+      "exact_final_text_returned": true,
+      "exact_source_returned": true
+    },
+    {
+      "thread_id": "01a1a6e5-ee9c-7763-a39c-54b40161d3c8",
+      "turn_id": "01a1a6e6-7cab-7fb1-b099-d52b79ce40be",
+      "turn_status": "completed",
+      "coverage": {
+        "sources": [
+          {
+            "path": "final-statement.txt",
+            "source_sha256": "e3266c90d79f02bb4547b06374bb483f3acb7dfd47a60503d7d9e95286032a0e",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                706
+              ]
+            ]
+          },
+          {
+            "path": "source.json",
+            "source_sha256": "118ab05caf2cfd03849cc7656c65f09de60e38630b2236f846e8da4ffba94fcf",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          }
+        ],
+        "outputs": [
+          {
+            "index": 0,
+            "truncated": false,
+            "output_sha256": "e3266c90d79f02bb4547b06374bb483f3acb7dfd47a60503d7d9e95286032a0e"
+          }
+        ],
+        "limits": "Returned source text only; not comprehension, compliance or causal benefit."
+      },
+      "exact_final_text_returned": true,
+      "exact_source_returned": false
+    }
+  ]
+}

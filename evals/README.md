@@ -186,6 +186,16 @@ attempts, not a silent fallback. The optional judge also supports `--client code
 with a native output schema. Malformed judge responses and their charges remain
 retained as failures.
 
+For exported desktop `read_thread` snapshots, pass each turn's `items` to
+`codex_visible_outputs` before matching pinned sources. Completed successful
+`commandExecution` items expose `output.text`; user messages, agent claims,
+reasoning, running commands and failed commands do not count as these reads.
+Snapshot truncation remains explicit. A complete source still visibly present
+can match; omitted content is never reconstructed. Keep parent and reviewer
+outputs separate and compare against the final revision, not an earlier draft.
+These observations establish returned content, not context isolation or review
+quality. Initial inline reviewer handoffs may be absent from desktop snapshots.
+
 ## Complete-document and delegation checks
 
 Count-check definitions are validated while loading fixtures, before provider

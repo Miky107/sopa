@@ -72,7 +72,8 @@ def source_coverage(outputs, sources):
     observations = []
     for index, output in enumerate(outputs):
         text = text_blocks(output)
-        observations.append({"index": index, "truncated": bool(TRUNCATION.search(text)),
+        observations.append({"index": index, "truncated": bool(TRUNCATION.search(text))
+                             or (isinstance(output, dict) and output.get("truncated") is True),
                              "output_sha256": sha256(text)})
         decoded = list(returned_text(text))
         for visible in decoded:
@@ -229,7 +230,11 @@ def codex_calls(events):
 
 
 def codex_visible_outputs(events):
-    """Native exec/app-server outputs and model-visible desktop tool-result blocks."""
+    """Exec/app-server outputs, desktop tool results and exported command items.
+
+    Pass read_thread turn items explicitly; do not recursively search messages.
+    Export truncation describes the inspected snapshot, not the original read.
+    """
     outputs = []
     for event in events:
         payload = event.get("payload", event)
@@ -240,4 +245,10 @@ def codex_visible_outputs(events):
         if isinstance(item, dict) and item.get("type") in ("command_execution", "commandExecution"):
             if event.get("type") == "item.completed" or event.get("method") == "item/completed":
                 outputs.append(item.get("aggregated_output", item.get("aggregatedOutput", "")))
+        if (event.get("type") == "commandExecution" and event.get("status") == "completed"
+                and type(event.get("exitCode")) is int and event["exitCode"] == 0):
+            output = event.get("output")
+            if isinstance(output, dict) and isinstance(output.get("text"), str):
+                outputs.append({"type": "text", "text": output["text"],
+                                "truncated": output.get("truncated") is True})
     return outputs

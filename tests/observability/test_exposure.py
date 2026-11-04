@@ -142,6 +142,36 @@ class ExposureTests(unittest.TestCase):
                   {"type": "response_item", "payload": {"type": "function_call_output", "output": "visible"}}]
         self.assertEqual(codex_visible_outputs(events), ["visible"])
 
+    def test_exported_command_content_matches_pinned_source(self):
+        item = {"type": "commandExecution", "status": "completed", "exitCode": 0,
+                "command": "cat guide.md", "output": {"text": self.source, "truncated": False}}
+        outputs = codex_visible_outputs([item])
+        self.assertEqual(self.coverage(outputs), "full")
+        self.assertEqual(self.coverage(codex_visible_outputs([
+            {**item, "output": {"text": "a different revision", "truncated": False}}
+        ])), "not_observed")
+
+    def test_exported_command_requires_successful_completed_item(self):
+        item = {"type": "commandExecution", "status": "completed", "exitCode": 0,
+                "output": {"text": self.source, "truncated": False}}
+        for override in ({"status": "inProgress"}, {"status": "failed"},
+                         {"exitCode": 1}, {"exitCode": None}, {"exitCode": False},
+                         {"type": "agentMessage"}, {"type": "userMessage"},
+                         {"type": "reasoning"}, {"output": {"text": None}}):
+            with self.subTest(override=override):
+                self.assertEqual(codex_visible_outputs([{**item, **override}]), [])
+
+    def test_export_truncation_is_retained_without_reconstructing_text(self):
+        item = {"type": "commandExecution", "status": "completed", "exitCode": 0,
+                "output": {"text": self.source[:5], "truncated": True}}
+        report = source_coverage(codex_visible_outputs([item]), {self.path: self.source})
+        self.assertTrue(report["outputs"][0]["truncated"])
+        self.assertEqual(report["sources"][0]["coverage"], "not_observed")
+        item["output"]["text"] = self.source
+        report = source_coverage(codex_visible_outputs([item]), {self.path: self.source})
+        self.assertTrue(report["outputs"][0]["truncated"])
+        self.assertEqual(report["sources"][0]["coverage"], "full")
+
     def test_wait_only_is_not_evidence_that_reviewers_were_spawned(self):
         events = [{"type": "item.completed", "item": {"id": "w", "type": "collab_tool_call",
                   "tool": "wait", "status": "completed", "receiver_thread_ids": []}}]

@@ -1250,3 +1250,17 @@ an existing positive control. These supplied-comment tasks do not establish
 reliable full-document disposition, and they do not justify another universal
 instruction. Full records are retained in the
 [archive](../evals/results/feedback-reading-cost-0460.json.gz).
+
+## File-based final-review identity
+
+A [native file workflow](../evals/results/file-review-codex-0460-assessment.json)
+creates a synthetic statement, receives a repetition finding, deletes the
+repeated sentence and resumes both reviewers. Both returning reviewers'
+successful command outputs contain the final 109-word file verbatim; the auditor
+also rereads the complete source and counts the final file. Protected inputs
+remain unchanged. The [archive](../evals/results/file-review-codex-0460.json.gz)
+retains files, controller, native records and selected desktop snapshots. This
+closes exact-final-text exposure for this explicit file workflow, not for earlier
+inline-chat runs. Context isolation, human interest and rendered exports remain
+unverified. The evaluator now accepts successful exported desktop command items
+and preserves truncation metadata without treating model messages as file reads.
