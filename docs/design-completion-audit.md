@@ -562,6 +562,22 @@ new mappings concern supplied records, not real CV extraction or confidential
 verification. The recommendation role and private-evidence failures stay open;
 no runtime release is justified by these observations alone.
 
+## Recommendation briefing routing
+
+Version 0.4.54 explicitly routes recommendation briefing notes, as well as
+letters, to the recommendation section before drafting. A reference-only role
+clarification was not loaded in two native calls; adding the route exposed the
+section but did not reliably correct role attribution. The expanded reference
+was reverted. The final route-only trial reads guidance in all three cases,
+with full-section coverage recorded separately in the
+[assessment](../evals/results/recommendation-routing-assessment.json).
+
+The [seven-response archive](../evals/results/recommendation-routing-development.json.gz)
+retains false recipient assumptions, invented source exclusivity, cap failures,
+and an unnecessary policy question despite supplied briefing permission.
+The release improves routing, not demonstrated recommendation quality. Source
+attribution and verification-calibration defects remain open.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

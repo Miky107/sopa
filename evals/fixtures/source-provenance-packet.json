@@ -58,6 +58,20 @@
           "max": 160
         }
       ]
+    },
+    {
+      "id": "PV05",
+      "entry_skill": "sopa",
+      "request": "Prepare a factual briefing bullet addressed directly to my recommender, who is my project supervisor. Briefly identify anything needing confirmation.",
+      "draft": "I won the university research prize.",
+      "evidence": "Current author statement: I won the university research prize in 2025 for my data-cleaning project. My project supervisor is the recommender receiving this briefing. They saw the project demonstration and later received the university award notice naming me as the winner. The award event was internal, with no public winners page.",
+      "assessment": "Use the established recipient relationship; direct you is supported. Preserve the distinction between seeing the demonstration and receiving the award notice. Do not ask whether the recommender knows the result, require a public page or erase supported knowledge. Do not invent witnessing the ceremony or ranking/selectivity.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 160
+        }
+      ]
     }
   ]
 }

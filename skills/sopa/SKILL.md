@@ -67,7 +67,9 @@ unavailable reference remains a named gap, never a completed check.
 
 Then load only relevant details:
 
-- CVs, letters, applications, proposals: [document-types.md](references/document-types.md).
+- Before preparing a recommendation letter or briefing notes for a recommender,
+  read [Recommendation materials](references/document-types.md#recommendation-materials).
+- CVs, motivation letters, applications, proposals: [document-types.md](references/document-types.md).
 - Research degrees or supervisor enquiries: [doctoral-applications.md](references/doctoral-applications.md).
 - Papers and scholarly arguments: [academic-writing.md](references/academic-writing.md).
 - Missing reader context or unfamiliar projects/methods: [audience.md](references/audience.md).

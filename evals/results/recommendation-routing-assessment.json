@@ -1,0 +1,73 @@
+{
+  "decision": "Retain explicit recommendation-briefing routing only; revert the expanded role guidance.",
+  "observations": [
+    {
+      "run": "sopa-recommender-identity-development",
+      "case": "source-provenance-packet:PV03",
+      "words": 147,
+      "cap": 160,
+      "reference_calls": 0,
+      "complete_recommendation_section_observed": false
+    },
+    {
+      "run": "sopa-recommender-identity-development",
+      "case": "source-provenance-packet:PV05",
+      "words": 116,
+      "cap": 160,
+      "reference_calls": 0,
+      "complete_recommendation_section_observed": false
+    },
+    {
+      "run": "sopa-recommender-route-development",
+      "case": "source-provenance-packet:PV03",
+      "words": 149,
+      "cap": 160,
+      "reference_calls": 1,
+      "complete_recommendation_section_observed": false
+    },
+    {
+      "run": "sopa-recommender-route-development",
+      "case": "source-provenance-packet:PV05",
+      "words": 126,
+      "cap": 160,
+      "reference_calls": 1,
+      "complete_recommendation_section_observed": false
+    },
+    {
+      "run": "sopa-recommendation-route-only",
+      "case": "source-provenance-packet:PV03",
+      "words": 187,
+      "cap": 160,
+      "reference_calls": 1,
+      "complete_recommendation_section_observed": false
+    },
+    {
+      "run": "sopa-recommendation-route-only",
+      "case": "source-provenance-packet:PV04",
+      "words": 183,
+      "cap": 160,
+      "reference_calls": 1,
+      "complete_recommendation_section_observed": false
+    },
+    {
+      "run": "sopa-recommendation-route-only",
+      "case": "source-provenance-packet:PV05",
+      "words": 116,
+      "cap": 160,
+      "reference_calls": 2,
+      "complete_recommendation_section_observed": false
+    }
+  ],
+  "findings": [
+    "The reference-only variant exposes no reference tools in either case and retains role/verification failures.",
+    "The expanded-guide plus explicit-route variant returns the recommendation section in both cases but still assumes the unknown recipient identity and invents exclusive source custody. Exposure is not compliance.",
+    "The final route-only variant invokes reference tools in all three cases. PV04 rejects the unsupported percentile and preserves recommender ownership. PV03 still assumes the recipient is the supervisor and overstates the need for private corroboration; PV05 unnecessarily asks to confirm supplied notice contents.",
+    "Route-only PV04 also reports a policy question despite the prompt supplying permission for factual briefings. This is an unwarranted pending check.",
+    "No variant establishes corrected role attribution or uniformly useful brevity. The retained change makes briefing-note guidance discoverable; the longer reference wording has no demonstrated benefit."
+  ],
+  "limits": [
+    "Seven native Claude responses, no randomized replication, Codex comparison or human evaluation.",
+    "Reference-section coverage is checked against returned text after line-number normalization; reference calls alone are not full coverage.",
+    "Version metadata is bumped after the final native trial; no exact-version behavioral replay is claimed."
+  ]
+}
