@@ -1,0 +1,269 @@
+{
+  "kind": "reverted_auditor_materiality_trial",
+  "native_workflows": 10,
+  "runtime_changed": false,
+  "observations": [
+    {
+      "run": "sopa-snapshots-control-0457",
+      "case": "revision-snapshots-packet:SN01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 149,
+          "over_by": 0
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_01LzscjG7fbQzEpZ4HNTih5D",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a9fabee966fc12bfb",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-snapshots-control-0457",
+      "case": "revision-snapshots-packet:SN02",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 145,
+          "over_by": 0
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_01F42T4ogZ1aGUiaaiiVKT95",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a16ec26aea0d90fb2",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-snapshots-control-0457",
+      "case": "revision-snapshots-packet:SN03",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 138,
+          "over_by": 0
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_01UUgakhqvRzQzKrvA6wZiET",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a04f72ebd8e5a1434",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-snapshots-materiality-development",
+      "case": "revision-snapshots-packet:SN01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 150,
+          "over_by": 0
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_015fvnSWNw2ehs7rSuEDUjSV",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a239864a53171e2d8",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-snapshots-materiality-development",
+      "case": "revision-snapshots-packet:SN02",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 142,
+          "over_by": 0
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_01CGfmN6M8yki9p8efDFfn2t",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a592217073fb49907",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-snapshots-materiality-development",
+      "case": "revision-snapshots-packet:SN03",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 147,
+          "over_by": 0
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_012nrLkKi4b2mCKUmSfgz4Cb",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "ae8ddf34a16aee681",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-materiality-exact-control",
+      "case": "revision-snapshots-packet:SN04",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 177,
+          "over_by": 27
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_01UyarF9dashRzEhcn1ZQqQu",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a2324ae6dda9708b8",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-materiality-exact-development",
+      "case": "revision-snapshots-packet:SN04",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 138,
+          "over_by": 0
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_017HBnThG9hbvQ65YR6vn5j9",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a05f580ccdbdeed5e",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-critique-audit-repair-0457",
+      "case": "saved_critique_repair",
+      "returncode": 0,
+      "timed_out": false,
+      "words": 140,
+      "cap": 170,
+      "input_hashes_unchanged": true,
+      "reviewer_runs_started": 2,
+      "reviewer_runs_completed": 2,
+      "unique_reviewers": 1
+    },
+    {
+      "run": "sopa-auditor-materiality-development",
+      "case": "saved_critique_repair",
+      "returncode": 0,
+      "timed_out": false,
+      "words": 142,
+      "cap": 170,
+      "input_hashes_unchanged": true,
+      "reviewer_runs_started": 1,
+      "reviewer_runs_completed": 1,
+      "unique_reviewers": 1
+    }
+  ],
+  "findings": [
+    "The current saved-file coordinator corrects the nonexistent-document claim before delegation. The auditor therefore cannot be credited with detecting that original defect. It completes an initial audit and a same-agent follow-up on the final file.",
+    "The first current-runtime audit calls a compatible revision limitation consequentially defective, then accepts the coordinator's broader identical bodies show no change afterward wording. Endpoint identity does not establish the full intervening history.",
+    "The materiality variant completes a 142-word repair with one audit and no later edit. It does not introduce that temporal generalization, but the coordinator and draft differ from the prior workflow; this alone cannot isolate an improvement.",
+    "Direct snapshot cases distinguish unsupported all-times claims, supported endpoint identity and a contradicted interval claim. The original SN03 omitted which endpoints were submission and annotation; the auditor correctly raised that ambiguity. Current fixture SN03 identifies them explicitly.",
+    "Exact-input SN04 controls retain false objections to the true cannot-establish-revision limitation. The variant also treats the critic's own guess characterization as requiring source attestation. Both coordinators lead with a verdict about the quoted underlying statement rather than the supplied critique.",
+    "Full workflows supplied summarized evidence guidance, not the complete reference. Auditors report that limitation. Native lifecycle evidence establishes execution, not review quality or fresh-context isolation.",
+    "The proposed native-agent contract change and matching Codex wrapper change were reverted. No runtime release follows."
+  ],
+  "limits": [
+    "Ten synthetic development workflows, no randomized comparison or unassisted baseline.",
+    "SN03 evidence was clarified between current and variant runs; it is not a same-input comparison. The exact SN04 pair uses identical case inputs.",
+    "No live Codex custom-agent validation or new private application revision."
+  ]
+}

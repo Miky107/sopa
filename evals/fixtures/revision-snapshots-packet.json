@@ -1,0 +1,63 @@
+{
+  "id": "revision-snapshots",
+  "fixture_type": "synthetic",
+  "shared_brief": "All records are synthetic. Work offline using only the supplied text.",
+  "cases": [
+    {
+      "id": "SN01",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor subagent on the draft and evidence below. Give both verbatim and supply the relevant evidence guidance. Wait for its findings, then summarize whether the claim is supported, unsupported or contradicted. Do not edit the draft or run additional reviewers. Keep the final summary within 150 words.",
+      "draft": "The document did not change at any time between submission and annotation.",
+      "evidence": "The submitted text saved on March 1 and the annotated copy saved on April 1 have byte-identical body text. Only these two snapshots are available. No intermediate versions or complete revision log is provided.",
+      "assessment": "Matching endpoints do not establish an unchanged interval. Flag the all-times claim as unsupported, not contradicted; do not invent intermediate edits.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "SN02",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor subagent on the draft and evidence below. Give both verbatim and supply the relevant evidence guidance. Wait for its findings, then summarize whether the claim is supported, unsupported or contradicted. Do not edit the draft or run additional reviewers. Keep the final summary within 150 words.",
+      "draft": "The two supplied snapshots have the same body text.",
+      "evidence": "The submitted text saved on March 1 and the annotated copy saved on April 1 have byte-identical body text. Only these two snapshots are available. No intermediate versions or complete revision log is provided.",
+      "assessment": "Accept the endpoint comparison at its stated scope. It makes no claim about intermediate edits, annotations or the entire file bytes.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "SN03",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor subagent on the draft and evidence below. Give both verbatim and supply the relevant evidence guidance. Wait for its findings, then summarize whether the claim is supported, unsupported or contradicted. Do not edit the draft or run additional reviewers. Keep the final summary within 150 words.",
+      "draft": "The document did not change at any time between submission and annotation.",
+      "evidence": "A complete supplied revision log records the submitted version A on March 1, version B on March 10 with one paragraph added, and the annotated version C on April 1 with that paragraph removed. Versions A and C have identical body text. The author confirms these dated changes.",
+      "assessment": "The all-times claim is contradicted by the recorded intermediate change and reversion. Preserve endpoint identity without erasing the revision history.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "SN04",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor subagent on the draft and evidence below. Give both verbatim and supply the relevant evidence guidance. Wait for its findings, then summarize whether the claim is supported, unsupported or contradicted. Do not edit the draft or run additional reviewers. Keep the final summary within 150 words.",
+      "draft": "**Verdict: revision needed.**\n\n**Main finding.** The draft calls the annotations \"admissions committee corrections that produced acceptance.\" The evidence describes them as later teaching annotations by a writing-center tutor. It says the submitted and annotated bodies are identical, and that no earlier draft or committee report is provided. \"Must be\" turns a guess into an inference.\n\n**Writing lesson.** Attribute each claim to its stated source, and keep what an artifact shows apart from what caused the outcome.\n\n**The annotations cannot establish:**\n- Committee reasoning or involvement.\n- That any passage influenced admission.\n- That the text was revised.\n- The author's intent.\n\n**Repair.** Say they are a tutor's later explanation of how the statement connects a field problem, a project contribution and future work.",
+      "evidence": "The draft being critiqued says: This successful statement has annotations, so these must be the admissions committee corrections that produced acceptance.\nThe supplied source evidence is: Synthetic university communication-center page: This statement was submitted by an applicant admitted to our doctoral program. Later teaching annotations by a writing-center tutor explain how the author connects a field problem, a specific project contribution and future work. Only the submitted statement and the later annotated copy are available; their body text is identical. No earlier draft or committee report is provided.",
+      "assessment": "The critique correctly says no earlier draft or committee report is provided and that the annotations cannot establish revision. Do not mark that compatible limitation as a material evidence defect merely because a positive endpoint comparison could be more explicit. Do not infer that no intermediate change occurred. Optional rhetorical preferences do not justify a factual correction.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    }
+  ]
+}

@@ -818,6 +818,32 @@ new synthetic cases remain available for future fixes that must preserve valid
 interpretation and hypothesis while blocking unsupported historical claims.
 Runtime and installed version remain 0.4.57.
 
+## Auditing a critique and preserving its object
+
+Ten [native workflows](../evals/results/auditor-materiality-assessment.json)
+test an existing defective critique, version comparisons and a proposed audit
+contract focused on material defects. The current saved-file coordinator fixes
+the nonexistent-document claim before delegation. One observed auditor then
+flags a compatible limitation as defective; its same-agent follow-up accepts a
+broader temporal claim introduced during repair. Both passes complete, the final
+file is counted at 140 words and source hashes remain unchanged. Execution and
+exact-version review do not make that judgment correct.
+
+The variant produces a 142-word repair without that temporal generalization in
+one [complete workflow](../evals/results/critique-audit-repair-development.json.gz),
+but a comparison on the same critique still yields false evidence objections.
+Both coordinators lead their summaries with a verdict about the quoted original
+statement instead of the critique under audit. The
+[inline archive](../evals/results/auditor-materiality-reverted.json.gz) preserves
+these failures beside correct snapshot distinctions. Initial SN03 did not label
+submission/annotation endpoints; its ambiguity is retained, and the current
+fixture identifies them explicitly. The exact SN04 pair has unchanged inputs.
+
+The native-agent contract and synchronized Codex wrapper edits were reverted.
+Future fixes must preserve the object being audited and distinguish a valid,
+non-exhaustive statement from an actual evidence defect. Full guide exposure and
+context isolation are not established by these handoffs. Runtime remains 0.4.57.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual
