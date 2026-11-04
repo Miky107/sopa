@@ -1164,3 +1164,15 @@ new responses exceed their caps. The variant was reverted, with full runtime
 and traces retained in the
 [archive](../evals/results/criterion-pass-opus-0459.json.gz). This evidence does
 not support adding another general adjudication paragraph to the entrypoint.
+
+## Explicit execution-capable evaluation mode
+
+The evaluator now offers opt-in `--allow-execution` for Claude subjects. Both
+arms receive Bash and the same local-check permission; manifests and records
+freeze the capability, and cross-mode reuse is rejected. Default tools stay
+unchanged. This is not an OS sandbox or a guarantee that the counter is used.
+The [native capability attempt](../evals/results/execution-mode-opus-0459-assessment.json)
+was rejected in both arms by the account's five-hour usage limit before tool
+execution. Its [archive](../evals/results/execution-mode-opus-0459.json.gz) preserves
+the failures. Local command-construction and provenance tests pass; native
+permission handling and exact-final-text counting remain unverified for this mode.

@@ -92,6 +92,18 @@ class ClientTests(unittest.TestCase):
         self.assertEqual(result["raw_stdout"], process.stdout)
         self.assertEqual(result["events"][0]["message"], "request unavailable")
 
+    def test_claude_execution_is_opt_in_and_symmetric_across_arms(self):
+        for enabled in (False, True):
+            for runtime in (None, ROOT):
+                args = SimpleNamespace(model="test", budget=1, effort=None,
+                                       allow_subagents=False, allow_execution=enabled)
+                with patch.object(evals_clients, "claude", return_value={}) as provider:
+                    evals_clients._claude_subject("/sopa:sopa-review\nTask", args, runtime)
+                supplied = provider.call_args.kwargs
+                self.assertEqual("Bash" in supplied["tools"].split(","), enabled)
+                self.assertEqual(supplied.get("allowed_tools"), "Bash" if enabled else None)
+                self.assertNotIn("Agent", supplied["tools"].split(","))
+
     def test_observer_failure_does_not_erase_provider_evidence(self):
         result = {"result": "Draft", "_seconds": 1, "_plugins": ["sopa"],
                   "_tool_calls": [], "_tool_results": [], "_returncode": 0,

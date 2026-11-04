@@ -140,6 +140,29 @@ output is present. Missing field boundaries still remain unverified. Readings
 report `under_by` for minimum-bearing checks, and summaries keep undershoots
 separate from overshoots. A count pass does not establish semantic completeness.
 
+Optional execution-capable Claude subjects:
+
+```bash
+python3 scripts/run_evals.py run execution-count-packet --client claude \
+  --model opus --allow-execution --out /tmp/sopa-execution/new
+```
+
+By default, Claude subjects have no shell tool, so they cannot execute a text
+counter. `--allow-execution` exposes and allows Bash in both comparison arms,
+permits local checks and temporary scratch files in the task prompt, and records
+`execution_enabled` in the manifest and responses. Cross-mode response reuse is
+rejected. The option is rejected for Codex rather than silently changing its
+sandbox. It does not alter either client's global settings.
+
+This is an explicit capability grant, not a filesystem or network sandbox:
+the temporary working directory and prompt restrict intended use, not everything
+Bash can access. Use trusted synthetic cases. Scratch files disappear after the
+call; commands and tool results are retained, not arbitrary generated artifacts.
+A capability flag proves neither tool use nor final-text verification. Inspect
+successful tool results, the exact counted candidate and the final returned text.
+The `execution-count-packet` asks for a count expressly to test this path; it does
+not establish that ordinary writing requests choose it automatically.
+
 Optional Codex invocation:
 
 ```bash

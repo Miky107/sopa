@@ -248,6 +248,9 @@ class Client:
 
 def _claude_subject(prompt, args, runtime):
     tools = "Read,Glob,Grep" + (",Skill" if runtime else "")
+    execution = getattr(args, "allow_execution", False)
+    if execution:
+        tools += ",Bash"
     if getattr(args, "allow_subagents", False):
         tools += ",Agent,SendMessage"
     wire_prompt = prompt
@@ -265,6 +268,7 @@ def _claude_subject(prompt, args, runtime):
         budget=args.budget,
         plugin_dir=runtime,
         effort=args.effort,
+        **({"allowed_tools": "Bash"} if execution else {}),
     )
     return {**result, "wire_prompt": wire_prompt}
 

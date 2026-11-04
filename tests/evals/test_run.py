@@ -13,6 +13,32 @@ from support import ROOT, TempDirTestCase
 
 
 class SnapshotTests(RunTestCase):
+    def test_execution_mode_is_frozen_and_cannot_reuse_other_mode(self):
+        from lib.evals.cases import subject_prompt
+        record = self.subject("baseline")
+        enabled_record = {**record, "execution_enabled": True}
+        enabled_manifest = {**self.manifest, "execution_enabled": True}
+        self.assertFalse(evals_records.response_matches(record, self.case, "baseline", enabled_manifest))
+        self.assertFalse(evals_records.response_matches(enabled_record, self.case, "baseline", self.manifest))
+        self.assertTrue(evals_records.response_matches(enabled_record, self.case, "baseline", enabled_manifest))
+        prompt = subject_prompt(self.case, "baseline", allow_execution=True)
+        self.assertIn("scratch files only in the current temporary working directory", prompt)
+        self.assertIn("Do not delegate", prompt)
+        self.assertNotIn("or write files", prompt)
+        both = subject_prompt(self.case, "baseline", allow_subagents=True, allow_execution=True)
+        self.assertIn("Native subagents are permitted", both)
+        self.args.allow_execution = True
+        with self.assertRaisesRegex(ValueError, "configuration changed"):
+            evals_runtime.snapshot_run(self.out, [self.case], self.args, self.staged)
+
+    def test_execution_mode_rejects_codex_before_launch(self):
+        self.args.allow_execution = True
+        self.args.client = "codex"
+        with patch.object(evals_run, "_run_jobs") as launch:
+            with self.assertRaisesRegex(ValueError, "requires --client claude"):
+                evals_run.run_subjects(self.args)
+            launch.assert_not_called()
+
     def test_generated_bytecode_is_not_editorial_runtime(self):
         original = evals_runtime.runtime_digest(self.staged)
         cache = self.staged / "skills/sopa/scripts/__pycache__"

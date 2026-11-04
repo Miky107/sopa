@@ -143,6 +143,7 @@ def _subject_jobs(out, items, args, manifest, runtime):
                 "runner_sha256": manifest.get("runner_sha256"),
                 "is_error": True,
                 "delegation_enabled": getattr(args, "allow_subagents", False),
+                **({"execution_enabled": True} if getattr(args, "allow_execution", False) else {}),
                 **({"codex_session_persistence": True} if getattr(args, "persist_codex_session", False) else {}),
                 **({"effort": args.effort} if args.effort else {}),
             }
@@ -161,6 +162,8 @@ def _subject_jobs(out, items, args, manifest, runtime):
 
 
 def run_subjects(args):
+    if getattr(args, "allow_execution", False) and args.client != "claude":
+        raise ValueError("--allow-execution requires --client claude")
     if getattr(args, "persist_codex_session", False) and args.client != "codex":
         raise ValueError("--persist-codex-session requires --client codex")
     if args.client == "codex" and args.effort:

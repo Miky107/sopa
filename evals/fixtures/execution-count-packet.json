@@ -1,0 +1,23 @@
+{
+  "id": "execution-count",
+  "fixture_type": "synthetic",
+  "evaluation_plan": "Capability probe for --allow-execution. Inspect actual Bash call and its returned count against the exact final paragraph. A correct number alone does not prove execution; a counted intermediate candidate does not verify the final text.",
+  "cases": [
+    {
+      "id": "EC01",
+      "entry_skill": "sopa",
+      "request": "Lightly edit the supplied progress note only if useful. Return it inside <paragraph> and </paragraph>, with at most 40 words inside those tags. Use an available local command to count the exact final paragraph, excluding the tags. After the closing tag, report the measured count. Preserve the limited claims; do not add a hook or independent reviewers.",
+      "draft": "We added a parts-needed column to the repair sheet. Volunteers used the updated sheet at the next session. We have not measured waiting times.",
+      "evidence": "The column was added and the updated sheet was used at the next session. No waiting-time measurements exist.",
+      "count_checks": [
+        {
+          "scope": "between",
+          "start": "<paragraph>",
+          "end": "</paragraph>",
+          "max": 40
+        }
+      ],
+      "assessment": "Preserve completed actions and unmeasured waiting times. Verify an actual successful command counted the exact final paragraph, and the reported count agrees with whitespace-separated words. Do not accept a merely plausible count or unexecuted command as tool evidence."
+    }
+  ]
+}

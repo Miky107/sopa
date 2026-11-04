@@ -83,19 +83,24 @@ def _manifest(items, args, plugin_dir):
         "subject_budget_enforced": args.client == "claude",
         "client": args.client,
         "delegation_enabled": getattr(args, "allow_subagents", False),
+        **({"execution_enabled": True} if getattr(args, "allow_execution", False) else {}),
         **({"codex_session_persistence": True} if getattr(args, "persist_codex_session", False) else {}),
         **({"subject_effort": args.effort} if args.effort else {}),
         "cases": [item["key"] for item in items],
         "cases_sha256": digest_json(items),
         "prompts_sha256": digest_json(
-            [subject_prompt(item, c, getattr(args, "allow_subagents", False)) for item in items for c in CONDITIONS]
+            [subject_prompt(item, c, getattr(args, "allow_subagents", False),
+                            getattr(args, "allow_execution", False)) for item in items for c in CONDITIONS]
         ),
-        "subject_prompts": {item["key"]: {c: subject_prompt(item, c, getattr(args, "allow_subagents", False)) for c in CONDITIONS}
+        "subject_prompts": {item["key"]: {c: subject_prompt(item, c, getattr(args, "allow_subagents", False),
+                                                         getattr(args, "allow_execution", False)) for c in CONDITIONS}
                             for item in items},
         "isolation": (client.isolation.replace("ephemeral read-only workspace",
                       "temporary read-only workspace; session persistence requested")
                       if getattr(args, "persist_codex_session", False) else client.isolation),
         "activation": client.activation,
+        **({"execution_boundary": "Bash is allowed; temporary cwd and prompt restrictions are not a filesystem or network sandbox."}
+           if getattr(args, "allow_execution", False) else {}),
     }
 
 

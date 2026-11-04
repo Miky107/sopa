@@ -70,6 +70,8 @@ def _parser():
     run.add_argument("--client", choices=CLIENTS, default="claude")
     run.add_argument("--allow-subagents", action="store_true",
                      help="Enable native delegation in this isolated subject run; frozen in manifest")
+    run.add_argument("--allow-execution", action="store_true",
+                     help="Claude subjects only: allow Bash for local text checks; not a filesystem sandbox")
     run.add_argument("--persist-codex-session", action="store_true",
                      help="Codex subjects only: retain session files for trace inspection; "
                           "default is ephemeral. Does not copy logs into the run archive.")
