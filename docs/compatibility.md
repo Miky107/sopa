@@ -26,8 +26,9 @@ root. Installing `sopa@sopa` brings both skills and their references together. N
 Python, build step, MCP server, or separate marketplace branch is needed to use
 the installed workflows. See [marketplace setup](marketplaces.md).
 
-Standalone web uploads are generated with their own copies of the shared
-reference library; see [ChatGPT web](chatgpt-web.md). They do not require sibling
+Standalone archives contain their own copies of the shared reference library;
+see [ChatGPT web](chatgpt-web.md) for host-dependent import support. Archive
+validation does not establish web installation. They do not require sibling
 skill installation, but source-folder installations still require both folders.
 The generated skills-only plugin excludes native agents, hooks, and developer docs.
 

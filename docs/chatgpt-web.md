@@ -1,10 +1,10 @@
 # Using sopa in ChatGPT web
 
-Documentation checked 3 November 2026. Current documentation distinguishes
+Documentation checked 4 November 2026. Current documentation distinguishes
 standalone skills from skills bundled in plugins. Actual import of this checkout
 has not been verified in an authenticated ChatGPT web account.
 
-## Standalone skill upload
+## Choose the web route
 
 Current [Build skills](https://learn.chatgpt.com/docs/build-skills?product=breeze)
 documentation lists standalone skills for the desktop app, Codex CLI and IDE
@@ -13,6 +13,20 @@ the plugin route for web. An older
 [Enterprise guide](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide)
 describes a Skills upload control; use that only if the intended account actually
 exposes it. This is not evidence that every ordinary web chat accepts skill ZIPs.
+
+Where Plugin Creator is enabled, use the documented
+[web creation workflow](https://learn.chatgpt.com/docs/build-plugins): mention
+Plugin Creator, describe the reusable writing workflow, and provide its reference
+material. Inspect the generated skills before using them. This creates an
+adaptation; it does not establish a byte-identical installation of this repository.
+The guide documents attaching reference material, not importing Sopa's ZIP format.
+No verified one-click web import command is available in this checkout.
+
+Keep test examples synthetic and separate from the reusable instructions. Confirm
+that both drafting and critique are available, and that referenced guidance can
+actually be read. A familiar plugin name alone does not establish equivalence.
+
+## Portable archives
 
 Build the archives locally with `python3 scripts/build_packages.py`:
 
@@ -39,10 +53,11 @@ read tools when Python execution is unavailable.
 ## Plugin distribution
 
 [OpenAI's architecture documentation](https://developers.openai.com/plugins/concepts/plugins)
-describes shared ChatGPT/Codex plugin distribution. Publication involves the
-supported submission/review process; a GitHub repository is not automatically an
-installed web plugin. The default branch provides a repository marketplace for native Claude/Codex
-installation; this does not mean the plugin has a universal public directory
+describes shared ChatGPT/Codex plugin distribution. Public directory distribution
+involves its supported submission/review process;
+workspace creation is a separate route. A GitHub repository is not automatically
+an installed web plugin. The default branch provides a repository marketplace
+for native Claude/Codex installation; this does not mean the plugin has a universal public directory
 listing. See [marketplace setup](marketplaces.md).
 
 The [plugin quickstart](https://developers.openai.com/plugins/quickstart) shows a
@@ -72,7 +87,8 @@ Log in and Sign up controls and an upload-related login prompt. No upload,
 installation or chat submission was attempted. This is an observed authentication
 blocker, not an importer rejection or evidence that web plugins are unsupported.
 
-In a fresh chat, select the uploaded skill and use a synthetic short draft. Ask
+In a fresh chat, select the installed plugin (or a standalone skill where
+supported) and use a synthetic short draft. Ask
 for a local edit, a semantic-preservation review, and one genre-specific review.
 Confirm reference loading, available tools, and honest handling of inaccessible
 sources. Only record success after observing the behavior. Source documents and

@@ -124,17 +124,18 @@ See [marketplace setup](docs/marketplaces.md) for local development and updates.
 
 ### ChatGPT web
 
-Build the standalone upload archives:
+Use a skills-based plugin in a workspace that supports plugin creation or
+installation. OpenAI documents plugin-bundled skills for the web; standalone
+skill ZIP upload is not a universal web installation route.
 
-```sh
-python3 scripts/build_packages.py
-```
+Sopa's GitHub marketplace installs into the native clients above. It does not
+publish Sopa to ChatGPT's plugin directory or automatically install it on the web.
+See [ChatGPT web setup](docs/chatgpt-web.md) for the documented Plugin Creator
+route, portable archives, and a manual fallback. Import and execution of this
+checkout in an authenticated web account remain unverified.
 
-Where your account supports skill uploads, upload `dist/sopa-skill.zip` or `dist/sopa-review-skill.zip` and start a new chat. Each archive includes its own references.
-
-See [ChatGPT web setup](docs/chatgpt-web.md) for the documented upload route, account-dependent availability, and file-access limits. Native agents and local hooks are separate host capabilities.
-
-The repository marketplace is separate from the universal public plugin directory. The host supplies browsing, file access, and document tools; Sopa identifies checks it cannot perform when those tools are unavailable.
+The host supplies browsing, file access, and document tools. Sopa identifies
+checks it cannot perform when those tools are unavailable.
 
 ## What's inside
 
