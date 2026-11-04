@@ -1045,3 +1045,14 @@ The before-six arrivals are possible temporal mismatches: the canon does not
 explicitly forbid pre-closing preparation, so they are not proven impossible
 events. Reading the required guides does not itself demonstrate canon fidelity
 or reader benefit. No release or installation change followed this trial.
+
+The [Opus follow-up](../evals/results/drafting-route-opus-0457-assessment.json)
+retains [four additional native responses](../evals/results/drafting-route-opus-0457.json.gz).
+The scene control reads the creative section only; the variant reads all three
+drafting references. Control meets the cap at 224 words, whereas development
+returns 231 and reports 228. Both minimal edits preserve the supplied text.
+The control explicitly advances the clock past six, resolving the earlier
+pre-closing interpretation concern. The variant remains reverted: exposure gain
+in one pair does not establish net reliability, and the observed overrun is not
+proof that reading additional references caused it. No global model setting or
+installed runtime changed.

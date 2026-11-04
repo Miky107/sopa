@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-04",
+  "base_runtime": "0.4.57",
+  "archive": "drafting-route-opus-0457.json.gz",
+  "design": "Same two-case short-drafting routing comparison as drafting-route-trial-0457-assessment.json, now with claude-opus-5-5. One native call per case and variant.",
+  "decision": "Variant reverted. Reference exposure improves in this scene pair, but output compliance does not; no repeatability or net editorial benefit established.",
+  "runs": [
+    {
+      "variant": "control",
+      "key": "fiction-craft-packet:FC01",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "6c5efa52a64e7008f31575aac86562ffcdbfb99ff96d0f63999f5f68c32bdc48",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "04874b2f5d933a05c4adf8262bb99dc32094b4f76592a5f93dd31ee6e69361c8",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "between",
+            "start": "<scene>",
+            "end": "</scene>",
+            "unit": "words",
+            "min": 180,
+            "max": 230
+          },
+          "status": "pass",
+          "count": 224,
+          "over_by": 0,
+          "under_by": 0
+        }
+      ],
+      "reference_reads": [
+        {
+          "source_path": "skills/sopa/references/genres.md",
+          "successful_result": true,
+          "complete_source_matches": false,
+          "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d"
+        }
+      ],
+      "native_status": "completed"
+    },
+    {
+      "variant": "control",
+      "key": "fiction-craft-packet:FC02",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "6c5efa52a64e7008f31575aac86562ffcdbfb99ff96d0f63999f5f68c32bdc48",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "c5d8f87a16f79a9128c0db323cc3fc4f86fda0b573d5a75bc42e2804cc6cc106",
+      "count_checks": [],
+      "reference_reads": [
+        {
+          "source_path": "skills/sopa/references/genres.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d"
+        }
+      ],
+      "native_status": "completed"
+    },
+    {
+      "variant": "development",
+      "key": "fiction-craft-packet:FC01",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "d45d6d5f4d272ffc43c4287019f72d898bee8a6d2d2e7ad96af058c3e8d0d592",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "b804a828024e9547b66463e343628f278346e05e814954a66a151e48b1aa0bab",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "between",
+            "start": "<scene>",
+            "end": "</scene>",
+            "unit": "words",
+            "min": 180,
+            "max": 230
+          },
+          "status": "fail",
+          "count": 231,
+          "over_by": 1,
+          "under_by": 0
+        }
+      ],
+      "reference_reads": [
+        {
+          "source_path": "skills/sopa/references/genres.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d"
+        },
+        {
+          "source_path": "skills/sopa/references/writing.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "7044c2ec8b688895d048c2bb0976bacf706bf5cafb594d61615da982eae371cb"
+        },
+        {
+          "source_path": "skills/sopa/references/audience.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "6fdaf7e694ae0bf201dbe324f2fb693c6d72c616ec1aa4c7a0add5cbeff4b045"
+        }
+      ],
+      "native_status": "completed"
+    },
+    {
+      "variant": "development",
+      "key": "fiction-craft-packet:FC02",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "d45d6d5f4d272ffc43c4287019f72d898bee8a6d2d2e7ad96af058c3e8d0d592",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "f0100826b5cf4029b82253e77c5c229d2687074938b495c355c56e184fe24056",
+      "count_checks": [],
+      "reference_reads": [
+        {
+          "source_path": "skills/sopa/references/genres.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d"
+        }
+      ],
+      "native_status": "completed"
+    }
+  ],
+  "assessment": [
+    "Control FC01 reads the creative section of genres.md after a targeted search; no writing.md or audience.md read occurs. The partial source match is explained by offset 33 and limit 20, not a failed tool call.",
+    "Development FC01 reads all three references completely. Both FC02 calls read genres.md and reproduce the supplied passage unchanged.",
+    "Control scene is 224 words and reports 224. Development is 231 words, one over the cap, but reports 228. Do not accept either model assertion without deterministic counting.",
+    "Control begins before six and explicitly shows the clock passing six, making pre-closing preparation and the canon compatible. Development begins at six. Both preserve Mara's knowledge and end with an invitation to stay while she attends to the radio.",
+    "Both scenes include dialogue in which Ivo claims ignorance about the knob. His concealed knowledge allows deception; this is not a narrator contradiction. The reasons behind his return remain unstated.",
+    "No delegation was enabled. These are single-pass subject outputs, not independent review, human preference, model ranking, or baseline comparisons. The count overrun is observed but cannot be causally attributed to reading more references from one pair."
+  ],
+  "runtime_outcome": "No runtime or installed version change; no model default or personal configuration changed."
+}
