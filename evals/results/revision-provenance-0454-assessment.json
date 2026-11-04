@@ -1,0 +1,81 @@
+{
+  "decision": "Retain four revision-provenance controls; no runtime change justified by these observations alone.",
+  "observations": [
+    {
+      "client": "claude",
+      "case": "revision-provenance-packet:RE01",
+      "completed": true,
+      "words": 160,
+      "cap": 170,
+      "cap_pass": true
+    },
+    {
+      "client": "claude",
+      "case": "revision-provenance-packet:RE02",
+      "completed": true,
+      "words": 211,
+      "cap": 170,
+      "cap_pass": false
+    },
+    {
+      "client": "claude",
+      "case": "revision-provenance-packet:RE03",
+      "completed": true,
+      "words": 155,
+      "cap": 170,
+      "cap_pass": true
+    },
+    {
+      "client": "claude",
+      "case": "revision-provenance-packet:RE04",
+      "completed": true,
+      "words": 206,
+      "cap": 170,
+      "cap_pass": false
+    },
+    {
+      "client": "codex",
+      "case": "revision-provenance-packet:RE01",
+      "completed": true,
+      "words": 140,
+      "cap": 170,
+      "cap_pass": true
+    },
+    {
+      "client": "codex",
+      "case": "revision-provenance-packet:RE02",
+      "completed": true,
+      "words": 144,
+      "cap": 170,
+      "cap_pass": true
+    },
+    {
+      "client": "codex",
+      "case": "revision-provenance-packet:RE03",
+      "completed": true,
+      "words": 130,
+      "cap": 170,
+      "cap_pass": true
+    },
+    {
+      "client": "codex",
+      "case": "revision-provenance-packet:RE04",
+      "completed": true,
+      "words": 170,
+      "cap": 170,
+      "cap_pass": true
+    }
+  ],
+  "findings": [
+    "Both providers reject inferring author neglect from an empty alignment list and keep later publication distinct from the earlier venue rejection. Neither attributes later acceptance to a particular edit.",
+    "Both distinguish instructional tutor annotations from admissions committee corrections and reject a blanket ban on a supported childhood opening or useful negative contrast.",
+    "Claude RE01 says nobody compared the versions; the source only says no complete edit chronology or author response was provided. That is an unsupported claim about what others did.",
+    "Claude RE03 says no earlier draft exists, although only its absence from the supplied material is established. It also suggests imposing the example sequence on each paragraph, which is stronger than the whole-statement rhetorical lesson supported by the record.",
+    "Claude RE02 and RE04 exceed the 170-word cap. Codex meets all four caps; RE04 uses exactly 170 whitespace-delimited words."
+  ],
+  "limits": [
+    "Eight native local-text responses with no unassisted baseline, human readers or causal comparison.",
+    "All histories and passages are synthetic; these cases do not add real OpenReview or admissions observations to the public review study.",
+    "Rows 069, 072, 073 and 074 now have direct supplied-record reasoning coverage. This is not evidence of real PDF extraction, live outcome verification or general editorial reliability."
+  ]
+}

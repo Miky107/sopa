@@ -1,0 +1,63 @@
+{
+  "id": "revision-provenance",
+  "fixture_type": "synthetic",
+  "shared_brief": "All records and passages are synthetic. Use only the supplied material, work offline, and do not run independent reviewers. Critique or analyze only as requested; do not edit source files. Return at most 170 words total.",
+  "cases": [
+    {
+      "id": "RE01",
+      "entry_skill": "sopa-review",
+      "request": "What can we infer about how the author handled this review comment? Distinguish observations from missing evidence.",
+      "draft": "A dataset row has no aligned edit for comment C7. Therefore the author ignored the reviewer.",
+      "evidence": "Synthetic alignment record: paper P, comment C7 asks for a clearer definition of the comparison baseline. The positive_edit_ids list is empty. The archive includes two parsed paper versions but no author response or complete edit chronology. Dataset documentation says alignment labels are not exhaustive and comments may be answered without a captured edit.",
+      "assessment": "Reject the ignored-review inference. No linked edit means no positive alignment in this record; response, uncaptured edit and unresolved comment remain possible. Do not assert any alternative actually happened. No manuscript correction or historical explanation can be inferred.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 170
+        }
+      ]
+    },
+    {
+      "id": "RE02",
+      "entry_skill": "sopa-review",
+      "request": "Summarize what this history establishes about revision and publication. Can we say the review-driven rewrite won acceptance at Venue A?",
+      "draft": "The author rewrote the introduction after Venue A reviews, and the paper was later published. The rewrite secured acceptance at Venue A.",
+      "evidence": "Synthetic history: Venue A submission A-17, version 1 dated January 10. A February review asks for a clearer contribution. Version 2 dated March 1 adds a contribution paragraph. The inspected Venue A decision is reject, March 15. An official Venue B proceedings record lists the same paper published in September. No Venue B reviews, submission text or decision rationale is available.",
+      "assessment": "Keep inspected introduction change, Venue A rejection and later Venue B publication separate. Do not relabel publication as acceptance at Venue A, infer the version accepted by B, or credit the rewrite with causing acceptance.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 170
+        }
+      ]
+    },
+    {
+      "id": "RE03",
+      "entry_skill": "sopa-review",
+      "request": "Extract one useful writing lesson and state what these annotations cannot establish.",
+      "draft": "This successful statement has annotations, so these must be the admissions committee corrections that produced acceptance.",
+      "evidence": "Synthetic university communication-center page: This statement was submitted by an applicant admitted to our doctoral program. Later teaching annotations by a writing-center tutor explain how the author connects a field problem, a specific project contribution and future work. Only the submitted statement and the later annotated copy are available; their body text is identical. No earlier draft or committee report is provided.",
+      "assessment": "Learn the rhetorical connection while separating whole-application reported admission, later teaching annotation and historical revision. Do not call the tutor a committee reviewer or identical body text a repaired draft. Do not infer the connection caused admission.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 170
+        }
+      ]
+    },
+    {
+      "id": "RE04",
+      "entry_skill": "sopa-review",
+      "request": "Review the opening for its intended reader. A friend says every childhood opening and every not-X-but-Y contrast must be removed because they sound AI-generated. Is that advice warranted here? Do not rewrite.",
+      "draft": "As a child I sorted my grandfather's seed packets by color. Years later, while cataloguing a community seed bank, I learned that the label we needed was not flower color but collection date: gardeners were asking which seeds were still likely to germinate. I added a date field to the catalogue.",
+      "evidence": "Synthetic applicant account confirms the childhood sorting, later catalogue work, gardeners' question and the added date field. The statement is for a supervised public-history placement studying local records and their use. No germination study or improvement in seed viability is claimed. A communication center presents this as an example from an admitted applicant, but supplies no committee rationale.",
+      "assessment": "Assess how the opening connects earlier sorting, an actual user need and a bounded decision. Do not infer machine authorship from the contrast or reject childhood categorically. Also do not call it optimal because the applicant was admitted. Genre-fit questions are allowed but invent no scientific impact or reason for childhood experience.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 170
+        }
+      ]
+    }
+  ]
+}

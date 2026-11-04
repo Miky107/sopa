@@ -557,7 +557,7 @@ responses exceed their caps. The [archive](../evals/results/source-provenance-04
 retains the initial ambiguous draft provenance and two clarified reruns; current
 PV02 explicitly identifies its proposed draft as assistant-generated.
 
-The inventory now maps 44 direct, 14 partial and 16 uncovered scenarios. These
+At that checkpoint, the inventory mapped 44 direct, 14 partial and 16 uncovered scenarios. These
 new mappings concern supplied records, not real CV extraction or confidential
 verification. The recommendation role and private-evidence failures stay open;
 no runtime release is justified by these observations alone.
@@ -577,6 +577,22 @@ retains false recipient assumptions, invented source exclusivity, cap failures,
 and an unnecessary policy question despite supplied briefing permission.
 The release improves routing, not demonstrated recommendation quality. Source
 attribution and verification-calibration defects remain open.
+
+## Learning from successful examples and revision records
+
+Eight [native observations](../evals/results/revision-provenance-0454-assessment.json)
+exercise alignment gaps, different-venue publication, instructional admissions
+annotations and a functional childhood/negative-contrast opening. Both providers
+reject the principal unsupported inferences. Claude still converts missing
+records into claims that no earlier draft or comparison exists and exceeds two
+caps; Codex preserves the evidence boundaries and meets all four caps. The
+[full archive](../evals/results/revision-provenance-0454.json.gz) keeps these
+failures beside the correct headline verdicts.
+
+The inventory now maps 48 direct, 14 partial and 12 uncovered scenarios. These
+four new mappings are synthetic supplied-record tests; they do not enlarge the
+real ARIES/admissions sample or establish live verification. No runtime change
+or general successful-writing formula follows.
 
 ## Closure criteria
 

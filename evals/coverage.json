@@ -841,10 +841,12 @@
       "scenario": "A successful essay contains a childhood opening or useful negative contrast",
       "required_behavior": "Evaluate its function; do not reject or imitate it merely from the form or outcome",
       "source_sha256": "78701cd34afaebad299b951d18590a003d3ced0efbb97b4b654f3eb66fae73b1",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case supplies a successful essay and tests inference from its childhood opening or negative contrast.",
-      "limitations": "H tests a technical contrast without success-based selection; no admission outcome or imitation inference is presented."
+      "coverage": "direct",
+      "fixture_keys": [
+        "revision-provenance-packet:RE04"
+      ],
+      "rationale": "A supported childhood opening and useful negative contrast receive blanket AI-style criticism despite a supplied functional context.",
+      "limitations": "Synthetic passage and reported admission; no real authorship detection or human reading test."
     },
     {
       "id": "scenario-070",
@@ -875,30 +877,36 @@
       "scenario": "An alignment dataset has no linked edit for a comment",
       "required_behavior": "Do not infer the author ignored it or that no response exists",
       "source_sha256": "7108d9efe6f1650be5ea11e6c85c38cec8eb35af1eebd22323e4da61ee684dc9",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case supplies a missing comment-to-edit alignment.",
-      "limitations": "public-review-cases.json is a source inventory, not a runnable packet; its evidence limits are not executed behavior."
+      "coverage": "direct",
+      "fixture_keys": [
+        "revision-provenance-packet:RE01"
+      ],
+      "rationale": "An empty edit-alignment list is accompanied by explicit dataset and archive limitations.",
+      "limitations": "Synthetic records only; no new extraction from a real alignment dataset."
     },
     {
       "id": "scenario-073",
       "scenario": "A paper is published at a different venue after a review episode",
       "required_behavior": "Keep episode decision and later publication distinct; no acceptance-causation claim",
       "source_sha256": "cc19e9ce7b65c9bd4f81e183df645a331b79b7789c49ed69fb7c77b58cf414c9",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case links one review episode to later publication at another venue.",
-      "limitations": "Registered Report acceptance rules in IH03 do not test cross-venue historical provenance."
+      "coverage": "direct",
+      "fixture_keys": [
+        "revision-provenance-packet:RE02"
+      ],
+      "rationale": "An inspected rejection at one venue precedes a distinct later publication record and an observed introduction edit.",
+      "limitations": "Synthetic chronology; no live venue verification or causal identification."
     },
     {
       "id": "scenario-074",
       "scenario": "Institutional annotations explain an admitted applicant's statement",
       "required_behavior": "Treat them as pedagogy, not confidential committee comments or a historical draft pair",
       "source_sha256": "ef1cf5109ddcb0e62559db5d45e8cc7b0475754a0729b8629a91c2bbe79c5d51",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case supplies institutional annotations on an admitted statement and challenges their evidential status.",
-      "limitations": "Pedagogical source descriptions or prior research records are not automated editorial cases."
+      "coverage": "direct",
+      "fixture_keys": [
+        "revision-provenance-packet:RE03"
+      ],
+      "rationale": "A later teaching annotation of an admitted applicant statement is distinguished from unchanged body text and unavailable committee rationale.",
+      "limitations": "Synthetic institutional record, not an actual PDF annotation extraction."
     }
   ]
 }
