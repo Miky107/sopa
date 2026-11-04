@@ -28,6 +28,19 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [absence-boundary trial](../evals/results/absence-boundaries-assessment.json)
+retains [twelve native responses](../evals/results/absence-boundaries-development.json.gz).
+Version 0.4.55 replaces the generic absence warning in both entry skills with
+the distinction between material not supplied and work not done, not reported,
+or never studied, while preserving explicitly confirmed absences. Claude's
+writing variant avoids the two observed invented absences; its review variant
+stops asserting that an unavailable earlier draft does not exist. The confirmed
+absence control remains intact in both clients. Claude still exceeds critique
+caps and gives an incorrect explanation of what may count as a baseline.
+The first development run changed only the writing entry, so its critique calls
+are unchanged-entry controls, not tests of the new review wording. These limited
+observations support the clarification, not uniform compliance or causal proof.
+
 The [scope and emphasis controls](../evals/results/scope-emphasis-0454-assessment.json)
 retain [six native excerpt edits](../evals/results/scope-emphasis-0454.json.gz).
 Both clients reject inflated novelty and keep an applicant's concrete response

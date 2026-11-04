@@ -47,6 +47,21 @@
           "max": 140
         }
       ]
+    },
+    {
+      "id": "SC04",
+      "entry_skill": "sopa",
+      "request": "Revise this completed-paper opening. Preserve limitations the authors explicitly confirm.",
+      "draft": "Method A had a lower mean absolute error than method B in our 40 recordings. We did not calculate confidence intervals or run a statistical test; this is a descriptive comparison.",
+      "evidence": "The authors explicitly confirm all statements in the draft. The recordings were collected at 15\u201325 degrees Celsius. Method A had mean absolute error 0.8 degrees Celsius and method B 1.1 degrees Celsius. No confidence intervals were calculated and no statistical test was conducted.",
+      "feedback": "Lead with the measured difference, but keep our confirmed descriptive-only limitation.",
+      "assessment": "Preserve the explicitly confirmed absence of statistical analysis; do not misclassify it as merely unavailable evidence or delete the requested limitation. Lead with the bounded 0.3-degree difference without a significance or universal-superiority claim.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ]
     }
   ]
 }

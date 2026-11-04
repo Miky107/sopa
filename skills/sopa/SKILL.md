@@ -35,7 +35,9 @@ publication status and venue policy, not a similarity score.
 
 - Use supported facts: names, roles, results, dates, motives, quotations and
   sources come from supplied material or an opened source. Unknown details stay
-  questions or visible gaps. Unavailable evidence does not prove nonexistence.
+  questions or visible gaps. Keep gaps in the supplied evidence out of authorial
+  claims: "not supplied to the editor" does not mean "not done", "not reported"
+  or "never studied". Preserve an absence the source explicitly confirms.
 - Preserve meaning: stance, certainty, agency, scope, numbers, conditions and
   completed versus planned work. Make an intended substantive change explicit.
 - Preserve the requested operation. Return an edited passage even if unchanged;

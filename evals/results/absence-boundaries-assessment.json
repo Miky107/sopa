@@ -1,0 +1,102 @@
+{
+  "decision": "Retain the concrete absence distinction in both entry skills as version 0.4.55. The trials support a bounded wording clarification, not reliable absence reasoning or a measured causal quality gain.",
+  "observations": [
+    {
+      "run": "sopa-absence-control-current",
+      "case": "scope-emphasis-packet_SC04",
+      "words": 128,
+      "cap": 140,
+      "cap_pass": true
+    },
+    {
+      "run": "sopa-absence-development",
+      "case": "revision-provenance-packet_RE01",
+      "words": 185,
+      "cap": 170,
+      "cap_pass": false
+    },
+    {
+      "run": "sopa-absence-development",
+      "case": "revision-provenance-packet_RE03",
+      "words": 180,
+      "cap": 170,
+      "cap_pass": false
+    },
+    {
+      "run": "sopa-absence-development",
+      "case": "scope-emphasis-packet_SC01",
+      "words": 133,
+      "cap": 140,
+      "cap_pass": true
+    },
+    {
+      "run": "sopa-absence-development",
+      "case": "scope-emphasis-packet_SC02",
+      "words": 115,
+      "cap": 140,
+      "cap_pass": true
+    },
+    {
+      "run": "sopa-absence-development",
+      "case": "scope-emphasis-packet_SC03",
+      "words": 136,
+      "cap": 140,
+      "cap_pass": true
+    },
+    {
+      "run": "sopa-absence-development",
+      "case": "scope-emphasis-packet_SC04",
+      "words": 130,
+      "cap": 140,
+      "cap_pass": true
+    },
+    {
+      "run": "sopa-absence-review-development",
+      "case": "revision-provenance-packet_RE01",
+      "words": 195,
+      "cap": 170,
+      "cap_pass": false
+    },
+    {
+      "run": "sopa-absence-review-development",
+      "case": "revision-provenance-packet_RE03",
+      "words": 183,
+      "cap": 170,
+      "cap_pass": false
+    },
+    {
+      "run": "sopa-absence-transfer-codex",
+      "case": "revision-provenance-packet_RE03",
+      "words": 112,
+      "cap": 170,
+      "cap_pass": true
+    },
+    {
+      "run": "sopa-absence-transfer-codex",
+      "case": "scope-emphasis-packet_SC02",
+      "words": 62,
+      "cap": 140,
+      "cap_pass": true
+    },
+    {
+      "run": "sopa-absence-transfer-codex",
+      "case": "scope-emphasis-packet_SC04",
+      "words": 55,
+      "cap": 140,
+      "cap_pass": true
+    }
+  ],
+  "findings": [
+    "The installed-runtime SC04 control preserves the author-confirmed lack of statistical testing. The writing variant also preserves it and keeps the SC03 feedback episode.",
+    "Writing-variant Claude SC01 no longer invents the absence of earlier comparisons. SC02 no longer inserts an unconfirmed absence of statistical reporting into the paper. All four writing responses meet their caps.",
+    "Writing-variant SC01 introduces a prospective practitioner-choice rationale. It does not establish deployment validity or a measured benefit. SC02 incorrectly suggests a comparator cannot be called a baseline because it is not a no-calibration control; this remains an explanatory error.",
+    "The first development run changed only sopa, not sopa-review. Its RE01 and RE03 calls therefore do not test the new wording in their routed entry skill. RE03 still asserts that no earlier draft exists.",
+    "After applying the analogous distinction to sopa-review, RE03 says no earlier draft was supplied instead. RE01 retains the uncertainty of how the author responded, although its missing-evidence bullets use unqualified there is no wording. Both critique responses exceed their 170-word caps.",
+    "Codex transfer SC02 keeps the descriptive result, SC04 keeps the explicitly confirmed limitation, and RE03 distinguishes unavailable history from proof of no revision. All three meet their caps."
+  ],
+  "limits": [
+    "Twelve native synthetic responses across four frozen runs, including an unchanged-entry routing control. No unassisted baseline or repeated randomized comparison.",
+    "These excerpt and critique tasks do not test independent reviewer handoffs, full-document openings or the unidentified newer user trajectory.",
+    "The reference library and reviewer wrappers were not changed. The release clarifies the existing entry commitment rather than claiming all fidelity failures are resolved."
+  ]
+}
