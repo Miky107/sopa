@@ -22,18 +22,42 @@ def _tool_call(block):
     return {
         "id": block.get("id"),
         "name": block.get("name"),
+        "input": data,
         "target": next((data[key] for key in _TARGET_KEYS if data.get(key)), ""),
     }
 
 
-def _claude_trace(stdout):
-    """The result event, loaded plugin names, tool calls, and tool results of a stream-json run."""
-    result, plugins, calls, tool_results = None, [], [], []
-    for line in stdout.splitlines():
+def _events(stdout):
+    events, errors = [], []
+    for number, line in enumerate(stdout.splitlines(), 1):
+        if not line.strip():
+            continue
         try:
             event = json.loads(line)
-        except json.JSONDecodeError:
-            continue
+            if not isinstance(event, dict):
+                raise ValueError("event is not an object")
+            events.append(event)
+        except ValueError as exc:
+            errors.append({"line": number, "error": str(exc)})
+    return events, errors
+
+
+def _execute(command, prompt, workdir, timeout):
+    """Keep partial traces on timeout; do not retry or substitute a provider."""
+    try:
+        process = subprocess.run(command, input=prompt, capture_output=True,
+                                 text=True, cwd=workdir, timeout=timeout)
+        return process, False
+    except subprocess.TimeoutExpired as exc:
+        def decoded(value):
+            return value.decode("utf-8", errors="replace") if isinstance(value, bytes) else value or ""
+        return subprocess.CompletedProcess(command, 124, decoded(exc.stdout), decoded(exc.stderr)), True
+
+
+def _claude_trace(events):
+    """The result event, loaded plugin names, tool calls, and tool results of a stream-json run."""
+    result, plugins, calls, tool_results = None, [], [], []
+    for event in events:
         kind = event.get("type")
         blocks = [
             b
@@ -43,7 +67,8 @@ def _claude_trace(stdout):
         if kind == "system" and event.get("subtype") == "init":
             plugins = [plugin.get("name") for plugin in event.get("plugins", [])]
         elif kind == "assistant":
-            calls += [_tool_call(b) for b in blocks if b.get("type") == "tool_use"]
+            calls += [{**_tool_call(b), "parent_tool_use_id": event.get("parent_tool_use_id")}
+                      for b in blocks if b.get("type") == "tool_use"]
         elif kind == "user":
             tool_results += [b for b in blocks if b.get("type") == "tool_result"]
         elif kind == "result":
@@ -75,6 +100,9 @@ def claude(
         model,
         "--output-format",
         "stream-json",
+        "--input-format",
+        "stream-json",
+        "--replay-user-messages",
         "--verbose",
         "--no-session-persistence",
         "--restricted",
@@ -100,19 +128,20 @@ def claude(
     ]
     with tempfile.TemporaryDirectory(prefix="sopa-eval-") as workdir:
         started = time.time()
-        process = subprocess.run(
-            command,
-            input=prompt,
-            capture_output=True,
-            text=True,
-            cwd=workdir,
-            timeout=timeout,
-        )
-    result, plugins, calls, tool_results = _claude_trace(process.stdout)
-    if result is None:
-        raise RuntimeError(process.stderr.strip()[:500] or "no result event")
+        stdin = json.dumps({"type": "user", "message": {"role": "user", "content": prompt}}) + "\n"
+        process, timed_out = _execute(command, stdin, workdir, timeout)
+    events, errors = _events(process.stdout)
+    result, plugins, calls, tool_results = _claude_trace(events)
+    result = result or {"result": "", "subtype": "incomplete", "is_error": True}
+    failed = timed_out or process.returncode != 0 or bool(errors) or result.get("is_error", False)
     return {
         **result,
+        "is_error": failed,
+        "subtype": "incomplete" if failed else result.get("subtype"),
+        "events": events,
+        "raw_stdout": process.stdout,
+        "protocol_errors": errors,
+        "timed_out": timed_out,
         "_seconds": round(time.time() - started, 1),
         "_plugins": plugins,
         "_tool_calls": calls,
@@ -137,7 +166,7 @@ def _codex_workspace(root, prompt, plugin_dir):
     return work, prompt
 
 
-def _codex_command(binary, model, schema_path=None):
+def _codex_command(binary, model, schema_path=None, allow_subagents=False):
     command = [
         binary,
         "exec",
@@ -153,14 +182,15 @@ def _codex_command(binary, model, schema_path=None):
         "-c",
         'web_search="disabled"',
         "-c",
-        "features.multi_agent=false",
+        f"agents.enabled={str(allow_subagents).lower()}",
     ]
     if schema_path is not None:
         command += ["--output-schema", str(schema_path)]
     return [*command, "-"]
 
 
-def codex(prompt, *, model, plugin_dir=None, binary="codex", timeout=300, schema=None):
+def codex(prompt, *, model, plugin_dir=None, binary="codex", timeout=300, schema=None,
+          allow_subagents=False):
     """One ephemeral read-only Codex session; a provider error is reported, never retried."""
     with tempfile.TemporaryDirectory(prefix="sopa-codex-") as temporary:
         work, prompt = _codex_workspace(Path(temporary), prompt, plugin_dir)
@@ -168,22 +198,18 @@ def codex(prompt, *, model, plugin_dir=None, binary="codex", timeout=300, schema
         if schema_path is not None:
             schema_path.write_text(json.dumps(schema))
         started = time.time()
-        process = subprocess.run(
-            _codex_command(binary, model, schema_path),
-            input=prompt,
-            capture_output=True,
-            text=True,
-            cwd=work,
-            timeout=timeout,
-        )
-    events = [json.loads(line) for line in process.stdout.splitlines() if line.strip()]
+        process, timed_out = _execute(_codex_command(binary, model, schema_path, allow_subagents),
+                                      prompt, work, timeout)
+    events, errors = _events(process.stdout)
     completed = [
         e["item"] for e in events if e.get("type") == "item.completed" and "item" in e
     ]
     messages = [
         item["text"] for item in completed if item.get("type") == "agent_message"
     ]
-    done = any(event.get("type") == "turn.completed" for event in events)
+    done = (any(event.get("type") == "turn.completed" for event in events)
+            and not any(event.get("type") in ("error", "turn.failed") for event in events)
+            and process.returncode == 0 and not errors and not timed_out)
     return {
         "result": messages[-1] if messages else "",
         "is_error": not done,
@@ -198,7 +224,11 @@ def codex(prompt, *, model, plugin_dir=None, binary="codex", timeout=300, schema
         "_tool_calls": [i for i in completed if i.get("type") == "command_execution"],
         "_tool_results": [],
         "events": events,
+        "raw_stdout": process.stdout,
+        "protocol_errors": errors,
+        "timed_out": timed_out,
         "usage": next((e.get("usage") for e in events if e.get("type") == "turn.completed"), None),
+        "wire_prompt": prompt,
         "exposure_method": "workspace skill discovery, not marketplace installation",
     }
 
@@ -212,25 +242,34 @@ class Client:
 
 def _claude_subject(prompt, args, runtime):
     tools = "Read,Glob,Grep" + (",Skill" if runtime else "")
-    return claude(
-        prompt,
+    if getattr(args, "allow_subagents", False):
+        tools += ",Agent"
+    wire_prompt = prompt
+    if runtime:
+        first, task = prompt.split("\n", 1)
+        wire_prompt = (f"Invoke the Skill tool with skill={json.dumps(first[1:])} and args "
+                       "containing the writing request below. Follow the loaded skill for this task.\n" + task)
+    result = claude(
+        wire_prompt,
         model=args.model,
         tools=tools,
         budget=args.budget,
         plugin_dir=runtime,
         effort=args.effort,
     )
+    return {**result, "wire_prompt": wire_prompt}
 
 
 def _codex_subject(prompt, args, runtime):
-    return codex(prompt, model=args.model, plugin_dir=runtime, binary=args.binary)
+    return codex(prompt, model=args.model, plugin_dir=runtime, binary=args.binary,
+                 allow_subagents=getattr(args, "allow_subagents", False))
 
 
 CLIENTS = {
     "claude": Client(
         _claude_subject,
         "--restricted file-tool directories; not an OS read sandbox",
-        "native session plugin",
+        "native session plugin with explicit Skill-tool invocation request",
     ),
     "codex": Client(
         _codex_subject,

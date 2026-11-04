@@ -66,6 +66,8 @@ def _parser():
     run = add("run", run_subjects)
     evaluation(run, "sonnet")
     run.add_argument("--client", choices=CLIENTS, default="claude")
+    run.add_argument("--allow-subagents", action="store_true",
+                     help="Enable native delegation in this isolated subject run; frozen in manifest")
     run.add_argument(
         "--effort",
         choices=_EFFORTS,

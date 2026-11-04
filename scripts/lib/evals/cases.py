@@ -123,10 +123,14 @@ def render_fields(fields):
     )
 
 
-def subject_prompt(item, condition):
+def subject_prompt(item, condition, allow_subagents=False):
     """The same task text for every condition, plus a Sopa entry command only for Sopa."""
     visible = {k: v for k, v in item["case"].items() if k not in HIDDEN_FROM_SUBJECT}
-    body = SUBJECT_PREAMBLE + "".join(
+    preamble = ("This is a self-contained writing request. Work offline: do not browse the "
+                "web or write files. Native subagents are permitted for requested reviews; "
+                "wait for their results. All task material is below.\n"
+                if allow_subagents else SUBJECT_PREAMBLE)
+    body = preamble + "".join(
         f"\n{render_fields(f)}\n" for f in (item["shared"], visible) if f
     )
     return f"/sopa:{entry_skill(item)}\n{body}" if condition == "sopa" else body

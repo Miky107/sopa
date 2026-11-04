@@ -49,4 +49,5 @@ class RunTestCase(TempDirTestCase):
                 "prompt": evals_cases.subject_prompt(self.case, condition),
                 "model": self.args.model, "client": self.args.client, "budget_usd": self.args.budget,
                 "case_sha256": evals_records.digest_json(self.case),
+                "delegation_enabled": self.manifest.get("delegation_enabled", False),
                 "runner_sha256": self.manifest.get("runner_sha256"), **extra}

@@ -5,6 +5,7 @@ import support  # noqa: F401  (puts scripts/ on sys.path before script imports)
 import contextlib
 import io
 import json
+import subprocess
 import unittest
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -21,6 +22,41 @@ def completed(*events, stderr="", returncode=0):
 
 
 class ClientTests(unittest.TestCase):
+    def test_partial_trace_survives_timeout_without_retry(self):
+        partial = json.dumps({"type": "item.completed", "item": {
+            "type": "command_execution", "command": "cat file", "aggregated_output": "partial"}})
+        error = subprocess.TimeoutExpired("codex", 1, output=partial.encode(), stderr=b"timeout")
+        with patch.object(evals_clients.subprocess, "run", side_effect=error) as run:
+            result = evals_clients.codex("task", model="test")
+        self.assertEqual(run.call_count, 1)
+        self.assertTrue(result["is_error"])
+        self.assertTrue(result["timed_out"])
+        self.assertEqual(result["events"][0]["item"]["aggregated_output"], "partial")
+        self.assertEqual(result["raw_stdout"], partial)
+
+    def test_malformed_stream_keeps_valid_events_and_cannot_pass(self):
+        process = completed({"type": "turn.completed"})
+        process.stdout += "\n{truncated"
+        with patch.object(evals_clients.subprocess, "run", return_value=process):
+            result = evals_clients.codex("task", model="test")
+        self.assertTrue(result["is_error"])
+        self.assertEqual(len(result["events"]), 1)
+        self.assertEqual(result["protocol_errors"][0]["line"], 2)
+
+    def test_missing_claude_result_preserves_tool_trace(self):
+        process = completed({"type": "assistant", "message": {"content": [
+            {"type": "tool_use", "id": "a", "name": "Agent", "input": {"subagent_type": "reader"}}]}})
+        with patch.object(evals_clients.subprocess, "run", return_value=process):
+            result = evals_clients.claude("task", model="test")
+        self.assertTrue(result["is_error"])
+        self.assertEqual(result["_tool_calls"][0]["input"]["subagent_type"], "reader")
+
+    def test_codex_uses_current_explicit_agent_toggle(self):
+        for enabled in (False, True):
+            command = evals_clients._codex_command("codex", "test", allow_subagents=enabled)
+            self.assertIn(f"agents.enabled={str(enabled).lower()}", command)
+            self.assertFalse(any("features.multi_agent" in arg for arg in command))
+
     def test_claude_records_failed_reads_and_restriction_flags(self):
         process = completed(
             {"type": "system", "subtype": "init", "plugins": [{"name": "sopa"}]},
@@ -59,8 +95,9 @@ class ClientTests(unittest.TestCase):
         process = completed(
             {"type": "item.completed", "item": {"type": "agent_message", "text": "Answer"}},
             {"type": "turn.completed"})
-        with patch.object(evals_clients.subprocess, "run", return_value=process):
+        with patch.object(evals_clients.subprocess, "run", return_value=process) as run:
             result = evals_clients.codex("/sopa:sopa\nTask", model="test", plugin_dir=ROOT)
+        self.assertEqual(result["wire_prompt"], run.call_args.kwargs["input"])
         self.assertEqual(result["_plugins"], [])
         self.assertIn("sopa", result["_workspace_skills"])
         fields = evals_run._subject_fields(result, item("Edit."), "sopa")

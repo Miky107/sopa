@@ -13,6 +13,22 @@ from support import ROOT, TempDirTestCase
 
 
 class SnapshotTests(RunTestCase):
+    def test_generated_bytecode_is_not_editorial_runtime(self):
+        original = evals_runtime.runtime_digest(self.staged)
+        cache = self.staged / "skills/sopa/scripts/__pycache__"
+        cache.mkdir(parents=True)
+        (cache / "temporary.pyc").write_bytes(b"not a source file")
+        self.assertEqual(evals_runtime.runtime_digest(self.staged), original)
+
+    def test_agent_mode_changes_prompt_and_cannot_reuse_baseline(self):
+        from lib.evals.cases import subject_prompt
+        self.assertIn("do not browse the web, delegate", subject_prompt(self.case, "baseline"))
+        enabled = subject_prompt(self.case, "baseline", allow_subagents=True)
+        self.assertIn("Native subagents are permitted", enabled)
+        self.assertFalse(evals_records.response_matches(
+            self.subject("baseline"), self.case, "baseline",
+            {**self.manifest, "delegation_enabled": True}))
+
     def test_snapshot_is_immutable_and_includes_runtime(self):
         self.assertEqual(evals_runtime.snapshot_cases(self.out), [self.case])
         self.assertEqual(evals_runtime.runtime_digest(self.out / "runtime"), self.manifest["runtime_sha256"])

@@ -43,7 +43,7 @@ def stage_runtime(dest, ref=None):
     for relative in RUNTIME_PATHS:
         source, target = ROOT / relative, dest / relative
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copytree(source, target) if source.is_dir() else shutil.copy2(
+        shutil.copytree(source, target, ignore=shutil.ignore_patterns("__pycache__", "*.pyc")) if source.is_dir() else shutil.copy2(
             source, target
         )
     return dest
@@ -60,7 +60,7 @@ def runtime_digest(root=ROOT):
             if (root / relative).is_dir()
             else [root / relative]
         )
-        if path.is_file()
+        if path.is_file() and "__pycache__" not in path.parts and path.suffix != ".pyc"
     )
     return sha256(
         b"".join(
@@ -82,13 +82,14 @@ def _manifest(items, args, plugin_dir):
         "subject_budget_usd": args.budget,
         "subject_budget_enforced": args.client == "claude",
         "client": args.client,
+        "delegation_enabled": getattr(args, "allow_subagents", False),
         **({"subject_effort": args.effort} if args.effort else {}),
         "cases": [item["key"] for item in items],
         "cases_sha256": digest_json(items),
         "prompts_sha256": digest_json(
-            [subject_prompt(item, c) for item in items for c in CONDITIONS]
+            [subject_prompt(item, c, getattr(args, "allow_subagents", False)) for item in items for c in CONDITIONS]
         ),
-        "subject_prompts": {item["key"]: {c: subject_prompt(item, c) for c in CONDITIONS}
+        "subject_prompts": {item["key"]: {c: subject_prompt(item, c, getattr(args, "allow_subagents", False)) for c in CONDITIONS}
                             for item in items},
         "isolation": client.isolation,
         "activation": client.activation,

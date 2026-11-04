@@ -1,0 +1,82 @@
+"""Only returned source bytes and observed calls count as trace evidence."""
+
+import support  # noqa: F401
+import json
+import unittest
+
+from lib.common import sha256
+from lib.exposure import source_coverage, delegation, codex_visible_outputs, codex_calls
+
+
+class ExposureTests(unittest.TestCase):
+    path = "skills/sopa/references/writing.md"
+    source = "# Writing\nA concrete reader.\nPreserve uncertainty.\n"
+
+    def coverage(self, outputs):
+        return source_coverage(outputs, {self.path: self.source})["sources"][0]["coverage"]
+
+    def receipt(self, start, end):
+        part = self.source[start:end]
+        return json.dumps({"reference": "writing.md", "source_sha256": sha256(self.source),
+                           "length": len(self.source), "offset": start, "end": end,
+                           "text": part, "chunk_sha256": sha256(part)})
+
+    def test_truncated_read_and_search_hit_do_not_establish_complete_exposure(self):
+        self.assertEqual(self.coverage(["# Writing\n[11060 tokens omitted]"]), "not_observed")
+        self.assertEqual(self.coverage(["writing.md:2:A concrete reader."]), "not_observed")
+        self.assertEqual(self.coverage([]), "not_observed")
+
+    def test_complete_visible_file_survives_warning_about_other_omitted_text(self):
+        self.assertEqual(self.coverage([self.source + "\nWarning: truncated output"]), "full")
+        numbered = "\n".join(f"{i}→ {line}" for i, line in enumerate(self.source.splitlines(), 1))
+        self.assertEqual(self.coverage([numbered]), "full")
+
+    def test_numbered_read_preserves_code_indentation(self):
+        source = '# Example\n```json\n{\n  "nested": true\n}\n```\n'
+        output = "\n".join(f"{i}\t{line}" for i, line in enumerate(source.splitlines(), 1))
+        report = source_coverage([output], {self.path: source})
+        self.assertEqual(report["sources"][0]["coverage"], "full")
+
+    def test_complete_json_wrapper_is_decoded_but_partial_json_is_not_repaired(self):
+        self.assertEqual(self.coverage([json.dumps({"output": self.source})]), "full")
+        self.assertEqual(self.coverage([json.dumps({"output": self.source})[:-4]]), "not_observed")
+
+    def test_chunk_coverage_requires_no_gaps_and_matching_source_hash(self):
+        self.assertEqual(self.coverage([self.receipt(0, 15)]), "partial")
+        self.assertEqual(self.coverage([self.receipt(0, 15), self.receipt(16, len(self.source))]), "partial")
+        self.assertEqual(self.coverage([self.receipt(0, 15), self.receipt(15, len(self.source))]), "full")
+        altered = json.loads(self.receipt(0, 15))
+        altered["source_sha256"] = "different revision"
+        self.assertEqual(self.coverage([json.dumps(altered)]), "not_observed")
+
+    def test_role_definition_is_not_invocation_or_completion(self):
+        self.assertEqual(delegation([], []), [])
+        calls = [{"id": "a", "name": "Agent", "input": {"subagent_type": "sopa:reader"}}]
+        self.assertEqual(delegation(calls, [])[0]["status"], "unknown")
+        result = delegation(calls, [{"tool_use_id": "a", "is_error": True}])[0]
+        self.assertEqual(result["status"], "failed")
+        self.assertEqual(delegation(calls, [{"tool_use_id": "a"}])[0]["independence"], "unverified")
+
+    def test_desktop_requests_and_private_reasoning_are_not_visible_tool_outputs(self):
+        events = [{"type": "response_item", "payload": {"type": "function_call", "arguments": self.source}},
+                  {"type": "event_msg", "payload": {"type": "agent_reasoning", "text": self.source}},
+                  {"type": "response_item", "payload": {"type": "function_call_output", "output": "visible"}}]
+        self.assertEqual(codex_visible_outputs(events), ["visible"])
+
+    def test_wait_only_is_not_evidence_that_reviewers_were_spawned(self):
+        events = [{"type": "item.completed", "item": {"id": "w", "type": "collab_tool_call",
+                  "tool": "wait", "status": "completed", "receiver_thread_ids": []}}]
+        self.assertEqual(delegation([], [], events), [])
+
+    def test_raw_spawn_call_is_correlated_without_treating_quoted_tool_names_as_calls(self):
+        events = [{"type": "response_item", "payload": {"type": "function_call", "call_id": "s",
+                   "name": "collaboration.spawn_agent", "arguments": '{"task_name":"reader"}'}},
+                  {"type": "response_item", "payload": {"type": "function_call_output", "call_id": "s",
+                   "output": '{"agent_id":"a1"}'}}]
+        calls, results = codex_calls(events)
+        self.assertEqual(delegation(calls, results)[0]["status"], "returned")
+        self.assertEqual(calls[0]["input"]["task_name"], "reader")
+
+
+if __name__ == "__main__":
+    unittest.main()

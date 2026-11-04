@@ -10,7 +10,7 @@ from pathlib import Path, PurePosixPath
 
 from lib.common import ROOT, dump_json, sha256, skill_names, split_frontmatter
 
-_LINE_NUMBER = re.compile(r"^\s*\d+\t", re.MULTILINE)
+_LINE_NUMBER = re.compile(r"^[ \t]*\d+(?:\t|→ ?)", re.MULTILINE)
 _ARGUMENTS = re.compile(r"\n+ARGUMENTS: ")
 
 _LIMITS = (

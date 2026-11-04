@@ -40,7 +40,7 @@ def _runtime_snapshot(source, manifest, full):
             "text": path.read_text(),
         }
         for path in sorted(root.rglob("*"))
-        if path.is_file()
+        if path.is_file() and "__pycache__" not in path.parts and path.suffix != ".pyc"
     }
 
 

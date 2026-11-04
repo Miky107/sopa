@@ -92,6 +92,8 @@ def response_matches(record, item, condition, manifest):
         expected["runtime_sha256"] = manifest.get("runtime_sha256")
     if "runner_sha256" in manifest:
         expected["runner_sha256"] = manifest["runner_sha256"]
+    if "delegation_enabled" in manifest:
+        expected["delegation_enabled"] = manifest["delegation_enabled"]
     return not subject_error(record) and all(
         record.get(k) == v for k, v in expected.items()
     )

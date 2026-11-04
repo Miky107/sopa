@@ -87,6 +87,10 @@ def _row(out, key, name, item, manifest, configuration, totals):
         for c in CONDITIONS
     }
     row = {"key": key, "sopa_failures": [], "baseline_failures": [], "subjects": states}
+    row["observability"] = {c: {
+        "reviewer_invocations": subjects[c].get("reviewer_invocations"),
+        "source_coverage": subjects[c].get("source_coverage"),
+    } for c in CONDITIONS}
     if item is not None:
         row["count_checks"] = {
             c: count_checks(item, subjects[c]["response"])

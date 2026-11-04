@@ -24,6 +24,8 @@ from lib.evals.records import (
     valid_subject_pair,
 )
 from lib.evals.runtime import reuse_baseline, snapshot_cases, snapshot_run, stage_runtime
+from lib.exposure import codex_visible_outputs, delegation, snapshot, source_coverage
+from audit_claude_trace import audit as audit_claude
 
 
 def _run_jobs(jobs, workers, error_of):
@@ -56,7 +58,7 @@ def _target(out, section, category, key):
     return Path(out) / section / category / record_name(key)
 
 
-def _subject_fields(result, item, condition):
+def _subject_fields(result, item, condition, runtime=None):
     fields = {
         "response": result.get("result", ""),
         "cost_usd": result.get("total_cost_usd"),
@@ -71,7 +73,8 @@ def _subject_fields(result, item, condition):
         "stderr": result["_stderr"],
         "subtype": result.get("subtype"),
         "model_usage": result.get("modelUsage"),
-        **{k: result[k] for k in ("events", "exposure_method", "usage") if k in result},
+        **{k: result[k] for k in ("events", "exposure_method", "usage", "raw_stdout",
+                                  "protocol_errors", "timed_out", "wire_prompt") if k in result},
     }
     workspace_skills = result.get("_workspace_skills")
     if workspace_skills is not None:
@@ -84,6 +87,16 @@ def _subject_fields(result, item, condition):
     elif (condition == "sopa") != ("sopa" in result["_plugins"]):
         fields["error"] = f"wrong plugin set {result['_plugins']}"
     fields["exposure"] = reference_exposure(fields)
+    fields["reviewer_invocations"] = delegation(fields["tool_calls"], fields["tool_results"],
+                                                 fields.get("events", []))
+    if runtime is not None and condition == "sopa":
+        outputs = ([r.get("content", "") for r in fields["tool_results"] if not r.get("is_error")]
+                   + codex_visible_outputs(fields.get("events", [])))
+        sources = snapshot(runtime)
+        fields["source_coverage"] = source_coverage(outputs, sources)
+        if workspace_skills is None:
+            fields["skill_exposure"] = audit_claude(fields.get("events", []), sources,
+                                                    str(Path(runtime).resolve()), entry_skill(item))
     if isinstance(fields["response"], str):
         fields["count_checks"] = count_checks(item, fields["response"])
     return fields
@@ -104,7 +117,7 @@ def _subject_jobs(out, items, args, manifest, runtime):
             record = {
                 "key": item["key"],
                 "condition": condition,
-                "prompt": subject_prompt(item, condition),
+                "prompt": manifest["subject_prompts"][item["key"]][condition],
                 "model": args.model,
                 "client": args.client,
                 "budget_usd": args.budget,
@@ -112,6 +125,7 @@ def _subject_jobs(out, items, args, manifest, runtime):
                 "runtime_sha256": manifest["runtime_sha256"],
                 "runner_sha256": manifest.get("runner_sha256"),
                 "is_error": True,
+                "delegation_enabled": getattr(args, "allow_subagents", False),
                 **({"effort": args.effort} if args.effort else {}),
             }
             run = CLIENTS[args.client].run
@@ -121,7 +135,7 @@ def _subject_jobs(out, items, args, manifest, runtime):
                     target,
                     f"{condition} {item['key']}",
                     lambda r=record, c=condition, i=item: _subject_fields(
-                        run(r["prompt"], args, runtime if c == "sopa" else None), i, c
+                        run(r["prompt"], args, runtime if c == "sopa" else None), i, c, runtime
                     ),
                 )
             )
@@ -152,6 +166,7 @@ def _judge_fields(result):
         "stderr": result["_stderr"],
         **({"events": result["events"]} if "events" in result else {}),
         **({"usage": result["usage"]} if "usage" in result else {}),
+        **{k: result[k] for k in ("raw_stdout", "protocol_errors", "timed_out") if k in result},
         **(
             {}
             if result.get("subtype") == "success"
