@@ -96,5 +96,25 @@ reviews does not refresh the export: regenerate or verify that export against
 the changed source before updating this link. Older records without the source
 link remain pending until checked. Run
 `python <installed-skill>/scripts/check_handoff.py <case>/handoff.json`.
+
+When using this record for a capped UTF-8 text draft, add `length_limits` and
+use the measured counts, not the model's estimate. For a whole 200-word draft:
+
+```json
+{"length_limits": [{"unit": "words", "max": 200}]}
+```
+
+For separate fields in the same source, add `scope: "between"`, `start` and
+`end` containing exact, unique existing delimiters. `scope: "after"` counts
+everything after one unique `start`, including trailing notes. Missing,
+duplicated or reversed boundaries stay unverified and keep the handoff pending.
+Whole-source counts include headings; field delimiters themselves are excluded.
+Words are whitespace-separated tokens; `unit: "characters"` counts Unicode
+code points including whitespace. Use the venue's counting rules when different;
+these conventions cannot certify an unknown portal counter. This reads source
+text only, not Word/PDF internals or rendered pages. Do not add checker markup to
+the clean document merely to create delimiters. Every count uses the current
+draft bytes and remains subject to the draft's hash and review checks.
+
 The checker detects stale/incomplete declarations; it does not authenticate the
 record, evaluate writing, perform a render or certify factual correctness.

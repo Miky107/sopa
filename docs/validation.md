@@ -1,9 +1,28 @@
 # Validation record
 
-Latest review: **0.4.38**, 3 November 2026. Earlier sections are historical
+Latest review: **0.4.39**, 4 November 2026. Earlier sections are historical
 snapshots, not claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 review areas, completed observations and outstanding acceptance concerns.
+
+## 0.4.39 measured source limits in handoffs
+
+The optional handoff checker accepts declared `length_limits` for its current
+UTF-8 draft. It measures the whole source, a uniquely delimited field, or the
+text after a unique delimiter. Over-limit and ambiguous fields keep delivery
+pending even when all review declarations say passed. Word and character units
+are explicit; this does not parse Word/PDF internals or reproduce unknown portal
+counting rules. Missing Python still requires a host-supported counting method;
+this helper is not an automatically installed enforcement hook.
+
+The [CLI smoke record](../evals/results/handoff-length-smoke.json) uses a retained
+synthetic response: the 120-word summary fails its 115-word cap and the 45-word
+explanation passes separately. The test review declarations are synthetic inputs,
+not completed editorial reviews. Regression checks also refresh draft hashes and
+reviews after an over-limit edit, retain Unicode whitespace in character counts,
+and reject ambiguous boundaries and malformed declarations. Local validation:
+102 tests, package checks and standalone archives. This adds detection to actual
+case handoffs; it does not establish model adoption or improve prose by itself.
 
 ## 0.4.38 source selection and reflection attribution
 

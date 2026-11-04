@@ -2,6 +2,7 @@
 
 import support  # noqa: F401
 import importlib.util
+import hashlib
 import json
 
 from support import ROOT, TempDirTestCase
@@ -32,6 +33,38 @@ class HelperTests(TempDirTestCase):
         result = handoff.evaluate(record, {"draft": "changed"})
         self.assertEqual(result["status"], "pending")
         self.assertTrue(any("current draft" in issue for issue in result["issues"]))
+
+    def test_file_handoff_checks_each_cap_even_after_reviews_are_refreshed(self):
+        source = self.tmp / "draft.md"
+        record_path = self.tmp / "handoff.json"
+        record = self.record()
+        record["length_limits"] = [
+            {"unit": "words", "max": 2, "scope": "between", "start": "<body>", "end": "</body>"},
+            {"unit": "characters", "max": 2, "scope": "after", "start": "<note>"}]
+        def write(text):
+            source.write_text(text, encoding="utf-8")
+            digest = hashlib.sha256(source.read_bytes()).hexdigest()
+            record["draft"]["sha256"] = digest
+            for check in record["checks"].values():
+                check["sha256"] = digest
+            record_path.write_text(json.dumps(record))
+            return handoff.inspect_record(record_path)
+        self.assertEqual(write("<body>one two</body><note>sí")["status"], "ready_for_author_review")
+        report = write("<body>one two three</body><note>sí ")
+        self.assertEqual(report["status"], "pending")
+        self.assertEqual([c["count"] for c in report["length_checks"]], [3, 3])
+        self.assertEqual([c["status"] for c in report["length_checks"]], ["fail", "fail"])
+        self.assertEqual(write("<body>one</body><body>two</body><note>sí")["length_checks"][0]
+                         ["status"], "unverified")
+        self.assertEqual(handoff.evaluate(record, {"draft": record["draft"]["sha256"]})
+                         ["status"], "pending")
+
+    def test_malformed_length_declarations_cannot_pass(self):
+        for limits in ({}, [{"max": True, "unit": "words"}], [{"max": -1, "unit": "words"}],
+                       [{"max": 3, "unit": "tokens"}],
+                       [{"max": 3, "unit": "words", "scope": "after", "start": ""}]):
+            with self.subTest(limits=limits), self.assertRaises(ValueError):
+                handoff.measure_limits(limits, "text")
 
     def test_mandatory_independence_requires_delegated_mode_and_identifier(self):
         record = self.record()

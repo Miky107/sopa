@@ -1,0 +1,39 @@
+{
+  "scope": "Mechanical CLI smoke test against a retained synthetic response; passed review declarations are test inputs, not claims that editorial reviews succeeded.",
+  "exit_code": 1,
+  "report": {
+    "status": "pending",
+    "issues": [
+      "length limit 1: fail"
+    ],
+    "review_modes": {
+      "audience": "self",
+      "evidence": "self"
+    },
+    "length_checks": [
+      {
+        "limit": {
+          "unit": "words",
+          "scope": "between",
+          "start": "**Summary**",
+          "end": "**Explanation**",
+          "max": 115
+        },
+        "count": 120,
+        "status": "fail"
+      },
+      {
+        "limit": {
+          "unit": "words",
+          "scope": "after",
+          "start": "**Explanation**",
+          "max": 45
+        },
+        "count": 45,
+        "status": "pass"
+      }
+    ],
+    "limits": "Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification."
+  },
+  "limits": "Counts source text only and does not verify the declarations, portal rules, meaning or export."
+}

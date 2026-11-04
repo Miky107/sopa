@@ -99,6 +99,14 @@ The 45-word explanation met its own limit. The harness now supports a final-fiel
 boundaries remain unverified rather than guessed. This improves detection, not
 the model's adherence to caps. These failures remain unresolved behavior.
 
+The optional handoff checker now measures declared source-length limits as
+well as hashes and review status. A
+[real CLI check](../evals/results/handoff-length-smoke.json) kept a retained
+120-word response pending under its 115-word cap despite passed test review
+declarations, while separately passing its explanation. This closes a mechanical
+handoff gap when the helper is invoked with the actual caps. It does not prove
+that every model invokes it or declares the right venue convention.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

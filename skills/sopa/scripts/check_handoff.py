@@ -13,7 +13,39 @@ CHECKS = ("purpose", "audience", "evidence", "meaning", "requirements")
 REVIEWER_CHECKS = ("audience", "evidence")
 
 
-def evaluate(record, current_hashes):
+def measure_limits(limits, text):
+    """Count explicitly scoped UTF-8 source text, without guessing field boundaries."""
+    if not isinstance(limits, list):
+        raise ValueError("length_limits must be a list")
+    readings = []
+    for limit in limits:
+        if not isinstance(limit, dict) or type(limit.get("max")) is not int or limit["max"] < 0:
+            raise ValueError("Each length limit needs a nonnegative integer max")
+        unit, scope = limit.get("unit"), limit.get("scope", "whole")
+        if unit not in ("words", "characters") or scope not in ("whole", "between", "after"):
+            raise ValueError("Unsupported length unit or scope")
+        selected = text
+        if scope != "whole":
+            start, end = limit.get("start"), limit.get("end")
+            if not isinstance(start, str) or not start:
+                raise ValueError("A field limit needs a nonempty start delimiter")
+            if scope == "between" and (not isinstance(end, str) or not end):
+                raise ValueError("A between-field limit needs a nonempty end delimiter")
+            if text.count(start) != 1 or (scope == "between" and (
+                    text.count(end) != 1 or text.index(start) >= text.index(end))):
+                selected = None
+            else:
+                selected = text.split(start, 1)[1]
+                if scope == "between":
+                    selected = selected.split(end, 1)[0]
+        count = None if selected is None else len(selected.split()) if unit == "words" else len(selected)
+        readings.append({"limit": limit, "count": count,
+                         "status": "unverified" if count is None else
+                         "pass" if count <= limit["max"] else "fail"})
+    return readings
+
+
+def evaluate(record, current_hashes, length_checks=None):
     issues = []
     if not isinstance(record, dict):
         return {"status": "pending", "issues": ["Expected a handoff object"]}
@@ -65,9 +97,17 @@ def evaluate(record, current_hashes):
     blockers = record.get("blockers")
     if not isinstance(blockers, list) or blockers:
         issues.append("Material blockers are unresolved or not recorded")
+    limits = record.get("length_limits", [])
+    if not isinstance(limits, list) or (limits and (
+            length_checks is None or len(length_checks) != len(limits))):
+        issues.append("Declared length limits have not been measured")
+    for index, reading in enumerate(length_checks or []):
+        if reading.get("status") != "pass":
+            issues.append(f"length limit {index + 1}: {reading.get('status', 'unverified')}")
     return {"status": "pending" if issues else "ready_for_author_review",
             "issues": issues, "review_modes": modes,
-            "limits": "Declared scope/hash consistency only; no prose, fact, renderer or agent-identity certification."}
+            "length_checks": length_checks or [],
+            "limits": "Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification."}
 
 
 def inspect_record(path):
@@ -76,7 +116,7 @@ def inspect_record(path):
     record = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(record, dict):
         return evaluate(record, {})
-    hashes = {}
+    hashes, draft_bytes = {}, None
     for scope in ("draft", "artifact"):
         if scope not in record:
             continue
@@ -87,8 +127,17 @@ def inspect_record(path):
         target = (root / relative).resolve()
         if relative.is_absolute() or not target.is_relative_to(root):
             raise ValueError("Declared files must remain inside the handoff folder")
-        hashes[scope] = hashlib.sha256(target.read_bytes()).hexdigest()
-    return evaluate(record, hashes)
+        contents = target.read_bytes()
+        hashes[scope] = hashlib.sha256(contents).hexdigest()
+        if scope == "draft":
+            draft_bytes = contents
+    length_checks = None
+    if "length_limits" in record:
+        limits = record["length_limits"]
+        if limits and draft_bytes is None:
+            raise ValueError("Length checks require a declared UTF-8 draft")
+        length_checks = measure_limits(limits, draft_bytes.decode("utf-8") if limits else "")
+    return evaluate(record, hashes, length_checks)
 
 
 def main():
