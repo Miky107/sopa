@@ -13,7 +13,7 @@ coverage do not close those failures.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.48 enabled in Codex; all 365 tracked release files matched; CI 41797560019 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
+| Portable Claude and Codex installation | 0.4.49 enabled in Codex; all 375 tracked release files matched; CI 41800420053 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
 | Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | 0.4.46 private complete-letter run retained supported feedback evidence and two observed reviewers assessed it; repetition, length and author preference remain unresolved; the user's reported newer trajectory is still unidentified |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
@@ -27,6 +27,11 @@ coverage do not close those failures.
 | Clean release and privacy | Signed conventional commits; synthetic public fixtures | Keep personal trajectories external; validate final release and document limits |
 
 ## Observed behavior and limits
+
+Installed release `50c32ec434a1c9685824170a0553ac220f5937a8` was checked
+against every tracked file, with zero mismatches. The installed text-only
+checker measured 187 words against 180 and exited 1. This validates the installed
+helper, not a new desktop writing trajectory.
 
 The [direct text-limit check](../evals/results/direct-text-limits-0449.json)
 exercises 0.4.49 against the retained Stop-probe responses. The new optional
