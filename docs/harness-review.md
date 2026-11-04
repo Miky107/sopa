@@ -54,6 +54,23 @@ provider-code audit is claimed. Documentation and installed capabilities can dri
   events, timeouts and nonzero exits retain raw/partial traces as failures,
   without retries or provider substitution.
 
+## Reviewer continuation tooling
+
+Rechecked on 4 November 2026: the official
+[Claude continuation contract](https://code.claude.com/docs/en/sub-agents#resume-subagents)
+says a new agent invocation creates a new instance. Resuming a custom subagent
+uses `SendMessage` addressed to its returned ID or name and retains its history.
+The tool does not require agent teams. These are host semantics, not a guarantee
+that the coordinator actually resumes the right reviewer.
+
+The isolated Claude evaluator exposed `Agent` but omitted `SendMessage` even
+when `--allow-subagents` was set. That configuration allowed launching reviewers
+without the documented continuation mechanism. The opt-in now exposes both;
+default microbenchmarks expose neither. No host configuration or permission mode
+is changed. Earlier traces remain valid observations of their restricted tool
+set, but cannot establish that the model declined an available continuation.
+A new reviewer must still receive sufficient evidence when reuse is unavailable.
+
 ## Observability and limits
 
 Claude can return an asynchronous launch receipt before a reviewer finishes.

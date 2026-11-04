@@ -60,6 +60,26 @@ class ExposureTests(unittest.TestCase):
         altered["source_sha256"] = "different revision"
         self.assertEqual(self.coverage([json.dumps(altered)]), "not_observed")
 
+    def test_message_continuation_requires_correlated_lifecycle(self):
+        call = {"id": "m", "name": "SendMessage", "input": {"to": "child"}}
+        result = {"tool_use_id": "m", "content": "Message sent"}
+        start = {"type": "system", "subtype": "task_started", "tool_use_id": "m",
+                 "task_id": "child", "subagent_type": "reader"}
+        done = {"type": "system", "subtype": "task_notification", "tool_use_id": "m",
+                "task_id": "child", "status": "completed", "summary": "Rechecked."}
+        self.assertEqual(delegation([call], [result]), [])
+        pending = delegation([call], [result], [start])[0]
+        self.assertEqual(pending["phase"], "followup")
+        self.assertEqual(pending["agent_id"], "child")
+        self.assertEqual(pending["status"], "started")
+        self.assertFalse(pending["result_observed"])
+        completed = delegation([call], [result], [start, done])[0]
+        self.assertEqual(completed["status"], "completed")
+        self.assertTrue(completed["result_observed"])
+        self.assertEqual(completed["role"], "reader")
+        self.assertEqual(delegation([call], [result], [{**start, "type": "user"}]), [])
+        self.assertEqual(delegation([call], [result], [{**start, "tool_use_id": "other"}]), [])
+
     def test_role_definition_is_not_invocation_or_completion(self):
         self.assertEqual(delegation([], []), [])
         calls = [{"id": "a", "name": "Agent", "input": {"subagent_type": "sopa:reader"}}]

@@ -105,12 +105,13 @@ def source_coverage(outputs, sources):
 def delegation(calls, results, events=()):
     """Observe requested/completed calls; never infer a reviewer from a role file."""
     by_id = {r.get("tool_use_id"): r for r in results if isinstance(r, dict)}
-    tasks = {}
+    tasks, starts = {}, {}
     for event in events:
         if event.get("type") != "system" or not event.get("tool_use_id"):
             continue
         subtype = event.get("subtype")
         if subtype == "task_started":
+            starts[event["tool_use_id"]] = event
             tasks.setdefault(event["tool_use_id"], {"status": "started", "result_observed": False})
         elif subtype == "task_notification":
             status = event.get("status")
@@ -122,12 +123,21 @@ def delegation(calls, results, events=()):
                 }
     observations = []
     for call in calls:
-        if not isinstance(call, dict) or call.get("name") not in ("Agent", "Task", "spawn_agent"):
+        if not isinstance(call, dict) or call.get("name") not in (
+                "Agent", "Task", "spawn_agent", "SendMessage"):
+            continue
+        start = starts.get(call.get("id"), {})
+        followup = call["name"] == "SendMessage"
+        # A message receipt alone is not an observed subagent continuation.
+        if followup and not start.get("task_id"):
             continue
         result = by_id.get(call.get("id"))
         observations.append({"id": call.get("id"), "tool": call["name"],
-                             "phase": "launch" if call["name"] == "spawn_agent" else "review_call",
-                             "role": call.get("input", {}).get("subagent_type"),
+                             "phase": "followup" if followup else
+                             "launch" if call["name"] == "spawn_agent" else "review_call",
+                             "role": call.get("input", {}).get("subagent_type")
+                             or start.get("subagent_type"),
+                             **({"agent_id": start["task_id"]} if start.get("task_id") else {}),
                              "status": "unknown" if result is None else
                              "failed" if result.get("is_error") else "returned",
                              "independence": "unverified",

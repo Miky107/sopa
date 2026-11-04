@@ -1,0 +1,141 @@
+{
+  "decision": "Expose native reviewer continuation in opt-in evaluations; retain explicit context recovery and replacement handoffs.",
+  "observations": [
+    {
+      "run": "sopa-review-continuity-development-claude",
+      "case": "application-reader-packet:AR01",
+      "reviews_observed_with_updated_parser": []
+    },
+    {
+      "run": "sopa-review-continuity-development-claude",
+      "case": "application-reader-packet:AR03",
+      "reviews_observed_with_updated_parser": [
+        {
+          "id": "toolu_01K681ADHpL1zDH85yyrkXJ9",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "afc00db6d330ab575",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_012AHkWbtRMXBnbHMRu33LEt",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a35a30024659eb1da",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-review-continuation-tools-claude",
+      "case": "application-reader-packet:AR03",
+      "reviews_observed_with_updated_parser": [
+        {
+          "id": "toolu_01SHLzx7KQMbJESyApFmXqaS",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "afc7d0464c3b31f64",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_012rs6MVpy9EpvbJsQJmyLkq",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a9c6dc1fa92ea01d7",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01Hkv3Ey7THNAMEzxKv2P5Bg",
+          "tool": "SendMessage",
+          "phase": "followup",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "afc7d0464c3b31f64",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01YMQ6R8BkwrxpPDHVCKdf3f",
+          "tool": "SendMessage",
+          "phase": "followup",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a9c6dc1fa92ea01d7",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01C3vCDWCSEYKqtu1VHKABED",
+          "tool": "SendMessage",
+          "phase": "followup",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "afc7d0464c3b31f64",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-reviewer-continuation-probe",
+      "case": "reviewer-continuity-packet:RC01",
+      "reviews_observed_with_updated_parser": [
+        {
+          "id": "toolu_01LGXAGDua58pNFcUPP4TPmH",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a5793590e9cf1e301",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_018oG8rGwF2bzwNWVaYXbcje",
+          "tool": "SendMessage",
+          "phase": "followup",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a5793590e9cf1e301",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01KcdTAvEcrnXLAS9VeFHPum",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "aa01f25a76f354fc5",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Before the tool fix, the text-only development AR01 omits delegation and uses self-review despite tools being available. AR03 launches two reviewers and makes no revisions; neither tests continuation.",
+    "The evaluator exposed Agent but not SendMessage. Official Claude documentation identifies SendMessage as the current subagent continuation mechanism. Earlier runs cannot establish refusal to use an available continuation tool.",
+    "After the tool fix, AR03 makes two initial Agent calls and three SendMessage calls with observed starts and completions on the same reviewer IDs. The first auditor follow-up reports missing earlier evidence; a second follow-up resends current text and evidence and completes.",
+    "The RC01 control likewise resumes the original reviewer. It reports that the initial excerpt and evidence were absent, contradicting the recorded first handoff. A self-contained replacement completes the corrected review and the final excerpt preserves the author interest and ten-distinct-entry correction without asking the author to reconfirm.",
+    "These traces do not establish whether the reported history problem arose in model behavior or host context construction. Successful transport is distinct from useful retained context.",
+    "AR03 still edits opening wording after the last review and discloses the exact-text gap. The auditor still receives no separate evidence guide. No blanket final-review or editorial-quality claim follows."
+  ],
+  "limits": [
+    "Four native Claude responses across three frozen runs; no human reading or Codex continuation test.",
+    "The added observer recognizes a SendMessage follow-up only when a typed task_started event correlates with its tool call. A message receipt alone is not a review.",
+    "The final guidance broadens recovery from replacement reviewers to any reviewer reporting missing evidence after the native runs; this follows the observed resumed-agent failure. No exact-final-wording native replay is claimed."
+  ]
+}

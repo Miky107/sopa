@@ -248,7 +248,7 @@ class Client:
 def _claude_subject(prompt, args, runtime):
     tools = "Read,Glob,Grep" + (",Skill" if runtime else "")
     if getattr(args, "allow_subagents", False):
-        tools += ",Agent"
+        tools += ",Agent,SendMessage"
     wire_prompt = prompt
     if runtime:
         first, task = prompt.split("\n", 1)

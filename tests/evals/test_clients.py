@@ -52,6 +52,20 @@ class ClientTests(unittest.TestCase):
             if allowance:
                 self.assertEqual(command[command.index("--allowedTools") + 1], rules)
 
+    def test_claude_delegation_exposes_launch_and_continuation_together(self):
+        for enabled in (False, True):
+            for runtime in (None, ROOT):
+                args = SimpleNamespace(model="test", budget=1, effort=None,
+                                       allow_subagents=enabled)
+                with patch.object(evals_clients, "claude", return_value={}) as provider:
+                    evals_clients._claude_subject("/sopa:sopa\nTask", args, runtime)
+                exposed = set(provider.call_args.kwargs["tools"].split(","))
+                self.assertEqual("Agent" in exposed, enabled)
+                self.assertEqual("SendMessage" in exposed, enabled)
+                self.assertEqual("Skill" in exposed, runtime is not None)
+                self.assertNotIn("Bash", exposed)
+                self.assertNotIn("allowed_tools", provider.call_args.kwargs)
+
     def test_claude_text_error_message_retains_raw_stream(self):
         process = completed({"type": "error", "message": "request unavailable"}, returncode=1)
         with patch.object(evals_clients.subprocess, "run", return_value=process):

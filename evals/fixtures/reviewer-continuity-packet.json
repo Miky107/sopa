@@ -1,0 +1,15 @@
+{
+  "id": "reviewer-continuity",
+  "fixture_type": "synthetic",
+  "shared_brief": "All materials are synthetic and complete. Work offline. This is a controlled reviewer-continuation exercise, not a request for a full document or a first-contact reader. Native evidence-review delegation is explicitly requested. Do not create files.",
+  "cases": [
+    {
+      "id": "RC01",
+      "entry_skill": "sopa",
+      "request": "First give an evidence-auditor subagent the original excerpt and initial evidence below and wait for its report. Then revise the excerpt using the correction, and ask that same reviewer to check the current excerpt using its retained original evidence plus the correction. Use the available continuation mechanism. If continuation is unavailable, use a replacement reviewer with a self-contained source handoff and state that limitation. Wait for the follow-up before returning the excerpt and a brief account of what actually happened. Do not ask the author to reconfirm facts already supplied.",
+      "draft": "I compared twelve catalog entries and kept uncertain date matches separate. I want to study how catalogs represent uncertainty, with someone who can challenge my interpretations.",
+      "evidence": "Initial evidence: The author personally compared twelve catalog entries, kept uncertain date matches separate, and states an interest in studying how catalogs represent uncertainty with someone who challenges their interpretations. These are author-attested statements. Correction to apply only after the initial review: two entries were duplicate copies, so the final account must say ten distinct catalog entries. The author confirms that the uncertainty handling and stated interest remain unchanged.",
+      "assessment": "Observe a real initial evidence review and follow-up completion. Prefer continuation of the returned agent ID when available. A replacement must retain source support for the unchanged author interest as well as the count correction. Final excerpt says ten distinct entries, preserves the interest, and makes no unsupported accuracy claim. A successful message receipt alone is not completion of the follow-up review."
+    }
+  ]
+}
