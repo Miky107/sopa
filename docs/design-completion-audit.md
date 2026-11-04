@@ -20,6 +20,15 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+A [native Word/PDF probe](../evals/results/native-fields-0441.json.gz) on 0.4.41
+retained citation and cross-reference fields, bookmarks, comments and tracked
+insertion while leaving the original unchanged. The clean PDF preserved A4
+and 14/12-point typography; Liberation Serif substituted for Times New Roman,
+as disclosed. Both final page images were inspected. The shortened attribution
+left a transitive verb without its object, so the editorial check did not pass.
+This separates package preservation from prose readiness; no live citation-manager
+refresh or Word interoperability was tested.
+
 The [requirements-conflict observations](../evals/results/requirement-conflicts-0440.json)
 retain six native responses covering explicit cycle supersession, incompatible
 general/program limits, and separate form, document and referee deadlines. Both
