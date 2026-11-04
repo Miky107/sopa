@@ -1626,3 +1626,7 @@ count. Adjacent markers still select an empty field, and a space still counts
 against a character cap. Two regression tests bring the suite to 113 passing
 tests. The synthetic passed-review declarations isolate mechanical consistency;
 this is not evidence of prose quality, real reviews or automatic helper use.
+
+Release `ee60164` passed CI `41789914758`, 113 tests, package validation and
+three archive builds. Codex marketplace upgrade and plugin add installed
+0.4.44; all 349 tracked release files matched its installed cache.
