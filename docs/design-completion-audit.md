@@ -15,7 +15,7 @@ coverage do not close those failures.
 | --- | --- | --- |
 | Portable Claude and Codex installation | 0.4.60 enabled in Codex; all 503 files from release 25cab6c matched; CI 41841472708 passed. Separate extracted-ZIP native checks are recorded below | Revalidate after the next runtime release; installation is not a new execution of an earlier application chat |
 | Actual reference exposure and reviewers | Native Claude calls and Codex desktop lifecycles; the 0.4.60 file workflow exposes the exact final draft to both returning reviewers and the full source to the auditor | Initial handoff/context isolation and exact-final-text exposure in other inline-chat runs remain unverified; CLI omissions are not evidence that reviewers did not run |
-| Reader context and worthwhile openings | The 0.4.60 private diagnostic restores a supported feedback opening and meets its diagnostic cap; a synthetic complete statement resolves supplied reading friction | The private diagnostic leaves one reading obstacle unchanged. The author rejects both candidate openings and requests a situation-first narrative; a replacement remains pending. This diagnostic is separate from the original chat's 0.4.34 execution |
+| Reader context and worthwhile openings | The 0.4.60 private diagnostic restores a feedback episode from supplied drafts and meets its diagnostic cap; a synthetic complete statement resolves supplied reading friction | The private diagnostic leaves one reading obstacle unchanged. The author rejects both candidate openings and requests a situation-first narrative; a replacement remains pending. This diagnostic is separate from the original chat's 0.4.34 execution |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
 | Applications, proposals, CVs, recommendations | Shared profiles, native recommendation-role checks and distinct-statement responses | External submission and confidential recommendation access are not exercised |
 | Papers, essays, creative and long-form writing | Genre guidance, fiction cases, synthesis, and a four-turn 9,352-word report review with scoped repair | Six-chapter consistency observed on one English report; compaction, other long genres and human reading benefit remain unverified |
@@ -34,10 +34,13 @@ confirmed it enabled, and all 503 tracked files from release `25cab6c` matched.
 Read the following results within their recorded task and client scope:
 
 - [Private opening diagnostic](../evals/results/private-application-0460-summary.json):
-  392 words under a diagnostic 430-word cap, two completed reviewers, supported
-  opening, one unresolved reading-cost finding. Subsequent author feedback
+  392 words under a diagnostic 430-word cap, two completed reviewers, an
+  opening consistent with supplied drafts, one unresolved reading-cost finding.
+  Later source research does not independently establish the mentor episode;
+  repeated generated drafts cannot corroborate themselves. Subsequent author feedback
   rejects both offered openings and asks for a story-like situation before
-  introducing the applicant. No accepted replacement exists yet.
+  introducing the applicant. A situation-first candidate grounded in a
+  contemporaneous proposal has been offered; acceptance remains pending.
 - [File-based final review](../evals/results/file-review-codex-0460-assessment.json):
   both returning reviewers demonstrably read the final file. The task explicitly
   requested that workflow; automatic adoption in inline delivery is unproven.

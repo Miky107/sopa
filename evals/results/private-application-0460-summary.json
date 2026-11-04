@@ -10,7 +10,7 @@
   "completed_reviewers": 2,
   "exact_final_text_observed_by_both": "unverified",
   "findings": [
-    "The diagnostic restores an author-supported response-to-feedback episode absent from the older revision. Its first paragraph explains the tool function and the change before expanding the research direction.",
+    "The diagnostic restores a response-to-feedback episode present in supplied letter drafts. Its first paragraph explains the tool function and the change before expanding the research direction. This records source consistency, not independent confirmation of the episode; see later provenance correction.",
     "The first-contact reader identifies a concrete problem and applicant-specific judgment, but reports rereading a technical separation whose exact mechanism remains unclear. The parent discloses that friction without revising the passage.",
     "The evidence auditor accepts attribution, prospective aims and historical source scope. Parent and child summaries are model judgments, not external verification of the underlying claims.",
     "The complete candidate is shorter than the earlier 567-word diagnostic, but this run explicitly asks for a 430-word maximum. Do not attribute the difference causally to the runtime version.",
@@ -20,7 +20,8 @@
     "date": "2026-11-04",
     "response": "The author rejected both candidate opening types and requested a story-like opening that does not introduce the applicant initially.",
     "scope": "Preference for this document, not a universal application formula or a human-reader study.",
-    "next_step": "Develop a situation-first opening from attested events. A question requesting a concrete remembered moment is pending; no scene or dialogue may be invented."
+    "next_step": "The author could not recall a concrete moment and authorized searching their Drive and related chats. A contemporaneous proposal supports a recurring workflow difficulty and an earlier self-use prototype. A situation-first opening based on those records was proposed; author acceptance remains pending.",
+    "provenance_correction": "The earlier diagnostic treated an episode in supplied letter drafts as author-supported. Repetition across drafts is not independent attestation, and an assistant-generated account cannot confirm itself. The searched records do not establish a specific mentor conversation; absence of that confirmation is not evidence that none occurred."
   },
   "limits": [
     "One private offline diagnostic, not a new writing turn in the original application chat.",
