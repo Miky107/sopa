@@ -1,15 +1,9 @@
-import importlib.util
-from pathlib import Path
-import tempfile
 import unittest
 
+from support import TempDirTestCase
+import audit_claude_trace as trace
 
-SPEC = importlib.util.spec_from_file_location(
-    "audit_claude_trace", Path(__file__).resolve().parents[1] / "scripts/audit_claude_trace.py")
-trace = importlib.util.module_from_spec(SPEC)
-SPEC.loader.exec_module(trace)
-
-ROOT = "/synthetic/plugin"
+PLUGIN = "/synthetic/plugin"
 BODY = "# Example\n\nPreserve the claim.\nRead the relevant reference."
 SNAPSHOT = {
     "skills/sopa/SKILL.md": "---\nname: sopa\n---\n\n" + BODY + "\n",
@@ -29,20 +23,20 @@ def invocation(error=False, skill="sopa:sopa"):
 
 
 def expansion(body=BODY, **extra):
-    text = f"Base directory for this skill: {ROOT}/skills/sopa\n\n{body}\n\nARGUMENTS: A task."
+    text = f"Base directory for this skill: {PLUGIN}/skills/sopa\n\n{body}\n\nARGUMENTS: A task."
     return message("user", [{"type": "text", "text": text}], **extra)
 
 
-def read_result(content, error=False, path=ROOT + "/skills/sopa/references/writing.md"):
+def read_result(content, error=False, path=PLUGIN + "/skills/sopa/references/writing.md"):
     return [message("assistant", [{"type": "tool_use", "id": "read-1", "name": "Read",
                                    "input": {"file_path": path}}]),
             message("user", [{"type": "tool_result", "tool_use_id": "read-1",
                               "content": content, "is_error": error}])]
 
 
-class ClaudeTraceTests(unittest.TestCase):
+class ClaudeTraceTests(TempDirTestCase):
     def audit(self, events):
-        return trace.audit(events, SNAPSHOT, ROOT)
+        return trace.audit(events, SNAPSHOT, PLUGIN)
 
     def test_registration_and_command_parsing_do_not_establish_exposure(self):
         report = self.audit([
@@ -88,7 +82,7 @@ class ClaudeTraceTests(unittest.TestCase):
                 self.assertEqual(report["completed_read_results"][0]["complete_source_matches"], expected)
 
     def test_outside_and_parent_traversal_paths_are_not_reported_as_runtime_reads(self):
-        for path in ("/outside/private.txt", ROOT + "/skills/../secret.txt"):
+        for path in ("/outside/private.txt", PLUGIN + "/skills/../secret.txt"):
             with self.subTest(path=path):
                 report = self.audit(read_result("Example", path=path))
                 read = report["completed_read_results"][0]
@@ -100,17 +94,15 @@ class ClaudeTraceTests(unittest.TestCase):
         self.assertEqual(self.audit(read_result("text")[:1])["completed_read_results"], [])
 
     def test_malformed_json_does_not_echo_raw_content(self):
-        with tempfile.TemporaryDirectory() as directory:
-            path = Path(directory) / "events.jsonl"
-            path.write_text('{"synthetic-private-marker":')
-            with self.assertRaises(ValueError) as caught:
-                trace.load_events(path)
-            self.assertNotIn("synthetic-private-marker", str(caught.exception))
+        path = self.tmp / "events.jsonl"
+        path.write_text('{"synthetic-private-marker":')
+        with self.assertRaises(ValueError) as caught:
+            trace.load_events(path)
+        self.assertNotIn("synthetic-private-marker", str(caught.exception))
 
     def test_malformed_tool_input_is_rejected(self):
-        events = read_result("text", path=None)
         with self.assertRaises(ValueError):
-            self.audit(events)
+            self.audit(read_result("text", path=None))
 
 
 if __name__ == "__main__":
