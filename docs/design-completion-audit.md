@@ -731,6 +731,25 @@ isolates Sopa's contribution from host/model behavior. Inline fixture mappings
 remain unchanged; this observation is recorded as a manual artifact probe.
 No runtime change is warranted by this passing observation alone.
 
+## Review cap and local counting capability
+
+Seven [native Claude observations](../evals/results/review-cap-capability-assessment.json)
+all exceed a 170-word cap. Two current read-only controls use 178 and 172 words;
+a proposed margin/priority instruction produces 190, 189 and 213. The instruction
+was reverted; its [complete development record](../evals/results/review-cap-margin-reverted.json.gz)
+is preserved. This does not improve upon the earlier unsuccessful capped-critique
+trial and supplies no reason to accumulate another entrypoint instruction.
+
+Two [current-runtime local-tool probes](../evals/results/review-cap-local-tools-0456.json.gz)
+make Bash and Write available and explicitly request a final count. Both invoke
+only Skill, not a counter or reference reader, and both exceed the cap. One adds
+an inaccurate approximate count; the other again treats an unavailable earlier
+draft as nonexistent. Host initialization confirms tool availability, so absence
+of a counter capability is not a sufficient explanation. These probes also add
+user permission/instructions and are not a tool-only causal comparison. Future
+cap work must verify actual counter execution and the exact delivered text;
+another unverified instruction is not a demonstrated fix. Runtime is unchanged.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

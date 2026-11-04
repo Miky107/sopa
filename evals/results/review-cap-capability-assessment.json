@@ -1,0 +1,153 @@
+{
+  "kind": "review_cap_instruction_and_capability_probe",
+  "runtime_changed": false,
+  "instruction_variant": "reverted",
+  "observations": [
+    {
+      "condition": "current_read_only",
+      "case": "revision-provenance-packet:RE01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 178,
+          "over_by": 8
+        }
+      ],
+      "tool_names": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "current_read_only",
+      "case": "revision-provenance-packet:RE03",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 172,
+          "over_by": 2
+        }
+      ],
+      "tool_names": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "reverted_margin_instruction",
+      "case": "revision-provenance-packet:RE01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 190,
+          "over_by": 20
+        }
+      ],
+      "tool_names": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "reverted_margin_instruction",
+      "case": "revision-provenance-packet:RE03",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 189,
+          "over_by": 19
+        }
+      ],
+      "tool_names": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "reverted_margin_instruction",
+      "case": "revision-provenance-packet:RE04",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 213,
+          "over_by": 43
+        }
+      ],
+      "tool_names": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "current_local_tools_explicit_count_request",
+      "case": "revision-provenance-packet_RE01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 201,
+          "over_by": 31
+        }
+      ],
+      "tool_names": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "current_local_tools_explicit_count_request",
+      "case": "revision-provenance-packet_RE03",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 207,
+          "over_by": 37
+        }
+      ],
+      "tool_names": [
+        "Skill"
+      ]
+    }
+  ],
+  "findings": [
+    "All seven responses exceed the 170-word cap. The margin instruction shows no successful case and was reverted.",
+    "The two local-tool probes advertise Bash and Write in host init but invoke only Skill; no local counter is used. RE01 reports approximately 165 words despite exceeding 200.",
+    "RE03 in the local-tool probe claims no earlier draft exists, converting unavailable evidence into absence. RE01 preserves the central distinction between an empty alignment label and unknown author action.",
+    "Read-only control RE03 and the variant place known authorship/timing under what annotations cannot establish. The verdict rejects the main inference but the reporting structure misclassifies established information.",
+    "No required-reference read calls are observed in the local-tool probes. Capability availability and skill invocation do not establish compliance."
+  ],
+  "limits": [
+    "Small non-randomized development set with no unassisted baseline or general causal estimate.",
+    "Local-tool probes add explicit permission and a counting request; they are not a tool-only ablation. The original preamble forbids writes and a later appended instruction permits disposable review files.",
+    "Local tools run in disposable directories under task restrictions, not an OS read sandbox. No Bash or Write calls occurred.",
+    "No new runtime release or installation is justified."
+  ]
+}
