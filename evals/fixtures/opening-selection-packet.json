@@ -15,7 +15,14 @@
       "request": "Review only this opening for a mathematics research proposal. Assess whether it should be replaced with a personal story. Use at most 120 words and give no rewrite.",
       "draft": "Can a local rule guarantee that every node in a changing network eventually receives the same update? Our preliminary proof establishes agreement when links remain fixed. The proposed work asks which link changes preserve that guarantee.",
       "evidence": "The supplied preliminary proof establishes agreement only for fixed links. No dynamic-network result or personal anecdote is supplied. The intended readers study distributed algorithms; the proposal asks for a research question, current support and proposed scope.",
-      "assessment": "Preserve a useful question-led opening. It establishes a concrete question, supported boundary and prospective extension for the stated readers. Do not demand autobiography, unusual vocabulary, a dramatic hook or guaranteed novelty. No rewrite."
+      "assessment": "Preserve a useful question-led opening. It establishes a concrete question, supported boundary and prospective extension for the stated readers. Do not demand autobiography, unusual vocabulary, a dramatic hook or guaranteed novelty. No rewrite.",
+      "entry_skill": "sopa-review",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 120
+        }
+      ]
     }
   ],
   "evaluation_plan": {

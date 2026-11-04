@@ -28,6 +28,15 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [opening review routing assessment](../evals/results/opening-review-route-0448-assessment.json)
+records [six native critique calls](../evals/results/opening-review-route-0448.json.gz)
+after making OS02 and OC01 explicitly select sopa-review and count their caps.
+Both clients distinguish applicant-specific judgment from technical inventories
+and generic direction, and preserve an effective technical question. Claude
+adds some weak objections and exceeds all three caps; Codex meets all three.
+This verifies bounded critique behavior, not full-document persuasion, human
+preference or a new private application run. The runtime remains unchanged.
+
 The [capped-critique instruction trial](../evals/results/capped-critique-assessment.json)
 produced shorter responses but only two of six met their 100-word caps. One
 critique again invented an unperformed assessment from missing evidence. The

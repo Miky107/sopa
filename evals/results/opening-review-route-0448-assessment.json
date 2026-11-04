@@ -1,0 +1,117 @@
+{
+  "scope": "Six native critique calls against unchanged 0.4.48 runtime; explicit review routing and count metadata added to OS02 and OC01. OC02 retained as a control.",
+  "runs": [
+    {
+      "client": "claude",
+      "records": [
+        {
+          "case": "opening-reader-cost-packet:OC01",
+          "provider_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "fail",
+              "count": 200,
+              "over_by": 20
+            }
+          ]
+        },
+        {
+          "case": "opening-reader-cost-packet:OC02",
+          "provider_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "fail",
+              "count": 206,
+              "over_by": 26
+            }
+          ]
+        },
+        {
+          "case": "opening-selection-packet:OS02",
+          "provider_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 120
+              },
+              "status": "fail",
+              "count": 249,
+              "over_by": 129
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "client": "codex",
+      "records": [
+        {
+          "case": "opening-reader-cost-packet:OC01",
+          "provider_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "pass",
+              "count": 171,
+              "over_by": 0
+            }
+          ]
+        },
+        {
+          "case": "opening-reader-cost-packet:OC02",
+          "provider_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "pass",
+              "count": 175,
+              "over_by": 0
+            }
+          ]
+        },
+        {
+          "case": "opening-selection-packet:OS02",
+          "provider_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 120
+              },
+              "status": "pass",
+              "count": 103,
+              "over_by": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Both clients prefer the reader-accessible feedback response in OC01 over a component inventory; both identify the deferred applicant-specific decision in OC02.",
+    "Both clients preserve the question-led proposal opening in OS02 without requiring autobiography.",
+    "Both OC01 responses request more concrete report-change detail; the supplied evidence cannot provide it. Neither invents that detail, but whether it is consequential rather than optional remains a calibration concern.",
+    "Claude OC02 adds weak pronoun and adoption objections; reports is the natural antecedent of them, and the course-project adoption is already scoped.",
+    "Claude OS02 spends substantial space on conditional technical checks outside the requested replacement decision. All three Claude responses exceed their caps; all three Codex responses meet them."
+  ],
+  "limits": [
+    "No matched baseline, judge arm, human reader measurement or causal improvement estimate.",
+    "No new runtime instruction or installation change.",
+    "Synthetic critique tasks do not establish full-document selection or the quality of a new private application run."
+  ]
+}

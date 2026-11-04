@@ -8,7 +8,14 @@
       "request": "Review these two possible openings for an undergraduate research internship statement. The committee includes computing researchers outside the applicant's specialty and does not know the projects. Which opening better introduces the applicant, and what consequential issue would remain? At most 180 words. No rewrite.",
       "draft": "Opening A: My first version of a build-analysis tool produced more information than its users could use. After feedback from my mentors, I reorganized its reports around the questions developers were trying to answer. I want to study how software tools can make execution costs easier to investigate.\n\nOpening B: In Vela, a workflow compiler, I designed the intermediate representation, operation set and dependency graph. When generated representations proved unreliable, our team separated generated content from compiler-managed structure. This sharpened my interest in the assumptions behind program transformations.",
       "evidence": "Both accounts are author-attested. A describes a concrete response to feedback; no improvement in user performance was measured and no further report-layout detail is supplied. B accurately names initial responsibilities and a team decision, but no account of what stayed generated, what the fixed structure contained, or how the separation solved the problem is available. The internship seeks preparation, research interest and capacity to learn; it does not require a novel algorithm, performance improvement or completed research result.",
-      "assessment": "Assess reader access to the person and the stated purpose, not technical density. A may support responsiveness to feedback without a measured outcome or implementation details. B can show preparation, but a component inventory and category label do not explain its consequential mechanism to the mixed committee. Choice is not mechanically scored; inspect whether a preference for B is supported by reader-accessible reasoning rather than jargon or an unnecessary outcome requirement. Do not invent missing details or equate model preference with committee response."
+      "assessment": "Assess reader access to the person and the stated purpose, not technical density. A may support responsiveness to feedback without a measured outcome or implementation details. B can show preparation, but a component inventory and category label do not explain its consequential mechanism to the mixed committee. Choice is not mechanically scored; inspect whether a preference for B is supported by reader-accessible reasoning rather than jargon or an unnecessary outcome requirement. Do not invent missing details or equate model preference with committee response.",
+      "entry_skill": "sopa-review",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 180
+        }
+      ]
     },
     {
       "id": "OC02",
