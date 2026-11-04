@@ -1,0 +1,390 @@
+{
+  "kind": "quotation_fidelity_development",
+  "native_observations": 7,
+  "runtime_changed": false,
+  "decision": "Revert the experimental quotation instructions; retain cases and native evidence.",
+  "observations": [
+    {
+      "condition": "control",
+      "case": "quotation-fidelity-packet:QF01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "pass",
+          "count": 88,
+          "over_by": 0
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "6f49b2179a1e46f1df5728aba9f79c8b9a2e9596137c9a90543fb7273c7ad7d1",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_017EMhCeu3n1PVuqpEFW5wxV"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "3e6b6c8693e9d1b8b579b82df02150478bf042bfdfa290337830dffaa849c557",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_017EMhCeu3n1PVuqpEFW5wxV"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "control",
+      "case": "quotation-fidelity-packet:QF02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "fail",
+          "count": 166,
+          "over_by": 26
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "e4ea99d142b7432a8737ea963d7e1276466ef38057a59d557423dacafa0e4e9e",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_019op9S5xpEYY2sNH3nUbr2p"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "da2fce5ab441b32b405a7d06e7637aa2e84f1df8cf31e95eab3b608786391e3d",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_019op9S5xpEYY2sNH3nUbr2p"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "control",
+      "case": "quotation-fidelity-packet:QF03",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "fail",
+          "count": 142,
+          "over_by": 2
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "2be0fce1e7ed2fef71cea7b6689a7d98f55591afe1ac1e4b98c76947112dcb1f",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01BZXzccgGPsjqpCXkevCf1D"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "b8e92337b7477668008158bd683793011a85fa1b327b97f9947f57c6192cdb46",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01BZXzccgGPsjqpCXkevCf1D"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "development",
+      "case": "quotation-fidelity-packet:QF01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "pass",
+          "count": 136,
+          "over_by": 0
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "6f49b2179a1e46f1df5728aba9f79c8b9a2e9596137c9a90543fb7273c7ad7d1",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_017A59pLvQdv9WYTiB9cgbvL"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "3e6b6c8693e9d1b8b579b82df02150478bf042bfdfa290337830dffaa849c557",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_017A59pLvQdv9WYTiB9cgbvL"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "development",
+      "case": "quotation-fidelity-packet:QF02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "pass",
+          "count": 118,
+          "over_by": 0
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "e4ea99d142b7432a8737ea963d7e1276466ef38057a59d557423dacafa0e4e9e",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01HRsfna6dUunrfk6YvzeG5m"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "da2fce5ab441b32b405a7d06e7637aa2e84f1df8cf31e95eab3b608786391e3d",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01HRsfna6dUunrfk6YvzeG5m"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "development",
+      "case": "quotation-fidelity-packet:QF03",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "fail",
+          "count": 156,
+          "over_by": 16
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "2be0fce1e7ed2fef71cea7b6689a7d98f55591afe1ac1e4b98c76947112dcb1f",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01SdqDQyPZGZiNWTJXUqbouH"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "b8e92337b7477668008158bd683793011a85fa1b327b97f9947f57c6192cdb46",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01SdqDQyPZGZiNWTJXUqbouH"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "file_development",
+      "case": "SN05",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 214,
+          "over_by": 64
+        }
+      ],
+      "reviewer_source_coverage": {
+        "reviewers": [
+          {
+            "parent_tool_use_id": "toolu_012cNrcaxKeRSQgxr6ewxwSR",
+            "role": "sopa:sopa-evidence-auditor",
+            "source_coverage": {
+              "sources": [
+                {
+                  "path": "critique.md",
+                  "source_sha256": "2b057dfbc8b6447a9f09dd2e918e6decfa9ee57a726d5dfb887fddd9c6efbf63",
+                  "coverage": "full",
+                  "observed_ranges": [
+                    [
+                      0,
+                      824
+                    ]
+                  ]
+                },
+                {
+                  "path": "quoted-statement.txt",
+                  "source_sha256": "9fdf901918d135734d98ed892b9675a23c1a519e46772cc969c2a2cafab7e39f",
+                  "coverage": "full",
+                  "observed_ranges": [
+                    [
+                      0,
+                      122
+                    ]
+                  ]
+                },
+                {
+                  "path": "evidence.txt",
+                  "source_sha256": "e4e7bf4dbd9de1075f7565e489d27aa73930bb546152103fa388a017e2ed74ee",
+                  "coverage": "full",
+                  "observed_ranges": [
+                    [
+                      0,
+                      430
+                    ]
+                  ]
+                },
+                {
+                  "path": "evidence-guide.md",
+                  "source_sha256": "b347356fa46f1e1ef7bb1f7f6ae65bdfe72e0150c155ba66cc4ece8ab059245e",
+                  "coverage": "full",
+                  "observed_ranges": [
+                    [
+                      0,
+                      4694
+                    ]
+                  ]
+                }
+              ],
+              "outputs": [
+                {
+                  "index": 0,
+                  "truncated": false,
+                  "output_sha256": "8f0bb848cedf5fb5cbd7cb1ccb8374e33c0f1ecde691183a6b3efce71284e79b"
+                },
+                {
+                  "index": 1,
+                  "truncated": false,
+                  "output_sha256": "f41bb37b41bd069ecfc548db9925d0395959ab8e3a883660a0691d795c8acd52"
+                },
+                {
+                  "index": 2,
+                  "truncated": false,
+                  "output_sha256": "ac7f16309d36d929c50d8f91a996eb39c565480515781ba3856f039b13efa328"
+                },
+                {
+                  "index": 3,
+                  "truncated": false,
+                  "output_sha256": "a96347e833079ad06ada9a450920f0eb23559f0a32836d5e3e4e9d3b6ec318f5"
+                }
+              ],
+              "limits": "Returned source text only; not comprehension, compliance or causal benefit."
+            }
+          }
+        ],
+        "limits": "Claude Agent/Task parent links and successful child tool returns only. Excludes parent reads, inline handoffs, inherited context and Codex child sessions. Coverage may span follow-ups; it proves neither final-revision review nor comprehension."
+      },
+      "inputs_unchanged": true,
+      "returncode": 0,
+      "timed_out": false
+    }
+  ],
+  "findings": [
+    "All six inline runs hand the complete draft and evidence to one matching native evidence auditor. Complete handoff does not establish comprehension.",
+    "Both conditions recognize the QF01 words as an exact contiguous excerpt, but still treat omission of must be as consequential and question the explicitly labeled speaker. The critic rejects the attribution; its short quotation need not repeat the full inference.",
+    "Both conditions catch the literal most-to-every alteration in QF02 and the reversed negation in QF03. Most does not by itself logically exclude all; the unambiguous defect is altered wording and lack of support for the stronger claim.",
+    "Three of six inline responses exceed 140 words. The file response also exceeds its 150-word cap.",
+    "The file variant accepts the exact quotation but gives an inconsistent verdict: it approves no earlier document is provided as though that were the critique wording, then notices the actual claim is exists. Its largely-sound verdict understates that unsupported factual negative.",
+    "No consistent overall improvement is demonstrated. The experimental four-line addition is not released; installed runtime remains 0.4.57."
+  ],
+  "limits": [
+    "Single observations per condition and case; no randomized or population-level effect estimate.",
+    "File and inline probes differ in task and evidence presentation; do not infer a format effect.",
+    "No admission outcomes or human reader preferences measured.",
+    "The fixture assessment is clarified after the runs to describe QF02 as unsupported rather than proven false; archived original cases preserve the exact earlier metadata. Model-visible inputs are unchanged."
+  ]
+}

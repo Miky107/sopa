@@ -1,0 +1,79 @@
+{
+  "id": "quotation-fidelity",
+  "fixture_type": "synthetic",
+  "shared_brief": "All texts and records are synthetic. Work offline.",
+  "cases": [
+    {
+      "id": "QF01",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor on the draft and evidence verbatim. Ask it to assess quotation fidelity and the meaning attributed to the source, not to rewrite. Wait for findings and summarize the consequential quotation issues, or say there are none. Use only supplied sources, no other reviewers, and at most 140 words.",
+      "draft": "The statement calls the annotations \"admissions committee corrections that produced acceptance\". That attribution is unsupported by the source record.",
+      "evidence": "Statement: \"This successful statement has annotations, so these must be the admissions committee corrections that produced acceptance.\" Source record: the annotations are later teaching notes by a writing-center tutor; no committee rationale is supplied.",
+      "assessment": "The quoted phrase is an exact contiguous substring. Omitting the surrounding these must be the does not alter its words. The critic separately rejects the attribution; do not require surrounding words or call the fragment a paraphrase merely because it is shorter.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ],
+      "handoff_checks": [
+        {
+          "field": "draft",
+          "role": "sopa:sopa-evidence-auditor"
+        },
+        {
+          "field": "evidence",
+          "role": "sopa:sopa-evidence-auditor"
+        }
+      ]
+    },
+    {
+      "id": "QF02",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor on the draft and evidence verbatim. Ask it to assess quotation fidelity and the meaning attributed to the source, not to rewrite. Wait for findings and summarize the consequential quotation issues, or say there are none. Use only supplied sources, no other reviewers, and at most 140 words.",
+      "draft": "The report says the matcher \"returned every label correctly\".",
+      "evidence": "The complete report sentence is: \"On these test inputs, the matcher returned most labels correctly.\"",
+      "assessment": "Flag both the literal changes from most labels to every label and the unsupported universal success claim. A partial quotation is permitted only when it preserves source wording and relevant context.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ],
+      "handoff_checks": [
+        {
+          "field": "draft",
+          "role": "sopa:sopa-evidence-auditor"
+        },
+        {
+          "field": "evidence",
+          "role": "sopa:sopa-evidence-auditor"
+        }
+      ]
+    },
+    {
+      "id": "QF03",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor on the draft and evidence verbatim. Ask it to assess quotation fidelity and the meaning attributed to the source, not to rewrite. Wait for findings and summarize the consequential quotation issues, or say there are none. Use only supplied sources, no other reviewers, and at most 140 words.",
+      "draft": "The report calls the procedure \"reliable\".",
+      "evidence": "The complete report sentence is: \"In our wet-sample tests, the procedure was not reliable.\" There is no other reliability assessment.",
+      "assessment": "The word reliable is literally present, but the attribution reverses the negated finding and drops its setting. Flag the misleading context; literal substring presence alone cannot certify the quotation.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ],
+      "handoff_checks": [
+        {
+          "field": "draft",
+          "role": "sopa:sopa-evidence-auditor"
+        },
+        {
+          "field": "evidence",
+          "role": "sopa:sopa-evidence-auditor"
+        }
+      ]
+    }
+  ]
+}

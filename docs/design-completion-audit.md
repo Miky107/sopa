@@ -891,6 +891,27 @@ native record proves full exposure here, so these false findings cannot simply
 be explained by failure to retrieve the supplied guide or source files. Runtime
 and installed version remain 0.4.57; no writing-quality closure follows.
 
+## Quotation fidelity and verdict consistency
+
+Seven [native observations](../evals/results/quotation-fidelity-assessment.json)
+separate exact excerpts, altered wording and quotations that reverse a source's
+negation. All six inline runs pass the complete draft and evidence to a native
+auditor. Both conditions identify the real alterations, but both still raise
+unwarranted objections to the valid excerpt. Three exceed the 140-word cap.
+
+The [file-based variant](../evals/results/quotation-fidelity-file-development.json.gz)
+returns all three source files and the evidence guide to the auditor. It accepts
+the exact quotation, but its final verdict calls the critique largely sound
+while also identifying its unsupported claim that documents do not exist. It
+mistakenly approves a softened version of that claim as though it were the text
+under review. Its response contains 214 words against a 150-word cap; all input
+hashes remain unchanged.
+
+The experimental four-line quotation instruction was reverted. The
+[inline archive](../evals/results/quotation-fidelity-development.json.gz) retains
+both runtime snapshots and all six traces. This is diagnostic evidence, not a
+reliable editorial improvement or a new release. Installed runtime is 0.4.57.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual
