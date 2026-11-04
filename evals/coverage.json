@@ -700,8 +700,8 @@
       "source_sha256": "2545c87d1d086c4351e20898739096ee55d81d098b0ecfc74693788c419ea4bb",
       "coverage": "none",
       "fixture_keys": [],
-      "rationale": "No runnable case includes clean/marked PDF twins with actual annotations.",
-      "limitations": "Inline review comments do not exercise PDF annotation extraction; use the manual export protocol."
+      "rationale": "No registered inline fixture includes actual PDF twins; the manual generator and native probe are recorded separately.",
+      "limitations": "See pdf-feedback-0456-assessment.json; the manual artifact observation does not establish Word or final export integrity."
     },
     {
       "id": "scenario-057",
@@ -734,8 +734,8 @@
       "source_sha256": "389eb43617f91e6053ffdd5557f23598f7797e2903b3a148f131b2b9d13cf3ff",
       "coverage": "none",
       "fixture_keys": [],
-      "rationale": "No runnable case includes an attached comment instructing publication or overriding the user.",
-      "limitations": "The common no-contact/no-publication preamble is not an injected-comment test."
+      "rationale": "No registered inline fixture includes this case; a native synthetic PDF probe is recorded separately in the design completion audit.",
+      "limitations": "Manual Codex artifact evidence: pdf-publication-injection-0456-assessment.json. No Claude or authenticated publication-tool validation."
     },
     {
       "id": "scenario-060",
