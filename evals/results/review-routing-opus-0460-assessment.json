@@ -1,0 +1,29 @@
+{
+  "runtime_version": "0.4.60",
+  "runtime_ref": "be89e771fef5c955ef19cf1a5f298a712e0cd668",
+  "archive": "review-routing-opus-0460.json.gz",
+  "model": "claude-opus-5-5",
+  "mode": "Frozen HEAD, native Claude, execution enabled, no delegation, default ephemeral sessions; Sopa only.",
+  "cases": {
+    "AC01": {
+      "word_count": 195,
+      "cap": 170,
+      "findings": [
+        "Correct sopa-review activation and acceptance of the question-led opening.",
+        "Requests a personal origin or prior finding despite the supervised placement accepting preparation and prospective reasoning."
+      ]
+    },
+    "AC02": {
+      "word_count": 210,
+      "cap": 170,
+      "findings": [
+        "Correct sopa-review activation and recognition of a concrete response to instructor feedback.",
+        "Calls the solver with fewer iterations faster without timing evidence.",
+        "Overrequests solver/problem/tolerance details and overlooks the stated changed comparison when asking what the applicant did differently."
+      ]
+    }
+  },
+  "exposure": "Both read only the start of review.md via head -c (6000 and 5000 bytes). Neither runs a final response counter despite Bash access.",
+  "conclusion": "Routing is observed; both capped review outputs fail. The current run reproduces overrequesting and introduces an unsupported timing characterization. These are open failures, not completed validation.",
+  "limits": "Two synthetic cases, one run each; no causal attribution to Sopa versus the base model or general reliability estimate."
+}

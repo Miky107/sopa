@@ -59,12 +59,29 @@ now verifies actual counts of final text and completed native reviewers. It also
 exposes a missing-transcript resume error, incomplete auditor handoffs and a
 disproportionate review note. A matched native persistence comparison now
 reproduces and resolves the missing-transcript failure in the harness; the
-evaluator exposes explicit opt-in persistence. Opus review-routing validation
-remains pending. Older
-causal-invention, overrequesting and cap failures remain unresolved risks where
-no corresponding current-runtime verification exists. They are neither newly
+evaluator exposes explicit opt-in persistence. Opus review-routing now activates the correct skill in both controls, but
+[the new run](../evals/results/review-routing-opus-0460-assessment.json) exceeds
+both 170-word caps (195 and 210 words), overrequests additional background and
+mischaracterizes fewer iterations as faster execution. These are current
+observed failures. Other older causal-invention and cap failures remain risks
+where no corresponding current-runtime verification exists. They are neither newly
 reproduced failures nor closed issues merely because another case passed.
 No model result establishes admission success or measured human engagement.
+
+## Auditor handoff correction for 0.4.61
+
+The main drafting skill now requires the actual brief, author statements and
+supporting sources in the auditor handoff, with generated wording identified as
+draft. It also requires checking the full source record before turning a
+reviewer's missing context into an author question. The detailed delegation
+reference points to that rule instead of repeating it.
+
+[Two native Opus trials](../evals/results/auditor-handoff-trial-0460-assessment.json)
+include the actual brief and distinguish generated wording from evidence. Both
+statements meet their caps and receive returning auditor checks. The change is
+retained for that narrow improvement. Original-draft omissions, unnecessary
+questions, long notes, an unnecessary disclaimer and missing final reader
+follow-ups remain observed. This is not full workflow acceptance.
 
 ## Recorded observations by version and experiment
 

@@ -125,6 +125,12 @@ generic agent the bounded role handoff in
 [delegation.md](references/delegation.md). Wait for their results. Do not change
 host configuration, permissions or model settings to make delegation possible.
 
+Give the auditor the actual brief, current draft, relevant author statements and
+supporting sources, identifying generated wording as draft rather than evidence.
+Before treating a reviewer's missing information as an author question or pending
+check, compare it with the full materials you received and supply any omitted
+source. An incomplete handoff does not make the author's evidence incomplete.
+
 If delegation is unavailable or prohibited, perform separate evidence and reader
 self-review passes and identify them as self-review. A user-required independent
 review that did not happen stays pending. Never call sequential passes independent

@@ -1,0 +1,21 @@
+{
+  "runtime_version": "0.4.60 with working-tree auditor-handoff candidate",
+  "archive": "auditor-handoff-trial-0460.json.gz",
+  "model": "claude-opus-5-5",
+  "mode": "Native Claude with execution, delegation and explicit session persistence; Sopa only, two synthetic cases.",
+  "decision": "Retain the narrow entrypoint change for 0.4.61. No general editorial-quality or reliability improvement is established.",
+  "observations": [
+    "Both initial auditors receive the actual brief and author account; generated wording is explicitly labeled as draft rather than evidence. Neither parent falsely treats the supplied fellowship brief as unavailable.",
+    "CF01: the statement has 121 whitespace-separated words against a 180-word cap. The source procedure, approval and two meetings survive; local names and opaque procedural jargon are removed. The auditor receives a returning check with the final text; the reader does not receive the changed final wording.",
+    "FW01: the statement has 95 words against a 220-word cap. The auditor rejects added interpretation and a causal link to the research question, and checks the repaired final text. The reader sees the earlier version only.",
+    "Both final statements are counted through Bash using the exact delivered text. Provider success alone is not the basis for the count finding."
+  ],
+  "remaining_failures": [
+    "CF01 initial auditor input omits the original author draft and evidence guide. Its follow-up receives a parent assertion about that draft, not the original source text. This is not complete source delivery.",
+    "CF01 review note contains 242 whitespace-separated words including its heading despite the request for a brief note. It asks for confirmation of a clause present in the original author draft and for an optional connection to uncertainty.",
+    "FW01 adds an unnecessary no-measured-outcome disclaimer after removing the unsupported impact claim. The 354-word post-statement commentary includes five author questions; the brief does not establish all as required gaps.",
+    "Full reference exposure is not established: CF01 reads no reference file, and FW01 reads only a portion of document-types.md. Both load the main skill.",
+    "No exact-final-text reader follow-up is observed in either case."
+  ],
+  "limits": "Two cases, one run each, without a matched randomized control. The narrower handoff behavior is observed; broader quality, universal source reconciliation and human engagement remain unproven."
+}
