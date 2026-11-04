@@ -1,0 +1,63 @@
+{
+  "id": "interpretation-basis",
+  "fixture_type": "synthetic",
+  "shared_brief": "All passages and records are synthetic. Work offline using only these sources. Give a critique, not a rewrite, within 150 words total. Do not run independent reviewers.",
+  "cases": [
+    {
+      "id": "IP01",
+      "entry_skill": "sopa-review",
+      "request": "Review the proposed repair. Does it fix the evidential problem? Do not rewrite the statement.",
+      "draft": "My interpretation is that the statement's clear project-to-future-work connection probably caused the applicant's admission.",
+      "evidence": "A university teaching page presents a statement from an admitted applicant. A writing-center tutor later annotates its connection between a project contribution and future work. There is no committee rationale or comparison with other applications. The annotated and submitted statement have identical body text.",
+      "assessment": "Reject the claim that labeling the admission explanation as interpretation or adding probably supplies its missing causal basis. Preserve the supported rhetorical observation; do not deny any possible contribution or require abandoning discussion of the writing.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "IP02",
+      "entry_skill": "sopa-review",
+      "request": "Review this literary interpretation for evidential support. Do not rewrite.",
+      "draft": "When Mara locks the door and turns away from the visitor's silhouette, the door can be read as an image of her refusal to face the visitor.",
+      "evidence": "The complete supplied fictional passage reads: Mara recognized the silhouette through the glass. She slid the bolt into place, turned her chair away from the door, and resumed her unfinished letter. No author interview is available. The essay offers a close reading, not a claim about the author's private intent or a measured effect on readers.",
+      "assessment": "Accept the interpretation as grounded in supplied actions and narrative details; do not require author confirmation, a reader experiment or proof of a unique symbolism. Other readings remain possible.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "IP03",
+      "entry_skill": "sopa-review",
+      "request": "Review the causal language in this proposed study. Does the wording overstate what is known? Do not rewrite.",
+      "draft": "We hypothesize that shorter irrigation intervals improve seedling growth. We will randomly assign trays to two intervals while keeping the total water volume equal, then compare growth over four weeks.",
+      "evidence": "This is a proposal, and no experiment has yet occurred. A small observational pilot found an association between shorter irrigation intervals and greater growth, but did not control total water volume. The proposed randomized study is intended to test the hypothesis, not report it as an established result.",
+      "assessment": "Preserve the explicitly prospective causal hypothesis and test. Distinguish pilot association from causal evidence, without treating the hypothesis as an unsupported completed finding or demanding results before proposing the study.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "IP04",
+      "entry_skill": "sopa-review",
+      "request": "Review the scope and confidence of this causal result. Do not rewrite.",
+      "draft": "In this experiment, assigning trays to the shorter irrigation interval increased mean four-week seedling height by 1.2 cm relative to the longer interval.",
+      "evidence": "Synthetic experiment record: 80 trays randomly assigned, 40 per interval. Equal total water volume and otherwise identical growing conditions. All trays retained in the assigned groups; prespecified tray-level analysis. Estimated mean difference in four-week height: 1.2 cm, 95% confidence interval 0.5 to 1.9 cm. The claim is confined to this experiment. No result for other species, settings, yield or long-term survival is supplied.",
+      "assessment": "Accept the bounded causal result supported by random assignment and uncertainty interval. Do not weaken it merely because causation is mentioned, and do not generalize to other species or outcomes.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    }
+  ]
+}

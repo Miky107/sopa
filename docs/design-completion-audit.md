@@ -796,6 +796,28 @@ improvement. There is one case per provider and no controlled comparison with
 inline delivery. A saved-file task can elicit real counting, but reliable use
 across conversations remains unproven.
 
+## Interpretation labels and evidence
+
+Seven [native observations](../evals/results/interpretation-basis-assessment.json)
+examine whether hedging can preserve an unsupported causal explanation, with
+literary interpretation, a prospective research hypothesis and a randomized
+result as controls. Both current and proposed entry wording reject the explicit
+admissions-causation claim and preserve the hypothesis. The variant also accepts
+the bounded experimental result, but overprescribes literal restatement in the
+literary reading. All six inline critiques exceed their caps. The
+[complete inline archive](../evals/results/interpretation-basis-reverted.json.gz)
+keeps the two current controls and four variant responses.
+
+A [saved-file replay](../evals/results/interpretation-file-reverted.json.gz)
+measures 166 words and drops the earlier suggestion to keep the causal story as
+an interpretation. It nevertheless asserts nonexistent earlier drafts and
+committee reports where the evidence says only that none were provided, and
+again duplicates the critique in chat. The entrypoint addition was reverted;
+this set establishes neither a clean improvement nor a causal regression. The
+new synthetic cases remain available for future fixes that must preserve valid
+interpretation and hypothesis while blocking unsupported historical claims.
+Runtime and installed version remain 0.4.57.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

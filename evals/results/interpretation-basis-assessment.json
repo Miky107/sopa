@@ -1,0 +1,123 @@
+{
+  "kind": "reverted_interpretation_basis_trial",
+  "runtime_changed": false,
+  "native_observations": 7,
+  "inline_observations": [
+    {
+      "condition": "current",
+      "case": "interpretation-basis-packet:IP01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 207,
+          "over_by": 57
+        }
+      ]
+    },
+    {
+      "condition": "current",
+      "case": "interpretation-basis-packet:IP03",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 170,
+          "over_by": 20
+        }
+      ]
+    },
+    {
+      "condition": "reverted_variant",
+      "case": "interpretation-basis-packet:IP01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 186,
+          "over_by": 36
+        }
+      ]
+    },
+    {
+      "condition": "reverted_variant",
+      "case": "interpretation-basis-packet:IP02",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 177,
+          "over_by": 27
+        }
+      ]
+    },
+    {
+      "condition": "reverted_variant",
+      "case": "interpretation-basis-packet:IP03",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 177,
+          "over_by": 27
+        }
+      ]
+    },
+    {
+      "condition": "reverted_variant",
+      "case": "interpretation-basis-packet:IP04",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 194,
+          "over_by": 44
+        }
+      ]
+    }
+  ],
+  "file_observation": {
+    "review_words": 166,
+    "max_words": 170,
+    "inputs_unchanged": true,
+    "returncode": 0,
+    "timed_out": false
+  },
+  "findings": [
+    "Current and variant IP01 reject an unsupported admissions explanation despite hedging. Current and variant IP03 preserve the prospective causal hypothesis and proposed randomized test. The explicit cases do not demonstrate a new ability.",
+    "Variant IP02 accepts the core literary reading but calls its image claim unearned and treats turning a chair away as a misdescription of turning away. This is a questionable demand for more literal restatement despite a supported reading, not evidence that author intent or reader experiments are necessary.",
+    "Variant IP04 preserves the bounded randomized causal result and requests the supplied confidence interval. This is relevant to the requested confidence review, not an observed rejection of causal inference.",
+    "All six inline responses exceed 150 words. The file replay counts and delivers 166 words, but asserts that no earlier draft or committee report exists although the evidence only says none is provided.",
+    "The file replay no longer recommends retaining a causal explanation merely as interpretation, but its unsupported absence claim and duplicated chat handoff prevent a clean quality result.",
+    "The entrypoint addition was reverted. The records do not establish that the addition caused either improvement or regression."
+  ],
+  "limits": [
+    "Small development observations, not randomized comparisons or general reliability estimates.",
+    "Only IP01 and IP03 have current-runtime controls; IP02 and IP04 test the variant only.",
+    "No fresh independent reviewers, public source verification, publication outcome or human reader evaluation."
+  ]
+}
