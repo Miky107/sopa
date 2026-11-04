@@ -4,6 +4,25 @@ Use this when keeping or checking a local handoff record. Ordinary prose
 delivery needs no JSON record. Editorial review stays in
 [workflow.md](workflow.md); this helper checks declarations, not writing quality.
 
+## Check text limits without a review record
+
+For a UTF-8 text file with a whole-source cap, run:
+
+```sh
+python <installed-skill>/scripts/check_handoff.py --text draft.txt --max-words 200
+```
+
+For multiple limits or separately capped fields, use `--limits limits.json`
+instead of `--max-words`. The file contains a nonempty JSON array of the length
+limit objects described below. This mode needs no review declarations. It
+returns the source SHA256, measured counts and pass, fail or unverified status;
+only pass exits zero. A pass certifies these counts only, never readiness.
+Measure the final saved candidate after revisions. Missing or ambiguous fields,
+unreadable text and invalid declarations cannot pass. This is a source-text
+check, not a PDF/Word reader, automatic hook or replacement for venue rules.
+
+## Check a review record
+
 When keeping a local handoff record is useful, the optional
 [checker](../scripts/check_handoff.py) verifies its declared hashes and scope.
 Place the record next to the case's files, with relative paths inside that folder:

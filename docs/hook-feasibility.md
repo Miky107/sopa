@@ -60,7 +60,7 @@ adapter must first demonstrate all of the following:
 
 For a caller requiring strict machine-enforced limits, the caller must validate
 the final candidate and withhold acceptance on failure. A streaming conversational
-Stop hook alone has not demonstrated that boundary. Sopa's existing optional
-handoff checker measures declared file limits when invoked; it does not intercept
-all responses. These are distinct capabilities, and neither certifies writing
+Stop hook alone has not demonstrated that boundary. Sopa's optional
+handoff checker measures file limits when invoked, including a text-only mode
+that needs no review record; it does not intercept all responses. These are distinct capabilities, and neither certifies writing
 quality.

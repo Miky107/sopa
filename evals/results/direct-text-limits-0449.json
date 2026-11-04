@@ -1,0 +1,43 @@
+{
+  "scope": "Execute the new text-only CLI against the final synthetic responses retained in stop-cap-native-probe.json.gz. No new model calls.",
+  "observations": [
+    {
+      "case": "opening-selection-packet_OS02",
+      "exit_code": 0,
+      "report": {
+        "status": "pass",
+        "sha256": "848d5087a4358ee4169319ee68c4159b470578a1d02b3b420cb01ee51bfe36a4",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 120
+            },
+            "count": 120,
+            "status": "pass"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      }
+    },
+    {
+      "case": "opening-reader-cost-packet_OC02",
+      "exit_code": 1,
+      "report": {
+        "status": "fail",
+        "sha256": "e1ed6c281c0ab0ea783398f0cea363fadb0b6bbcddf185e68a91fbafefe0e6ea",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 180
+            },
+            "count": 187,
+            "status": "fail"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      }
+    }
+  ]
+}

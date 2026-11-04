@@ -28,6 +28,14 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [direct text-limit check](../evals/results/direct-text-limits-0449.json)
+exercises 0.4.49 against the retained Stop-probe responses. The new optional
+`check_handoff.py --text` route accepts 120/120 words and exits nonzero for
+187/180 without requiring review declarations. It shares the existing Unicode
+and field counters; 117 tests cover successful counts and failed or unverified
+inputs. This makes explicit validation easier, but does not automatically
+intercept responses, certify prose quality or establish model compliance.
+
 The [Stop-hook feasibility review](hook-feasibility.md) retains two native
 Claude correction runs: 164 to 120 words meets a 120-word cap, while 224 to 187
 still exceeds a 180-word cap. Both initial responses remain in the stream.

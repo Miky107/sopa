@@ -4,6 +4,8 @@ import support  # noqa: F401
 import importlib.util
 import hashlib
 import json
+import subprocess
+import sys
 
 from support import ROOT, TempDirTestCase
 
@@ -26,6 +28,34 @@ class HelperTests(TempDirTestCase):
                                   **({"mode": "self"} if name in handoff.REVIEWER_CHECKS else {})}
                            for name in handoff.CHECKS},
                 "independent_required": [], "blockers": []}
+
+    def test_text_cli_counts_exact_bytes_and_never_claims_editorial_readiness(self):
+        source = self.tmp / "draft.txt"
+        source.write_bytes("é𝑥\r\n".encode("utf-8"))
+        command = [sys.executable, str(ROOT / "skills/sopa/scripts/check_handoff.py"),
+                   "--text", str(source)]
+        passed = subprocess.run(command + ["--max-words", "1"], capture_output=True, text=True)
+        self.assertEqual(passed.returncode, 0)
+        report = json.loads(passed.stdout)
+        self.assertEqual(report["status"], "pass")
+        self.assertEqual(report["sha256"], hashlib.sha256(source.read_bytes()).hexdigest())
+        limits = self.tmp / "limits.json"
+        limits.write_text(json.dumps([{"unit": "words", "max": 1},
+                                     {"unit": "utf8_bytes", "max": 7}]))
+        failed = subprocess.run(command + ["--limits", str(limits)], capture_output=True, text=True)
+        self.assertEqual(failed.returncode, 1)
+        self.assertEqual([r["count"] for r in json.loads(failed.stdout)["length_checks"]], [1, 8])
+        for value in ([], [{"unit": "words", "max": -1}],
+                      [{"unit": "words", "max": 1, "scope": "after", "start": "missing"}]):
+            limits.write_text(json.dumps(value))
+            result = subprocess.run(command + ["--limits", str(limits)], capture_output=True, text=True)
+            self.assertNotEqual(result.returncode, 0)
+        for extra in ([], ["--max-words", "-1"], [str(self.tmp / "record.json"), "--max-words", "1"]):
+            result = subprocess.run(command + extra, capture_output=True, text=True)
+            self.assertNotEqual(result.returncode, 0)
+        source.write_bytes(b"\xff")
+        result = subprocess.run(command + ["--max-words", "1"], capture_output=True, text=True)
+        self.assertNotEqual(result.returncode, 0)
 
     def test_changed_draft_invalidates_prior_reviews(self):
         record = self.record()
