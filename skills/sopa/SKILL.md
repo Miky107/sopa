@@ -123,8 +123,12 @@ or presume an agent ran because its definition exists.
 
 Check purpose and opening, reader context, evidence, meaning, current requirements
 and the final artifact. Resolve material findings before claiming completion;
-do not merely summarize them after exporting. A material edit makes affected
-reviews and exports stale: recheck them against the delivered revision.
+do not merely summarize them after exporting. After materially changing a reviewed claim,
+opening or argument, give the current text to the relevant reviewer and wait for
+the follow-up before final delivery. Reuse the reviewer when possible and call
+this a returning-reader check. If that check cannot run, identify the actual gap;
+disclosing an omitted check does not replace performing one that is available.
+Regenerate or recheck any export affected by the edit.
 The optional [handoff checker](references/handoff-record.md) verifies recorded scope,
 current hashes and pending checks; it does not judge prose or certify facts.
 

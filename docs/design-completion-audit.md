@@ -28,6 +28,15 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [final-review follow-up trial](../evals/results/final-review-assessment.json)
+retains [two native Claude applications](../evals/results/final-review-development.json.gz).
+AR02 requests two additional evidence audits, with an exact final-body match in
+the last payload. Its reader does not recheck the changed text, and several
+evidence objections still remove reasonable fit reasoning. AR01 self-checks a
+short framing edit. Version 0.4.51 makes relevant reviewer follow-up explicit for
+material changes; that final scope qualification follows the native trials.
+More reviewer calls alone do not demonstrate improved editorial quality.
+
 The [complete-application check](../evals/results/full-application-0450-assessment.json)
 retains [two native Claude letters and one persistent Codex statement](../evals/results/full-application-0450.json.gz).
 All six requested reviewers complete. Codex opens with a supported interpretive

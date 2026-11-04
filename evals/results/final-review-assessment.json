@@ -1,0 +1,86 @@
+{
+  "decision": "Retain operational follow-up wording with material-change scope.",
+  "observations": [
+    {
+      "case": "AR02",
+      "body_words": 153,
+      "agent_calls": 4,
+      "reviewers": [
+        {
+          "id": "toolu_015zwrNpKPVQ2rr8DRCv9SdE",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01EF5gBF5B2E52C4yHm8FmYy",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01EAuwutkZbhxEtcoBuLemoJ",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01KMt8Ytia9fYCJjxfQW6VaS",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "final_body_in_last_reviewer_prompt": true
+    },
+    {
+      "case": "AR01",
+      "body_words": 207,
+      "agent_calls": 2,
+      "reviewers": [
+        {
+          "id": "toolu_01DTUK2MMDRkKFc1FpdUvqM2",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_015iSh2W1WW6AwT5Giq94eQ2",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "final_body_in_last_reviewer_prompt": false
+    }
+  ],
+  "findings": [
+    "AR02 makes three evidence-auditor calls and one first-reader call. The final evidence payload exactly matches the delivered body. The first reader does not recheck the final revision, and this is disclosed.",
+    "AR02 applies questionable evidence objections by deleting a reasonable link between the supplied learning goal and the placement. More audit calls are not evidence of a better letter.",
+    "AR01 makes two reviewer calls and changes a short framing phrase afterwards, reporting a self-check rather than an independent recheck. This does not validate independent final-text review.",
+    "Both letters have concrete experience near the start and fit their body caps. AR01 unnecessarily distinguishes an observed result from a finding; AR02 retains optional no-reader-study and no-translator-intent limitations.",
+    "The final instruction adds materially before changing to avoid requiring another agent for every local wording adjustment. That scoping word and the release version bump follow the frozen native trials; no exact-final-wording native rerun is claimed."
+  ],
+  "limits": [
+    "Two synthetic Claude observations; no paired baseline, Codex behavior test or human response measurement.",
+    "A successful follow-up illustrates feasibility, not uniform adherence. Reader scope and factual-review calibration remain open."
+  ]
+}
