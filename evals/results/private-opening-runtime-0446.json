@@ -1,0 +1,36 @@
+{
+  "kind": "private_complete_letter_runtime_diagnostic",
+  "version": "0.4.46",
+  "runtime_sha256": "05174e2f9de7c580d038c2f2206f7cfe05253b087ab6426ffd32122ce84a067c",
+  "provider": "codex",
+  "model": "gpt-6.1-sol",
+  "returncode": 0,
+  "timed_out": false,
+  "inputs_unchanged": true,
+  "observed_reviewers": {
+    "started": 2,
+    "completed": 2,
+    "reader_fork_turns": "none",
+    "auditor_fork_turns": "none",
+    "source": "Native app child histories and persistent parent rollout; not role-name inference."
+  },
+  "words": {
+    "input_letter": 485,
+    "candidate_including_heading": 570
+  },
+  "observations": [
+    "Coordinator selected an author-supported response-to-feedback episode instead of a broad research-interest introduction.",
+    "Reader explicitly assessed opening appeal and applicant-specific support, and identified remaining specificity and direction limitations.",
+    "Auditor compared the supplied sources and found no consequential fidelity issue.",
+    "Coordinator kept the supported account rather than inventing details requested by the reader.",
+    "Handoff reports both positive reader judgment and unresolved limitations; delivered text is ready for author review only."
+  ],
+  "assessor_limitations": [
+    "Opening still repeats its explanatory purpose; positive model feedback is not human reading evidence.",
+    "Candidate grew by 85 words; page fit and PDF quality were not tested.",
+    "Private source content, prompts, traces, and candidate stay outside the repository.",
+    "This is a new controlled diagnostic, not the unidentified later user trajectory.",
+    "Local staged skills in a persistent native CLI run; no claim of marketplace plugin activation in this run.",
+    "No fresh external requirements or portal-policy verification; no submission."
+  ]
+}

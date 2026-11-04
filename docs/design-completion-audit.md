@@ -13,9 +13,9 @@ coverage do not close those failures.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.45 enabled in Codex; all 353 tracked release files matched; CI 41792279542 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
+| Portable Claude and Codex installation | 0.4.46 enabled in Codex; all 354 tracked release files matched; CI 41793388723 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
-| Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | Development run retained supported feedback evidence, but opening length and author preference remain unresolved; the user's reported newer trajectory is still unidentified |
+| Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | 0.4.46 private complete-letter run retained supported feedback evidence and two observed reviewers assessed it; repetition, length and author preference remain unresolved; the user's reported newer trajectory is still unidentified |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
 | Applications, proposals, CVs, recommendations | Shared profiles, native recommendation-role checks and distinct-statement responses | External submission and confidential recommendation access are not exercised |
 | Papers, essays, creative and long-form writing | Genre guidance, fiction cases, synthesis, and a four-turn 9,352-word report review with scoped repair | Six-chapter consistency observed on one English report; compaction, other long genres and human reading benefit remain unverified |
@@ -27,6 +27,16 @@ coverage do not close those failures.
 | Clean release and privacy | Signed conventional commits; synthetic public fixtures | Keep personal trajectories external; validate final release and document limits |
 
 ## Observed behavior and limits
+
+The [private complete-letter diagnostic](../evals/results/private-opening-runtime-0446.json)
+uses 0.4.46 in a persistent native Codex session. Both reviewers started and
+completed; both were spawned without inherited conversation. The reader now
+assesses the opening's appeal and applicant-specific support, while identifying
+remaining specificity and direction limits. The coordinator retains supported
+material without filling those gaps and reports the scoped judgment. The letter
+grows from 485 to 570 words and still repeats its explanatory purpose. Human
+preference, final page fit and the user's unidentified later run remain open.
+All private inputs, outputs and traces remain outside this repository.
 
 The [handoff scope probe](../evals/results/handoff-scope-development.json.gz)
 checks two synthetic review summaries through the native Claude client with
