@@ -99,6 +99,10 @@ setup; its feature space is not a universal theory of good storytelling.
 
 ### November 4 source-scope check
 
+The [meaning-drift reconciliation](literature-gaps-2026-11-03.md#meaning-drift-source-reconciliation)
+updates the older reading-depth record and flags inconsistent numerical reporting
+in the Abdulhai preprint. No single peer-review score effect is adopted here.
+
 Reopened the three arXiv HTML sources above. In Clark et al. sections 3.5 and
 4.2, essay effects are smaller than chat/coding effects, and far transfer in the
 length-penalty experiment is limited to one of four tested alternations without

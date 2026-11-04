@@ -28,6 +28,11 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [meaning-drift source reconciliation](literature-gaps-2026-11-03.md#meaning-drift-source-reconciliation)
+resolves stale reading-depth metadata and records a numerical inconsistency in
+the primary preprint. Corpus-level diagnostics remain distinct from individual
+meaning preservation; this source audit makes no new runtime-benefit claim.
+
 Installed release `3f962a3d213751069173aa2b1674177318a86d65` was verified enabled in
 Codex, with zero mismatches across all 382 tracked release files. This
 installation check does not establish a new desktop writing result.

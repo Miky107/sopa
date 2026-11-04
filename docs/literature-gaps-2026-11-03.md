@@ -12,7 +12,7 @@ snippet supports at most the sentence it was used for.
 
 | Change | Basis | Reading depth |
 | --- | --- | --- |
-| Edit-level statement; meaning-drift signature (stance polarity, first-person commitments, added adjectives) | Abdulhai 2026 on LLM-edited text shifting meaning | Abstract |
+| Edit-level statement; meaning-drift signature (stance polarity, first-person commitments, added adjectives) | Abdulhai 2026 on LLM-edited text shifting meaning | Initially abstract; full-text scope reconciled below |
 | Given-new check when reordering sentences | Haviland & Clark | Initially secondary; primary methods/results inspected 4 November, below |
 | Finding specificity: name the location and the effect | Ferris 1997 on which teacher comments students use | Abstract |
 | Structural moves (delete, add, reorder) before sentence-level fixes | Sommers 1980 | Initially secondary; primary scan follow-up below |
@@ -94,3 +94,21 @@ was read at abstract level: teacher comments and subsequent revisions in an
 advanced university ESL context. Full methods/results remain unread; no causal
 effect or general revision-success rate is inferred. The journal year is 1997;
 the later online-posting date does not make this a new study.
+
+## Meaning-drift source reconciliation
+
+On 4 November, reopened [Abdulhai et al. v1](https://arxiv.org/html/2603.18161v1),
+sections 3.1–3.2, 4.3, 4.5, 4.8, discussion and ethics. The earlier abstract-only
+entry was stale relative to the full-text review already recorded in
+[research.md](research.md#requested-writing-research). Historical reading-depth
+labels in the runtime are conservative provenance, not a claim that the abstract
+contains every detail.
+
+Access was randomized; heavy usage was classified from participant behavior.
+Embedding, lexical and part-of-speech differences do not themselves identify
+which individual proposition changed. The peer-review analysis uses detector
+labels and model-assigned categories, not randomized AI use. Its abstract says
+scores differ by a full point; section 4.8 reports 4.43 versus 4.13. Do not adopt
+a single numerical effect from this inconsistent reporting. These observations
+support source-to-revision checks, not a validated guarantee that Sopa preserves
+meaning or a rule to remove adjectives and personal pronouns.
