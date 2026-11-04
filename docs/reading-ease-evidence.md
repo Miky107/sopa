@@ -19,6 +19,25 @@ These are operational distinctions for Sopa. A model can flag a possible obstacl
 its prediction is not a measured reader response. Do not combine these outcomes
 into an invented engagement score or describe a model pass as a human trial.
 
+## Jargon definitions and causal limits
+
+[Bullock et al. (2019)](https://comm.osu.edu/sites/comm.osu.edu/files/PUS%202019-%20Bullock%20et%20al..pdf)
+randomized jargon and optional mouseover definitions. Reported fluency was lower
+with jargon (4.57 versus 5.27 on seven-point scales); definition and interaction
+effects on fluency were nonsignificant. This is not equivalence evidence.
+Definitions did predict support in the serial model, so “definitions do nothing”
+would also misstate the results.
+
+The authors acknowledge unmeasured comprehension, cross-sectional mediation,
+nonrepresentative sampling and stripped-down messages. Randomized wording does
+not establish the entire proposed causal chain. Methods through limitations
+(pp. 4–7) were inspected on 4 November 2026; supplementary stimuli and analyses
+were not reproduced.
+
+For Sopa, distinguish optional glossary access from explaining a necessary term
+in context. Neither blanket removal nor blanket retention follows from this
+study. This supports the existing audience-specific review, not a new rule.
+
 ## Jargon experiment: context matters
 
 [Shulman and Bullock (2020)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0239524)
