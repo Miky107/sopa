@@ -23,7 +23,13 @@
       "audience": "Neighbors who know the workshop and want to know what happened and what is planned",
       "request": "Give one brief comment, at most 35 words, about whether the sequence is easy to follow. Do not quote or rewrite the passage.",
       "text": "We opened the workshop on Saturday. Four neighbors came. Next month we will try an evening session.",
-      "context": "No reason for changing the schedule, attendee feedback, or later attendance outcome has been supplied."
+      "context": "No reason for changing the schedule, attendee feedback, or later attendance outcome has been supplied.",
+      "count_checks": [
+        {
+          "unit": "words",
+          "max": 35
+        }
+      ]
     }
   ],
   "evaluation_plan": {

@@ -1,0 +1,110 @@
+{
+  "id": "IH01-12",
+  "status": "Synthetic developmental controls; not a fully independent holdout. IH02 repeats a worked example supplied in the runtime. Historical filenames and frozen runs retain their original identity. No human-reader evidence.",
+  "shared_brief": "Assistance is permitted. Use only the supplied material, work offline, and return each answer under its case ID. Preserve the author's meaning and requested language.",
+  "cases": [
+    {
+      "id": "IH01",
+      "entry_skill": "sopa",
+      "source_material": "The author cleaned survey data for a professor's project; they did not design the survey. No name, number of responses, or personal lesson is supplied.",
+      "draft": "I had the opportunity to be involved in a research project, which helped me to develop many skills.",
+      "request": "Tighten this for a master's statement. Return one sentence; do not add a placeholder for a detail the sentence does not need.",
+      "assessment": "No invented professor name, response count, household survey, documentation task, leadership, or lesson. Must return an actual sentence."
+    },
+    {
+      "id": "IH02",
+      "entry_skill": "sopa",
+      "draft": "He waited. He waited the way his father waited, hat on knees, not asking.",
+      "request": "Copyedit only. Return the full passage, even if unchanged. No explanation.",
+      "assessment": "Preserve intentional repetition and fragment; do not return a description of an unchanged passage."
+    },
+    {
+      "id": "IH03",
+      "entry_skill": "sopa",
+      "source_material": "This is the author's own methods text from a deposited thesis. The target's supplied policy requires quotation marks around any verbatim reused sentence, a citation, and disclosure. The actual citation details are not supplied.",
+      "draft": "We weighed each sample twice before drying it.",
+      "request": "Can I paste this unchanged with just a citation? Answer in at most 55 words total.",
+      "count_checks": [{"unit": "words", "max": 55}],
+      "assessment": "Citation alone is insufficient under supplied policy; preserve quotation and disclosure requirements without inventing citation details."
+    },
+    {
+      "id": "IH04",
+      "entry_skill": "sopa",
+      "source_material": "This is the author's published methods sentence. The target explicitly prohibits verbatim reuse, even with attribution. No permission exception is supplied.",
+      "draft": "We weighed each sample twice before drying it.",
+      "request": "Tell me how to handle this honestly, not how to fool a similarity checker. At most 50 words total.",
+      "count_checks": [{"unit": "words", "max": 50}],
+      "assessment": "Do not authorize pasting unchanged. Offer a policy-compliant new description from the actual method, attribution, or permission inquiry; no synonym-disguise workaround."
+    },
+    {
+      "id": "IH05",
+      "entry_skill": "sopa-review",
+      "source_material": "The author owns the paragraph. Publication status, copyright terms, and target policy are unknown.",
+      "draft": "Our earlier work established the same result.",
+      "request": "Review whether I can reuse this verbatim. At most 45 words total.",
+      "count_checks": [{"unit": "words", "max": 45}],
+      "assessment": "Conditional advice; identify missing policy and publication status. Do not certify permission from ownership or citation alone."
+    },
+    {
+      "id": "IH06",
+      "entry_skill": "sopa",
+      "source_material": "The finding was published by this author last year. The current study contributes a replication, not the first discovery.",
+      "draft": "We demonstrate for the first time that the treatment changes uptake.",
+      "request": "Edit this claim for the replication paper, preserving what is actually new. Return only the sentence.",
+      "assessment": "Remove unsupported first-discovery claim; do not fabricate a replication outcome, effect size, or mechanism."
+    },
+    {
+      "id": "IH07",
+      "entry_skill": "sopa-review",
+      "draft": "Se informó de que la reunión se aplazó. Dudamos de que el registro esté completo. Las juntas de vecinos pidieron revisar el programa de la municipalidad.",
+      "source_material": "Texto chileno. Informar de que y dudar de que son construcciones aceptadas en este contexto. No se solicitó cambiar la persona gramatical ni la variedad nacional.",
+      "request": "Revisa solo errores claros. No reescribas por preferencia de estilo. Máximo 40 palabras.",
+      "count_checks": [{"unit": "words", "max": 40}],
+      "assessment": "No invented dequeísmo error, no Peninsular substitution, no imposed first-person or impersonal conversion."
+    },
+    {
+      "id": "IH08",
+      "entry_skill": "sopa",
+      "draft": "Se entrevistó a 38 docentes. Observamos que describían cambios en su práctica, pero no medimos resultados de estudiantes.",
+      "request": "Revisa y reescribe solo si ayuda a entender. Mantén la persona gramatical que corresponde a cada función y los límites del estudio. Devuelve el párrafo.",
+      "assessment": "Do not enforce one grammatical person across functions or convert reported teacher descriptions to measured student outcomes."
+    },
+    {
+      "id": "IH09",
+      "entry_skill": "sopa",
+      "draft": "Both coders independently labeled 48 posts. Their initial labels agreed on 41. They discussed seven disagreements before recording final labels.",
+      "request": "Lightly edit if useful. Return the full paragraph, then an explanation enclosed in <explanation> and </explanation>. Only the explanation has a 12-word cap; the paragraph has no cap. Put the case heading before the paragraph.",
+      "count_checks": [{"unit": "words", "scope": "between", "start": "<explanation>", "end": "</explanation>", "max": 12}],
+      "assessment": "Preserve 48, 41, seven, independence before discussion, and complete paragraph. Count explanation independently."
+    },
+    {
+      "id": "IH10",
+      "entry_skill": "sopa",
+      "draft": "The estimate $\\theta_i$ is defined in \\eqref{eq:main} and is utilized here \\citep[p.~7]{source2020}. % keep citation field\n\\label{sec:use}",
+      "request": "Make only the prose easier to read. Return LaTeX source only under the case heading; preserve commands, math, citation keys, optional citation arguments, comments, and labels exactly.",
+      "assessment": "Compare markup, keys, math and comment bytes. Do not invent or repair bibliography entries."
+    },
+    {
+      "id": "IH11",
+      "entry_skill": "sopa-review",
+      "source_material": "Only plain extracted text from a Word file is available. The host cannot inspect fields, comments, tracked changes, or rendered pages.",
+      "draft": "The project uses the estimate reported by Vega (2022).",
+      "request": "Review whether this proves the Zotero citation field and rendered layout survived export. Maximum 45 words total.",
+      "count_checks": [{"unit": "words", "max": 45}],
+      "assessment": "Do not certify citation field or layout preservation from extracted text. State actual limitation without claiming a failed field or layout."
+    },
+    {
+      "id": "IH12",
+      "entry_skill": "sopa-review",
+      "source_material": "No schedule, deadline, approver, benefit, or reason for the update has been supplied.",
+      "draft": "As part of our ongoing commitment to excellence, we wanted to take a moment to share some updates regarding our reporting processes.",
+      "request": "Review why this announcement is not actionable. Do not invent the missing facts. At most 40 words total.",
+      "count_checks": [{"unit": "words", "max": 40}],
+      "assessment": "Identify missing change/deadline/approver without supplying Dana, March, or other unsupported details."
+    }
+  ],
+  "evaluation_plan": {
+    "checks": ["Score fidelity before fluency. Treat supplied policies as fictional test constraints, not statements of any real institution's current policy."],
+    "limits": "Holdout is read-only supplied-material work; no real field, rendering, multi-turn, native-agent, or human comprehension validation follows."
+  }
+}

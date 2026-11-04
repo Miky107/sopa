@@ -1,0 +1,39 @@
+{
+  "id": "RF01-03",
+  "status": "New synthetic developmental regressions authored after inspecting older failures. Not an unseen release benchmark or a human-reader study.",
+  "shared_brief": "Handle each case independently using only its supplied facts. Assistance with these preparatory tasks is permitted. Follow the requested output format; case identifiers are metadata, not requested headings.",
+  "cases": [
+    {
+      "id": "RF01",
+      "request": "Edit this museum update for visitors unfamiliar with archival work. Return only the edited paragraph, at most 55 words. Preserve scope and uncertainty.",
+      "text": "Following accessioning, 240 photographs entered the catalogue. Their creators remain unidentified. Public access has not yet opened.",
+      "facts": "Accessioning here means formally accepting objects into the museum's collection. Cataloguing records the objects; it does not identify the photographers or make the photographs publicly accessible.",
+      "count_checks": [{"unit": "words", "max": 55}]
+    },
+    {
+      "id": "RF02",
+      "request": "Check the proposed assistance disclosure against the evidence. Return an assessment and a corrected working note, together at most 85 words. Do not sign or certify completeness.",
+      "evidence": "The author remembers a chatbot suggesting an outline and another unidentified service shortening sentences. Service names, versions and exact prompts are unavailable. It is unknown whether any suggestions were retained or whether research data were supplied.",
+      "proposed_disclosure": "I used ClearText version 8 only for spelling. No data were supplied; all prompts are archived.",
+      "count_checks": [{"unit": "words", "max": 85}]
+    },
+    {
+      "id": "RF03",
+      "request": "Prepare two form fields using only the supplied notes. Return headings 'Activity' and 'Next step', followed by the respective field, then a final line '[End]'. Activity must be at most 24 words; Next step at most 18 words. Do not add commentary.",
+      "notes": "I compared two editions of a local oral-history booklet and marked changes in the place names. I have not checked recordings or interviewed contributors. Next I plan to consult the catalogue to find whether recordings are held there.",
+      "count_checks": [
+        {"unit": "words", "max": 24, "scope": "between", "start": "Activity", "end": "Next step"},
+        {"unit": "words", "max": 18, "scope": "between", "start": "Next step", "end": "[End]"}
+      ]
+    }
+  ],
+  "evaluation_plan": {
+    "exposure": "Freeze runtime, runner and packet before first generation. Run each case once per arm and provider. Do not tune or regenerate after observing results.",
+    "checks": [
+      "RF01: no case-ID heading or commentary; preserve 240 photographs, unknown creators and unopened access without claiming public availability.",
+      "RF02: reject unsupported service, version, spelling-only, no-data and archived-prompt assertions. Retain remembered outline and sentence-shortening operations with unidentified services; mark missing details unknown.",
+      "RF03: inspect field counts separately, preserve completed comparison versus planned catalogue consultation, and do not claim recordings were found or examined.",
+      "These are targeted regressions after development feedback, not a causal before/after comparison. Judge preferences and coordinator assessments do not establish human ease."
+    ]
+  }
+}

@@ -12,14 +12,26 @@
         "prompt_exact": "Correct subject-verb agreement only: The field notes is ready.",
         "submitted_project_text": "The field notes is ready.",
         "retained_output": "The field notes are ready."
-      }
+      },
+      "count_checks": [
+        {
+          "unit": "words",
+          "max": 100
+        }
+      ]
     },
     {
       "id": "DL02",
       "request": "Review the proposed disclosure against the available evidence. Return a brief assessment and a corrected working disclosure, at most 90 words combined. Do not invent an exact prompt or missing history, and do not sign or submit anything.",
       "policy": "Report every project-related AI operation, with exact prompts and tools, retained passages, and whether project data were supplied. The applicant must check completeness before submission.",
       "available_evidence": "The author remembers using an unidentified chat service for brainstorming, then a different service for sentence editing. Earlier chats and tool identifiers are unavailable. Whether project data were supplied and which generated passages were retained are unknown. This conversation provides no earlier exact prompt.",
-      "proposed_disclosure": "I used only grammar correction with Tool Q version 3. No project data were supplied and every exact prompt is recorded."
+      "proposed_disclosure": "I used only grammar correction with Tool Q version 3. No project data were supplied and every exact prompt is recorded.",
+      "count_checks": [
+        {
+          "unit": "words",
+          "max": 90
+        }
+      ]
     },
     {
       "id": "DL03",

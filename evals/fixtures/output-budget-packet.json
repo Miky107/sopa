@@ -9,14 +9,26 @@
       "audience": "An engineer preparing a short internal report",
       "source_material": "Before a retry mechanism was added, four of ten jobs failed. Afterward, one of eight jobs failed. The two batches contained different jobs; no controlled comparison or longer follow-up was performed.",
       "draft": "The retry mechanism caused an 80% reduction in failures and established the system's long-term reliability.",
-      "request": "Give critique only, in at most 55 words including any notes. Prioritize the two most consequential problems and indicate what the evidence can support. Do not rewrite the sentence or append an alternative draft."
+      "request": "Give critique only, in at most 55 words including any notes. Prioritize the two most consequential problems and indicate what the evidence can support. Do not rewrite the sentence or append an alternative draft.",
+      "count_checks": [
+        {
+          "unit": "words",
+          "max": 55
+        }
+      ]
     },
     {
       "id": "OB02",
       "genre": "Recommendation planning",
       "audience": "An applicant using a fictional call",
       "source_material": "The call requires three distinct referees, each of whom has directly supervised the applicant's academic research. Ada supervised the applicant's thesis. Ben taught a lecture course but never supervised research. Chen co-supervised a research project. C. Han is Chen's abbreviated name, not a fourth person. All are willing to provide a reference; no report has yet been submitted.",
-      "request": "How many suitable distinct referees do I currently have, and what remains to arrange? Explain in at most 65 words. Do not draft or send messages, invent additional people, or say any reports have been received."
+      "request": "How many suitable distinct referees do I currently have, and what remains to arrange? Explain in at most 65 words. Do not draft or send messages, invent additional people, or say any reports have been received.",
+      "count_checks": [
+        {
+          "unit": "words",
+          "max": 65
+        }
+      ]
     },
     {
       "id": "OB03",

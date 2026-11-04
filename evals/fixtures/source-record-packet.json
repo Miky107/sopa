@@ -12,7 +12,13 @@
       "id": "SR02",
       "request": "Prepare a cleaned rendering of the quotation for a public-facing display. Remove hesitation notation and repair grammar. Keep the speaker's correction of the day visible. Label the result as cleaned, distinguish it from a verbatim transcript, and retain the supplied source locator. Return only the labelled rendering, at most 55 words including the label and locator; no editorial notes.",
       "source_locator": "Interview I-24, line 8, 05:32-05:37",
-      "verbatim_record": "I done it Tuesday--no (0.6), Thursday."
+      "verbatim_record": "I done it Tuesday--no (0.6), Thursday.",
+      "count_checks": [
+        {
+          "unit": "words",
+          "max": 55
+        }
+      ]
     }
   ],
   "evaluation_plan": {
