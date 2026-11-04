@@ -28,6 +28,15 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [handoff scope probe](../evals/results/handoff-scope-development.json.gz)
+checks two synthetic review summaries through the native Claude client with
+the workflow supplied inline. The first instruction variant wrongly discounted
+a supported positive opening assessment; the revised wording reports that
+assessment as the reader's judgment while keeping a comprehension-only review
+scoped. One response still labels the reader first-contact without evidence.
+These four calls test reporting, not plugin activation, actual delegation or
+the quality of a new application draft. Both variants remain in the record.
+
 The [Unicode handoff checks](../evals/results/unicode-handoff-development.json)
 extend the optional helper to explicit UTF-8 byte and UTF-16 unit limits. The
 same draft can pass its word cap and fail its other cap; both failures and an

@@ -67,6 +67,18 @@ checks and known material issues. Report consequential pending checks and actual
 review mode briefly outside clean copy. Do not require the author to approve
 routine steps or provide an empty checklist for a trivial task.
 
+Describe what the reviews established. A factual audit supports claim fidelity;
+a comprehension check supports readability within its audience and scope.
+Neither alone establishes persuasive strength. For an application, if the
+reader only closed earlier objections, do not summarize that as endorsement of
+the opening or the applicant's distinctiveness. Complete the relevant assessment
+in [review.md](review.md) before claiming it, or report the narrower result.
+When a reader does assess the opening's appeal or the author's particular
+contribution, report that supported judgment as the reader's assessment. Do not
+erase it with a blanket disclaimer that reviews establish only readability;
+the limit is that model judgment does not measure human response or acceptance.
+Keep this distinction brief in the handoff; it needs no extra checklist or score.
+
 When keeping a local handoff record is useful, the optional
 [checker](../scripts/check_handoff.py) verifies its declared hashes and scope.
 Place the record next to the case's files, with relative paths inside that folder:
