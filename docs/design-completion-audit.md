@@ -28,6 +28,15 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [native disclosure check](../evals/results/progressive-disclosure-0447.json.gz)
+exercises both 0.4.47 routes. A synthetic complete application produces a
+110-word statement under its 150-word cap, runs two observed reviewers and does
+not load the optional technical reference. A separate record check reads that
+reference, invokes the helper and reports a passing word cap alongside a failing
+UTF-8 byte cap. Its 76-word reply distinguishes declarations from verified
+editorial quality. Four editorial references are still read twice in the first
+run; this closes the conditional-loading observation, not the rereading issue.
+
 The [handoff reference split](../evals/results/handoff-reference-split.json)
 moves optional checker schemas, hash declarations and Unicode counting details
 into a separately linked reference. The editorial workflow drops from 1,120 to
