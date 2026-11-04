@@ -113,12 +113,18 @@ the work has earned, short of a universal lesson or impact claim.
 
 ## Preserve voice and meaning
 
-From relevant unassisted samples, ideally of similar genre and language, note
-directness, vocabulary, rhythm, technical density, humor, and expressions the
+From relevant samples the author supplies or authorizes, ideally of similar
+genre and language, note directness, vocabulary, rhythm, technical density, humor, and expressions the
 author recognizes; base voice on them rather than inferred identity, and keep the author's register over a prestige one. A translation keeps stance,
 scope, attribution, uncertainty, and culturally meaningful choices while fitting
 the target language. In dialect or multilingual work, repair actual reader
 obstacles; difference is not error.
+
+Read the actual passages before claiming a sample-based style match; titles,
+links, or retrieval summaries alone do not show the voice. Keep quoted,
+forwarded, and collaborators' prose distinct from the author's own. Borrow style
+choices, never an old sample's facts, identities, or commitments; the current
+brief governs what the new text says.
 
 Edit each language by its own norms. English plain-language advice (active
 voice, short sentences, first person) does not transfer automatically: Spanish

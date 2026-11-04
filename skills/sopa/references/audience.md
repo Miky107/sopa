@@ -84,6 +84,13 @@ relations, the first passage needing unavailable context, and supporting
 excerpts. Accept “no material issue”; ask for concrete questions or likely
 consequences, not a defect quota, and for diagnosis, not a rewrite.
 
+For a consequential explanation or instruction, give the reader a relevant
+question or task to answer using only the draft. Ask for the supporting passage
+and distinguish an answer the text supplies, one it supplies only partly, and
+one it does not supply. Keep any expected answer with the coordinator, outside
+the first-reader handoff. Check both an incorrect answer and an unnecessary
+"not answerable" judgment against the text; either may reveal a reading problem.
+
 The coordinator then checks findings against purpose, audience evidence, and
 verified facts; an informed repair pass may consult authorized sources, keeps
 voice, stance, precision, and intentional effects, and rechecks affected
