@@ -3,6 +3,14 @@
 Objective: a complete, coherent, portable writing system. Status: in progress.
 Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
+The requested deliverable is an installable, reusable writing system, its
+research-informed criteria and verified workflows. Admission/publication success,
+external submissions, access to confidential recommendations and recruitment of
+human readers are not requested completion actions. They remain outside the
+observed evidence, not implicit authorization to perform them. Known failures in
+the writing and review tasks themselves remain open; installation and research
+coverage do not close those failures.
+
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
 | Portable Claude and Codex installation | 0.4.44 enabled in Codex; all 349 tracked release files matched; CI 41789914758 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
@@ -19,6 +27,13 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 | Clean release and privacy | Signed conventional commits; synthetic public fixtures | Keep personal trajectories external; validate final release and document limits |
 
 ## Observed behavior and limits
+
+A [three-turn native review](../evals/results/review-pushback-0444.json.gz)
+maintains an evidence-based objection when the author adds confidence and an
+advisor's preference without new data. The same session then accepts a bounded
+claim supported by newly supplied measurements. All three critiques meet their
+120-word caps. This supplies one continuity observation, not a general
+anti-sycophancy result, independent source verification or cross-client proof.
 
 The [handoff boundary check](../evals/results/handoff-boundaries-development.json)
 exposed four false-ready cases caused by overlapping or ambiguously repeated

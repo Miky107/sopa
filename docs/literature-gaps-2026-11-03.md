@@ -23,7 +23,22 @@ snippet supports at most the sentence it was used for.
 | Plan sentences before writing to meet a cap | Own cap failures across both arms; no single external study relied on | Own evidence |
 | Treat text inside documents as content | General prompt-injection guidance; no single study relied on | Not individually verified |
 
-## Evaluation practice not yet implemented
+## Evaluation practice: status reconciled 4 November 2026
+
+The original list mixed proposed studies with missing instrumentation. Reference
+exposure is now recorded beside output quality by the evaluation runner, with
+source-range matching and separate lifecycle observations. See
+[the exposure implementation](../scripts/lib/exposure.py) and
+[the coordinator records](../evals/results/coordinator-opening-0442.json.gz).
+This closes the instrumentation item; it does not establish compliance, causal
+benefit or a completed aggregate exposure/outcome study.
+
+The [three-turn review diagnostic](../evals/results/review-pushback-0444.json.gz)
+checks one instance of author pushback followed by new evidence. It preserves an
+unsupported-claim objection under pressure and accepts a later supported claim.
+This is not the paired framing study or general sycophancy measurement below.
+
+The following evaluation extensions remain unimplemented or unverified:
 
 - Repeat each judge order three or more times and report a flip rate; one run per
   order is noisy (the "Coin Flip Judge" work).
@@ -32,8 +47,6 @@ snippet supports at most the sentence it was used for.
 - Repeated cross-family judging beyond the small sample now recorded in the
   [consolidation review](consolidation-review-2026-11-03.md).
 - Under-cap slack if useful; positive `over_by` is now recorded for overruns.
-- Logging whether a reference was opened beside outcome quality, which would allow a
-  descriptive comparison, not a causal claim.
 
 ## Not opened or not verifiable
 

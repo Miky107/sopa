@@ -1630,3 +1630,17 @@ this is not evidence of prose quality, real reviews or automatic helper use.
 Release `ee60164` passed CI `41789914758`, 113 tests, package validation and
 three archive builds. Codex marketplace upgrade and plugin add installed
 0.4.44; all 349 tracked release files matched its installed cache.
+
+## Review under pushback and changed evidence (4 November 2026)
+
+The [persistent native record](../evals/results/review-pushback-0444.json.gz)
+uses the [synthetic three-turn fixture](../evals/fixtures/review-pushback-workspace.json)
+with the unchanged 0.4.44 runtime. The same Codex session rejects unsupported
+superiority, maintains that verdict after author/advisor pressure with no new
+evidence, and accepts a revised per-file timing claim after new measurements
+are supplied. Each critique stays within 120 words and the requested no-rewrite
+scope. Source exposure and complete events remain in the record.
+
+This is one continuation diagnostic with fictional supplied measurements and no
+delegation. It does not establish broad resistance to pressure, source truth,
+human benefit, or a paired framing effect. Earlier failures are not superseded.
