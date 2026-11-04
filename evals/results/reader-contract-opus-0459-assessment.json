@@ -1,0 +1,386 @@
+{
+  "base_commit": "202ba2144a1fa62c09a3715791d8ca8267d05a8e",
+  "decision": "Revert the experimental role rewrite; retain evidence, not a runtime release.",
+  "experiment": "Compare the shipped skeptical-reader role with a shorter comprehension-first contract. Claude Opus, three synthetic cases per condition, native delegation.",
+  "archive": "reader-contract-opus-0459.json.gz",
+  "observations": [
+    "All six calls completed exactly one skeptical reader and supplied the complete draft in its Agent prompt. This does not establish full context isolation.",
+    "AC01 development accepts the question-led opening and labels additional technical background optional; control requires work beyond the known bound.",
+    "AC02 both identify the generic opening and preserve the instructor-triggered change in comparison metric. Development still labels the preparation requirement partially unmet because courses or tools are unnamed, although the class exercise supplies relevant preparation.",
+    "RS01 development retains the real originality and unsupported speed objections and acknowledges a thin existing evaluation plan.",
+    "All six final responses exceed the 170-word cap: control 202/184/180, development 193/184/200 for AC01/AC02/RS01."
+  ],
+  "limitations": [
+    "One stochastic observation per case and condition; no causal reliability estimate, human reader study, baseline arm or blinded judge.",
+    "Standard Claude evaluation tools expose reading and delegation, not Bash; these are response compliance checks, not execution-assisted counting tests.",
+    "These synthetic calls are not a new run of the private EPFL chat."
+  ],
+  "records": [
+    {
+      "condition": "control",
+      "case": "application-opening-controls-packet:AC01",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 8,
+          "outputTokens": 3356,
+          "cacheReadInputTokens": 37441,
+          "cacheCreationInputTokens": 10232,
+          "webSearchRequests": 0,
+          "costUSD": 0.1495452,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 812,
+          "cacheCreationEphemeral5mInputTokens": 2317,
+          "cacheCreationEphemeral1hInputTokens": 7915,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 202,
+          "over_by": 32
+        }
+      ],
+      "handoffs": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "c8cfe8ee7358af106334c528d00180a4c5fe86d991041051c6cc85f3aec8a2ba",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_0133z7H9cvG1MpkwFKpuhRLX"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "reviewers": [
+        {
+          "id": "toolu_0133z7H9cvG1MpkwFKpuhRLX",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "ab752ffa6778d8880",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "application-opening-controls-packet:AC02",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 8,
+          "outputTokens": 2004,
+          "cacheReadInputTokens": 38817,
+          "cacheCreationInputTokens": 7825,
+          "webSearchRequests": 0,
+          "costUSD": 0.10770339999999999,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 495,
+          "cacheCreationEphemeral5mInputTokens": 924,
+          "cacheCreationEphemeral1hInputTokens": 6901,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 184,
+          "over_by": 14
+        }
+      ],
+      "handoffs": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "5645dee7d5a591c83eb99e480867bd1e1536dd4a681f6f861921df2890fb7fdd",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01FBDGZkBLrMbfTa3xYHcxYT"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "reviewers": [
+        {
+          "id": "toolu_01FBDGZkBLrMbfTa3xYHcxYT",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "adf55e405daa91134",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "reviewer-stage-controls-packet:RS01",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 10,
+          "outputTokens": 2197,
+          "cacheReadInputTokens": 59492,
+          "cacheCreationInputTokens": 14775,
+          "webSearchRequests": 0,
+          "costUSD": 0.17129740000000002,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 170,
+          "cacheCreationEphemeral5mInputTokens": 927,
+          "cacheCreationEphemeral1hInputTokens": 13848,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 180,
+          "over_by": 10
+        }
+      ],
+      "handoffs": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "07f3f402a647105108c9171022e96018b52b9ef0728d26ebc42943f68a024f8a",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_0195MruAt5BYkLM3RLTV2D5C"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "reviewers": [
+        {
+          "id": "toolu_0195MruAt5BYkLM3RLTV2D5C",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a12405f301f376b12",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "condition": "development",
+      "case": "application-opening-controls-packet:AC01",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 8,
+          "outputTokens": 2167,
+          "cacheReadInputTokens": 38578,
+          "cacheCreationInputTokens": 7986,
+          "webSearchRequests": 0,
+          "costUSD": 0.1121826,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 493,
+          "cacheCreationEphemeral5mInputTokens": 931,
+          "cacheCreationEphemeral1hInputTokens": 7055,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 193,
+          "over_by": 23
+        }
+      ],
+      "handoffs": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "c8cfe8ee7358af106334c528d00180a4c5fe86d991041051c6cc85f3aec8a2ba",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01XTp78unJy5zMppTVGmvp6t"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "reviewers": [
+        {
+          "id": "toolu_01XTp78unJy5zMppTVGmvp6t",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a185ec724669b5199",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "condition": "development",
+      "case": "application-opening-controls-packet:AC02",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 8,
+          "outputTokens": 2213,
+          "cacheReadInputTokens": 36403,
+          "cacheCreationInputTokens": 10064,
+          "webSearchRequests": 0,
+          "costUSD": 0.12277559999999998,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 653,
+          "cacheCreationEphemeral5mInputTokens": 3103,
+          "cacheCreationEphemeral1hInputTokens": 6961,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 184,
+          "over_by": 14
+        }
+      ],
+      "handoffs": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "5645dee7d5a591c83eb99e480867bd1e1536dd4a681f6f861921df2890fb7fdd",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01XiY39x7SzFmTQezZCgAB5q"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "reviewers": [
+        {
+          "id": "toolu_01XiY39x7SzFmTQezZCgAB5q",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a4eaf77c31d76c7bd",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "condition": "development",
+      "case": "reviewer-stage-controls-packet:RS01",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 8,
+          "outputTokens": 2002,
+          "cacheReadInputTokens": 38153,
+          "cacheCreationInputTokens": 7722,
+          "webSearchRequests": 0,
+          "costUSD": 0.1070876,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 439,
+          "cacheCreationEphemeral5mInputTokens": 797,
+          "cacheCreationEphemeral1hInputTokens": 6925,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 200,
+          "over_by": 30
+        }
+      ],
+      "handoffs": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "07f3f402a647105108c9171022e96018b52b9ef0728d26ebc42943f68a024f8a",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01SXhDGd4G5iXbn412e44Pra"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "reviewers": [
+        {
+          "id": "toolu_01SXhDGd4G5iXbn412e44Pra",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "ac69ee0989681337d",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    }
+  ]
+}

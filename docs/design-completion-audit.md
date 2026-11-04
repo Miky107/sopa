@@ -1123,3 +1123,16 @@ behavior. Regression checks cover empty/short fields amid other output, both
 range boundaries, all four counting units, invalid declarations, byte-preserving
 checked output, and a record whose current reviews cannot override a failed
 minimum. This does not intercept chat replies or establish semantic completeness.
+
+## Comprehension-first reader contract experiment
+
+Six [native Opus calls](../evals/results/reader-contract-opus-0459-assessment.json)
+compare the shipped role with a shorter contract centered on what the reader
+understands before looking for obstacles. All six complete one reviewer with
+the exact draft. The variant accepts the question-led learning-placement opening
+and retains the independent-fellowship objections, but still invents a partial
+preparation requirement when a relevant class exercise is already present. All
+six exceed the response cap. The role rewrite was reverted; its full
+[archive](../evals/results/reader-contract-opus-0459.json.gz) preserves the candidate
+and traces. This small diagnostic does not establish human attention, reviewer
+isolation or reliable improvement, and it is not a rerun of a private letter.
