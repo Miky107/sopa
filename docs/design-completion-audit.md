@@ -13,7 +13,7 @@ coverage do not close those failures.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.57 enabled in Codex; all 437 tracked release files matched; CI 41817488026 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
+| Portable Claude and Codex installation | 0.4.60 enabled in Codex; all 503 files from release 25cab6c matched; CI 41841472708 passed. Separate extracted-ZIP native checks are recorded below | Revalidate after the next runtime release; installation is not a new execution of an earlier application chat |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
 | Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | 0.4.56 private diagnostic retains the supported feedback opening with two observed reviewers of the exact final text; repetition, length and author preference remain unresolved. The user-confirmed original-chat run used 0.4.34; the diagnostic is separate |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
@@ -1212,3 +1212,17 @@ calls preserve the main judgments and meet their caps; earlier AC01 overruns
 remain failures. Repeated reads still occur. This is a scoped loading change,
 not proof of better openings, universal compliance or Opus reliability; Claude
 validation remains pending after the account usage limit.
+
+## Complete-document workflow on 0.4.60
+
+Two [native Codex statements](../evals/results/final-documents-codex-0460-assessment.json)
+produce legible, supported openings without local project jargon and stay within
+their 220-word limits. Desktop lifecycle records corroborate four completed
+reviewers and one returning-reader check, which withdraws a mistaken objection.
+The CLI stream alone reports no reviewer invocations. Initial handoff payloads
+are absent from the returned desktop child pages, so exact-final-text and full
+source exposure remain unverified. A reader still adds unstated criteria, and
+one statement includes a debatable but factually supported disclaimer. The
+[archive](../evals/results/final-documents-codex-0460.json.gz) preserves raw CLI
+records and selected desktop evidence. These are scoped full-workflow outcomes,
+not proof of human interest, Opus reliability or rendered-document readiness.

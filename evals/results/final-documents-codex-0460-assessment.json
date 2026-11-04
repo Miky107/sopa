@@ -1,0 +1,43 @@
+{
+  "runtime_commit": "25cab6c80fa832ebbde018864645e759adab1ab7",
+  "version": "0.4.60",
+  "model": "gpt-6.1-sol",
+  "archive": "final-documents-codex-0460.json.gz",
+  "observations": [
+    "Two full statements complete within 220 words (FW01 105; AR03 193). Their claimed counts match whitespace-separated manual body counts. Neither trace shows a deterministic counter invocation.",
+    "FW01 makes the map disagreement and change to the handout legible without Tern, FMX, boundary fusion or claimed comprehension improvements. It preserves the direction of uncertainty communication rather than prediction algorithms.",
+    "AR03 preserves the disagreement, parallel translation evidence, consultation of the original and essay revision. It does not claim completed presentation, measured reader effects or a publication. Its prospective question and placement fit are clear.",
+    "Desktop lifecycle events corroborate two completed native reviewers for each parent, despite empty reviewer_invocations in the CLI records. These are separate observation surfaces.",
+    "AR03 resumes its reader after an objection about narrator versus character. The reader withdraws the material-obstacle finding as too strong. This is an informed follow-up, not a new first reading.",
+    "FW01 reader adds fellowship-value and explicitly coastal-setting criteria not stated in the supplied call. The parent does not invent those facts to satisfy them, but its process note retains a question about the initial boundary choice.",
+    "FW01 includes an unmeasured-outcomes disclaimer despite making no positive outcome claim; it is factually supported, but its editorial necessity is debatable. No claim of outstandingness or human preference follows."
+  ],
+  "provenance_limits": [
+    "Initial reviewer handoffs are not returned by the desktop child pages. Exact final-draft exposure, complete auditor source exposure and fresh-context isolation remain unverified.",
+    "Do not infer those properties from role names, lifecycle completion, reviewer summaries or the parent readiness label.",
+    "Both fixtures prohibit file writes; this tests prose delivery, not rendered final artifacts.",
+    "No baseline arm, blinded judge, real selection outcome, private EPFL rerun or Opus check."
+  ],
+  "records": [
+    {
+      "case": "application-reader-packet:AR03",
+      "provider_completed": true,
+      "statement_words": 193,
+      "cap": 220,
+      "statement_sha256": "8388f2a3923abb2a5d28372d1874ae5b5ee6cf782080fabc3f344e0b193acb26",
+      "count_scope": "Manual separation at the returned process-note delimiter; no prose was rewritten. Count excludes process note and separator.",
+      "parent_thread_id": "01a1a6d3-582f-7910-9aa1-a5c846086b21",
+      "cli_reviewer_invocations": []
+    },
+    {
+      "case": "final-workflow-packet:FW01",
+      "provider_completed": true,
+      "statement_words": 105,
+      "cap": 220,
+      "statement_sha256": "690bf239717992a94cdf80e64e3c665fb4f3d650728e6acf085ff7993e33559d",
+      "count_scope": "Manual separation at the returned process-note delimiter; no prose was rewritten. Count excludes process note and separator.",
+      "parent_thread_id": "01a1a6d3-582f-72e0-b182-f526c63d1f92",
+      "cli_reviewer_invocations": []
+    }
+  ]
+}
