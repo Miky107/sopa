@@ -28,6 +28,15 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [complete-application check](../evals/results/full-application-0450-assessment.json)
+retains [two native Claude letters and one persistent Codex statement](../evals/results/full-application-0450.json.gz).
+All six requested reviewers complete. Codex opens with a supported interpretive
+disagreement and receives an explicit positive opening assessment; both child
+contexts were forked without history. Claude also runs reviewers, but includes
+unnecessary achievement disclaimers and edits after review without rechecking.
+The three bodies fit their caps. Exact Codex handoff bodies remain encrypted in
+the local rollout, and no human-response or blanket-readiness claim follows.
+
 The [meaning-drift source reconciliation](literature-gaps-2026-11-03.md#meaning-drift-source-reconciliation)
 resolves stale reading-depth metadata and records a numerical inconsistency in
 the primary preprint. Corpus-level diagnostics remain distinct from individual

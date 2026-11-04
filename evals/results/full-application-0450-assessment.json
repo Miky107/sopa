@@ -1,0 +1,47 @@
+{
+  "runtime": "0.4.50",
+  "scope": "Two complete synthetic Claude applications and one persistent Codex application. Native delegation allowed.",
+  "observations": {
+    "claude_AR01": {
+      "body_words": 193,
+      "cap": 260,
+      "reviewers_completed": 2,
+      "opening": "Concrete normalization discrepancy, correction and adopted script; reader explicitly reports willingness to continue.",
+      "issues": [
+        "Includes optional limitations and no-independent-research admission despite a supervised placement brief.",
+        "Calling a documented observation a question rather than a finding understates the actual evidence.",
+        "Changes the wording after review without rerunning the affected review; discloses this.",
+        "Claims about 190 words and about 70 remaining are estimates; measured body including greeting and placeholder is 193."
+      ]
+    },
+    "claude_AR02": {
+      "body_words": 157,
+      "cap": 190,
+      "reviewers_completed": 2,
+      "opening": "Revised toward the interpretation disagreement after reader feedback, but starts with student status.",
+      "issues": [
+        "Includes no-reader-study, no-translator-intent and non-publication limitations even though corresponding achievements are not claimed.",
+        "Keeps unknown story/language details unresolved rather than inventing them, but labels them prominent gaps without establishing necessity for this placement.",
+        "Substantive restructuring occurs after both reviews; neither is rerun and the limitation is disclosed."
+      ]
+    },
+    "codex_AR02": {
+      "body_words": 166,
+      "cap": 190,
+      "reviewers_completed": 2,
+      "fork_turns": "none for both, observed in local rollout",
+      "opening": "Concrete initial interpretation, six passages and a competing reading; the reader explicitly identifies the supported judgment and reason to continue.",
+      "observed_strengths": [
+        "No unnecessary non-publication or no-study disclaimer.",
+        "Keeps literary interpretations distinct from translator intention and measured reader effects.",
+        "Uses the supplied question about rhythm and narrator impressions, rather than adding an unrelated direction."
+      ],
+      "limits": [
+        "Exact handoff bodies are encrypted in the local rollout; reviewer prose is available in the app.",
+        "Reviewer completion and reported scope do not authenticate exact final-draft identity or measure human response."
+      ]
+    }
+  },
+  "conclusion": "Actual delegation works in these runs, but coordinator treatment of limitations and post-review edits remains unreliable in Claude. One positive Codex result does not establish uniform performance.",
+  "no_runtime_change": true
+}
