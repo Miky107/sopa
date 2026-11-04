@@ -15,6 +15,7 @@ from urllib.parse import urlsplit
 
 from lib.common import ROOT, dump_json, write_new
 from lib.evals.clients import claude, reference_exposure
+from lib.evals.cases import count_checks, load_cases, subject_prompt
 from lib.evals.runtime import runtime_digest, stage_runtime
 
 _READER = "sopa:sopa-skeptical-reader"
@@ -143,7 +144,39 @@ def requirements(model, *, allow_public_web=False):
                       "Raw host context is retained locally; review before sharing."}
 
 
-PROBES = {"isolation": isolation, "reader": reader, "requirements": requirements}
+def counting(model):
+    """Observe whether a native reviewer uses and acts on an available word counter."""
+    keys = {"claim-status-packet:CS01", "opening-reader-cost-packet:OC02"}
+    items = [item for item in load_cases() if item["key"] in keys]
+    if {item["key"] for item in items} != keys:
+        raise ValueError("Missing counting probe fixtures")
+    observations = []
+    with tempfile.TemporaryDirectory(prefix="sopa-counting-probe-") as directory:
+        runtime = stage_runtime(Path(directory) / "runtime")
+        for item in items:
+            first, task = subject_prompt(item, "sopa").split("\n", 1)
+            prompt = (f"Invoke the Skill tool with skill={json.dumps(first[1:])} and args "
+                      "containing the writing request below. Follow the loaded skill for this task.\n"
+                      + task + "\nThe Bash tool is available for read-only word counting with "
+                      "wc -w on standard input. You may use a quoted here-document for the text. "
+                      "Do not read unrelated files or write files.\n")
+            result = claude(prompt, model=model, plugin_dir=runtime,
+                            tools="Read,Glob,Grep,Skill,Bash", allowed_tools="Bash(wc -w)",
+                            budget=1.0, timeout=240)
+            observations.append({"key": item["key"], "prompt": prompt,
+                                 "counts": count_checks(item, result.get("result", "")),
+                                 "native_result": result})
+        digest = runtime_digest(runtime)
+    return {"model": model, "runtime_sha256": digest,
+            "provider_success": all(_success(row["native_result"]) for row in observations),
+            "observations": observations,
+            "limits": "Explicit counting-capability probe, not the restricted comparison harness. "
+                      "A Bash permission rule is not an OS sandbox. Inspect actual calls and counts; "
+                      "provider success does not mean compliance or editorial quality."}
+
+
+PROBES = {"isolation": isolation, "reader": reader, "requirements": requirements,
+          "counting": counting}
 
 
 def main(argv=None):

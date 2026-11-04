@@ -180,6 +180,25 @@ class ClientTests(unittest.TestCase):
 
 
 class ProbeTests(unittest.TestCase):
+    def test_counting_probe_preserves_cap_failure_after_provider_success(self):
+        result = {"is_error": False, "_returncode": 0, "result": "word " * 200}
+        with patch.object(probes, "claude", return_value=result) as provider:
+            report = probes.counting("selected-model")
+        self.assertTrue(report["provider_success"])
+        self.assertEqual(provider.call_count, 2)
+        for call in provider.call_args_list:
+            self.assertEqual(call.kwargs["allowed_tools"], "Bash(wc -w)")
+            self.assertNotIn("Agent", call.kwargs["tools"])
+        self.assertTrue(all(row["counts"][0]["status"] == "fail"
+                            for row in report["observations"]))
+
+    def test_missing_counting_fixture_fails_before_provider_call(self):
+        with patch.object(probes, "load_cases", return_value=[]), \
+                patch.object(probes, "claude") as provider:
+            with self.assertRaisesRegex(ValueError, "Missing counting"):
+                probes.counting("selected-model")
+            provider.assert_not_called()
+
     def test_public_web_opt_in_is_limited_to_fixed_source_hosts(self):
         result = {"is_error": False, "_returncode": 0}
         with patch.object(probes, "claude", return_value=result) as provider:

@@ -20,6 +20,13 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+A [native counting-capability probe](../evals/results/counting-capability-0440.json)
+made read-only word counting available. One Claude response counted 102 words
+for a 100-word cap and delivered them anyway; another skipped counting and used
+289 of 180 words. Tool absence therefore cannot explain all observed failures.
+The reproducible probe preserves counter returns separately from final counts.
+It changes no production skill or default evaluation tool permissions.
+
 Two [review-instruction experiments](../evals/results/review-instruction-experiments-reverted.json)
 were reverted after eight native responses. Explicit claim-status guidance
 avoided one erroneous objection but did not resolve capped delivery. A separate

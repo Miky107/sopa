@@ -206,3 +206,12 @@ changes no tool permission. The
 [guidance-access observations](results/guidance-access-0440.json) retain two
 Claude responses: reference loading remained incomplete and both caps failed.
 Do not compare historical prompt hashes as though the preamble were unchanged.
+
+Run `python3 scripts/probes.py counting --model sonnet --output FILE` to
+observe native review with Bash available and `Bash(wc -w)` explicitly allowed.
+This separate capability probe leaves the comparison harness unchanged. It
+retains tool results and measures the complete final response independently;
+provider success is separate from cap compliance. The
+[initial observations](results/counting-capability-0440.json) include a successful
+102-word count followed by delivery of the same over-limit text. Permission
+rules are not an OS sandbox, and available tools do not prove their use.
