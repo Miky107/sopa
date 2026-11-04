@@ -1,0 +1,26 @@
+{
+  "kind": "private_diagnostic_summary_no_document_content",
+  "runtime_release": "25cab6c80fa832ebbde018864645e759adab1ab7",
+  "runtime_version": "0.4.60",
+  "model": "gpt-6.1-sol",
+  "word_limit": 430,
+  "limit_origin": "Diagnostic constraint, not a program requirement",
+  "words": 392,
+  "inputs_unchanged": true,
+  "completed_reviewers": 2,
+  "exact_final_text_observed_by_both": "unverified",
+  "findings": [
+    "The diagnostic restores an author-supported response-to-feedback episode absent from the older revision. Its first paragraph explains the tool function and the change before expanding the research direction.",
+    "The first-contact reader identifies a concrete problem and applicant-specific judgment, but reports rereading a technical separation whose exact mechanism remains unclear. The parent discloses that friction without revising the passage.",
+    "The evidence auditor accepts attribution, prospective aims and historical source scope. Parent and child summaries are model judgments, not external verification of the underlying claims.",
+    "The complete candidate is shorter than the earlier 567-word diagnostic, but this run explicitly asks for a 430-word maximum. Do not attribute the difference causally to the runtime version.",
+    "The original case files are unchanged. An author-preference question comparing the two opening types is pending; no human preference is recorded."
+  ],
+  "limits": [
+    "One private offline diagnostic, not a new writing turn in the original application chat.",
+    "Initial reviewer handoffs are absent from returned desktop child pages; exact final-text exposure and complete source exposure are unverified.",
+    "Private source content, candidate prose, prompts and traces remain outside the repository. Public summary metrics cannot reproduce the private review.",
+    "No current requirements or policy revalidation, rendered PDF, submission, human reading study or Opus test.",
+    "This demonstrates current behavior on the known case, not that the opening will stand out among a committee population."
+  ]
+}

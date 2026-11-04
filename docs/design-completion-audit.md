@@ -1226,3 +1226,16 @@ one statement includes a debatable but factually supported disclaimer. The
 [archive](../evals/results/final-documents-codex-0460.json.gz) preserves raw CLI
 records and selected desktop evidence. These are scoped full-workflow outcomes,
 not proof of human interest, Opus reliability or rendered-document readiness.
+
+## Private opening diagnostic on 0.4.60
+
+The [content-free private summary](../evals/results/private-application-0460-summary.json)
+records a fresh diagnostic using the known author's source files. The candidate
+restores a supported feedback episode before the research direction and contains
+392 words under an explicitly diagnostic 430-word limit. Two completed native
+reviewers are corroborated; the reader still reports rereading one technical
+explanation. Exact handoff text is unavailable in the returned desktop pages.
+The four source files remain unchanged, and all candidate prose and traces stay
+outside this repository. The shorter length is not a version effect: the earlier
+diagnostic had different constraints. Author preference remains pending, as do
+current requirements, rendered layout and broader reliability.
