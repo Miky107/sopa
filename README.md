@@ -49,6 +49,11 @@ Use it for papers, essays, applications, proposals, reports, and narrative proje
 
 A small edit stays small. Research, independent readers, and document tools are used when the task and host support them.
 
+Complete final documents request two bounded model reviewers when delegation is
+available: one for evidence and one for the reader's first encounter. Otherwise,
+Sopa identifies its self-review and leaves required independence pending.
+Review scope follows the requested deliverable, including a short capped statement.
+
 Reading ease matters alongside correctness. A grammatical revision can still
 feel stiff or bury the point. Preserve a voice that works, explain what this
 reader needs, and leave effective wording alone. Use a

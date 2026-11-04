@@ -1,0 +1,48 @@
+{
+  "version": "0.4.34",
+  "tests": {
+    "command": "python3 -m unittest discover -s tests -q",
+    "passed": 92
+  },
+  "validator_environment": "Temporary uv environment; default and bundled Python lacked yaml. No project dependency changed.",
+  "pyyaml_version": "6.0.3",
+  "archives": {
+    "sopa-plugin.zip": {
+      "sha256": "b26866a039e909b81bf7dd9bab4d1651d8364e532cc155c4d87c9566d9c41fc6",
+      "bytes": 62458,
+      "reproducible": true
+    },
+    "sopa-review-skill.zip": {
+      "sha256": "e2d8ebe7bd4171b9bbdd78adab16da10d4ee6e47cc3ce1a798a998328139dd16",
+      "bytes": 57462,
+      "reproducible": true
+    },
+    "sopa-skill.zip": {
+      "sha256": "df8b8781dbc68705d1dfa415c62cdeb2be67bcddd318722638c2013b5202819c",
+      "bytes": 58622,
+      "reproducible": true
+    }
+  },
+  "skill_validation": [
+    {
+      "artifact": "sopa-review-skill.zip",
+      "result": "Skill is valid!",
+      "returncode": 0
+    },
+    {
+      "artifact": "sopa-skill.zip",
+      "result": "Skill is valid!",
+      "returncode": 0
+    },
+    {
+      "source": "sopa",
+      "result": "Skill is valid!",
+      "returncode": 0
+    },
+    {
+      "source": "sopa-review",
+      "result": "Skill is valid!",
+      "returncode": 0
+    }
+  ]
+}

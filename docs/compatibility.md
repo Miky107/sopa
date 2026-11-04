@@ -1,6 +1,6 @@
 # Compatibility, installation, and hooks
 
-Documentation checked on 2 November 2026. See [research.md](research.md) for
+Documentation checked on 3 November 2026. See [harness review](harness-review.md) and [research.md](research.md) for
 official sources. Capabilities must be checked in the installed client.
 
 ## Shared core
@@ -34,8 +34,12 @@ The generated skills-only plugin excludes native agents, hooks, and developer do
 The root Claude agents are not automatically imported as Codex custom agents.
 If desired, copy the Codex templates to a supported personal `~/.codex/agents/`
 or project `.codex/agents/` location after inspecting existing names. This is an
-optional manual setup step; sopa never overwrites settings or agents. The
-coordinator provides the installed reference path/content in each handoff.
+optional manual setup step; sopa never overwrites settings or agents. For a
+complete final document or explicitly deep review, the skill explicitly requests
+two bounded reviewers when the host permits delegation. A generic agent can
+perform either handoff without registering custom roles. Higher-priority host
+rules and a user opt-out still apply. The coordinator provides the installed
+reference path/content in each handoff and waits for actual results.
 
 Claude wrappers restrict tools to reading and, for requirements, web access.
 Codex templates inherit the parent's permissions; their no-write instructions
@@ -46,12 +50,19 @@ grants access the host did not already have.
 
 - No web access: provisional requirements and a precise pending verification list.
 - No local file access: use attachments or pasted excerpts; do not claim a folder audit.
-- No subagents: self-review passes, explicitly identified as such.
+- No subagents: self-review passes, explicitly identified as such; required
+  independence stays pending.
 - No renderer: editable text with layout checks pending, not a verified final PDF.
 - No persistent storage: work in conversation and return a compact case handoff.
 - No memory source: use supplied materials; do not infer a biography.
 
 The core must not silently fail when optional tools are absent.
+
+Read references separately and recover truncated ranges. Optional stdlib Python
+helpers provide bounded reference chunks and a declared handoff/hash check; they
+are bundled with standalone uploads too. Neither is a hook or mandatory runtime
+dependency. The handoff checker detects stale/incomplete declarations; it cannot
+authenticate agent identity, judge prose, verify facts or inspect a renderer.
 
 ## Optional hook design, not registered configuration
 

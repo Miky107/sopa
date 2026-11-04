@@ -1,0 +1,100 @@
+# Harness and editorial workflow review
+
+Checked 3 November 2026. This review concerns Sopa's portable instructions,
+native adapters and evaluation evidence, not a guarantee that a model follows
+every instruction. All public regression material is synthetic.
+
+## Official contracts and resulting changes
+
+| Official source | Relevant contract | Sopa change |
+| --- | --- | --- |
+| [Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) | A direct request or applicable project/skill instructions can request delegation; standalone custom roles use supported agent locations | Explicit bounded requests for two reviewers on complete final documents and deep reviews; generic handoffs when optional templates are unregistered |
+| [Codex skills](https://learn.chatgpt.com/docs/build-skills?product=breeze) | Discovery metadata and loaded instructions are different stages | Inspect returned instructions/reference text; do not infer exposure from discovery |
+| [OpenAI plugins](https://developers.openai.com/plugins/build/plugins) | Portable manifest and supported components define installation | Keep the skills-only Codex install; do not pretend optional agent templates register themselves |
+| [Claude subagents](https://code.claude.com/docs/en/sub-agents) | Plugin agents load automatically; ordinary subagents receive a focused handoff rather than the parent's conversation | Use actual scoped roles when available, pass needed criteria, keep the first reader away from evidence/rationale, await results |
+| [Claude skills](https://code.claude.com/docs/en/skills) | Linked resources load progressively; forked task execution has separate semantics | Keep the conversational coordinator; read relevant files separately, without forking the entire writing workflow |
+| [Anthropic authoring guidance](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) | Concise instructions, shallow references, realistic evaluation and observed behavior | Reduce entry-point duplication; add conditional workflow guidance and small optional validators |
+
+These pages were opened and relevant sections inspected. OpenAI Markdown copies
+were also downloaded locally; Anthropic direct downloads returned HTTP 403, so
+those sections were inspected through the web reader. No full-course or complete
+provider-code audit is claimed. Documentation and installed capabilities can drift.
+
+## Fixed failure paths
+
+- Large concatenated reads could omit required guidance while returning success.
+  Entries now request separate bounded reads and recovery of missing ranges.
+  The optional reference reader provides source/chunk hashes and a continuation
+  cursor. It has no dependency outside Python's standard library.
+- A definition on disk could be mistaken for a reviewer. Entries explicitly
+  request evidence/consistency and first-contact reader roles at the relevant
+  scope, wait for returned results and disclose self-review when unavailable.
+  An independent check specifically required by the user stays pending.
+- Word count could incorrectly shrink the workflow scope. A short complete
+  statement requested as final is still a complete document; a passage edit
+  stays a passage edit.
+- Unfamiliar names could precede the reason to care. Audience guidance now loads
+  during substantive writing, and opening checks connect an actual problem,
+  decision or result with the author's stated direction. Names require useful
+  function, not invented expansions or gratuitous jargon.
+- Past achievements could silently determine future identity. Direction comes
+  before evidence selection; unsupported ambitions, dramatic anecdotes and
+  measured impacts remain prohibited.
+- A revised document could inherit stale checks or an old export. The workflow
+  reopens affected checks; an optional handoff checker verifies declared file
+  hashes, review scope, required independence and unresolved blockers. It does
+  not authenticate the declaration, verify facts or grade writing.
+- The evaluation preamble prohibited delegation even when tools were available.
+  A frozen `--allow-subagents` condition now permits it and configures only the
+  isolated process. Default microbenchmarks keep delegation disabled. Baseline
+  reuse checks the same mode and exact frozen prompt.
+- Codex's old feature toggle was replaced by `agents.enabled`. User configuration,
+  credentials, models and installed custom roles are not silently rewritten.
+- Native errors could discard evidence. Malformed streams, missing terminal
+  events, timeouts and nonzero exits retain raw/partial traces as failures,
+  without retries or provider substitution.
+
+## Observability and limits
+
+Read-call success, returned source coverage, reviewer invocation, completion,
+independent context and editorial benefit are separate observations. Full-file
+coverage matches actual returned text to the frozen source. Verified chunk
+receipts can establish coverage across ranges; a gap or changed source hash
+cannot. Complete JSON wrappers are decoded without repairing truncated JSON.
+Line-number normalization preserves source indentation.
+
+The [Codex trace auditor](../scripts/audit_codex_trace.py) accepts an explicit
+rollout path and pinned source ref. It ignores request arguments as exposure,
+quoted tool names, reasoning and status-message duplication. The Claude auditor
+also recognizes the documented line-number forms. Both omit document bodies
+from their reports; neither authenticates traces or scans them for all private
+data. Raw traces remain outside this repository.
+
+Codex exec has a known event-stream limitation: spawn activity can be absent
+while a wait and final claim remain visible. The public
+[upstream report](https://github.com/openai/codex/issues/34919) describes the same
+shape observed locally. This is corroborating issue evidence, not a provider
+guarantee. A wait-only record does not establish reviewer execution or its absence.
+Sopa reports delegation unverified from that source; a supplied fuller rollout
+can support a stronger conclusion. No speculative host patch or private-history
+scan is part of the plugin.
+
+## Validation
+
+The [final workflow packet](../evals/fixtures/final-workflow-packet.json) exercises
+direction preservation, unfamiliar labels, unsupported outcomes, actual reviewer
+events, and mandatory independence under a delegation prohibition. Unit tests
+cover truncated source exposure, missing/failed reviewer results, current agent
+toggles, preserved partial failures, stale draft/export hashes, path escapes,
+bounded Unicode chunks and executable standalone archives.
+
+The [reviewed run record](../evals/results/harness-review-2026-11-03.json.gz)
+retains synthetic prompts, responses, source/runner hashes, covered references
+and observed reviewer metadata, including unsuccessful development observations.
+It deliberately excludes raw host context. The completed release observation
+and its limitations are summarized in [validation](validation.md).
+
+These checks do not measure human attention, acceptance probability, naturalness,
+source authorship, a population of committee readers or general editorial
+superiority. A model reviewer is diagnostic feedback; an artifact still needs
+the author's review and any actual venue or rendering checks.

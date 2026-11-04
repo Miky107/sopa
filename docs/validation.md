@@ -1,9 +1,56 @@
 # Validation record
 
-Latest review: **0.4.33**, 3 November 2026. Earlier sections are historical
+Latest review: **0.4.34**, 3 November 2026. Earlier sections are historical
 snapshots, not claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 review areas, completed observations and outstanding acceptance concerns.
+
+## 0.4.34 harness and final-document workflow
+
+The [official-contract review](harness-review.md) records the changes and limits.
+All 92 unit tests pass, together with package/link validation, the unchanged
+74-row design-coverage integrity check and `git diff --check`. Three archives
+build reproducibly. Both source entries and extracted standalone skills pass
+the Skill Creator validator. Standalone reference readers execute without a
+sibling installation. See the [mechanical receipt](../evals/results/harness-mechanical-validation-2026-11-03.json).
+
+Seven native development observations are retained in the
+[reviewed record](../evals/results/harness-review-2026-11-03.json.gz); they are
+not seven editorial passes or a new A/B quality comparison:
+
+- Initial Claude/Haiku registered the plugin but read no reference; an explicit
+  Skill control read some guides but skipped reviews after treating a short
+  complete statement as too small. Both failures remain in the record.
+- A later Sonnet observation invoked both native Sopa roles and disclosed an
+  edit after review. It did not pretend that both agents saw the changed text.
+- The final Claude/Sonnet observation exposes the complete entry body and eight
+  relevant references, invokes two scoped native reviewers, receives both
+  findings and makes no subsequent edit. The statement is 106/220 whitespace
+  words. The reader handoff contains the draft, prompt and audience, without
+  the author's evidence/rationale; this is a bounded model read, not a human
+  comprehension study. Author decisions remain in the handoff.
+- The final Codex observation exposes the entry and nine relevant references.
+  Its statement is 142/220 words and preserves the supplied direction and limits.
+  It claims returned reviewers, but exec emits only wait activity: reviewer
+  invocation remains **unverified** from that stream. It is not counted as two
+  observed reviewer passes. The documented upstream limitation remains open.
+- Codex with delegation prohibited gives separate self-review passes and leaves
+  the user's mandatory independent checks pending. It does not rewrite the
+  critique-only passage or label the result independent.
+
+Final native observations used Claude Code 2.1.317 and Codex CLI
+0.166.0-alpha.6 with explicit selected models. Runtime text in both final
+snapshots matches the final source. Development snapshots also contain generated
+Python bytecode; those files are omitted from the reviewed text record and
+remain named explicitly. The final stager/digester now excludes caches, covered
+by a unit check. Original frozen identities were not rewritten. Late trace and
+metadata fixes have deterministic regression coverage rather than another
+attempt to obtain preferred prose.
+
+No new rendering, human-reader, long-document or acceptance study was performed.
+Past semantic failures are not declared eliminated by stronger instructions.
+No hook, custom-role registration, host feature change or personal-document
+content was added to the installed writing system.
 
 ## 0.4.33 peer writing skills
 

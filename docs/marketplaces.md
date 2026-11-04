@@ -40,7 +40,8 @@ access tokens in catalogs or installation commands committed to the repository.
 
 No separate `--ref marketplace` is required. Unlike a plugin with a compiled
 server, Sopa can be installed directly from its source files. Python is only for
-development checks and optional archive generation, not for running the skills.
+development checks, optional archive generation and optional local review helpers;
+the skills can use ordinary host reads without Python.
 Browsing and document capabilities come from the host; no extra service is bundled.
 
 ## Local development

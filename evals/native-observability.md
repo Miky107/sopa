@@ -85,3 +85,19 @@ The [3 November observations](../docs/native-exposure-behavior-2026-11-03.md)
 record both the replay probe and explicit control, including exposed instructions
 without the required reference read. They do not turn this protocol into a
 validated instrument for editorial quality.
+
+## Codex rollout and returned-byte audit
+
+[`audit_codex_trace.py`](../scripts/audit_codex_trace.py) reads an explicitly
+supplied desktop/native JSONL trace with `--source-ref COMMIT`. It compares actual
+tool-result text with pinned Markdown sources and reports truncated outputs and
+raw spawn/result pairs when present. It ignores quoted tool names, request
+arguments as source exposure, reasoning and duplicated status messages. Complete
+JSON output wrappers are decoded; truncated JSON is never reconstructed.
+
+Coverage is conservative: ordinary partial reads without verifiable offsets may
+remain not_observed. Hash-verified bounded-reader receipts can establish partial
+or complete coverage across chunks. Neither observation proves comprehension.
+The auditor prints hashes and ranges, not document bodies; it is not a privacy
+scanner. Codex exec may omit native spawn events even when a wait is emitted;
+an empty reviewer list from that source alone does not establish no delegation.

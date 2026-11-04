@@ -58,7 +58,11 @@ tools. Actual traces still report three common host-injected plugins in both
 arms; this is not a completely plugin-free host experiment.
 The staged runtime contains only the Claude manifest, skills and agents; docs and
 evaluation material are not staged. Tools are Read/Glob/Grep and, for the Sopa
-arm, Skill. This is file-tool directory confinement, **not an OS read sandbox**.
+arm, Skill. New runs explicitly request the native Skill tool and retain the
+actual wire prompt; a registered plugin or parsed slash command alone does not
+prove instruction exposure. Stream-JSON input and replayed messages retain
+host-emitted expansions where available. This is file-tool directory confinement,
+**not an OS read sandbox**.
 The preserved isolation probe denied an outside-file read and a symlink escape;
 it is not an all-path security audit. Earlier runs did not necessarily use these
 same flags and must not inherit this isolation claim retroactively.
@@ -95,19 +99,54 @@ python3 scripts/run_evals.py run integrity-holdout-packet:IH01 --client codex \
 ```
 
 The Codex adapter uses an ephemeral read-only workspace, ignored user config and
-rules, disabled web search and multi-agent feature, and native workspace skills.
+rules, disabled web search and `agents.enabled=false`, and native workspace skills.
 It does not alter the authentication environment or link credential files.
 Supplied workspace skills are recorded separately from observed plugin inventory;
 inherited host skills remain unverified. It does **not** test
 marketplace installation or native reader-agent registration. Reads are not
 directory-confined as with Claude's restricted file tools. Raw Codex events are
-retained; reference exposure is not yet normalized. `--budget` is metadata for
+retained. Returned complete reference bytes and hash-verified bounded chunks are
+compared with the frozen source, separately from read-call success. `--budget` is metadata for
 Codex, not an enforced dollar cap; `--effort` is rejected for this adapter rather
 than silently ignored. Historical November 3 attempts failed on unavailable
 models. A later explicit `gpt-6.1-sol` selection completed; these are different
 attempts, not a silent fallback. The optional judge also supports `--client codex`
 with a native output schema. Malformed judge responses and their charges remain
 retained as failures.
+
+## Complete-document and delegation checks
+
+`--allow-subagents` enables native delegation for an isolated subject run, adds
+Claude's Agent tool, and sets Codex's current `agents.enabled` option. It also
+replaces the default no-delegation preamble with explicit permission. The flag
+is frozen in manifest, prompts and response provenance; enabled and disabled
+runs cannot share baselines. No home configuration or custom agent files change.
+
+The [final workflow packet](fixtures/final-workflow-packet.json) exercises a
+complete capped application and mandatory independence with unavailable agents.
+It uses wholly synthetic material. Run a new directory for each configuration:
+
+```sh
+python3 scripts/run_evals.py run final-workflow-packet:FW01 --client claude \
+  --model sonnet --allow-subagents --conditions sopa --out /tmp/sopa-final-claude
+python3 scripts/run_evals.py run final-workflow-packet:FW02 --client codex \
+  --model ACCOUNT_SUPPORTED_MODEL --conditions sopa --out /tmp/sopa-self-review
+```
+
+Source coverage reports returned bytes, not attention or compliance. Reviewer
+observations require actual invocation events and correlated results, not a role
+definition or final claim. A returned call still does not certify independent
+context or completion of every editorial check. Wait-only Codex exec events are
+not reviewer invocations: some native versions omit spawn events from that
+stream. Missing events therefore leave delegation unverified, not disproved.
+Use an explicitly supplied fuller rollout with the offline auditor where available;
+never scan unrelated conversations to reconstruct a result.
+
+Malformed JSON streams, missing result events, timeouts and nonzero exits preserve
+raw/partial events and diagnostics as failures. No automatic retry or provider
+fallback hides them. Raw traces may contain host context and source bodies even
+for synthetic tasks; review metadata before sharing. The current evidence and
+remaining limitations are recorded in [harness review](../docs/harness-review.md).
 
 ## Interpretation
 
