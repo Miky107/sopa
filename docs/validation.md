@@ -32,6 +32,12 @@ The CLI omitted spawn events; actual child rollouts and completed responses
 were inspected separately. Local tests: 105 passing; package and archive checks
 remain distinct from native behavioral evidence and installation verification.
 
+Release `68d48ca` passed [CI 41781555739](https://github.com/Miky107/sopa/actions/runs/41781555739).
+Codex marketplace upgrade and plugin installation resolved version 0.4.40,
+enabled, with zero mismatches across all 328 tracked release files. Standalone
+archives also built successfully. This proves the installed bytes and packaging,
+not automatic reloading of instructions already read by an existing chat.
+
 ## 0.4.39 measured source limits in handoffs
 
 The optional handoff checker accepts declared `length_limits` for its current
