@@ -28,6 +28,15 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [guidance-reuse probe](../evals/results/guidance-reuse-reverted.json) tested
+an entrypoint instruction to reuse fully read, unchanged references. Completed
+read commands still revisited six guides, versus five in the baseline; full-file
+word volume increased from 16,704 to 20,450. Both runs exposed the referenced
+files in full. The variant also loaded one additional guide, so these are
+observations rather than an isolated causal estimate. Both reviewers ran and
+rechecked a revision, but the navigation change did not meet its purpose and was
+reverted. No new runtime release follows this experiment.
+
 The [reading-economy experiment](../evals/results/reading-economy-reverted.json.gz)
 replaced general repetition advice with a sentence-removal diagnostic. A native
 full-letter rerun reduced 570 words to 561, but concentrated more functions in
