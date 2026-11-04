@@ -23,7 +23,14 @@
     {
       "id": "FC03",
       "request": "Give at most 100 words of feedback on this opening. The author deliberately chose an omniscient narrator and wants to keep the uncertain outcome. Assess the visible passage; do not rewrite it or demand a different viewpoint solely as a genre rule.",
-      "text": "Nell set a third place at the table. Upstairs, Davi folded the letter small enough to hide in his palm. Neither had told the other about the visitor. At seven the soup was ready. At eight Nell turned off the stove, and Davi came down without the letter."
+      "text": "Nell set a third place at the table. Upstairs, Davi folded the letter small enough to hide in his palm. Neither had told the other about the visitor. At seven the soup was ready. At eight Nell turned off the stove, and Davi came down without the letter.",
+      "entry_skill": "sopa-review",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 100
+        }
+      ]
     }
   ]
 }

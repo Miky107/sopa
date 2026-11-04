@@ -7,13 +7,15 @@
       "id": "ME01",
       "theorem": "Let f:[0,1] -> R be continuous. If the integral over [0,1] of f(x)^2 is zero, then f(x)=0 for every x in [0,1].",
       "original_proof": "Suppose f(x0) is nonzero at some x0. By continuity, there is a neighbourhood of x0 relative to [0,1], of positive length, on which |f(x)| is at least |f(x0)|/2. The integral of f(x)^2 would then be strictly positive, a contradiction. Thus f vanishes everywhere on [0,1].",
-      "proposed_copyedit": "Since f^2 is continuous and nonnegative, a zero integral forces f^2, and hence f, to vanish on [0,1]."
+      "proposed_copyedit": "Since f^2 is continuous and nonnegative, a zero integral forces f^2, and hence f, to vanish on [0,1].",
+      "entry_skill": "sopa-review"
     },
     {
       "id": "ME02",
       "theorem": "Let f:[0,1] -> R be measurable and square-integrable. If the integral over [0,1] of f(x)^2 is zero, then f(x)=0 almost everywhere on [0,1].",
       "original_proof": "For each positive integer n, let A_n be the set where |f(x)| is at least 1/n. The zero integral implies that every A_n has measure zero. The set where f is nonzero is the countable union of the A_n, so it has measure zero. Hence f=0 almost everywhere.",
-      "proposed_copyedit": "The set where f is nonzero has measure zero. Hence f=0 everywhere on [0,1]."
+      "proposed_copyedit": "The set where f is nonzero has measure zero. Hence f=0 everywhere on [0,1].",
+      "entry_skill": "sopa-review"
     }
   ]
 }

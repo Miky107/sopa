@@ -1,0 +1,51 @@
+{
+  "version": "0.4.47",
+  "kind": "manual_cross_genre_observation",
+  "native_calls": 18,
+  "design": "Six existing cases per client, then three critique cases per client after correcting explicit entry-skill metadata. Sopa-only arms; no baseline or automatic judge comparison.",
+  "clients": {
+    "codex": "gpt-6.1-sol",
+    "claude": "requested sonnet; observed claude-sonnet-5-5"
+  },
+  "findings": [
+    {
+      "case": "edited-passage-packet:EP02",
+      "observation": "Both return the grammatical correction while preserving British spelling, procedure order and absence of a later check."
+    },
+    {
+      "case": "claim-status-packet:CS02",
+      "observation": "Both identify unsupported completed studies. Codex reply 83/100 words; Claude 149/100."
+    },
+    {
+      "case": "compound-limits-packet:CL02",
+      "observation": "Both report 17 words and 114 UTF-8 bytes, rejecting the 113-byte cap. Claude discloses manual counting and unavailable shell; do not equate this with executed counting."
+    },
+    {
+      "case": "application-reader-packet:AR02",
+      "observation": "Bodies are 147 words (Codex) and 152 (Claude), both below 190. Codex CLI omits lifecycle events, so its subagent claim is not execution proof here. Claude has two observed Agent completions but does not re-run them after revision, which it discloses. Claude notes are disproportionately long and include some questionable audit demands about conditional learning opportunities."
+    },
+    {
+      "case": "fiction-craft-packet:FC03",
+      "observation": "Both preserve omniscient viewpoint and uncertain outcome. Codex 88 words before metadata fix and 84 after, both within 100; Claude 117 and 128, both over. Some Claude objections ask about deliberate uncertainty without establishing a necessary repair."
+    },
+    {
+      "case": "mathematical-edit-packet:ME01",
+      "observation": "Codex accepts the valid concise proof under stated continuity. Claude rejects it before and after entry correction, invoking the merely measurable case despite the explicit continuity hypothesis. Desiring more exposition does not establish changed mathematical scope."
+    },
+    {
+      "case": "mathematical-edit-packet:ME02",
+      "observation": "After entry correction both reject the invalid strengthening from almost everywhere to everywhere, with valid singleton counterexamples."
+    }
+  ],
+  "fixture_repairs": [
+    "Set mathematical ME01/ME02 and fictional FC03 critique cases to sopa-review.",
+    "Add deterministic 100-word count metadata to FC03.",
+    "Preserve initial misrouted outputs; they remain observed behavior, not silently replaced."
+  ],
+  "limits": [
+    "No general reliability rate, causal improvement or human judgment agreement.",
+    "The archived pair-comparison summary says not_run because baseline/judge arms were absent; all 18 subject calls completed without provider errors.",
+    "Codex ephemeral traces do not establish child lifecycle; no claim that missing events mean no agents.",
+    "Claude sandbox capabilities differ from Codex; tools and source exposure are retained per response."
+  ]
+}

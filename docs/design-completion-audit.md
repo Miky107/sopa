@@ -28,6 +28,16 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [cross-genre regression assessment](../evals/results/cross-genre-regression-0447-assessment.json)
+records 18 native calls across both clients, with [full evidence](../evals/results/cross-genre-regression-0447.json.gz).
+Explicit critique fixtures were corrected to invoke sopa-review, and the fiction
+cap now has deterministic count metadata. Claude still exceeds two critique caps
+and rejects a mathematically valid compression after the routing correction.
+Both clients reject the invalid mathematical control. Application bodies fit
+their caps, but Claude does not re-review its changed final text. These remain
+open behavioral failures; provider completion and green packaging CI do not
+close them. Sopa-only runs have no paired baseline/judge verdict.
+
 The [primary-source follow-up](literature-gaps-2026-11-03.md#primary-source-follow-up)
 now includes the previously inaccessible comprehension study and the COPE-hosted
 text-recycling guidance. This strengthens source provenance; no new runtime rule
