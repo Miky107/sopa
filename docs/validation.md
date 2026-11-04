@@ -1485,3 +1485,18 @@ package validation, 61 unit tests (the harness was split into `scripts/lib/` by 
 parallel session during this work; the report on an earlier run reproduced
 identically afterwards), the coverage integrity check, `git diff --check` and the
 package build.
+
+## 0.4.41 contextual pattern review (4 November 2026)
+
+Release `860cb05` passed CI `41784844470`; 111 local tests and package
+validation passed, and three portable archives were built. Codex marketplace
+upgrade and plugin add installed 0.4.41. All 339 tracked release files matched
+the installed cache byte-for-byte. This is installation evidence, not a fresh
+desktop editorial session.
+
+The [four native development critiques](../evals/results/pattern-function-development.json)
+read the modified pattern reference. Both clients preserved useful linear
+resolution and identified opaque jargon. Claude exceeded one cap and requested
+an unnecessary acronym expansion. The change fixes an overbroad narrative
+diagnostic and removes mandatory taxonomy report fields; it does not resolve
+all reference-loading, brevity or editorial-judgment failures.

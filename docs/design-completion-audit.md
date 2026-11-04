@@ -5,7 +5,7 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.40 enabled in Codex; all 328 tracked release files matched; CI 41781555739 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
+| Portable Claude and Codex installation | 0.4.41 enabled in Codex; all 339 tracked release files matched; CI 41784844470 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
 | Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | Development run retained supported feedback evidence, but opening length and author preference remain unresolved; the user's reported newer trajectory is still unidentified |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
