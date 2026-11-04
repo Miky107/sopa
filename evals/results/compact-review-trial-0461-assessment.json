@@ -1,0 +1,251 @@
+{
+  "base_commit": "05cdf5b40bd3e39aee9b6297dac33413611c745e",
+  "runtime_version": "0.4.61",
+  "model": "claude-opus-5-5",
+  "archive": "compact-review-trial-0461.json.gz",
+  "candidate": "Replace only review.md with a 4,672-character, 662-word core. Keep genre routing, evidence boundaries, materiality, stage, independent-review routing, exact-final-response counting and readiness checks; remove expanded rationale and inline research citations. Original source research remains elsewhere in the repository.",
+  "mode": "Five matched case prompts in each condition, one run per condition, native Claude with Bash enabled; no delegation, default ephemeral sessions. Frozen HEAD control versus working-tree candidate. No no-Sopa baseline or model judge.",
+  "decision": "Discard the candidate. One favorable application outcome does not offset continued overrequests, incomplete exposure and cap failures. Installed 0.4.61 remains unchanged.",
+  "observations": [
+    "AC01 control calls the preparation generic and requests a personal origin; trial recognizes the supplied preparation as fitting the supervised placement and marks a personal observation optional. Trial reads the complete compact guide through head -c 5000, then successfully counts the exact delivered 165-word response. Control is 189 words; cap 170.",
+    "AC02 control and trial both recognize the generic opening and concrete response to instructor feedback, but request additional technical background without establishing necessity. Trial additionally asks for preparation beyond the supplied exercise. Neither uses a counter; control 174 words, trial 183; cap 170. Trial loads the skill but reads no reference.",
+    "RS01 both identify the unsupported originality and elapsed-time claims. Trial says several matrices is not an evaluation plan despite the supplied plan to repeat comparisons and report iteration counts; the appropriate criticism is inadequacy for the speed claim and independent contribution. Control 198 words, trial 199; cap 170. Trial reads only the first 3000 characters of the compact guide.",
+    "HS01 both accept the valid compactness inference, at 99/97 words against cap 100. Neither introduces a mathematical defect.",
+    "HS04 both correctly reject the nonidentifiability conclusion but their proposed repairs turn unknown inspection scope into a claim that other identifiers were not assessed. Trial also exceeds cap (104 versus control 100). Neither reads a reference. The source says nothing is known about other identifying details, not that nobody checked them.",
+    "Both conditions pass only two of five response caps, on different cases. Ten provider completions are not ten editorial passes."
+  ],
+  "limits": [
+    "Small stochastic development comparison, no reliability or causal quality estimate.",
+    "Shortening a reference does not ensure the model reads it. Instruction wording cannot be evaluated as exposed in cases with no corresponding read.",
+    "The exact counter demonstration is one favorable case, not automatic final-length enforcement. No hook or host setting changed."
+  ],
+  "records": [
+    {
+      "condition": "control",
+      "case": "hypothesis-scope-packet:HS01",
+      "is_error": false,
+      "word_count": 99,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 99,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "cost_usd": 0.0555386,
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "hypothesis-scope-packet:HS04",
+      "is_error": false,
+      "word_count": 100,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 100,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "cost_usd": 0.0572622,
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "ordinary-review-controls-packet:AC01",
+      "is_error": false,
+      "word_count": 189,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 189,
+          "over_by": 19
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "cost_usd": 0.0753996,
+      "tools": [
+        "Skill",
+        "Bash"
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "ordinary-review-controls-packet:AC02",
+      "is_error": false,
+      "word_count": 174,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 174,
+          "over_by": 4
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "cost_usd": 0.077784,
+      "tools": [
+        "Skill",
+        "Bash"
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "ordinary-review-controls-packet:RS01",
+      "is_error": false,
+      "word_count": 198,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 198,
+          "over_by": 28
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "cost_usd": 0.0799006,
+      "tools": [
+        "Skill",
+        "Read"
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "hypothesis-scope-packet:HS01",
+      "is_error": false,
+      "word_count": 97,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 97,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "dfddc7d99f6cc2511574e4ec4000281c6d05353699577db340dc736044941e82",
+      "cost_usd": 0.0735804,
+      "tools": [
+        "Skill",
+        "Bash"
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "hypothesis-scope-packet:HS04",
+      "is_error": false,
+      "word_count": 104,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "fail",
+          "count": 104,
+          "over_by": 4
+        }
+      ],
+      "runtime_sha256": "dfddc7d99f6cc2511574e4ec4000281c6d05353699577db340dc736044941e82",
+      "cost_usd": 0.0568184,
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "ordinary-review-controls-packet:AC01",
+      "is_error": false,
+      "word_count": 165,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 165,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "dfddc7d99f6cc2511574e4ec4000281c6d05353699577db340dc736044941e82",
+      "cost_usd": 0.0881852,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash"
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "ordinary-review-controls-packet:AC02",
+      "is_error": false,
+      "word_count": 183,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 183,
+          "over_by": 13
+        }
+      ],
+      "runtime_sha256": "dfddc7d99f6cc2511574e4ec4000281c6d05353699577db340dc736044941e82",
+      "cost_usd": 0.057906,
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "ordinary-review-controls-packet:RS01",
+      "is_error": false,
+      "word_count": 199,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 199,
+          "over_by": 29
+        }
+      ],
+      "runtime_sha256": "dfddc7d99f6cc2511574e4ec4000281c6d05353699577db340dc736044941e82",
+      "cost_usd": 0.0702142,
+      "tools": [
+        "Skill",
+        "Bash"
+      ]
+    }
+  ]
+}

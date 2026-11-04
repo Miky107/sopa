@@ -85,6 +85,22 @@ retained for that narrow improvement. Original-draft omissions, unnecessary
 questions, long notes, an unnecessary disclaimer and missing final reader
 follow-ups remain observed. This is not full workflow acceptance.
 
+## Compact review guide experiment
+
+A [five-case native Opus comparison](../evals/results/compact-review-trial-0461-assessment.json)
+tested a shorter review guide against unchanged 0.4.61. One application review
+read the complete guide, accepted the supplied preparation and used a successful
+counter on its exact final response. Other cases omitted or partially read the
+guide, continued asking unnecessary questions, or overstated a supplied plan's
+absence. Both conditions passed two of five caps. The candidate was discarded;
+there is no runtime or installation change.
+
+The inference controls also expose a distinction that needs further work: both
+conditions correctly reject an anonymity conclusion, then propose an unsupported
+claim that other identifiers were not assessed. Unknown inspection scope is not
+evidence of an inspection not performed. Existing evidence instructions already
+cover that distinction; adding another copy has no demonstrated benefit.
+
 ## Recorded observations by version and experiment
 
 The sections below retain historical results, including failed and reverted
