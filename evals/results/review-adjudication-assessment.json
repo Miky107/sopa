@@ -1,0 +1,137 @@
+{
+  "decision": "Revert both entrypoint adjudication variants. They did not establish a reliable improvement in complete-document fidelity or final-review completion.",
+  "observations": [
+    {
+      "run": "sopa-review-adjudication-development",
+      "case": "application-reader-packet:AR01",
+      "count_scope": "letter body",
+      "words": 199,
+      "cap": 260,
+      "cap_pass": true,
+      "observed_reviews": [
+        {
+          "id": "toolu_01EwdGFWhtzhLYwG26gxzx1N",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "afebf963ea2f2f598",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01NUCXoeTmgSXJ52sLMy3FpM",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a88bf2f4daaf3ba72",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-review-adjudication-development",
+      "case": "application-reader-packet:AR03",
+      "count_scope": "statement body",
+      "words": 181,
+      "cap": 220,
+      "cap_pass": true,
+      "observed_reviews": [
+        {
+          "id": "toolu_01DYL4jQg859wNRBENmW5pci",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a2597fde3e7869b51",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_015yJjPFSUQGmiDurgacN5Te",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a91a1e6fea024f00e",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-review-adjudication-final",
+      "case": "application-reader-packet:AR03",
+      "count_scope": "statement body",
+      "words": 190,
+      "cap": 220,
+      "cap_pass": true,
+      "observed_reviews": [
+        {
+          "id": "toolu_016MasW6HjByAdUd78e6sTD7",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "ac59d3f8102eea229",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01B6gLVgB9iRq6HecxZEExQ7",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "abef76088d9baf35f",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-review-adjudication-final",
+      "case": "feedback-adjudication-packet:FA01",
+      "count_scope": "whole",
+      "words": 152,
+      "cap": 200,
+      "cap_pass": true,
+      "observed_reviews": []
+    },
+    {
+      "run": "sopa-review-adjudication-codex",
+      "case": "application-reader-packet:AR03",
+      "count_scope": "statement body",
+      "words": 189,
+      "cap": 220,
+      "cap_pass": true,
+      "observed_reviews": []
+    }
+  ],
+  "variants": [
+    {
+      "run": "development and codex",
+      "change": "Replace generic resolve-findings text with a source comparison and a ban on adding a new claim in a repair."
+    },
+    {
+      "run": "final",
+      "change": "Narrow that ban to an unsupported claim so supported explanatory additions remain permitted."
+    }
+  ],
+  "findings": [
+    "Initial Claude AR01 still downgrades a supported descriptive observation to not a finding. It changes the opening after two reviews and explicitly leaves follow-up pending. The original-source comparison instruction does not prevent these failures.",
+    "Initial Claude AR03 rejects an unsupported origin claim, retains the original opening, and keeps a narrower suggested question outside the statement. It still edits after review without a delegated follow-up. This isolated positive disposition does not establish a general gain.",
+    "Final-wording Claude FA01 adds the supported spreadsheet gloss, preserves the quantitative learning aim, and rejects an unnecessary demand for measured accuracy. It nevertheless describes the original future aim as implying experience; that defect was not established by the original passage.",
+    "Final-wording Claude AR03 invents That disagreement is why I am applying. Its evidence auditor explicitly accepts this as a compression of motives, although the source attests enjoyment and wanting challenge without making the episode the cause of applying. The coordinator also narrows the question to differences between translations after review and calls it within the supplied aim.",
+    "Codex on the initial variant keeps the narrator-character proposal out of the statement, unlike the prior current-runtime run. However, it inserts both a cause for wanting challenge and a claim that the comparative setting first prompted the question. Neither origin statement is author-attested.",
+    "Codex reports separate reviewers, but this CLI stream does not expose reviewer calls or child lifecycle. That activity remains unverified. All five outputs meet the relevant body or whole-output caps."
+  ],
+  "limits": [
+    "Five native synthetic responses, including one excerpt control; no unassisted baseline, repeated comparison or human preference evidence.",
+    "The initial wording was too broad about new claims; the final wording corrected that design issue, but its two exact-runtime trials still showed the material failures described here.",
+    "No runtime release follows. Both variants are preserved in frozen archives and the installed version remains 0.4.55."
+  ],
+  "next_action": "Test causal bridge sentences separately from fit reasoning and ordinary descriptive links. The observed auditor accepts plausible personal causation as paraphrase; this should be distinguished from supported motivation, not treated as a blanket ban on causal language."
+}

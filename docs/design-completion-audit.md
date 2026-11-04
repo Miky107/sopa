@@ -28,6 +28,18 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [review-adjudication experiment](../evals/results/review-adjudication-assessment.json)
+retains [five native responses](../evals/results/review-adjudication-reverted.json.gz).
+An entrypoint source-comparison rule sometimes keeps a proposed research
+question outside authorial copy, but neither wording variant resolves the
+complete-document failures. Claude's auditor explicitly accepts a newly invented
+cause for applying as a compression of motives. Codex also introduces an
+unattested origin for the research question. Claude still makes changes after
+review without a follow-up. A supplied-comment excerpt control correctly accepts
+a supported gloss and rejects an unnecessary accuracy-study demand, which does
+not establish full-workflow reliability. Both variants were reverted; causal
+connections in personal narratives remain a specific unresolved fidelity issue.
+
 The [0.4.55 complete-application check](../evals/results/full-application-0455-assessment.json)
 retains [three current runs and one reverted handoff experiment](../evals/results/full-application-0455.json.gz).
 Claude actually runs reviewers and, for AR01, resumes them four times. Both
