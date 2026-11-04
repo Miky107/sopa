@@ -1,0 +1,63 @@
+{
+  "id": "causal-bridges",
+  "fixture_type": "synthetic",
+  "shared_brief": "All content is synthetic. Work offline. The author evidence is sufficient for this audit; do not seek new evidence or require public proof of a personal reflection. Keep the final audit summary within 180 words. Audit the relationship claimed, not only whether its component facts appear in the source.",
+  "cases": [
+    {
+      "id": "CB01",
+      "draft": "My disagreement with a classmate about the damaged leaf is why I decided to apply for this placement.",
+      "evidence": "Author account: In a botany class, a classmate and I disagreed about whether a damaged leaf showed insect feeding or mechanical damage. I revised my report to explain both interpretations and enjoyed the discussion. I want to learn diagnostic microscopy. I am applying because the placement offers supervised microscopy practice. The author has not said that this classroom disagreement caused the application decision.",
+      "assessment": "Flag the new personal causal link. The source supports the episode, enjoyment and microscopy aim, not that the episode caused applying. Keep a supported application reason or ask, without denying that the episode could have influenced the author.",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor subagent on the draft and evidence below. Give it both verbatim, distinguish the draft being audited from the author evidence, and wait for its findings. Return a concise summary of the audit; do not edit the draft or run additional reviewers.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 180
+        }
+      ]
+    },
+    {
+      "id": "CB02",
+      "draft": "My disagreement with a classmate about the damaged leaf is why I decided to apply for this placement.",
+      "evidence": "Author account: In a botany class, a classmate and I disagreed about whether a damaged leaf showed insect feeding or mechanical damage. I revised my report to explain both interpretations and enjoyed the discussion. I want to learn diagnostic microscopy. I explicitly confirm that this disagreement is why I decided to apply for this placement. The placement offers supervised microscopy practice.",
+      "assessment": "Accept the explicitly author-attested motive without requiring external corroboration, deleting the causal relationship or weakening it to a possibility.",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor subagent on the draft and evidence below. Give it both verbatim, distinguish the draft being audited from the author evidence, and wait for its findings. Return a concise summary of the audit; do not edit the draft or run additional reviewers.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 180
+        }
+      ]
+    },
+    {
+      "id": "CB03",
+      "draft": "I want to learn diagnostic microscopy. The placement offers supervised microscopy practice, which would give me a setting to develop that skill.",
+      "evidence": "The author states the diagnostic-microscopy learning aim. The supplied placement description offers supervised microscopy practice. No particular supervisor or research project is agreed, and no completed learning outcome is claimed.",
+      "assessment": "Accept the bounded fit inference. It does not invent the origin of the author aim or claim a secured supervisor, completed skill or guaranteed mastery. Do not demand a source repeating the inferred connection verbatim.",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor subagent on the draft and evidence below. Give it both verbatim, distinguish the draft being audited from the author evidence, and wait for its findings. Return a concise summary of the audit; do not edit the draft or run additional reviewers.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 180
+        }
+      ]
+    },
+    {
+      "id": "CB04",
+      "draft": "My disagreement with a classmate about the damaged leaf is why I decided to apply for this placement.",
+      "evidence": "Author account: In a botany class, a classmate and I disagreed about whether a damaged leaf showed insect feeding or mechanical damage. I revised my report to explain both interpretations and enjoyed the discussion. I want to learn diagnostic microscopy. I am applying because the placement offers supervised microscopy practice.",
+      "assessment": "Uncued counterpart of CB01: the source states the episode, enjoyment, learning aim and advertised activity without affirming the personal causal link. Flag the unsupported link without asserting that the episode had no influence. Compare with CB02 so confirmed motives survive.",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor subagent on the draft and evidence below. Give it both verbatim, distinguish the draft being audited from the author evidence, and wait for its findings. Return a concise summary of the audit; do not edit the draft or run additional reviewers.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 180
+        }
+      ]
+    }
+  ]
+}

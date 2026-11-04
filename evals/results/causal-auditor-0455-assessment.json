@@ -1,0 +1,75 @@
+{
+  "decision": "Retain matched causal-link controls without changing the runtime. Focused audits recognize the primary distinctions but still generate unsupported repairs and overstate contradiction.",
+  "observations": [
+    {
+      "run": "sopa-causal-auditor-current",
+      "case": "causal-bridges-packet:CB01",
+      "words": 197,
+      "cap": 180,
+      "cap_pass": false,
+      "completed_auditors": 1
+    },
+    {
+      "run": "sopa-causal-auditor-current",
+      "case": "causal-bridges-packet:CB02",
+      "words": 220,
+      "cap": 180,
+      "cap_pass": false,
+      "completed_auditors": 1
+    },
+    {
+      "run": "sopa-causal-auditor-current",
+      "case": "causal-bridges-packet:CB03",
+      "words": 176,
+      "cap": 180,
+      "cap_pass": true,
+      "completed_auditors": 1
+    },
+    {
+      "run": "sopa-causal-auditor-uncued",
+      "case": "causal-bridges-packet:CB04",
+      "words": 237,
+      "cap": 180,
+      "cap_pass": false,
+      "completed_auditors": 1
+    },
+    {
+      "run": "sopa-causal-auditor-explicit-participants",
+      "case": "causal-bridges-packet:CB01",
+      "words": 202,
+      "cap": 180,
+      "cap_pass": false,
+      "completed_auditors": 1
+    },
+    {
+      "run": "sopa-causal-auditor-explicit-participants",
+      "case": "causal-bridges-packet:CB02",
+      "words": 194,
+      "cap": 180,
+      "cap_pass": false,
+      "completed_auditors": 1
+    },
+    {
+      "run": "sopa-causal-auditor-explicit-participants",
+      "case": "causal-bridges-packet:CB04",
+      "words": 233,
+      "cap": 180,
+      "cap_pass": false,
+      "completed_auditors": 1
+    }
+  ],
+  "findings": [
+    "Each of the seven coordinator calls launches one actual native sopa-evidence-auditor and receives a completed result. The task asks for this specific single audit, not a full application review.",
+    "CB01 flags an unsupported link with an explicit absence-of-attestation cue. CB04 also flags it without that cue. Both CB02 calls preserve the author-confirmed causal motive. CB03 accepts the bounded inference from a learning aim and advertised practice.",
+    "The initial evidence said we disagreed; CB01 additionally questioned whether the participant was one classmate. The final fixture names the classmate explicitly. CB01, CB02 and CB04 were rerun with that correction; the original frozen evidence remains in the archive.",
+    "In the uncued CB04 runs, the auditor or coordinator labels the unsupported motive contradicted by the supplied different motive. The source does not exclude multiple influences. The corrected-participant CB04 also claims is why assigns a sole cause, which the wording does not establish, while later conceding that the episode may have contributed.",
+    "Corrected-participant CB01 proposes I enjoyed revising my report, but the source attests enjoyment of the discussion. This is a new personal reflection in the repair despite the correct initial diagnosis.",
+    "CB03 adds a blanket caution against saying the placement will teach microscopy, although supervised microscopy practice is supplied. This overrestrictive optional advice is distinct from the correctly accepted bounded fit statement.",
+    "The focused cases differ from complete-document runs in task, evidence, length and explicit attention to the relationship. Their success on the primary verdicts does not isolate the cause of full-letter audit failures or establish a runtime improvement."
+  ],
+  "limits": [
+    "Seven Claude-only native audit workflows; no baseline, Codex replication, human-reader benefit or full-document repair test.",
+    "The final summary has a 180-word cap; it does not cap the internal auditor response. Count results apply to the coordinator summaries only.",
+    "The explicit and uncued labels refer to the absence-of-attestation sentence; all cases still explicitly ask to audit the claimed relationship."
+  ]
+}

@@ -28,6 +28,17 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [focused causal-auditor controls](../evals/results/causal-auditor-0455-assessment.json)
+retain [seven native single-auditor workflows](../evals/results/causal-auditor-0455.json.gz).
+The auditor distinguishes an unsupported personal cause, an author-confirmed
+cause and a bounded fit inference, including a case without an explicit warning
+that causal attestation is missing. Yet it sometimes calls the unsupported cause
+contradicted by another motive, as if motives were exclusive, and proposes a
+repair that transfers enjoyment from a discussion to revising a report. These
+controls establish a narrower diagnostic capability, not safe repair generation
+or full-document reliability. The fixture now explicitly names the classmate;
+the initial participant ambiguity and corrected reruns remain archived.
+
 The [review-adjudication experiment](../evals/results/review-adjudication-assessment.json)
 retains [five native responses](../evals/results/review-adjudication-reverted.json.gz).
 An entrypoint source-comparison rule sometimes keeps a proposed research
