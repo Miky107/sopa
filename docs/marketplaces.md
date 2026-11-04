@@ -77,10 +77,57 @@ already-distributed version. Documentation and evaluation-only commits may follo
 a release without changing its runtime version; compare runtime bytes separately
 from the full checkout when verifying such an installation.
 
-Refresh a configured source with `claude plugin marketplace update sopa` or
-`codex plugin marketplace upgrade sopa`. Use the client's plugin update/reinstall
-flow afterward and start a new session. A fixed Git revision deliberately does
-not track future updates.
+Refresh the catalog, update the installed plugin, then start a new session.
+Refreshing the catalog alone is not evidence that a chat loaded the new runtime.
+For a Git-backed marketplace, use the sequence for your client:
+
+Claude Code:
+
+```sh
+claude plugin marketplace update sopa
+claude plugin update sopa@sopa
+claude plugin list --json
+```
+
+Run from the writing folder so project/local installation scope is available.
+If the same plugin is installed at several scopes, select the intended one with
+`claude plugin update sopa@sopa --scope project` (or `user` or `local`). Inspect
+the listed installation and version rather than assuming all scopes changed.
+
+Codex:
+
+```sh
+codex plugin marketplace upgrade sopa
+codex plugin add sopa@sopa --json
+codex plugin list --marketplace sopa --json
+```
+
+Check the `sopa@sopa` entry in `installed`, its `version`, and `enabled: true`.
+The install result also supplies `installedPath`. Compare its manifest version
+with the intended release's manifest, not the version of the Codex executable.
+Sopa's recorded Codex upgrades use this refresh-then-add sequence; the commands
+are documented in the [official reference](https://learn.chatgpt.com/docs/developer-commands).
+Claude's update and scope behavior is documented in its
+[plugin commands reference](https://code.claude.com/docs/en/plugins/cli-reference).
+
+A fixed Git revision deliberately does not track future updates. A local-source
+marketplace reads its checkout; update that checkout rather than expecting a Git
+marketplace refresh to fetch it. Do not delete caches or remove an installation
+as the first response to a version mismatch.
+
+### Check the session, not only the installation
+
+Start a new chat/session and explicitly invoke the writing or review skill. When
+diagnosing an unexpected result, inspect the actual skill read in that run and
+its installed manifest. A current installation does not establish which version
+an earlier or resumed conversation used. Preserve the old trajectory when
+comparing behavior; do not relabel it with today's installed version.
+
+If the skill is missing, first check the selected marketplace, installation
+scope, enabled state and client support. If the expected version loads but the
+writing is weak, inspect the draft and actual reviewer calls; reinstalling is
+not evidence of an editorial fix. See [the completion audit](design-completion-audit.md)
+for the distinction between runtime exposure and writing outcomes.
 
 The [CI workflow](../.github/workflows/ci.yml) validates both catalogs, shared
 resources, installation boundaries, and reproducible upload archives. It never

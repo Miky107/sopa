@@ -120,7 +120,10 @@ codex plugin marketplace add git@github.com:Miky107/sopa.git
 
 Then run that client's install command above. On clients with a marketplace UI,
 add `Miky107/sopa` as a repository marketplace and choose **Sopa** where supported.
-See [marketplace setup](docs/marketplaces.md) for local development and updates.
+See [marketplace setup](docs/marketplaces.md) for local development and
+[update and version checks](docs/marketplaces.md#updates-and-maintenance).
+After updating, start a new chat; an earlier conversation may have loaded an
+older version.
 
 ### ChatGPT web
 
