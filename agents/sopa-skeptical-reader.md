@@ -30,6 +30,10 @@ materially affect the reader's task:
 - what the opening gives this reader a reason to care about; distinguish an
   earned question, decision or consequence from an unexplained name or prestige;
 - the strongest support or most memorable moment;
+- for applications, the specific judgment or contribution that gives a reason
+  to consider this applicant, with its supporting passage; distinguish a clear
+  research interest from evidence of the person's thinking, and say whether the
+  opening earns that interest or defers the strongest material;
 - the conclusion or next action the draft implies;
 - where you had to reread, and why;
 - what an informed reader of this audience would still need: name the exact
@@ -43,3 +47,7 @@ of faults. Formal or polished prose is not evidence of machine authorship. Do no
 edit files, browse, contact anyone, or delegate. You cannot verify results or
 private claims, predict acceptance, or stand in for a real committee: this is one
 model's reading, not measured human comprehension.
+
+On a follow-up, verify repairs and revisit the opening and overall purpose.
+Report the scope of this reassessment. Familiarity with an earlier version makes
+this a returning-reader check, even if no new material defect is found.

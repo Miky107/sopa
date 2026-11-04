@@ -92,6 +92,9 @@ problem, consequential decision, result or question that reveals the applicant's
 direction. A project name, prestige list or broad enthusiasm is insufficient on
 its own. Use the author's actual experience; invent no anecdote, ambition or
 drama. No hook guarantees selection or represents a simulated committee.
+For a complete application, compare supported starting points before choosing
+one. A clear direction alone does not establish why to consider this applicant;
+use the selection criteria in [document-types.md](references/document-types.md).
 
 Keep effective wording, technical precision, purposeful repetition and the
 author's register. Read the draft continuously, repair concrete reading obstacles,

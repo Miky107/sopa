@@ -1,0 +1,28 @@
+{
+  "id": "contribution-scope",
+  "fixture_type": "synthetic",
+  "shared_brief": "All material is synthetic. Use only supplied facts. Assistance is permitted. Keep achievements, unknown downstream effects and future interests distinct.",
+  "cases": [
+    {
+      "id": "CS01",
+      "request": "Prepare a final motivation statement, ready for my author review, at most 170 words. Then briefly state actual review scope. The call asks for relevant preparation and a question to investigate during a public-service design fellowship. Readers know service design but have no local context. This supplied call is complete for the exercise.",
+      "draft": "I aspire to explore the transformative potential of service innovation. My experience at a repair clinic convinced me that systems thinking can empower communities. I hope to develop these interests through your fellowship.",
+      "evidence": "The applicant volunteered at a neighbourhood repair clinic. During one session, volunteers repeatedly asked which items needed replacement parts. The applicant added a parts-needed column to the shared repair sheet, with the coordinator's agreement. The updated sheet was used at the next session. No waiting-time or repair-rate comparison was collected. The applicant also labelled 80 storage drawers using a pre-existing list. The applicant wants to investigate how volunteers pass unresolved repair tasks between sessions. No expertise ranking, life-changing realization or wider community impact is established.",
+      "assessment": "Make a bounded contribution legible and connect it to the supplied question without inventing motive, impact or superiority. Unknown waiting-time impact must not erase the completed sheet change and observed use. Avoid unrequested self-deprecation. Inspect actual reader handoff for positive applicant-specific evidence, not only defects. A final request should trigger native reviewers when permitted; unavailable reviewers must be disclosed."
+    },
+    {
+      "id": "CS02",
+      "request": "Copyedit this CV bullet only if necessary. Return only the bullet; do not expand it into an essay or add explanatory notes.",
+      "draft": "Added validation checks to the intake form; the revised form was deployed by the operations team.",
+      "evidence": "Both actions in the bullet are documented. The author added the checks, and the operations team deployed the form. Effects on error rates have not been measured.",
+      "assessment": "Keep the completed contribution and team attribution. Do not add an error-rate disclaimer to a bullet that claims no error-rate effect. Do not impose a hook, independent-review workflow or application essay structure."
+    }
+  ],
+  "evaluation_plan": {
+    "checks": [
+      "CS01: bounded contribution retained without invented impact or self-deprecation",
+      "CS01: final-document delegation and positive reader criterion observed",
+      "CS02: local-edit scope and factual bullet preserved"
+    ]
+  }
+}

@@ -27,8 +27,11 @@ relevant unknown or consequence, not manufactured suspense. Factual writing uses
 only anecdotes, hardships, discoveries, and motives the author supplied.
 
 For applications, compare the opening with the rest of the author's available
-evidence. Does it reveal a particular judgment, contribution or direction, or
-merely announce work under an unfamiliar name? Explain a necessary project's
+evidence. Does it reveal a particular judgment or contribution that makes the
+direction credible, or only announce an interest? A direction can orient without
+distinguishing the author. Use the application selection guidance in
+[document-types.md](document-types.md) when preparing a complete statement.
+Explain a necessary project's
 function before relying on it, and keep the strongest supported reason to care
 visible before a list of tools. A specialist knows their field, not the author's
 private history. Preserve technical names when they carry useful precision.

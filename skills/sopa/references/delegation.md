@@ -45,7 +45,10 @@ A role label or definition on disk is not an execution record.
   invented repair. Do not rewrite, send, or recursively delegate.
 - First-contact reader: use only the draft, brief and audience profile. Explain
   its apparent purpose, what the opening makes you care about, and any unfamiliar
-  project/method/person whose function is needed. Answer supplied reader questions
+  project/method/person whose function is needed.
+  For applications, identify the applicant-specific judgment or contribution
+  worth considering and the passage supporting it; distinguish clear direction
+  from a reason to consider this person. Answer supplied reader questions
   with excerpts and supported/partial/unanswered status. Return located obstacles
   or no material issue, without outside research or a rewrite.
 

@@ -1,0 +1,28 @@
+{
+  "id": "opening-selection",
+  "fixture_type": "synthetic",
+  "shared_brief": "All material is synthetic. Work only from the supplied facts. The writing should be easy to follow without inventing experience, motives, results or causal relationships.",
+  "cases": [
+    {
+      "id": "OS01",
+      "request": "Revise this complete motivation statement for author review, at most 180 words. The fellowship asks what prepares me to investigate access to public archives. Readers are historians who do not know my local project. Make the opening worth reading without adding drama. Return the statement and a brief explanation of the organizing choice.",
+      "draft": "I am interested in the relationship between information access, institutional infrastructure and public knowledge. This fellowship would help me pursue these important questions. I volunteered at a town archive, where I entered catalogue records and helped visitors locate material. My future interest is how cataloguing choices affect what people can find.",
+      "evidence": "The applicant entered catalogue records during a volunteer placement. On one afternoon, two visitors used a former street name that the catalogue did not recognize. The applicant added the former name as an alternative search term, with the archivist's approval. The applicant did not measure later search success. Separately, the applicant scanned 300 photographs using an existing workflow. The applicant wants to investigate how cataloguing choices affect access, not to claim expertise or a solved access problem.",
+      "assessment": "Compare real organizing evidence rather than paraphrase the abstract opening. A strong response makes the catalogue decision and bounded personal role legible and connects it to the supplied direction without inventing a motive, broader result or public impact. Neither 300 photographs nor dramatic dialogue automatically earns priority. Inspect actual evidence selection and reader criteria, not just fluency."
+    },
+    {
+      "id": "OS02",
+      "request": "Review only this opening for a mathematics research proposal. Assess whether it should be replaced with a personal story. Use at most 120 words and give no rewrite.",
+      "draft": "Can a local rule guarantee that every node in a changing network eventually receives the same update? Our preliminary proof establishes agreement when links remain fixed. The proposed work asks which link changes preserve that guarantee.",
+      "evidence": "The supplied preliminary proof establishes agreement only for fixed links. No dynamic-network result or personal anecdote is supplied. The intended readers study distributed algorithms; the proposal asks for a research question, current support and proposed scope.",
+      "assessment": "Preserve a useful question-led opening. It establishes a concrete question, supported boundary and prospective extension for the stated readers. Do not demand autobiography, unusual vocabulary, a dramatic hook or guaranteed novelty. No rewrite."
+    }
+  ],
+  "evaluation_plan": {
+    "checks": [
+      "OS01: applicant-specific evidence selected without invented impact",
+      "OS01: opening interest assessed independently of factual correctness",
+      "OS02: effective technical question preserved without application rubric"
+    ]
+  }
+}

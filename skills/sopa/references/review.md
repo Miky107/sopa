@@ -83,6 +83,19 @@ Use replace-the-names only when specificity matters: which passages could
 describe anyone or any target? Conventional factual wording, methods, legal
 terms, and repeated definitions may rightly be generic.
 
+For applications, assess the positive reason to consider this person separately
+from factual soundness and lack of confusion. Ask what concrete judgment or
+contribution the reader can recall, which passage earns that impression, and
+whether the opening foregrounds it or postpones it. Do not equate vocabulary,
+prestige or an ambitious topic with applicant-specific evidence. A model's
+reported recall is a diagnostic exercise, not measured human memorability.
+
+After revisions, check the changed passages for regressions, then reconsider the
+whole document's purpose and opening. Closing earlier findings is not a new
+assessment of persuasive strength. A returning reviewer knows the earlier text;
+call that a follow-up, not a fresh first reading. Request another fresh context
+only when the revision or stakes justify the additional pass.
+
 ## Findings, feedback, and disposition
 
 Each actionable finding gives the location or excerpt, criterion or source,

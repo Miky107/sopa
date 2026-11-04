@@ -40,6 +40,26 @@ not its title. For research degrees, doctoral vacancies, or supervisor enquiries
 use [doctoral-applications.md](doctoral-applications.md); a professional degree
 needs a PI list or dissertation plan only if its prompt asks.
 
+For a complete statement, select the organizing evidence before polishing the
+opening. Compare plausible starting points from the supplied material: a
+contribution, a decision and its consequence, an observed limitation, or a
+well-supported question. Choose what best connects this applicant's preparation
+with the reader's decision and the intended direction. Compare genuinely
+different evidence or structures, not synonymous versions of one sentence.
+Keep this selection work out of clean copy unless the author requests options.
+
+A broad research question can orient the reader without distinguishing the
+applicant. Test what the opening lets the reader learn about this person's
+judgment or contribution, and where the body substantiates its promise. If the
+strongest available evidence appears later, consider moving it forward rather
+than decorating an abstract introduction. Preserve an effective question-led
+opening when it performs that work. An anecdote, surprise, hardship or claim of
+uniqueness is neither required nor permission to invent missing experience.
+
+When evidence cannot support a stronger opening, state the specific missing
+decision or observation needed. A usable, honest statement may remain modest;
+do not manufacture a lesson, causal link or future ambition to make it memorable.
+
 ## Personal / community / experience statement
 
 Answer its own prompt with what the applicant chooses to discuss, showing

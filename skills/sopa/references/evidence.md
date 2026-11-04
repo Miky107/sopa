@@ -1,5 +1,13 @@
 # Evidence and claims
 
+Distinguish a completed action, its observed result, and its measured wider
+effect. Changing a catalogue entry is a completed contribution even when later
+search success was not measured. Do not turn an unmeasured impact into a claim
+that nothing was achieved. Preserve relevant limitations where an inference
+depends on them; a factual account of a bounded action need not catalogue every
+outcome the author did not measure. Never add self-deprecating judgments about
+the author's expertise, value or readiness merely to sound cautious.
+
 Evidence for factual writing includes observations, data, code, proofs, primary
 literature, records, and testimony. In fiction, invented events answer to the
 brief and canon, but real attributed sources and facts still need checking.
