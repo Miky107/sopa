@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "source": "evals/results/current-comparison-complete-2026-11-03.json",
+      "target": "evals/results/current-comparison-complete-2026-11-03.json.gz",
+      "source_bytes": 3328247,
+      "compressed_bytes": 636769,
+      "source_sha256": "6a884a3b75af618d9a7adb63d0120cc4cab79d512f5cd03169c868c2934e798b",
+      "compressed_sha256": "b6ccaae27f042e588b5c199334a29e5922e08684e74aed9569ee9d25b7d68bb6",
+      "decompressed_bytes_identical": true
+    },
+    {
+      "source": "evals/results/current-comparison-incomplete-2026-11-03.json",
+      "target": "evals/results/current-comparison-incomplete-2026-11-03.json.gz",
+      "source_bytes": 1295657,
+      "compressed_bytes": 273344,
+      "source_sha256": "9dff1903d5f20d3b936bc293027381013460065a652473cf40eac78f7c268b1b",
+      "compressed_sha256": "f3c9f49c8ce49e79ff7099309106a5e953a1ee6de54464f92863ff717039afb4",
+      "decompressed_bytes_identical": true
+    },
+    {
+      "source": "evals/results/final-comparison-2026-11-03.json",
+      "target": "evals/results/final-comparison-2026-11-03.json.gz",
+      "source_bytes": 3209146,
+      "compressed_bytes": 600217,
+      "source_sha256": "e44c4c329f653b047c30294980c5dd202c0eb2c46549264c8a95462d2e351c48",
+      "compressed_sha256": "7568b204b1762c42555649a5c62cd341b399961942c5cd5da8ef31f08a2cb55b",
+      "decompressed_bytes_identical": true
+    },
+    {
+      "source": "evals/results/followup-comparison-2026-11-03.json",
+      "target": "evals/results/followup-comparison-2026-11-03.json.gz",
+      "source_bytes": 242550,
+      "compressed_bytes": 63322,
+      "source_sha256": "0f17653a9ad8169876e2b13642cee2f806176d7261046fadb9c622bf4448547c",
+      "compressed_sha256": "fd375eb6d672648eaaf805c35129ed34def4d9a0fb9e7d7a5f86d1f02cfef32e",
+      "decompressed_bytes_identical": true
+    },
+    {
+      "source": "evals/results/haiku-high-0429-comparison-2026-11-03.json",
+      "target": "evals/results/haiku-high-0429-comparison-2026-11-03.json.gz",
+      "source_bytes": 3363166,
+      "compressed_bytes": 639753,
+      "source_sha256": "5f4e17ee8d26b1fbe929faa1493b53bedf9e7a0a1afe2b06b3560cfd2c34836f",
+      "compressed_sha256": "2d1f54171f76b6508a8dc94d704de7cb9a0833c2f840f2e6143418791e7365a8",
+      "decompressed_bytes_identical": true
+    },
+    {
+      "source": "evals/results/haiku-high-0430-comparison-2026-11-03.json",
+      "target": "evals/results/haiku-high-0430-comparison-2026-11-03.json.gz",
+      "source_bytes": 3431689,
+      "compressed_bytes": 656167,
+      "source_sha256": "1b7ff028043a18fe082c83f999a7c9c2f9b74b019caa171a0e833ddb646d16b4",
+      "compressed_sha256": "c5feb591d0f17463f13613a435cde71b842015c3413e8f0be44d1ce5be831a57",
+      "decompressed_bytes_identical": true
+    },
+    {
+      "source": "evals/results/haiku-high-0431-comparison-2026-11-03.json",
+      "target": "evals/results/haiku-high-0431-comparison-2026-11-03.json.gz",
+      "source_bytes": 3474223,
+      "compressed_bytes": 660072,
+      "source_sha256": "96f0f0591a758b7eea95f6ac95342f161429f6ebb06c49b0c6c792be77cef5ff",
+      "compressed_sha256": "fae1bf02e3d40a2b4006615097a84f57601fba7a1e28804bc5d3c3e2455262b1",
+      "decompressed_bytes_identical": true
+    },
+    {
+      "source": "evals/results/legacy-comparison-audit-2026-11-03.json",
+      "target": "evals/results/legacy-comparison-audit-2026-11-03.json.gz",
+      "source_bytes": 5368277,
+      "compressed_bytes": 1314605,
+      "source_sha256": "16e9e38a0f9094b60abac9348eeaee831f16791c30d9e6f46a208fc55567659f",
+      "compressed_sha256": "1cdf3864e403ab72b84e365d27008ec7e99da2d159f1dc033d28421e7c463725",
+      "decompressed_bytes_identical": true
+    }
+  ]
+}
