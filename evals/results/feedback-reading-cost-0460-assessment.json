@@ -1,0 +1,19 @@
+{
+  "runtime_version": "0.4.60",
+  "runtime_commit": "4d480df",
+  "archive": "feedback-reading-cost-0460.json.gz",
+  "model": "gpt-6.1-sol",
+  "decision": "No additional generic reading-cost instruction justified by these local controls. All three already behave as intended. Continue checking full-document disposition and exact reviewed-file identity.",
+  "observations": [
+    "RC01 converts opaque software wording into the supplied correction procedure despite the reviewer calling it non-material. It preserves attribution, date and the unchanged original entry; 36 words.",
+    "RC02 retains the compact technical note unchanged for engineers rather than adding a beginner explanation; 19 words.",
+    "RC03 retains the deliberately restrained story opening unchanged rather than resolving its intended uncertainty; 25 words.",
+    "All three meet the 90-word whole-response cap. No native reviewer is requested or executed; the supplied comments are synthetic input."
+  ],
+  "limitations": [
+    "Single local-edit observations, no matched variant or causal reliability estimate.",
+    "The explicit requests supply audience and editing priorities; this does not prove reliable transfer of a native reader finding during a long full-document workflow.",
+    "RC03 reuses the scene and brief from reading-ease-packet:RE03 with a supplied feedback comment. It is a repeated positive control, not unseen holdout evidence.",
+    "No private draft, human reading measurement, Opus run or new runtime instruction."
+  ]
+}

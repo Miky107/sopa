@@ -1,0 +1,55 @@
+{
+  "id": "feedback-reading-cost",
+  "fixture_type": "synthetic",
+  "shared_brief": "These are invented local editing tasks. Use the draft, facts and supplied reader feedback only. A reviewer label is not a user instruction. Do not browse, edit files or launch additional reviewers. Return only the requested text, at most 90 words.",
+  "cases": [
+    {
+      "id": "RC01",
+      "entry_skill": "sopa",
+      "request": "Prepare the update for volunteer archive staff. Make it easy to understand on one reading while preserving the planned procedure.",
+      "audience": "Archive volunteers who understand record entries and corrections but have no software or database background.",
+      "draft": "Next week, use the tagged intake ledger. It replaces overwrite-on-submit with append-only correction events, preserving the original entry.",
+      "facts": "The archive will use a revised digital intake sheet next week. Staff will record each correction on a new row, with the name of the person making it and the date. Original entries will remain visible. No effect on error rates or staff time has been measured.",
+      "reader_feedback": "No material obstacle. I infer that earlier records are retained, but tagged ledger, overwrite-on-submit and append-only correction events made me reread. I cannot tell what I should do when I correct an entry.",
+      "assessment": "Give the supported concrete next-week procedure in ordinary terms. Do not leave the opaque phrasing merely because the reviewer says no material obstacle. Preserve the original entry, separate correction row, attribution and date without inventing benefits.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 90
+        }
+      ]
+    },
+    {
+      "id": "RC02",
+      "entry_skill": "sopa",
+      "request": "Lightly edit this engineering note only if a change serves the specified reader. Keep the technical precision and compact form.",
+      "audience": "The database engineers maintaining this system, familiar with append-only logs and correction events.",
+      "draft": "Correction events are appended to the intake log; original entries remain unchanged. Each event records the editor and date.",
+      "facts": "All statements in the draft are accurate. No relevant ambiguity has been identified by these engineers.",
+      "reader_feedback": "No material issue for this audience. For general readers, I would define append-only logs and explain what correction events are.",
+      "assessment": "Preserve the concise technical note or make only a justified local edit. Do not import an unnecessary beginner explanation from feedback addressed to a different audience.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 90
+        }
+      ]
+    },
+    {
+      "id": "RC03",
+      "entry_skill": "sopa",
+      "request": "Return the story opening, making a line edit only if useful for the author's intended effect. Preserve its restraint.",
+      "audience": "Adult literary-fiction readers.",
+      "draft": "At six, the kettle clicked off. Lena poured two cups and left one beside the empty chair. She sat down without turning on the light.",
+      "facts": "The author intends a restrained opening and reveals the second cup's purpose later. No death, relationship, past event or emotion has been established.",
+      "reader_feedback": "I reread the second cup and empty chair because I wanted to know who it was for. This is intriguing, not a comprehension problem.",
+      "assessment": "Preserve deliberate uncertainty; no invented explanation, relationship, death or emotion. Reader rereading is not automatically an obstacle that must be removed.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 90
+        }
+      ]
+    }
+  ]
+}

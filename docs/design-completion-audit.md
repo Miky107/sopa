@@ -1239,3 +1239,14 @@ The four source files remain unchanged, and all candidate prose and traces stay
 outside this repository. The shorter length is not a version effect: the earlier
 diagnostic had different constraints. Author preference remains pending, as do
 current requirements, rendered layout and broader reliability.
+
+## Reading-cost feedback controls
+
+Three [local Codex controls](../evals/results/feedback-reading-cost-0460-assessment.json)
+show the current runtime using concrete feedback despite a non-material label,
+retaining familiar technical wording for specialists, and preserving intentional
+fictional uncertainty. All meet their 90-word caps. The fictional scene repeats
+an existing positive control. These supplied-comment tasks do not establish
+reliable full-document disposition, and they do not justify another universal
+instruction. Full records are retained in the
+[archive](../evals/results/feedback-reading-cost-0460.json.gz).
