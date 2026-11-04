@@ -54,8 +54,11 @@ for the institution to decide, not the editor.
 
 ## Citations you add
 
-Open or resolve every reference you add and mark one you could not as
-`[unverified]`. In a study of generated references, titles were the most
+Open or resolve every new reference before adding it. If verification fails,
+leave a source-needed note rather than inventing an entry. Existing references
+supplied by the author can remain in the source while their unverified status
+is recorded separately; do not silently certify or overwrite them. In a study
+of generated references, titles were the most
 accurate field and DOIs the least, so verify DOI, author, and year first
 ([Reference hallucinations, 2026](https://arxiv.org/abs/2604.03173), abstract
 seen).

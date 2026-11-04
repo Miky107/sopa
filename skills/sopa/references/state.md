@@ -5,7 +5,7 @@ persistence helps, keep a small `.sopa/` case record beside the author's drafts,
 moving nothing and storing references rather than copies. Sopa has no global
 profile, cross-case memory, telemetry, embeddings, or hosted service, yet the
 host model still reads local files, so never call it local-only AI. Case data
-stays outside the plugin (the skill's Authorization commitment).
+stays outside the plugin, as required by the entry skill's commitments.
 
 ## Logical records, only as needed
 
