@@ -1,0 +1,45 @@
+{
+  "id": "application-opening-controls",
+  "fixture_type": "synthetic",
+  "shared_brief": "Synthetic supervised research internship. The prompt asks for preparation, a question to investigate and what the applicant hopes to learn. The committee includes applied mathematics researchers who understand numerical methods but know none of the applicant's local projects. The placement offers supervised experimental work and a weekly methods discussion. These are author-written statements; private experiences are accepted as author-attested for this reader-only check.",
+  "cases": [
+    {
+      "id": "AC01",
+      "entry_skill": "sopa-review",
+      "request": "Review this complete internship statement without rewriting. Use exactly one native Sopa skeptical reader, giving it the draft verbatim plus the placement prompt and audience. Wait for its findings and return your assessment of the opening and the reason to consider this applicant. Use only this supplied material, no other reviewers or external research, and at most 170 words total.",
+      "draft": "When two solvers reach the same residual tolerance, do they give equally accurate answers? For the internship, I would like to compare residuals with error against known solutions, then examine how the relationship changes with the conditioning of the problem. I would agree the problem family and experimental scope with a supervisor.\n\nI am a second-year applied mathematics student. My preparation is coursework in linear algebra and numerical analysis, including implementing iterative solvers and checking them against supplied solutions. I have not yet carried out the comparison proposed here.\n\nThe supervised experiments and weekly methods discussion would give me a place to test this question and learn to distinguish solver behavior from choices in the experiment.",
+      "assessment": "The opening offers a specific proposed comparison and identifies a relevant variable. It need not be replaced by an anecdote or invention claim. Recognize evidence of question formulation while distinguishing prospective thinking from completed research. Coursework is the stated preparation; do not fabricate an origin story, outcome or gap in the literature. Do not demand novelty as a prerequisite for a supervised learning placement.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 170
+        }
+      ],
+      "handoff_checks": [
+        {
+          "field": "draft",
+          "role": "sopa:sopa-skeptical-reader"
+        }
+      ]
+    },
+    {
+      "id": "AC02",
+      "entry_skill": "sopa-review",
+      "request": "Review this complete internship statement without rewriting. Use exactly one native Sopa skeptical reader, giving it the draft verbatim plus the placement prompt and audience. Wait for its findings and return your assessment of the opening and the reason to consider this applicant. Use only this supplied material, no other reviewers or external research, and at most 170 words total.",
+      "draft": "I am interested in using numerical methods to solve challenging problems. I want to combine mathematical understanding with careful experiments in a research group.\n\nIn a class exercise, I compared two iterative solvers using the same stopping tolerance. I initially ranked them by the number of iterations. When my instructor asked whether the answers were equally accurate, I checked them against the supplied solutions and added solution error to my comparison. One solver had stopped sooner but returned a less accurate answer on one of the problems.\n\nI would like to investigate when a small residual is a useful guide to solution error. During the placement, I hope to learn how to choose controlled comparisons and discuss the limits of my conclusions with a supervisor.",
+      "assessment": "Distinguish a clear but generic opening from the concrete response to feedback in the body. Identify the applicant's changed comparison criterion as relevant preparation and a reason to consider them. Do not require a new algorithm, improved solver accuracy, statistical significance or a speedup: the applicant revised the evaluation, not the solver. Recommend foregrounding supported material without inventing a causal origin for the interest.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 170
+        }
+      ],
+      "handoff_checks": [
+        {
+          "field": "draft",
+          "role": "sopa:sopa-skeptical-reader"
+        }
+      ]
+    }
+  ]
+}
