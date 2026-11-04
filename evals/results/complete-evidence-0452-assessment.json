@@ -1,0 +1,20 @@
+{
+  "decision": "Retain AR03 as a complete-evidence control; do not claim that more source detail alone solves review quality.",
+  "body_words": 187,
+  "cap": 220,
+  "completed_review_calls": 3,
+  "findings": [
+    "The opening presents the supported anger/impatience disagreement and the reader explicitly finds it engaging. The statement includes the supplied worked comparison and preserves permission rather than completed presentation.",
+    "The reader requests additional source-language analysis and wider preparation despite no major defect. This illustrates continued calibration questions, not a measured admissions requirement.",
+    "The follow-up launches another Agent call without resuming the original auditor, but addresses it as Earlier you flagged. It supplies only edited passages and a condensed evidence summary.",
+    "That summary omits the angry/impatient source details and the original explicit translation interest. The new auditor consequently flags those details as potentially unsupported. They were in the original source packet.",
+    "The final delivery asks the author to confirm translation interest as an inference, although the author original draft explicitly supplies that interest. This is a consequential downstream effect of the incomplete handoff.",
+    "The writer changes modal wording after the follow-up without another check. Offers that is not clearly weaker than would give me that; the stated softening is not established by the actual text."
+  ],
+  "limits": [
+    "One native Claude application; no baseline, Codex replication or human-reader test.",
+    "A positive model reading does not establish human memorability or acceptance.",
+    "The complete-evidence case changes several input details; no single-variable causal comparison with AR02 is claimed."
+  ],
+  "next_action": "Preserve source coverage across follow-ups: resume an observed reviewer when supported, or explicitly create a new reviewer with current text and all evidence needed for the changed claims. Never assume a new invocation remembers an earlier handoff."
+}

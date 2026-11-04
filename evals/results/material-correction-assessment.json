@@ -1,0 +1,28 @@
+{
+  "decision": "Revert experimental material-change definition; retain traces, not another runtime release.",
+  "observations": [
+    {
+      "case": "AR01",
+      "body_words": 198,
+      "cap": 260,
+      "completed_review_calls": 3
+    },
+    {
+      "case": "AR02",
+      "body_words": 146,
+      "cap": 190,
+      "completed_review_calls": 3
+    }
+  ],
+  "findings": [
+    "Both cases invoke two evidence audits and one reader. More calls do not establish final-text review.",
+    "AR01 changes would to could after the last evidence audit. The substantive narrowing was audited, but its opening adds an unsupported inability claim: lack of a perceptual study or significance test does not establish that the author cannot say how error relates to lost detail.",
+    "AR02 changes claims after the second audit and explicitly omits another check. The first reader identifies a plain opening with the earned interest later, but the delivered opening remains the same status-and-assignment lead.",
+    "AR02 first evidence handoff again omits the author original draft. The runtime correction is not uniformly followed.",
+    "The experimental wording does not demonstrate improved final-review coverage; no repeated-condition causal claim follows."
+  ],
+  "limits": [
+    "Two native Claude full applications, no baseline, no Codex or human comparison.",
+    "AR02 contains genuine source ambiguities. AR03 separately supplies a mapping and worked example; it is a new control, not a retroactive repair of archived results."
+  ]
+}

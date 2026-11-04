@@ -479,6 +479,26 @@ the failures: no evidence-guide handoff, no final delegated recheck, oversized
 direct-review controls and incomplete criticism of a new causal motive. This
 supports the bounded correction, not uniform compliance or human preference.
 
+## Material corrections and follow-up context
+
+An experimental entrypoint definition of material corrections was reverted.
+[Two native applications](../evals/results/material-correction-assessment.json)
+made follow-up audit calls but still edited claims afterwards; a reader's weak
+opening finding also remained unresolved. The
+[full traces](../evals/results/material-correction-reverted.json.gz) preserve the
+failed variant rather than treating additional calls as editorial improvement.
+
+The new AR03 control supplies translation mapping, language knowledge and a
+worked example. Its [native result](../evals/results/complete-evidence-0452-assessment.json)
+has an opening the model reader positively assesses, but exposes a follow-up
+handoff defect: a new reviewer is addressed as though it remembers the earlier
+review, while receiving an incomplete evidence summary. Its resulting doubt
+about the author's translation interest reaches the final handoff even though
+the original author draft stated that interest. Preserve source coverage when
+resuming a reviewer or creating its replacement. These
+[traces](../evals/results/complete-evidence-0452.json.gz) establish neither human
+preference nor reliable final-review binding. Installed runtime stays 0.4.52.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual
