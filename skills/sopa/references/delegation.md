@@ -26,10 +26,13 @@ history are inherited. Keep the first reader free of author rationale and previo
 scores where possible; disclose when this is not achieved.
 
 For the skeptical reader, distinguish domain/subdomain knowledge from local
-project/person knowledge using [audience.md](audience.md). Supply only material
-the intended reader would have for the first pass. No browsing or source rescue
-until the coordinator evaluates the reported dependency. Ask where rereading is
-needed and why; allow no material issue. A model is not a human-reader sample.
+project/person knowledge using [audience.md](audience.md). Put the reader-facing
+text in the handoff itself, or name only the draft file: the Claude wrapper can
+read but not search, and the Codex wrapper is restricted by instruction only, so
+never point it at `.sopa/` or a folder that holds notes. No browsing or source
+rescue until the coordinator evaluates the reported dependency. Ask where
+rereading is needed and why; "nothing material" is an acceptable answer. A model
+is not a human-reader sample.
 
 Reviewers return findings without writing shared drafts, contacting others, or
 recursively delegating. The coordinator evaluates evidence rather than counting
