@@ -20,6 +20,13 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+The [guidance-access diagnostic](../evals/results/guidance-access-0440.json)
+clarifies that offline evaluation permits reading skill references. One Claude
+response read two references, the other none; both exceeded their caps. The
+opening critique also misread a future experimental aim as completed experience.
+The harness boundary is clearer, but reference compliance, brevity and temporal
+claim fidelity remain unresolved. This changed no installed runtime files.
+
 A [revision reassessment diagnostic](../evals/results/opening-reassessment-0440.json)
 checks a synthetic statement whose terminology was already repaired. Both native
 providers still identified an opening/body mismatch; Codex explicitly located

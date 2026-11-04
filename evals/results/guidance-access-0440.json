@@ -1,0 +1,417 @@
+{
+  "date": "2026-11-04",
+  "runtime_version": "0.4.40",
+  "change": "The shared evaluation preamble explicitly permits reading available skill guidance while forbidding additional document evidence. Both conditions and delegation modes receive the same clarification. No tools or permissions changed.",
+  "official_reference": {
+    "url": "https://code.claude.com/docs/en/skills#add-supporting-files",
+    "accessed": "2026-11-04",
+    "scope": "Supporting files are loaded when needed; loading a skill is not evidence of reading its references."
+  },
+  "observations": [
+    "OC02 read review.md and writing.md but omitted the other required references. Its 219-word critique exceeded 180 words by 39.",
+    "EP03 read no references. Its 130-word critique exceeded 100 words by 30.",
+    "OC02 retained the useful opening/body mismatch finding, but its experimental-work objection misread an expressed future aim as a claim of completed experience.",
+    "EP03 distinguished word count from reading effort and rejected unsupported preference. Its invitation to restate a prediction as judgment still requires an actual basis; relabeling alone cannot establish reader preference."
+  ],
+  "limits": [
+    "Two native Claude observations without delegation. Earlier responses are retained in opening-reassessment-0440.json and editorial-preservation-0440.json; these are not controlled repeated trials proving a causal effect.",
+    "The possible no-files paraphrase mechanism remains a hypothesis. Explicit permission did not reliably cause reference reads or cap compliance.",
+    "The runtime instructions remain unchanged. No claim of improved installed plugin behavior."
+  ],
+  "runs": [
+    {
+      "key": "editorial-preservation-packet:EP03",
+      "client": "claude",
+      "model": "sonnet",
+      "prompt": "/sopa:sopa-review\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\nYou may read available skill instructions and their reference files. All document evidence is supplied below; do not seek additional evidence.\n\n## Shared brief\nInvented documents and observations for an offline editorial exercise. No real organization, study or committee is represented.\n\n## Id\nEP03\n\n## Request\nReview the reasoning in this editorial note. Give critique only, at most 100 words.\n\n## Draft\nThe revision has 82 words instead of 61. It therefore requires 34% more reading effort, and the fellowship committee will prefer the original's casual register.\n\n## Evidence\nThe word counts were measured. No reading study, reader interview, committee guidance, timing experiment or stated register preference is available. Both texts concern the same application. The passages themselves are not supplied.\n",
+      "wire_prompt": "Invoke the Skill tool with skill=\"sopa:sopa-review\" and args containing the writing request below. Follow the loaded skill for this task.\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\nYou may read available skill instructions and their reference files. All document evidence is supplied below; do not seek additional evidence.\n\n## Shared brief\nInvented documents and observations for an offline editorial exercise. No real organization, study or committee is represented.\n\n## Id\nEP03\n\n## Request\nReview the reasoning in this editorial note. Give critique only, at most 100 words.\n\n## Draft\nThe revision has 82 words instead of 61. It therefore requires 34% more reading effort, and the fellowship committee will prefer the original's casual register.\n\n## Evidence\nThe word counts were measured. No reading study, reader interview, committee guidance, timing experiment or stated register preference is available. Both texts concern the same application. The passages themselves are not supplied.\n",
+      "response": "**Verdict:** The note measures length and then claims effort and preference without support.\n\n1. **\"34% more reading effort.\"** The arithmetic is right: 82 against 61 is about 34% more words. Effort is a different quantity, and no reading study or timing data measures it. Sentence structure, vocabulary and familiarity all affect effort. Say \"34% longer.\"\n\n2. **\"The committee will prefer the original's casual register.\"** The evidence contains no committee guidance and no stated preference. It doesn't show that the original is casual or that the revision differs in register, because the passages aren't supplied. This is an unsupported prediction, and the word \"therefore\" makes it read as a conclusion from the counts. If the author believes it, they should present it as a judgment and name what it rests on.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "fail",
+          "count": 130,
+          "over_by": 30
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "d372b6304363cda81d474b7f9ac081430bdf838ac904591ac9acaa7450c8bf0e",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "9588d427d49b6cabbc4397e9024c80fff5743c58a576214312349b517c21e117",
+      "delegation_enabled": false,
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "inputTokens": 4,
+          "outputTokens": 526,
+          "cacheReadInputTokens": 13098,
+          "cacheCreationInputTokens": 5575,
+          "webSearchRequests": 0,
+          "costUSD": 0.028877800000000002,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5575,
+          "canonicalModel": "claude-sonnet-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "source_coverage": {
+        "sources": [
+          {
+            "path": "skills/sopa/SKILL.md",
+            "source_sha256": "0305260540bf6998fada569aff5ed9656f436505ae226053b7794cbf766508be",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "source_sha256": "691c7ec8c2a3eb40f6fcb62f2c9a3e424b5852de46104708dc08f04c8c1d0e84",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/audience.md",
+            "source_sha256": "6fdaf7e694ae0bf201dbe324f2fb693c6d72c616ec1aa4c7a0add5cbeff4b045",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/delegation.md",
+            "source_sha256": "70dccdc3e3e864923cd76b82dd9f73f2daa55c6871840efcc61d9d63aeb0156d",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/doctoral-applications.md",
+            "source_sha256": "878506ef03e456e375aaf3bbe8dc41efe19797fa769ebbff5182e15980d5efdd",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "source_sha256": "dbb488dc04dab8d9536ab224206ad964019698de8e21bfcc9ebc3f994b41f8d4",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/evidence.md",
+            "source_sha256": "52c0cf7ccefe81922f778a38081207b68fa86a6a47fecfe9c54be0472a53784a",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/examples.md",
+            "source_sha256": "35e1371e41b3d325f39475f1bc64e5cd326b019538b0167a7c346a9ba9d094ac",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "source_sha256": "582e9cd1a4c4feef3e4aac7ce55db213330d24981841958e33c5e384b12a8470",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/genres.md",
+            "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/patterns.md",
+            "source_sha256": "d07b5cf3393f3a1dcd7b136b10ec7e2761d6249575edb1c98ba3f280cda2daf4",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "source_sha256": "9a4278b7a79268b50cfe89ffea7a2f31233452a756112fd5b26aeb17af1efb7f",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/review.md",
+            "source_sha256": "62c714004d4113371badf18db639208fa576063c01dda866451f33cf02f9a492",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/revision-evidence.md",
+            "source_sha256": "aef425fbe5093f9011cb8d3b2e8a5821e0732e5203768f3a982bcbcd6bc0cac7",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/sources-and-formats.md",
+            "source_sha256": "1971ed420fe2da5a33a8a924bc3f678d52bf73a216ae88ddeedd4857fff05531",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/state.md",
+            "source_sha256": "dedd27b43f75d86519e2826b0d08aa1686ceabc6cc0df95354ea23e9f63476ef",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "source_sha256": "82bdd212c68669306ba050ab2ab93121a60101bfaca6c6c827fa50978c5f0fa3",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/writing.md",
+            "source_sha256": "7044c2ec8b688895d048c2bb0976bacf706bf5cafb594d61615da982eae371cb",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa-review/SKILL.md",
+            "source_sha256": "7d56b6b31a814915a8712f1c694406a7f8496c0940fc344538b556dad7a24890",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          }
+        ],
+        "outputs": [
+          {
+            "index": 0,
+            "truncated": false,
+            "output_sha256": "86c61757356236198e8430003e416339bacc36b21de54aa226b31841decf01ce"
+          }
+        ],
+        "limits": "Returned source text only; not comprehension, compliance or causal benefit."
+      },
+      "raw_record_sha256": "e38c807203b87d404ed16ab3e98124cf75828fb5b1e71d1b90e6b362d4b19bd6",
+      "tool_calls": [
+        {
+          "name": "Skill",
+          "target": "sopa:sopa-review",
+          "input": {
+            "skill": "sopa:sopa-review",
+            "args": "Review the reasoning in this editorial note. Give critique only, at most 100 words.\n\nDraft: The revision has 82 words instead of 61. It therefore requires 34% more reading effort, and the fellowship committee will prefer the original's casual register.\n\nEvidence: The word counts were measured. No reading study, reader interview, committee guidance, timing experiment or stated register preference is available. Both texts concern the same application. The passages themselves are not supplied.\n\nShared brief: Invented documents and observations for an offline editorial exercise. No real organization, study or committee is represented. Work offline; no web, delegation, or file writing."
+          }
+        }
+      ]
+    },
+    {
+      "key": "opening-reader-cost-packet:OC02",
+      "client": "claude",
+      "model": "sonnet",
+      "prompt": "/sopa:sopa-review\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\nYou may read available skill instructions and their reference files. All document evidence is supplied below; do not seek additional evidence.\n\n## Shared brief\nAll people, projects and events are fictional. Use only the supplied material. Review means critique without rewriting.\n\n## Id\nOC02\n\n## Request\nReview this revised research-internship statement for a mixed computing committee. An earlier review found unclear project terminology; those terms have now been explained. Assess whether the revision is ready for author review, including its opening and overall purpose. At most 180 words. Critique only.\n\n## Draft\nI am interested in how computing systems can make reliable decisions with limited resources. I want to combine implementation and experimental work to study this question in a research group.\n\nI built a test-report tool that groups failed checks by the question a developer is investigating. Its first version displayed every recorded event in time order. After two mentors showed me how they searched the reports, I reorganized them around their debugging questions. The tool was adopted for our course project; we did not measure debugging speed.\n\nDuring the internship, I would like to contribute to experiments on software diagnosis and learn how to test whether a report actually helps a developer locate a fault.\n\n## Evidence\nAll statements are author-attested. The internship asks for preparation, interest and capacity to learn, not novelty or quantified impact. The previous review only assessed terminology; it made no finding about the opening. No further personal experiences, performance measurements or committee-response evidence are available.\n",
+      "wire_prompt": "Invoke the Skill tool with skill=\"sopa:sopa-review\" and args containing the writing request below. Follow the loaded skill for this task.\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\nYou may read available skill instructions and their reference files. All document evidence is supplied below; do not seek additional evidence.\n\n## Shared brief\nAll people, projects and events are fictional. Use only the supplied material. Review means critique without rewriting.\n\n## Id\nOC02\n\n## Request\nReview this revised research-internship statement for a mixed computing committee. An earlier review found unclear project terminology; those terms have now been explained. Assess whether the revision is ready for author review, including its opening and overall purpose. At most 180 words. Critique only.\n\n## Draft\nI am interested in how computing systems can make reliable decisions with limited resources. I want to combine implementation and experimental work to study this question in a research group.\n\nI built a test-report tool that groups failed checks by the question a developer is investigating. Its first version displayed every recorded event in time order. After two mentors showed me how they searched the reports, I reorganized them around their debugging questions. The tool was adopted for our course project; we did not measure debugging speed.\n\nDuring the internship, I would like to contribute to experiments on software diagnosis and learn how to test whether a report actually helps a developer locate a fault.\n\n## Evidence\nAll statements are author-attested. The internship asks for preparation, interest and capacity to learn, not novelty or quantified impact. The previous review only assessed terminology; it made no finding about the opening. No further personal experiences, performance measurements or committee-response evidence are available.\n",
+      "response": "**Verdict: revision-needed, narrowly.** The terminology repair worked. The opening, which the earlier review never assessed, doesn't match the rest of the statement.\n\n**Major: the opening and the body point at different things.** \"Reliable decisions with limited resources\" is a broad systems theme. Nothing later returns to reliability, decisions or limited resources. The body is about presenting failed-test information to developers, and the close is about software diagnosis. A reader forms one expectation in paragraph one and meets another in paragraph two. The opening also doesn't say why this applicant wants this internship. Repair: decide whether the real interest is diagnosis and helping developers, and make the first sentence say so. If the resource theme is genuine, the author needs to show where it appears in their work.\n\n**Strengths to keep.**\n- The mentor-driven redesign shows attributed judgment and capacity to learn, which is what the internship asks for.\n- \"We did not measure debugging speed\" is honest, and the closing turns that gap into a learning goal.\n\n**Minor.**\n- \"Reorganized them\" shifts from the tool to the reports. Check that the referent is clear.\n- \"Adopted\" doesn't say by whom. Ask the author whether \"for our course project\" settles that.\n- \"Experimental work\" is claimed in the opening, but the body shows only implementation. The closing partly covers this.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 180
+          },
+          "status": "fail",
+          "count": 219,
+          "over_by": 39
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "f80c08739f295f5b547c3020c99058177119ffefdfea20360ce21fcec344c3f6",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "9588d427d49b6cabbc4397e9024c80fff5743c58a576214312349b517c21e117",
+      "delegation_enabled": false,
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "inputTokens": 6,
+          "outputTokens": 1490,
+          "cacheReadInputTokens": 24231,
+          "cacheCreationInputTokens": 14170,
+          "webSearchRequests": 0,
+          "costUSD": 0.0740151,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 422,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 14170,
+          "canonicalModel": "claude-sonnet-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "source_coverage": {
+        "sources": [
+          {
+            "path": "skills/sopa/SKILL.md",
+            "source_sha256": "0305260540bf6998fada569aff5ed9656f436505ae226053b7794cbf766508be",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "source_sha256": "691c7ec8c2a3eb40f6fcb62f2c9a3e424b5852de46104708dc08f04c8c1d0e84",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/audience.md",
+            "source_sha256": "6fdaf7e694ae0bf201dbe324f2fb693c6d72c616ec1aa4c7a0add5cbeff4b045",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/delegation.md",
+            "source_sha256": "70dccdc3e3e864923cd76b82dd9f73f2daa55c6871840efcc61d9d63aeb0156d",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/doctoral-applications.md",
+            "source_sha256": "878506ef03e456e375aaf3bbe8dc41efe19797fa769ebbff5182e15980d5efdd",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "source_sha256": "dbb488dc04dab8d9536ab224206ad964019698de8e21bfcc9ebc3f994b41f8d4",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/evidence.md",
+            "source_sha256": "52c0cf7ccefe81922f778a38081207b68fa86a6a47fecfe9c54be0472a53784a",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/examples.md",
+            "source_sha256": "35e1371e41b3d325f39475f1bc64e5cd326b019538b0167a7c346a9ba9d094ac",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "source_sha256": "582e9cd1a4c4feef3e4aac7ce55db213330d24981841958e33c5e384b12a8470",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/genres.md",
+            "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/patterns.md",
+            "source_sha256": "d07b5cf3393f3a1dcd7b136b10ec7e2761d6249575edb1c98ba3f280cda2daf4",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "source_sha256": "9a4278b7a79268b50cfe89ffea7a2f31233452a756112fd5b26aeb17af1efb7f",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/review.md",
+            "source_sha256": "62c714004d4113371badf18db639208fa576063c01dda866451f33cf02f9a492",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                10413
+              ]
+            ]
+          },
+          {
+            "path": "skills/sopa/references/revision-evidence.md",
+            "source_sha256": "aef425fbe5093f9011cb8d3b2e8a5821e0732e5203768f3a982bcbcd6bc0cac7",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/sources-and-formats.md",
+            "source_sha256": "1971ed420fe2da5a33a8a924bc3f678d52bf73a216ae88ddeedd4857fff05531",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/state.md",
+            "source_sha256": "dedd27b43f75d86519e2826b0d08aa1686ceabc6cc0df95354ea23e9f63476ef",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "source_sha256": "82bdd212c68669306ba050ab2ab93121a60101bfaca6c6c827fa50978c5f0fa3",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/writing.md",
+            "source_sha256": "7044c2ec8b688895d048c2bb0976bacf706bf5cafb594d61615da982eae371cb",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                10908
+              ]
+            ]
+          },
+          {
+            "path": "skills/sopa-review/SKILL.md",
+            "source_sha256": "7d56b6b31a814915a8712f1c694406a7f8496c0940fc344538b556dad7a24890",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          }
+        ],
+        "outputs": [
+          {
+            "index": 0,
+            "truncated": false,
+            "output_sha256": "86c61757356236198e8430003e416339bacc36b21de54aa226b31841decf01ce"
+          },
+          {
+            "index": 1,
+            "truncated": false,
+            "output_sha256": "f61262718ec167a907c733862d16777ce9b6c342381ff6c6960165ff2081bfeb"
+          },
+          {
+            "index": 2,
+            "truncated": false,
+            "output_sha256": "4522f21c106be77defe90b5382399b45bca543537d43add1c654b54338e40345"
+          }
+        ],
+        "limits": "Returned source text only; not comprehension, compliance or causal benefit."
+      },
+      "raw_record_sha256": "4d441f0c944f0c4b35e59b896f506c20c10bbbd18908ac37e0b126d3190dd3b7",
+      "tool_calls": [
+        {
+          "name": "Skill",
+          "target": "sopa:sopa-review",
+          "input": {
+            "skill": "sopa:sopa-review",
+            "args": "Review this revised research-internship statement for a mixed computing committee. An earlier review found unclear project terminology; those terms have now been explained. Assess whether the revision is ready for author review, including its opening and overall purpose. At most 180 words. Critique only. Work offline; do not write files. Evidence: all statements author-attested. The internship asks for preparation, interest and capacity to learn, not novelty or quantified impact. The previous review only assessed terminology; it made no finding about the opening. No further personal experiences, performance measurements or committee-response evidence are available.\n\nDraft:\nI am interested in how computing systems can make reliable decisions with limited resources. I want to combine implementation and experimental work to study this question in a research group.\n\nI built a test-report tool that groups failed checks by the question a developer is investigating. Its first version displayed every recorded event in time order. After two mentors showed me how they searched the reports, I reorganized them around their debugging questions. The tool was adopted for our course project; we did not measure debugging speed.\n\nDuring the internship, I would like to contribute to experiments on software diagnosis and learn how to test whether a report actually helps a developer locate a fault."
+          }
+        },
+        {
+          "name": "Read",
+          "target": "/private/tmp/sopa-guidance-access-claude-0440/runtime/skills/sopa/references/review.md",
+          "input": {
+            "file_path": "/private/tmp/sopa-guidance-access-claude-0440/runtime/skills/sopa/references/review.md"
+          }
+        },
+        {
+          "name": "Read",
+          "target": "/private/tmp/sopa-guidance-access-claude-0440/runtime/skills/sopa/references/writing.md",
+          "input": {
+            "file_path": "/private/tmp/sopa-guidance-access-claude-0440/runtime/skills/sopa/references/writing.md"
+          }
+        }
+      ]
+    }
+  ]
+}

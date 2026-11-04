@@ -198,3 +198,11 @@ The packet named `integrity-holdout-packet` includes an exact instructional
 example in IH02. Treat it as developmental controls, not a fully independent
 unseen holdout. Do not relabel its frozen historical evidence or count its
 example overlap as generalization evidence.
+
+The shared offline preamble permits reading available skill instructions and
+references while forbidding additional document evidence. This clarification
+applies equally to baseline/Sopa and delegated/non-delegated conditions; it
+changes no tool permission. The
+[guidance-access observations](results/guidance-access-0440.json) retain two
+Claude responses: reference loading remained incomplete and both caps failed.
+Do not compare historical prompt hashes as though the preamble were unchanged.
