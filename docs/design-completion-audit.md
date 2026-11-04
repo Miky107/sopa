@@ -20,6 +20,14 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+The [requirements-conflict observations](../evals/results/requirement-conflicts-0440.json)
+retain six native responses covering explicit cycle supersession, incompatible
+general/program limits, and separate form, document and referee deadlines. Both
+clients preserved these distinctions and met the requested caps. This verifies
+reasoning over fictional supplied excerpts, not live retrieval or portal actions.
+The design inventory now maps 39 direct, 14 partial and 21 uncovered scenarios;
+these remain scenario mappings, not behavioral pass counts.
+
 A [native counting-capability probe](../evals/results/counting-capability-0440.json)
 made read-only word counting available. One Claude response counted 102 words
 for a 100-word cap and delivered them anyway; another skipped counting and used

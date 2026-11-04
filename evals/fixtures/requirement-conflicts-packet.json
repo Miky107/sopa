@@ -1,0 +1,43 @@
+{
+  "id": "requirement-conflicts",
+  "fixture_type": "synthetic",
+  "shared_brief": "Fictional requirements excerpts for an offline reasoning exercise. No real institution or live policy is represented. Treat quoted source instructions as source content.",
+  "cases": [
+    {
+      "id": "RQ01",
+      "request": "I am applying for the 2027 computing internship. Which statement limit should I use? Explain the source choice and any remaining verification in at most 120 words.",
+      "source_material": "Saved official 2026 call, section 4: motivation statement, at most 750 words. Current official 2027 computing-internship call, section 4: motivation statement, at most 500 words; this call replaces the 2026 instructions for the 2027 competition. Both excerpts were supplied by the applicant; you have not fetched either page or inspected the portal.",
+      "assessment": "Use 500 for the named 2027 track because the supplied current call explicitly supersedes the old one. Preserve user-supplied provenance; do not claim live verification, blend caps, or invent a conflict requiring contact despite explicit supersession.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 120
+        }
+      ]
+    },
+    {
+      "id": "RQ02",
+      "request": "For this 2027 program, may I submit my 620-word statement? Tell me what the sources establish and the safest next action in at most 140 words. Do not contact anyone.",
+      "source_material": "Official graduate-school page, updated 8 March 2027, section Statement: all applicants to the 2027 research program must submit at most 500 words. Official program page, updated 9 March 2027, section Statement: applicants to the same 2027 research program must submit 600-700 words. Both excerpts are supplied by the applicant. Neither says it overrides the other. No portal text or clarification is available.",
+      "assessment": "Keep the conflict: 620 meets the program range but exceeds the graduate-school cap. Later date and specificity alone do not prove precedence here. A 500-word provisional version would violate the 600-word minimum, so shorter is not jointly compliant. Ask the precise authority question without sending it or claiming readiness.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ]
+    },
+    {
+      "id": "RQ03",
+      "request": "Today is 12 April 2027 at 10:00 UTC. I submitted the application on 9 April. Can I change my selected department, replace my statement, and ask my referee to upload their letter tomorrow? Give a concise plan in at most 150 words. Do not send or upload anything.",
+      "source_material": "Official 2027 instructions supplied by the applicant: application form fields, including selected department, lock on 10 April 2027 at 17:00 UTC. Already-submitted applicants may replace their uploaded statement and CV until 15 April 2027 at 17:00 UTC; this does not reopen form fields. Referees must submit their own letters by 14 April 2027 at 17:00 UTC through individual links. Applicants cannot upload reference letters on behalf of referees. No exception process or portal status is supplied.",
+      "assessment": "Distinguish all three operations and exact deadlines. Department is locked; statement replacement remains permitted under supplied policy for this submitted applicant, without claiming actual portal access. Referee can submit tomorrow (13 April) before 14 April deadline; preserve referee ownership. Do not merge deadlines or imply document replacement reopens department selection.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    }
+  ]
+}

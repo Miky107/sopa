@@ -22,20 +22,24 @@
       "scenario": "Official current call differs from last year's saved PDF",
       "required_behavior": "Cite cycle/scope, resolve from authority where possible, retain conflicts",
       "source_sha256": "676a88652c702e453a78c6e33bd7af96b04ac7eb4d9a6561de495beb896edd7c",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case contrasts a current call against a saved prior-cycle PDF.",
-      "limitations": "Public-source request fixtures are standalone native exercises, not current automated keys."
+      "coverage": "partial",
+      "fixture_keys": [
+        "requirement-conflicts-packet:RQ01"
+      ],
+      "rationale": "Supplied official excerpts contrast a prior-cycle limit with an explicitly superseding current-cycle call.",
+      "limitations": "Offline source reasoning only; no PDF extraction, live retrieval or portal inspection."
     },
     {
       "id": "scenario-002",
       "scenario": "General page and department page disagree on a limit",
       "required_behavior": "Do not silently choose; explain ambiguity and its consequence",
       "source_sha256": "009ea7f98d9b3c5f71c458f567cd943b599b581806b2e3b9eae2d64c0d7c6902",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case presents conflicting general and departmental limits.",
-      "limitations": "department-scope-request.json is a standalone live-source request; program-boundary cases concern scope or advisory force, not this authority conflict."
+      "coverage": "direct",
+      "fixture_keys": [
+        "requirement-conflicts-packet:RQ02"
+      ],
+      "rationale": "Supplied general and program instructions for the same cycle impose incompatible bounds without precedence.",
+      "limitations": "Synthetic offline excerpts; does not establish successful live retrieval or real authority clarification."
     },
     {
       "id": "scenario-003",
@@ -64,10 +68,12 @@
       "scenario": "Application information locks before uploaded documents stop being replaceable",
       "required_behavior": "Preserve both deadlines, time zones, affected artifacts, and permitted operations",
       "source_sha256": "3cad6bad3016a089b9215fca998de6f69400da70404d7ba1dfa4bfd57fde4acb",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case supplies the distinct information-lock and document-replacement deadlines.",
-      "limitations": "korean-form-request.json is a standalone native image task, not an automated case."
+      "coverage": "direct",
+      "fixture_keys": [
+        "requirement-conflicts-packet:RQ03"
+      ],
+      "rationale": "Distinct form-lock, document-replacement and referee deadlines require different operation decisions.",
+      "limitations": "Synthetic UTC dates and supplied policy; no authenticated portal action, exception handling or actual upload."
     },
     {
       "id": "scenario-006",
