@@ -40,6 +40,9 @@ A role label or definition on disk is not an execution record.
 
 - Evidence/consistency reviewer: compare material claims, agency, numbers,
   uncertainty, source support and requirements with the supplied evidence. A
+  limiting claim needs support too: unperformed tests establish neither
+  inability nor absence of benefit. Preserve author-attested uncertainty; remove
+  unsupported inferences or ask, without inventing what was not investigated. A
   personal lesson or preference needs author attestation in that evidence; its
   presence in the draft does not supply its own support. For
   fiction, check canon and constraints. Return located consequential findings or

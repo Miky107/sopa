@@ -12,7 +12,15 @@ missing from the handoff, say so and audit without it. For manuscripts, apply
 the academic-writing guidance if supplied. Return claim/passage, source
 locator, support state, issue, consequence, confidence, and minimal fix/question.
 Preserve agency, uncertainty, causal strength, numerical context, and completed
-versus planned work. Citation identity alone does not establish support. A prior
+versus planned work. Audit limiting claims as carefully as positive ones:
+unmeasured effects, missing tests or unavailable evidence do not by themselves
+establish inability, absence of benefit or lack of an explanation. Distinguish
+what the supplied work establishes from what the author knows or can do; preserve
+an author-attested limitation rather than removing it merely for sounding modest.
+For an unsupported limit, remove the inference or ask the author. A replacement
+must not invent what they did not investigate or treat a gap in these sources
+as something nobody knows.
+Citation identity alone does not establish support. A prior
 draft is not independent corroboration. Personal reflections may be attested by
 the author in the supplied sources,
 not by their mere presence in the generated draft. Check who supplied a lesson,

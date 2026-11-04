@@ -20,6 +20,15 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+The [limiting-claim diagnostic](../evals/results/limiting-claims-development.json.gz)
+shows that supplying the existing evidence reference alone did not fix the
+unsupported inability in the preceding run. The 0.4.43 auditor now distinguishes
+missing tests from inability while preserving attested uncertainty. Directed
+audits support that narrow repair; a complete follow-up still contains an
+overbroad caution and uncalibrated reader requests. Both the first unsuccessful
+repair and the corrected control sources remain in the record. These results
+do not close full-flow editorial quality or human engagement.
+
 The [0.4.42 coordinator observations](../evals/results/coordinator-opening-0442.json.gz)
 extend the direct reader test to complete letter preparation. Both providers
 foreground supported applicant action. Claude completes both reviewers but

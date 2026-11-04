@@ -1562,3 +1562,28 @@ All delivered letters are within 260 words; Claude's approximate count is
 inaccurate. Actual text, selection boundaries, counts, returned findings and
 lifecycle evidence are retained separately. No runtime change is made from
 these observations alone, and no human attention benefit is claimed.
+
+## 0.4.43 support for limiting claims (4 November 2026)
+
+The [twelve direct audits and full-flow follow-up](../evals/results/limiting-claims-development.json.gz)
+test the unsupported inability found in the preceding coordinator run. Merely
+supplying the existing evidence reference did not repair it. The auditor now
+checks limiting claims as carefully as positive ones, distinguishes unperformed
+tests from inability, preserves author-attested uncertainty and avoids inventing
+an account of unperformed work as its repair. Claude and Codex wrappers match;
+the portable handoff carries the same distinction for generic reviewers. That
+handoff addition has not received a separate native generic-agent probe.
+
+The first development variant detected the issue but proposed an unsupported
+replacement; that failure is retained. The final variant detects the original
+issue, preserves a valid limit on generalization and an attested uncertainty,
+and rejects inferring no benefit from an unmeasured outcome. The control source
+initially omitted class context; that fixture defect and its explicit corrections
+are retained rather than counted as a model failure. Secondary critique noise
+and scope wording remain; these are single observations, not reliability scores.
+
+The complete Claude letter flow invoked both reviewers and omitted the earlier
+inability claim, but introduced an overbroad "not a conclusion" qualification
+and passed further reader requests to the author. Final changes received only
+self-review, as disclosed. This is a targeted auditor repair, not a passing
+end-to-end quality result or evidence that the newer private trajectory works.
