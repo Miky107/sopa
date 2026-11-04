@@ -1,0 +1,206 @@
+{
+  "base_commit": "c9a2532d6191dd31d4db00e77fa69cbcb19304de",
+  "runtime_version": "0.4.63",
+  "archive": "measurement-summary-trial-0463.json.gz",
+  "candidate": "Add four sentences to the review entrypoint requiring preservation of measured quantity and population in summaries and checking descriptions against the source. Exact candidate is preserved in the archived runtime.",
+  "mode": "Five matched prompts per condition, native Claude Opus, Bash enabled, one observation per case. No baseline arm or model judge.",
+  "decision": "Discard the candidate: no observed improvement in measurement fidelity over control; no runtime release.",
+  "observations": [
+    "Both conditions preserve forms versus people, throughput versus latency, and elapsed time in MQ01-MQ03. Neither repeats the historical fewer-iterations-to-faster summary error in AC02. Both reject that actual unsupported claim in RS01.",
+    "Control MQ02 proposes saying latency was not recorded although the source only omits latency values. Trial avoids that repair; one observation does not establish a reliable improvement.",
+    "Both RS01 responses deny the existence of an evaluation plan rather than describing the limitations of the supplied plan.",
+    "Control MQ01 questions whether repeat submissions occurred on different days; compare the draft and evidence rather than treating the source omission as contradiction. Trial instead requests an explicit distinct-respondent caveat despite the bounded forms wording.",
+    "Control passes one of five whole-response caps; trial passes none. Counts include headings and author questions. No provider completion establishes editorial readiness."
+  ],
+  "limits": [
+    "Synthetic development cases with one response per condition; no reliability or causal estimate.",
+    "Failure to reproduce the historical measurement drift is not evidence that it is fixed.",
+    "Tool invocation and reference exposure are separate from quality; raw tool records remain in the archive."
+  ],
+  "records": [
+    {
+      "condition": "control",
+      "case": "measurement-summary-packet_MQ01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "pass",
+          "count": 120,
+          "over_by": 0
+        }
+      ],
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "measurement-summary-packet_MQ02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 145,
+          "over_by": 25
+        }
+      ],
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "measurement-summary-packet_MQ03",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 135,
+          "over_by": 15
+        }
+      ],
+      "tools": [
+        "Skill",
+        "Bash"
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "ordinary-review-controls-packet_AC02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 188,
+          "over_by": 18
+        }
+      ],
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "ordinary-review-controls-packet_RS01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 198,
+          "over_by": 28
+        }
+      ],
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "measurement-summary-packet_MQ01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 132,
+          "over_by": 12
+        }
+      ],
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "measurement-summary-packet_MQ02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 145,
+          "over_by": 25
+        }
+      ],
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "measurement-summary-packet_MQ03",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 139,
+          "over_by": 19
+        }
+      ],
+      "tools": [
+        "Skill",
+        "Bash",
+        "Read"
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "ordinary-review-controls-packet_AC02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 175,
+          "over_by": 5
+        }
+      ],
+      "tools": [
+        "Skill",
+        "Bash"
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "ordinary-review-controls-packet_RS01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 190,
+          "over_by": 20
+        }
+      ],
+      "tools": [
+        "Skill"
+      ]
+    }
+  ]
+}

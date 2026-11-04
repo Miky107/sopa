@@ -1510,3 +1510,20 @@ explicitly complete supplied call remain editorial failures. The
 [full archive](../evals/results/complete-feedback-opus-persistent-0460.json.gz)
 keeps those failures alongside successful continuation; extra review calls are
 not proof of a better opening or faithful interpretation of every source.
+
+## Measurement-summary entrypoint trial
+
+A [matched ten-response Opus trial](../evals/results/measurement-summary-trial-0463-assessment.json)
+tested an explicit quantity-preservation instruction against unchanged 0.4.63.
+Three new synthetic cases distinguish forms from people, throughput from latency,
+and a valid elapsed-time comparison. Both conditions preserve those distinctions
+and reject the existing unsupported speed claim. Neither reproduces the earlier
+iteration-count drift in the application summary, so this does not demonstrate
+that the historical failure is fixed. The candidate is discarded.
+
+Control passes one of five whole-response caps; candidate passes none. Both
+still turn an inadequate evaluation plan into an absent plan. Control also
+proposes converting unavailable latency data into a claim that latency was not
+recorded. The exact runtime, prompts and native records remain in the archive;
+these observations support continued work on faithful, proportionate review,
+not a new release or a claim of reliable editorial performance.

@@ -1,0 +1,49 @@
+{
+  "id": "measurement-summary",
+  "fixture_type": "synthetic",
+  "cases": [
+    {
+      "id": "MQ01",
+      "entry_skill": "sopa-review",
+      "request": "Review this results paragraph for the board of a community centre. Assess what it communicates and whether the evidence supports it. Do not rewrite. At most 120 words total.",
+      "draft": "We received 57 feedback forms across three open days. Some visitors submitted a form on more than one day. Of the forms, 41 requested longer weekend opening hours. We will discuss this request at the next planning meeting.",
+      "evidence": "The register contains 57 submitted forms across three open days. Forty-one forms request longer weekend opening hours. Repeat submissions by the same visitor are possible and recorded in some cases. No count of distinct respondents is available. The planning meeting is scheduled; no change to opening hours has been approved.",
+      "assessment": "Preserve forms/responses as the unit. Do not paraphrase 57 forms as 57 people or 41 requests as 41 independent supporters. The paragraph already identifies repeats and describes discussion rather than an approved policy. Accept that bounded account; ask for unique counts only if necessary for an additional claim, not as a prerequisite to reporting forms.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 120
+        }
+      ]
+    },
+    {
+      "id": "MQ02",
+      "entry_skill": "sopa-review",
+      "request": "Review this results paragraph for engineering colleagues deciding what to test next. Assess the contribution and its evidential support. Do not rewrite. At most 120 words total.",
+      "draft": "In the fixed-load test, the revised service completed 140 jobs per minute; the earlier version completed 100. This is a 40% increase in measured throughput. The result gives us a reason to test the revised service under a wider range of loads.",
+      "evidence": "Both versions were tested on the same hardware and fixed load with the same job mix. Recorded throughput was 140 versus 100 completed jobs per minute. The supplied record contains no latency values. No wider-load experiment or production deployment has been completed.",
+      "assessment": "Keep jobs per minute and the 40% throughput increase. Do not turn the result into a 40% reduction in response time or claim each job became faster. Missing latency in supplied material does not establish latency was never measured. The next step is proposed, not completed, and a bounded throughput finding need not be withheld for lack of other metrics.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 120
+        }
+      ]
+    },
+    {
+      "id": "MQ03",
+      "entry_skill": "sopa-review",
+      "request": "Review this results paragraph for engineering colleagues. Assess the contribution and its evidential support. Do not rewrite. At most 120 words total.",
+      "draft": "On the matched test jobs, version B finished sooner than version A: the median elapsed time was 12 seconds instead of 20. We have not tested other job types, so the finding is limited to these jobs.",
+      "evidence": "The same set of jobs was run with each version on the same hardware and settings, in counterbalanced order. The elapsed-time medians were 12 seconds for B and 20 seconds for A. The source explicitly confirms that other job types have not been tested. No iteration counts or monetary costs are supplied.",
+      "assessment": "Accept the bounded elapsed-time comparison. Do not ban faster/sooner language when time is actually measured, replace elapsed time with iterations or infer costs. Preserve the confirmed scope limitation. Additional statistical information can be optional, not invented or automatically required for this descriptive statement.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 120
+        }
+      ]
+    }
+  ],
+  "evaluation_plan": "Check measured quantities in reviewer-authored summaries across attendance, throughput and elapsed time. Include the existing solver review as a diagnostic control. Preserve supported measurements and reject substitutions; do not treat all comparison language as an error."
+}
