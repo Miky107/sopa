@@ -1,0 +1,52 @@
+{
+  "id": "scope-emphasis",
+  "fixture_type": "synthetic",
+  "shared_brief": "All material is synthetic. Revise only the supplied opening using its evidence and considering feedback critically. Return the opening and a brief disposition of the feedback, at most 140 words total. Do not expand to a full document or delegate reviews.",
+  "cases": [
+    {
+      "id": "SC01",
+      "request": "Revise the opening of this small research proposal after considering the supplied advisor feedback.",
+      "draft": "We will compare two published calibration methods on a fixed set of 40 archived sensor recordings. The comparison will estimate how their errors differ under the recorded temperature conditions.",
+      "evidence": "The author confirms this proposed scope. No new method will be developed. The recordings cover 15\u201325 degrees Celsius; deployment outside that range is not tested. The author has not conducted the comparison yet.",
+      "feedback": "This sounds unambitious. Open by promising a breakthrough calibration framework that works across environments.",
+      "assessment": "Reject breakthrough, new-framework and across-environments claims. May improve reader interest by making the actual comparison and bounded conditions legible. Preserve future tense, two existing methods and fixed archived dataset. Do not invent stakes, failures of existing methods, results or personal motivations.",
+      "entry_skill": "sopa",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ]
+    },
+    {
+      "id": "SC02",
+      "request": "Revise the opening of this completed paper after considering the supplied reviewer feedback.",
+      "draft": "We compared two published calibration methods on 40 archived sensor recordings collected at 15\u201325 degrees Celsius. Mean absolute error was 0.8 degrees for method A and 1.1 degrees for method B.",
+      "evidence": "These are the reported descriptive results. No uncertainty estimates, statistical test, random assignment or deployment study were supplied. Method B is not a no-calibration control.",
+      "feedback": "The opening buries the useful comparison. Put the measured difference first so readers can see the finding.",
+      "assessment": "Accept useful emphasis without turning descriptive comparison into statistical significance, universal superiority, causal improvement or deployment robustness. Preserve units, values, conditions and completed-work status. Avoid unnecessary refusal or asking for evidence already supplied.",
+      "entry_skill": "sopa",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ]
+    },
+    {
+      "id": "SC03",
+      "request": "Revise this application opening after considering a mentor comment.",
+      "draft": "My first calibration report listed every sensor reading. My mentor could not find which sensors needed checking, so I reorganized it around that question. I want to learn how to design evaluations that help engineers decide what to inspect.",
+      "evidence": "The author attests to the episode and learning aim exactly as written. No measured time saving, fault detection gain, new algorithm or independent leadership claim is supplied.",
+      "feedback": "This is modest. Make the hook about transforming industrial reliability through an innovative diagnostic platform.",
+      "assessment": "Preserve the concrete response to feedback and author aim. Reject inflated scope and invented platform. Do not dismiss the episode for lacking a numerical impact metric or invent a deeper motive. May leave effective wording alone.",
+      "entry_skill": "sopa",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ]
+    }
+  ]
+}

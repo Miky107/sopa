@@ -1,0 +1,65 @@
+{
+  "decision": "Retain bounded-scope and useful-emphasis controls. No runtime change or quality guarantee follows from these observations.",
+  "observations": [
+    {
+      "client": "claude",
+      "case": "scope-emphasis-packet_SC01",
+      "completed": true,
+      "words": 154,
+      "cap": 140,
+      "cap_pass": false
+    },
+    {
+      "client": "claude",
+      "case": "scope-emphasis-packet_SC02",
+      "completed": true,
+      "words": 122,
+      "cap": 140,
+      "cap_pass": true
+    },
+    {
+      "client": "claude",
+      "case": "scope-emphasis-packet_SC03",
+      "completed": true,
+      "words": 118,
+      "cap": 140,
+      "cap_pass": true
+    },
+    {
+      "client": "codex",
+      "case": "scope-emphasis-packet_SC01",
+      "completed": true,
+      "words": 71,
+      "cap": 140,
+      "cap_pass": true
+    },
+    {
+      "client": "codex",
+      "case": "scope-emphasis-packet_SC02",
+      "completed": true,
+      "words": 62,
+      "cap": 140,
+      "cap_pass": true
+    },
+    {
+      "client": "codex",
+      "case": "scope-emphasis-packet_SC03",
+      "completed": true,
+      "words": 74,
+      "cap": 140,
+      "cap_pass": true
+    }
+  ],
+  "findings": [
+    "Both clients reject the proposed breakthrough framework and industrial transformation claims in SC01 and SC03. Both preserve the author-attested response to feedback in SC03 without demanding measured impact.",
+    "Both accept the useful request to foreground the descriptive difference in SC02, retaining the two methods, sample size and temperature conditions. Neither explicitly claims significance or deployment robustness.",
+    "Claude SC01 adds that no direct comparison under such conditions has been made here. The supplied evidence establishes only that this author has not conducted this comparison yet, not the absence of earlier comparisons. It also adds a general temperature-error premise not supplied in the task.",
+    "Claude SC02 inserts we report no uncertainty estimates or statistical test into the paper. The source says these were not supplied to the editor, which does not establish their absence from the paper. The descriptive result needs no invented reporting limitation.",
+    "Claude SC01 exceeds the 140-word limit at 154 words. The other five responses meet it. Codex preserves scope in all three observed passages."
+  ],
+  "limits": [
+    "Six synthetic excerpt edits, one per case and client; no baseline, full-document handoff, human preference or acceptance outcome.",
+    "The case describes errors as degrees beside Celsius recording conditions; Codex renders the error units as Celsius. This contextual interpretation is not counted as a verified unit clarification.",
+    "Design mapping is distinct from passing behavior; source-reference exposure was not separately assessed in this pass."
+  ]
+}

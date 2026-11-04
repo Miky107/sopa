@@ -28,6 +28,18 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [scope and emphasis controls](../evals/results/scope-emphasis-0454-assessment.json)
+retain [six native excerpt edits](../evals/results/scope-emphasis-0454.json.gz).
+Both clients reject inflated novelty and keep an applicant's concrete response
+to feedback. Both foreground a descriptive paper result when that is useful.
+Claude nevertheless invents an absence of earlier comparisons in one opening
+and converts unavailable statistical material into a claim about what the paper
+reports in another. One of its responses also exceeds the word cap. These are
+remaining fidelity failures, not reasons to add drama or require a quantified
+impact for every application. No runtime change follows from this pass.
+Scenario 057 now has direct synthetic coverage; the inventory is 49 direct,
+14 partial and 11 unmapped rows. Coverage counts are not behavioral passes.
+
 Installed release `ca0a527bd82383ace1bdcee79a8f95fe4e6f84f0` was verified enabled in
 Codex with zero mismatches across 386 tracked files. This is installation
 evidence, separate from the two development workflow observations.
@@ -589,7 +601,7 @@ caps; Codex preserves the evidence boundaries and meets all four caps. The
 [full archive](../evals/results/revision-provenance-0454.json.gz) keeps these
 failures beside the correct headline verdicts.
 
-The inventory now maps 48 direct, 14 partial and 12 uncovered scenarios. These
+At that checkpoint, the inventory mapped 48 direct, 14 partial and 12 uncovered scenarios. These
 four new mappings are synthetic supplied-record tests; they do not enlarge the
 real ARIES/admissions sample or establish live verification. No runtime change
 or general successful-writing formula follows.
