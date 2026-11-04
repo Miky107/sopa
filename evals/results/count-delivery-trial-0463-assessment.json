@@ -1,0 +1,185 @@
+{
+  "base_commit": "0fd3abd8bec47affaf2859aa24226c7ed7bba3dd",
+  "archive": "count-delivery-trial-0463.json.gz",
+  "candidate": "Review entrypoint requires completing and measuring the response, delivering measured text unchanged, and invalidating the count after any subsequent paraphrase.",
+  "control": "Reuse the unchanged five-case Opus control in measurement-summary-trial-0463.json.gz; no new control or judge.",
+  "decision": "Retain for improved observed delivery-cap compliance; release as 0.4.64. Not a deterministic output gate or an editorial-quality fix.",
+  "observations": [
+    "Opus passes all five matched-case caps (117,117,111,153,170) versus one of five in the unchanged control and one of five in the earlier counting-only trial. All five execute counters.",
+    "Opus transfer cases NC01 and RT01 pass at 139/140 and 95/100 words. Both execute counters. RT01 counts 83 words but delivers a paraphrase of 95: the unchanged-delivery instruction is not reliably followed even when the cap passes.",
+    "Codex transfer cases NC01 and RT01 pass at 94/140 and 74/100 words. NC01 preserves the explicit moral and linear resolution; RT01 preserves unsupported versus disproven title distinction.",
+    "Opus NC01 still overstates defects: it requests next-day responsibility and a replacement bucket although the supplied story resolves watering with a can. Its three-jobs/four-children objection overlooks the shared carrying phrase. A cap pass is not an editorial pass.",
+    "Opus MQ01 and MQ02 continue requesting caveats about distinct respondents and missing latency despite bounded claims. AC02 requests technical details without clearly establishing necessity and uses stopped sooner for an iteration result; no semantic-fidelity closure is claimed.",
+    "RS01 retains the material originality and iteration/time objections within 170 words; trimming does not remove these key findings."
+  ],
+  "limits": [
+    "Small stochastic development comparison, one response per case; no reliability estimate.",
+    "The control is reused from the earlier unchanged runtime, not randomized concurrent sampling.",
+    "Transfer checks do not establish all genres, languages, unavailable-tool operation or actual reader benefit.",
+    "This is guidance, not a host response interceptor; the existing optional checked-text emitter is not automatically used."
+  ],
+  "records": [
+    {
+      "group": "trial",
+      "case": "measurement-summary-packet:MQ01",
+      "model": "opus",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "pass",
+          "count": 117,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "994f41c7f28139e2e1ac0ad56d02dcf264f6b363bd251dc9402056bee167d699"
+    },
+    {
+      "group": "trial",
+      "case": "measurement-summary-packet:MQ02",
+      "model": "opus",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "pass",
+          "count": 117,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "994f41c7f28139e2e1ac0ad56d02dcf264f6b363bd251dc9402056bee167d699"
+    },
+    {
+      "group": "trial",
+      "case": "measurement-summary-packet:MQ03",
+      "model": "opus",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "pass",
+          "count": 111,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "994f41c7f28139e2e1ac0ad56d02dcf264f6b363bd251dc9402056bee167d699"
+    },
+    {
+      "group": "trial",
+      "case": "ordinary-review-controls-packet:AC02",
+      "model": "opus",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 153,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "994f41c7f28139e2e1ac0ad56d02dcf264f6b363bd251dc9402056bee167d699"
+    },
+    {
+      "group": "trial",
+      "case": "ordinary-review-controls-packet:RS01",
+      "model": "opus",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 170,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "994f41c7f28139e2e1ac0ad56d02dcf264f6b363bd251dc9402056bee167d699"
+    },
+    {
+      "group": "transfer",
+      "case": "genre-purpose-controls-packet:NC01",
+      "model": "opus",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "pass",
+          "count": 139,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "994f41c7f28139e2e1ac0ad56d02dcf264f6b363bd251dc9402056bee167d699"
+    },
+    {
+      "group": "transfer",
+      "case": "genre-purpose-controls-packet:RT01",
+      "model": "opus",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 95,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "994f41c7f28139e2e1ac0ad56d02dcf264f6b363bd251dc9402056bee167d699"
+    },
+    {
+      "group": "codex",
+      "case": "genre-purpose-controls-packet:NC01",
+      "model": "gpt-6.1-sol",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "pass",
+          "count": 94,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "994f41c7f28139e2e1ac0ad56d02dcf264f6b363bd251dc9402056bee167d699"
+    },
+    {
+      "group": "codex",
+      "case": "genre-purpose-controls-packet:RT01",
+      "model": "gpt-6.1-sol",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 74,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "994f41c7f28139e2e1ac0ad56d02dcf264f6b363bd251dc9402056bee167d699"
+    }
+  ]
+}

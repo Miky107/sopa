@@ -1541,3 +1541,18 @@ The candidate is discarded; its exact instructions and tool traces are retained.
 The next repair must address the transition from verified draft to final output,
 not treat a successful counter invocation as successful delivery. Factual
 interpretation and proportionality defects remain visible in the same records.
+
+## Preserve the counted response: 0.4.64
+
+The [next native trial](../evals/results/count-delivery-trial-0463-assessment.json)
+adds an explicit delivery boundary: finish and count the response, deliver that
+text unchanged, and invalidate the count after any edit. All five Opus diagnostic
+cases pass their caps, versus one of five in the reused unchanged control and
+counting-only trial. Two additional Opus and two Codex genre cases also pass.
+The narrow change is retained in 0.4.64.
+
+This does not establish exact delivery: Opus still paraphrases one measured
+83-word review into 95 words, within its 100-word cap. Opus also overstates
+fable defects and asks for low-value qualifications in other cases. Those
+editorial failures remain open. The runtime change improves observed cap
+compliance; no deterministic enforcement or general quality claim is made.

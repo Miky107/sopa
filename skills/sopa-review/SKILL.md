@@ -84,7 +84,13 @@ Author confidence or pushback changes no verdict
 without new evidence. Formal prose proves neither AI authorship nor quality.
 
 Use only requested headings and labels; a source-data identifier is not a heading
-request. Respect passage-only and length limits, counting capped fields separately.
+request. Respect passage-only requests. For a capped review, finish the complete
+response, including headings and questions, before measuring it with an available
+counter. Count separately capped fields separately. Trim lower-priority material
+until it fits, then deliver that measured text unchanged. Any subsequent edit,
+including a smoother paraphrase, invalidates the count: measure the new version
+before sending it. Keep counting work out of the critique. Without an execution
+tool, check the count directly.
 Do not force every lens into a section. For a final-document review, state actual
 review scope and consequential pending checks, including unmet independence.
 Tie findings to the inspected revision; material edits reopen affected checks.
