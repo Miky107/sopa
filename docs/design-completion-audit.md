@@ -984,6 +984,24 @@ selection policy. This result argues against treating every failed judgment as
 a missing instruction to patch. No model, installation or runtime change follows;
 semantic calibration and capped delivery remain open.
 
+## Deterministic count acceptance
+
+`run_evals.py check-counts` is now an explicit read-only gate separate from
+provider success and paired comparison completeness. It requires frozen case
+provenance, compatible final responses and configured limits for each selected
+case and condition, then recomputes every count. Missing, unconfigured,
+ambiguous, failed or incompatible evidence cannot produce a passing exit code.
+It does not infer requirements absent from the saved fixture metadata.
+
+A [replay of four retained native responses](../evals/results/count-gate-native-replay.json)
+rejects both overlong Claude responses and accepts both capped Codex responses,
+with no new model calls and no input-record mutations. Negative controls cover
+forged cached counts, exact boundaries, missing fields and arms, failed providers,
+incompatible provenance, unknown selections and empty case sets. This creates a
+usable length gate for evaluation; it does not make native prose generation
+reliably compliant or close the remaining semantic review failures. Runtime and
+installed version remain 0.4.57.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

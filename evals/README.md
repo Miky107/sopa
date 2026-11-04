@@ -59,6 +59,34 @@ costs. Unknown provider charges remain null, rather than zero. No cost field is
 an independent billing reconciliation. Use an output ending in `.json.gz` for a
 losslessly compressed full archive; original internal records remain intact.
 
+## Count acceptance gate
+
+A completed provider call or a complete paired comparison is not acceptance of
+its output. Use the separate read-only gate for declared length constraints:
+
+```bash
+python3 scripts/run_evals.py check-counts --out /tmp/sopa-evals/run --conditions sopa
+python3 scripts/run_evals.py check-counts packet:CASE --out /tmp/sopa-evals/run --conditions sopa baseline
+```
+
+The command prints JSON and exits zero only when every selected response passes
+all its frozen `count_checks`. Without `--conditions`, both Sopa and baseline
+are required. Case and packet selectors refer to the saved run, not today's
+fixtures. Unknown selectors and unverifiable snapshots fail. Empty case sets,
+missing responses, provider errors, incompatible record provenance, absent count
+configuration, failed limits and ambiguous/missing field boundaries cannot pass.
+The report names these states separately. Duplicate conditions do not multiply
+observations.
+
+The gate recomputes counts from the stored final response; cached count fields,
+judge estimates and the model's own word-count claims cannot certify it. It does
+not mutate provider status or rewrite responses, and needs no judge or new model
+call. Limits absent from fixture metadata are not inferred from natural-language
+prompts. A passing gate covers only the selected declared limits and counting
+conventions, not source fidelity, reader benefit, artifact layout, admission
+chances or general release readiness. The regular comparison report retains its
+separate meaning of complete paired evidence.
+
 ## Exposure and isolation
 
 Claude sessions request an empty temporary working directory, no persistent

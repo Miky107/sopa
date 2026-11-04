@@ -1,0 +1,137 @@
+{
+  "kind": "deterministic_replay_of_retained_native_responses",
+  "new_model_calls": 0,
+  "source_archive": "evals/results/application-opening-controls-0457.json.gz",
+  "runs": [
+    {
+      "label": "over_limit",
+      "command": [
+        "python3",
+        "scripts/run_evals.py",
+        "check-counts",
+        "--out",
+        "/tmp/sopa-opening-controls-0457-claude",
+        "--conditions",
+        "sopa"
+      ],
+      "exit_code": 1,
+      "result": {
+        "passed": false,
+        "selected_cases": 2,
+        "conditions": [
+          "sopa"
+        ],
+        "rows": [
+          {
+            "key": "application-opening-controls-packet:AC01",
+            "condition": "sopa",
+            "status": "fail",
+            "checks": [
+              {
+                "check": {
+                  "scope": "whole",
+                  "max": 170
+                },
+                "status": "fail",
+                "count": 193,
+                "over_by": 23
+              }
+            ]
+          },
+          {
+            "key": "application-opening-controls-packet:AC02",
+            "condition": "sopa",
+            "status": "fail",
+            "checks": [
+              {
+                "check": {
+                  "scope": "whole",
+                  "max": 170
+                },
+                "status": "fail",
+                "count": 230,
+                "over_by": 60
+              }
+            ]
+          }
+        ],
+        "scope": "Declared count limits on selected frozen cases and conditions only. No judgment of fidelity, reader benefit, artifact layout or overall readiness."
+      },
+      "stderr": "",
+      "source_hashes": {
+        "responses/sopa/application-opening-controls-packet_AC02.json": "a4c5e6273ff968f359dc5248f46f881581922cc57d9aaa64bf7b2ca17a50b1a3",
+        "responses/sopa/application-opening-controls-packet_AC01.json": "3d9feacfcb260c4aff10a1a1f322c9fd855e2ec51fe247982a7a6e393e4b2322",
+        "cases.json": "1e131a5903bf2ea10747d33cb90dbdf4b3f551565fef2fe4ce1245a4669e70ff",
+        "manifest.json": "b2f07be1fd27c7c761a213f650b4cb36d3305a78ba3af42daa73be07ab6a6b06"
+      },
+      "source_records_unchanged": true
+    },
+    {
+      "label": "within_limit",
+      "command": [
+        "python3",
+        "scripts/run_evals.py",
+        "check-counts",
+        "--out",
+        "/tmp/sopa-opening-controls-0457-codex",
+        "--conditions",
+        "sopa"
+      ],
+      "exit_code": 0,
+      "result": {
+        "passed": true,
+        "selected_cases": 2,
+        "conditions": [
+          "sopa"
+        ],
+        "rows": [
+          {
+            "key": "application-opening-controls-packet:AC01",
+            "condition": "sopa",
+            "status": "pass",
+            "checks": [
+              {
+                "check": {
+                  "scope": "whole",
+                  "max": 170
+                },
+                "status": "pass",
+                "count": 163,
+                "over_by": 0
+              }
+            ]
+          },
+          {
+            "key": "application-opening-controls-packet:AC02",
+            "condition": "sopa",
+            "status": "pass",
+            "checks": [
+              {
+                "check": {
+                  "scope": "whole",
+                  "max": 170
+                },
+                "status": "pass",
+                "count": 163,
+                "over_by": 0
+              }
+            ]
+          }
+        ],
+        "scope": "Declared count limits on selected frozen cases and conditions only. No judgment of fidelity, reader benefit, artifact layout or overall readiness."
+      },
+      "stderr": "",
+      "source_hashes": {
+        "responses/sopa/application-opening-controls-packet_AC02.json": "264b673d7d1f34babe4100f76ae23cb4d115de5a47c25c4ca7759bb961ba3c8c",
+        "responses/sopa/application-opening-controls-packet_AC01.json": "d811f25660474f6bfdfb6e148a11d492057d730e93986c3c5a78a6c34a2cd814",
+        "cases.json": "1e131a5903bf2ea10747d33cb90dbdf4b3f551565fef2fe4ce1245a4669e70ff",
+        "manifest.json": "acd7bca3fb50aaf6cdc1c9e406dad46bf76a191bd6202294ab1cf2c9eae9b441"
+      },
+      "source_records_unchanged": true
+    }
+  ],
+  "limits": [
+    "Checks selected frozen limits only; not semantic fidelity or reviewer quality.",
+    "A new explicit command reports acceptance; ordinary provider completion and comparison reports keep their existing meanings."
+  ]
+}

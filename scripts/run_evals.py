@@ -15,6 +15,7 @@ report, archive).
     python3 scripts/run_evals.py run    --out /tmp/sopa-evals/r1 --jobs 4
     python3 scripts/run_evals.py judge  --out /tmp/sopa-evals/r1 --jobs 4
     python3 scripts/run_evals.py report --out /tmp/sopa-evals/r1
+    python3 scripts/run_evals.py check-counts --out /tmp/sopa-evals/r1 --conditions sopa
     python3 scripts/run_evals.py archive --full --output /tmp/sopa-evals/archive.json RUN...
 """
 
@@ -27,6 +28,7 @@ from pathlib import Path
 from lib.evals.archive import archive
 from lib.evals.cases import FIXTURES, entry_skill, load_cases
 from lib.evals.clients import CLIENTS
+from lib.evals.count_gate import count_gate
 from lib.evals.records import CONDITIONS
 from lib.evals.report import report
 from lib.evals.run import run_judges, run_subjects
@@ -99,6 +101,12 @@ def _parser():
     judge.add_argument("--client", dest="judge_client", choices=CLIENTS, default="claude")
     judge.add_argument("--binary", default="codex", help="Codex judge executable")
     add("report", report).add_argument("--out", default=out)
+    counts = add("check-counts", count_gate,
+                 help="Fail unless every selected response passes its declared count limits")
+    counts.add_argument("--out", required=True)
+    counts.add_argument("--conditions", nargs="+", choices=CONDITIONS,
+                        default=list(CONDITIONS))
+    counts.add_argument("cases", nargs="*", help="Frozen case keys or packet names")
     store = add("archive", archive, help="Preserve run evidence in one new file")
     store.add_argument("sources", nargs="+", type=Path)
     store.add_argument("--full", action="store_true")
