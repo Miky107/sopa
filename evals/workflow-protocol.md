@@ -1,8 +1,10 @@
 # Native and manual evaluation protocols
 
-The complete protocols below are **not passed gates**. A narrower
-[four-turn source/revision run](results/multiturn-revision-0439.json) has been
-executed and is described below; it does not close the long-document protocol.
+The protocols below are **not blanket passed gates**. A short
+[four-turn source/revision run](results/multiturn-revision-0439.json) and a
+[six-chapter native run](results/six-chapter-0439.json) have been executed.
+Their observed scopes are described below; neither establishes compaction
+resilience, rendered export quality or measured human reading benefit.
 `coverage.json` maps each
 editorial row in `scenarios.md` to runnable `packet-stem:case-id` keys.
 `direct` means the supplied case exercises the requested behavior; `partial`
@@ -90,6 +92,44 @@ continuation, not compaction resilience or six-chapter coverage. Raw provider
 records and the disposable workspace stayed outside the repository.
 
 ## Six chapters and instruction changes across actual turns
+
+### Recorded 0.4.39 run
+
+[The workspace manifest](fixtures/six-chapter-workspace.json) supplies a source
+register, six chapter paths and four actual-turn requests. Resolve `file_sources`
+against this repository and copy only those files and `files` into the disposable
+subject workspace, together with the staged native skills. Keep the separate
+[assessment ledger](fixtures/six-chapter-assessment.json) outside that workspace.
+Initial chapters contain 1,531–1,585 whitespace-delimited words each, 9,352 total.
+Source authoring was model-assisted, inspected and repaired before planting the
+recorded defects; it was not itself a Sopa evaluation. The fixture was frozen
+before the subject saw it. Hashes retain the exact tested bytes.
+
+The native Codex run used the same persistent-session arrangement as the short
+check: `gpt-6.1-sol`, workspace-local Sopa 0.4.39 skills, workspace-write sandbox,
+disabled web and agents, ignored user configuration and rules, and explicit
+session-ID resumes. The controller changed only the register before turn 2.
+Full source matches in returned tool text establish all seven documents were
+exposed in turns 1, 2 and 4. Turn 3 reread the register and chapter 4; it did not
+need to reread unchanged chapters to perform the authorized local correction.
+
+The [retained record](results/six-chapter-0439.json) includes requests, responses,
+source hashes, reference exposure and the corrected chapter. The reviewer found
+all five planted defects, including the final chapter's replication/adoption
+claim, and withdrew stale 60/30 count judgments after the 72/36 correction.
+It also found valid unplanted assertions that unavailable information had never
+been recorded. Chapter 5 was an unchanged control with no planted defect, not a
+promise of perfect prose. Turn 3 changed only chapter 4, preserving every heading
+and substantive section; turn 4 distinguished that repair from remaining errors
+elsewhere. Response lengths were 364, 380, 76 and 379 words, within their caps.
+The edited chapter grew from 1,569 to 1,730 words: fidelity and scope succeeded
+in this observation, but the report remains verbose and limitation-heavy.
+
+No compaction record was observed in the exact native rollout. This completes
+one actual six-chapter continuation exercise, not the context-pressure portion,
+independent review, all genres, rendering, or a human reading study.
+
+### Protocol for further observations
 
 Prepare six complete synthetic chapters of at least 1,500 words each, a source
 register, and a separate assessor ledger of planted contradictions: participant

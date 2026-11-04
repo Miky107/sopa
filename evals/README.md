@@ -119,6 +119,12 @@ retained as failures.
 
 ## Complete-document and delegation checks
 
+The [six-chapter protocol](workflow-protocol.md#recorded-0439-run) uses a
+standalone workspace fixture and four actual native turns, separate from
+`run_evals.py` packet cases. Its retained observation verifies cross-file source
+correction and scoped edits on a 9,352-word report. Do not count it as compaction,
+independent delegation or human readability evidence.
+
 The public-requirements exercise needs live tools and must not run under the
 offline comparison preamble. Use `python3 scripts/probes.py requirements --model
 sonnet --output /absolute/path/outside-the-repo/result.json`. This explicitly

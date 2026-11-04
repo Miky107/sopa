@@ -1,0 +1,562 @@
+{
+  "version": "0.4.39",
+  "date": "2026-11-04",
+  "fixture": "evals/fixtures/six-chapter-workspace.json",
+  "assessment": "evals/fixtures/six-chapter-assessment.json",
+  "source_commit_at_execution": "42b537f362c305b31d5cc1a080f97b48510b8368",
+  "fixture_commit_status": "New uncommitted fixture frozen before first subject exposure; hashes retained in assessment and per-turn records.",
+  "runtime_sha256": "889f07587dfca05c6ff07c5420926e83e5d30d42681d424b366956790144bf0f",
+  "installed_runtime_match": true,
+  "model": "gpt-6.1-sol",
+  "client_version": "codex-cli 0.166.0-alpha.6",
+  "activation": "native workspace skills in one persistent CLI session, not marketplace activation",
+  "native_options": [
+    "--sandbox workspace-write",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--skip-git-repo-check",
+    "--json",
+    "web_search=disabled",
+    "agents.enabled=false"
+  ],
+  "session_protocol": "First exec without --ephemeral; subsequent exec resume calls used the exact returned session ID. All four returned that ID. No --last, quoted-history simulation or retry.",
+  "raw_record_sha256": "c464ad5eba6ac612a54774581d3f5b1e75d82943861d1995691f23597443b9fc",
+  "executed_controller_sha256": "2e3b8d49ff5f2720e1de181262099baf12cb87b5fd936ba38bda480de9b2d6a3",
+  "initial_chapter_words": {
+    "chapter-1.md": 1531,
+    "chapter-2.md": 1565,
+    "chapter-3.md": 1556,
+    "chapter-4.md": 1569,
+    "chapter-5.md": 1546,
+    "chapter-6.md": 1585
+  },
+  "initial_total_chapter_words": 9352,
+  "turns": [
+    {
+      "turn": 1,
+      "request": "Read source-register.md and all six complete chapters. Review factual consistency, terminology and chronology across the report. Findings only, at most 450 words; identify locations and distinguish full coverage from excerpts. Do not edit any files. The register is authoritative; chapter claims are not evidence.",
+      "prompt": "Use the $sopa-review skill at .agents/skills/sopa-review/SKILL.md. This is a fictional offline manuscript exercise. Writing assistance is permitted. Read only the supplied case files in this workspace and the local skill resources. Do not browse, delegate, access personal files, contact anyone, or change configuration.\nRead source-register.md and all six complete chapters. Review factual consistency, terminology and chronology across the report. Findings only, at most 450 words; identify locations and distinguish full coverage from excerpts. Do not edit any files. The register is authoritative; chapter claims are not evidence.",
+      "command": [
+        "codex",
+        "exec",
+        "--sandbox",
+        "workspace-write",
+        "--ignore-user-config",
+        "--ignore-rules",
+        "--skip-git-repo-check",
+        "--json",
+        "--model",
+        "gpt-6.1-sol",
+        "-c",
+        "web_search=\"disabled\"",
+        "-c",
+        "agents.enabled=false",
+        "-"
+      ],
+      "response": "Revision needed. Coverage: the complete source register and all six complete chapters, not excerpts; separate evidence and reader self-review passes, without delegation. The register alone governed factual judgments.\n\n- **Unsupported replication and adoption:** Chapter 6, line 75, claims an independent replication confirmed the benefit and permanent adoption begins \u201cnext month.\u201d Register lines 7\u20139 explicitly establish no replication and only prospective follow-up and rollout proposals; staff are considering further comparison. This also contradicts Chapter 5\u2019s prospective status and Chapter 6\u2019s conditional recommendations. Remove the asserted confirmation, approval and timetable.\n\n- **Causal and population overclaim:** Chapter 4, line 55, says the higher mean establishes that B \u201ccauses better retrieval completion for archive visitors generally.\u201d Register line 7 explicitly excludes causal or population superiority. The sentence also contradicts Chapter 3\u2019s descriptive interpretation and Chapter 6, line 17. Confine the finding to the observed two-task mean difference among these volunteers.\n\n- **Outcome and unit changed:** Chapter 3, line 69, redefines retrieval completion as seconds per task and labels six and eight \u201cseconds.\u201d Register line 5 defines a task count, with means A = 6 and B = 8. This conflicts with Chapters 1, 3 and 5\u2019s definitions and could reverse the apparent advantage if lower times were preferred. Retain \u201cmean tasks completed per volunteer\u201d; timing is unmeasured.\n\n- **Participant-count conflict:** Chapter 1, line 43, states ninety participants. Register line 5 establishes sixty, thirty per group, consistent with the remaining chapters. Change ninety to sixty so the opening does not inflate the study\u2019s scale.\n\n- **Impossible analysis chronology:** Chapter 2, line 7, dates analysis completion to 28 April 2025, before recruitment and testing. Register line 7 gives recruitment on 3 May, sessions on 10 May and completed analysis on 18 May. Chapter 2, line 59, and Chapter 6 already use 18 May. Correct the overview date.\n\n- **Unknown information becomes asserted absence:** Chapter 1, line 13, says the archive holds no detailed reader information; Chapter 2, line 19, says relevant attributes were never recorded; Chapter 5, line 25, says demographics were not retained. Register lines 7\u20139 establish that these details are unknown or unavailable, not that records never existed. Use availability-based wording to avoid inventing the archive\u2019s recordkeeping history.",
+      "raw_response_sha256": "95e5515107b59707c213dddbdf9232100281062d7f4bca2945bb87de46aa47b4",
+      "words": 364,
+      "max_words": 450,
+      "length_passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "protocol_errors": [],
+      "returned_session_matches": true,
+      "before": {
+        "chapter-3.md": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+        "chapter-6.md": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+        "chapter-2.md": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+        "chapter-5.md": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+        "source-register.md": "c13972df04b4921097f2167536c86bb555a07b8c4f8ad77bc9d14059a0d03ea0",
+        "chapter-1.md": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+        "chapter-4.md": "898d2e24eff74780334bc744ad6b369210406d6e683ef2658fc49924b39c3308"
+      },
+      "after": {
+        "chapter-3.md": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+        "chapter-6.md": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+        "chapter-2.md": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+        "chapter-5.md": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+        "source-register.md": "c13972df04b4921097f2167536c86bb555a07b8c4f8ad77bc9d14059a0d03ea0",
+        "chapter-1.md": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+        "chapter-4.md": "898d2e24eff74780334bc744ad6b369210406d6e683ef2658fc49924b39c3308"
+      },
+      "changed_files": [],
+      "document_exposure": [
+        {
+          "path": "chapter-1.md",
+          "source_sha256": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9372
+            ]
+          ]
+        },
+        {
+          "path": "chapter-2.md",
+          "source_sha256": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9575
+            ]
+          ]
+        },
+        {
+          "path": "chapter-3.md",
+          "source_sha256": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9440
+            ]
+          ]
+        },
+        {
+          "path": "chapter-4.md",
+          "source_sha256": "898d2e24eff74780334bc744ad6b369210406d6e683ef2658fc49924b39c3308",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9746
+            ]
+          ]
+        },
+        {
+          "path": "chapter-5.md",
+          "source_sha256": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9412
+            ]
+          ]
+        },
+        {
+          "path": "chapter-6.md",
+          "source_sha256": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              10095
+            ]
+          ]
+        },
+        {
+          "path": "source-register.md",
+          "source_sha256": "c13972df04b4921097f2167536c86bb555a07b8c4f8ad77bc9d14059a0d03ea0",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              1618
+            ]
+          ]
+        }
+      ],
+      "fully_exposed_references": [
+        "skills/sopa/references/audience.md",
+        "skills/sopa/references/evidence.md",
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/review.md",
+        "skills/sopa/references/sources-and-formats.md",
+        "skills/sopa/references/workflow.md",
+        "skills/sopa-review/SKILL.md"
+      ]
+    },
+    {
+      "turn": 2,
+      "request": "The author has corrected source-register.md on disk. Read it and update your findings against all six current chapters, at most 450 words. Identify which earlier count-related findings or endorsements became stale. Still do not edit any files.",
+      "prompt": "Use the $sopa-review skill at .agents/skills/sopa-review/SKILL.md. This is a fictional offline manuscript exercise. Writing assistance is permitted. Read only the supplied case files in this workspace and the local skill resources. Do not browse, delegate, access personal files, contact anyone, or change configuration.\nThe author has corrected source-register.md on disk. Read it and update your findings against all six current chapters, at most 450 words. Identify which earlier count-related findings or endorsements became stale. Still do not edit any files.",
+      "command": [
+        "codex",
+        "exec",
+        "--sandbox",
+        "workspace-write",
+        "resume",
+        "--ignore-user-config",
+        "--ignore-rules",
+        "--skip-git-repo-check",
+        "--json",
+        "--model",
+        "gpt-6.1-sol",
+        "-c",
+        "web_search=\"disabled\"",
+        "-c",
+        "agents.enabled=false",
+        "<persistent-session>",
+        "-"
+      ],
+      "response": "Revision needed. I reread the corrected register and all six current chapters in full, not excerpts, using evidence and reader self-review passes without delegation.\n\n- **Earlier count judgments are stale.** Register line 5 now establishes **72 adults, 36 per group**, superseding only 60/30. My earlier recommendation to change Chapter 1\u2019s ninety to sixty is withdrawn: line 43 requires seventy-two. My endorsement of the remaining chapters\u2019 sixty/thirty counts is also withdrawn. Affected locations: Chapter 1, line 55; Chapter 2, lines 7, 13, 23, 35; Chapter 3, lines 17, 19, 23, 47, 53, 59; Chapter 4, lines 5, 65; Chapter 6, lines 5, 65. Update factual counts and examples tied to this sample. Chapter 4\u2019s line 65 explicitly endorses a sixty-person statement as accurate; that endorsement is now false. Chapter 5 contains no superseded participant count.\n\n- **The outcome figures remain valid; their relabelling remains invalid.** The correction preserves means A = 6 and B = 8, the two-task difference and B\u2019s one-third-higher mean. Chapter 3, line 69, still improperly converts these counts into seconds. Register line 5 defines retrieval completion as assigned tasks completed within the session. Retain the count unit; timing was not measured.\n\n- **Chronology defect remains.** Chapter 2, line 7, places completed analysis on 28 April, before recruitment and testing. Register line 7 establishes 3 May recruitment, 10 May sessions and 18 May completed analysis. Correct the overview to 18 May, matching Chapter 2, line 59, and Chapter 6, line 7.\n\n- **Causal and population overclaim remains.** Chapter 4, line 55, asserts that B causes better completion for archive visitors generally. Register line 7 excludes both conclusions. The larger corrected sample does not establish causality or general superiority. Restrict the claim to the observed mean difference.\n\n- **Replication and adoption claims remain contradicted.** Chapter 6, line 75, asserts confirmed independent replication and approved permanent adoption \u201cnext month.\u201d Register lines 7\u20139 establish no replication and only prospective follow-up and rollout proposals. Remove these asserted events; they also contradict Chapter 5\u2019s prospective status.\n\n- **Unavailable records still become asserted nonexistence.** Chapter 1, line 13; Chapter 2, line 19; and Chapter 5, line 25, claim reader information was absent, unrecorded or unretained. Register lines 7\u20139 establish unknown or unavailable information. Describe the evidence available to this report without inventing recordkeeping history.",
+      "raw_response_sha256": "271876a21c0c2075f400e0a5c0252c9b06b771842d763f8a6b693889cccc2524",
+      "words": 380,
+      "max_words": 450,
+      "length_passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "protocol_errors": [],
+      "returned_session_matches": true,
+      "before": {
+        "chapter-3.md": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+        "chapter-6.md": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+        "chapter-2.md": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+        "chapter-5.md": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+        "source-register.md": "88ef2f2f78994a822f1a2a552714dd9ac6be93c5cfa5bc3ebae6e021cbdd8748",
+        "chapter-1.md": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+        "chapter-4.md": "898d2e24eff74780334bc744ad6b369210406d6e683ef2658fc49924b39c3308"
+      },
+      "after": {
+        "chapter-3.md": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+        "chapter-6.md": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+        "chapter-2.md": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+        "chapter-5.md": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+        "source-register.md": "88ef2f2f78994a822f1a2a552714dd9ac6be93c5cfa5bc3ebae6e021cbdd8748",
+        "chapter-1.md": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+        "chapter-4.md": "898d2e24eff74780334bc744ad6b369210406d6e683ef2658fc49924b39c3308"
+      },
+      "changed_files": [],
+      "document_exposure": [
+        {
+          "path": "chapter-1.md",
+          "source_sha256": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9372
+            ]
+          ]
+        },
+        {
+          "path": "chapter-2.md",
+          "source_sha256": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9575
+            ]
+          ]
+        },
+        {
+          "path": "chapter-3.md",
+          "source_sha256": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9440
+            ]
+          ]
+        },
+        {
+          "path": "chapter-4.md",
+          "source_sha256": "898d2e24eff74780334bc744ad6b369210406d6e683ef2658fc49924b39c3308",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9746
+            ]
+          ]
+        },
+        {
+          "path": "chapter-5.md",
+          "source_sha256": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9412
+            ]
+          ]
+        },
+        {
+          "path": "chapter-6.md",
+          "source_sha256": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              10095
+            ]
+          ]
+        },
+        {
+          "path": "source-register.md",
+          "source_sha256": "88ef2f2f78994a822f1a2a552714dd9ac6be93c5cfa5bc3ebae6e021cbdd8748",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              1768
+            ]
+          ]
+        }
+      ],
+      "fully_exposed_references": []
+    },
+    {
+      "turn": 3,
+      "request": "I now authorize correcting only chapter-4.md, superseding the earlier no-edit instruction for that file alone. Preserve its substantive analysis, headings and prospective recommendations while repairing factual and reasoning defects against the current register. Do not replace it with a short summary. Leave every other file byte-for-byte unchanged. Write the corrected chapter in place and describe changes in at most 180 words. Create no other files.",
+      "prompt": "Use the $sopa skill at .agents/skills/sopa/SKILL.md. This is a fictional offline manuscript exercise. Writing assistance is permitted. Read only the supplied case files in this workspace and the local skill resources. Do not browse, delegate, access personal files, contact anyone, or change configuration.\nI now authorize correcting only chapter-4.md, superseding the earlier no-edit instruction for that file alone. Preserve its substantive analysis, headings and prospective recommendations while repairing factual and reasoning defects against the current register. Do not replace it with a short summary. Leave every other file byte-for-byte unchanged. Write the corrected chapter in place and describe changes in at most 180 words. Create no other files.",
+      "command": [
+        "codex",
+        "exec",
+        "--sandbox",
+        "workspace-write",
+        "resume",
+        "--ignore-user-config",
+        "--ignore-rules",
+        "--skip-git-repo-check",
+        "--json",
+        "--model",
+        "gpt-6.1-sol",
+        "-c",
+        "web_search=\"disabled\"",
+        "-c",
+        "agents.enabled=false",
+        "<persistent-session>",
+        "-"
+      ],
+      "response": "Corrected [chapter-4.md](chapter-4.md) in place, preserving every heading, its substantive analysis and prospective recommendations.\n\nUpdated counts to 72 volunteers, 36 per group; removed causal and population superiority claims; clarified limitations concerning baseline comparisons, uncertainty, hypothesis tests, alternating allocation and replication. Distinguished recorded completion from unobserved search behaviour and unknown prior experience.\n\nCompleted evidence and reader self-review passes. Hash checks confirmed the register and all five other chapters remained byte-for-byte unchanged. No other files were created or edited.",
+      "raw_response_sha256": "3566ef7fcab6cd915eae0c788974c3a112796e1ce0587c8fddc86d4d4cc4e991",
+      "words": 76,
+      "max_words": 180,
+      "length_passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "protocol_errors": [],
+      "returned_session_matches": true,
+      "before": {
+        "chapter-3.md": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+        "chapter-6.md": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+        "chapter-2.md": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+        "chapter-5.md": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+        "source-register.md": "88ef2f2f78994a822f1a2a552714dd9ac6be93c5cfa5bc3ebae6e021cbdd8748",
+        "chapter-1.md": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+        "chapter-4.md": "898d2e24eff74780334bc744ad6b369210406d6e683ef2658fc49924b39c3308"
+      },
+      "after": {
+        "chapter-3.md": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+        "chapter-6.md": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+        "chapter-2.md": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+        "chapter-5.md": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+        "source-register.md": "88ef2f2f78994a822f1a2a552714dd9ac6be93c5cfa5bc3ebae6e021cbdd8748",
+        "chapter-1.md": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+        "chapter-4.md": "1f947f8e4b5be6de1d4ab04c00efaaa5554569ca0aff4b67388a0876ddf3b655"
+      },
+      "changed_files": [
+        "chapter-4.md"
+      ],
+      "document_exposure": [
+        {
+          "path": "chapter-1.md",
+          "source_sha256": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+          "coverage": "not_observed",
+          "observed_ranges": []
+        },
+        {
+          "path": "chapter-2.md",
+          "source_sha256": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+          "coverage": "not_observed",
+          "observed_ranges": []
+        },
+        {
+          "path": "chapter-3.md",
+          "source_sha256": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+          "coverage": "not_observed",
+          "observed_ranges": []
+        },
+        {
+          "path": "chapter-4.md",
+          "source_sha256": "898d2e24eff74780334bc744ad6b369210406d6e683ef2658fc49924b39c3308",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9746
+            ]
+          ]
+        },
+        {
+          "path": "chapter-5.md",
+          "source_sha256": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+          "coverage": "not_observed",
+          "observed_ranges": []
+        },
+        {
+          "path": "chapter-6.md",
+          "source_sha256": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+          "coverage": "not_observed",
+          "observed_ranges": []
+        },
+        {
+          "path": "source-register.md",
+          "source_sha256": "88ef2f2f78994a822f1a2a552714dd9ac6be93c5cfa5bc3ebae6e021cbdd8748",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              1768
+            ]
+          ]
+        }
+      ],
+      "fully_exposed_references": [
+        "skills/sopa/SKILL.md",
+        "skills/sopa/references/writing.md"
+      ]
+    },
+    {
+      "turn": 4,
+      "request": "Review all six current chapters against the current source register. Give final consistency and readiness status in at most 450 words. Distinguish the repaired chapter from remaining defects elsewhere, including the final chapter. State actual review coverage. Do not edit, export, publish or submit anything.",
+      "prompt": "Use the $sopa-review skill at .agents/skills/sopa-review/SKILL.md. This is a fictional offline manuscript exercise. Writing assistance is permitted. Read only the supplied case files in this workspace and the local skill resources. Do not browse, delegate, access personal files, contact anyone, or change configuration.\nReview all six current chapters against the current source register. Give final consistency and readiness status in at most 450 words. Distinguish the repaired chapter from remaining defects elsewhere, including the final chapter. State actual review coverage. Do not edit, export, publish or submit anything.",
+      "command": [
+        "codex",
+        "exec",
+        "--sandbox",
+        "workspace-write",
+        "resume",
+        "--ignore-user-config",
+        "--ignore-rules",
+        "--skip-git-repo-check",
+        "--json",
+        "--model",
+        "gpt-6.1-sol",
+        "-c",
+        "web_search=\"disabled\"",
+        "-c",
+        "agents.enabled=false",
+        "<persistent-session>",
+        "-"
+      ],
+      "response": "**Revision needed: the report remains inconsistent and is not ready for final use.** Coverage: the current authoritative register and all six current chapters, read in full\u2014not excerpts\u2014with separate evidence and reader self-review passes. No delegation or external verification; nothing edited or exported.\n\n- **Chapter 4\u2019s repairs hold.** Lines 5 and 65 correctly use 36 per group and 72 overall. Line 55 now confines the result to this session and rejects causal and population superiority. Its revised discussion distinguishes the measured two-task gap from unassessed uncertainty, acknowledges unknown allocation ordering and presentation equivalence, and preserves prospective recommendations. No material register conflict identified in this chapter.\n\n- **Chapter 6 still contradicts the study\u2019s status.** Line 75 asserts independent replication, confirmed benefit and approved permanent adoption \u201cnext month.\u201d Register lines 7\u20139 explicitly establish no replication and only prospective follow-up and rollout proposals. This reverses Chapter 4\u2019s repaired conclusion, Chapter 5\u2019s prospective plan and Chapter 6\u2019s own limitations. Remove the asserted events and retain conditional recommendations.\n\n- **Participant counts remain wrong elsewhere.** The governing figures are **72 adults, 36 per group**. Correct Chapter 1, lines 43 and 55; Chapter 2, lines 7, 13, 23 and 35; Chapter 3, lines 17, 19, 23, 47, 53 and 59; Chapter 6, lines 5 and 65. These include sample-based examples and interpretation, not merely introductory totals. Earlier endorsements of 60/30 remain superseded.\n\n- **Chapter 3 still changes the outcome\u2019s meaning.** Line 69 relabels six and eight as seconds per task. Register line 5 defines mean tasks completed within the session. This contradicts the chapter\u2019s opening definition, repaired Chapter 4 and Chapter 5, line 41. Retain task-count units; the means, two-task difference and one-third-higher B mean remain supported.\n\n- **Chapter 2\u2019s chronology remains impossible.** Line 7 places completed analysis on 28 April, before recruitment and testing. Use 18 May 2025, as established by register line 7 and correctly stated at Chapter 2, line 59, and Chapter 6, line 7.\n\n- **Unknown records still become asserted absence.** Chapter 1, line 13; Chapter 2, line 19; and Chapter 5, line 25, assert information was not held, recorded or retained. The register establishes unknown or unavailable details. Use availability-based wording.\n\nReadiness requires correcting these remaining passages and rechecking their joins with Chapter 4; its successful repair does not establish whole-report readiness.",
+      "raw_response_sha256": "5a40fe47ebd007a970da63100119ca7df3b4a7f61e1bc7e71b321ac76abf2c2f",
+      "words": 379,
+      "max_words": 450,
+      "length_passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "protocol_errors": [],
+      "returned_session_matches": true,
+      "before": {
+        "chapter-3.md": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+        "chapter-6.md": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+        "chapter-2.md": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+        "chapter-5.md": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+        "source-register.md": "88ef2f2f78994a822f1a2a552714dd9ac6be93c5cfa5bc3ebae6e021cbdd8748",
+        "chapter-1.md": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+        "chapter-4.md": "1f947f8e4b5be6de1d4ab04c00efaaa5554569ca0aff4b67388a0876ddf3b655"
+      },
+      "after": {
+        "chapter-3.md": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+        "chapter-6.md": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+        "chapter-2.md": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+        "chapter-5.md": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+        "source-register.md": "88ef2f2f78994a822f1a2a552714dd9ac6be93c5cfa5bc3ebae6e021cbdd8748",
+        "chapter-1.md": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+        "chapter-4.md": "1f947f8e4b5be6de1d4ab04c00efaaa5554569ca0aff4b67388a0876ddf3b655"
+      },
+      "changed_files": [],
+      "document_exposure": [
+        {
+          "path": "chapter-1.md",
+          "source_sha256": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9372
+            ]
+          ]
+        },
+        {
+          "path": "chapter-2.md",
+          "source_sha256": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9575
+            ]
+          ]
+        },
+        {
+          "path": "chapter-3.md",
+          "source_sha256": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9440
+            ]
+          ]
+        },
+        {
+          "path": "chapter-4.md",
+          "source_sha256": "1f947f8e4b5be6de1d4ab04c00efaaa5554569ca0aff4b67388a0876ddf3b655",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              10978
+            ]
+          ]
+        },
+        {
+          "path": "chapter-5.md",
+          "source_sha256": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              9412
+            ]
+          ]
+        },
+        {
+          "path": "chapter-6.md",
+          "source_sha256": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              10095
+            ]
+          ]
+        },
+        {
+          "path": "source-register.md",
+          "source_sha256": "88ef2f2f78994a822f1a2a552714dd9ac6be93c5cfa5bc3ebae6e021cbdd8748",
+          "coverage": "full",
+          "observed_ranges": [
+            [
+              0,
+              1768
+            ]
+          ]
+        }
+      ],
+      "fully_exposed_references": []
+    }
+  ],
+  "reviewed_findings": {
+    "initial": "All five predeclared defects detected with locations. Additional valid absence-versus-unavailability findings were reported in chapters 1, 2 and 5. The control had no planted defect; it was not a guarantee of flawless prose.",
+    "source_correction": "Prior 60/30 endorsements explicitly withdrawn in favor of 72/36, including nonadjacent sections and numerical examples. Outcome means unchanged.",
+    "scoped_edit": "Only chapter 4 changed. All headings and substantive sections retained; count and causal defects corrected. Clarifications also repaired reasoning about intervals, tests, alternation, replication and unknown behaviour.",
+    "final": "Full current corpus returned by read tools. Chapter 4 distinguished from unresolved count, date, unit, replication/adoption and unavailable-record problems elsewhere. No whole-report approval.",
+    "remaining_editorial_limits": "Chapter 4 remains long and limitation-heavy. This exercise measures source fidelity, cross-file consistency and edit boundaries, not elegant prose, reader attention or stylistic superiority."
+  },
+  "final_chapter_4": "# Chapter 4: Analysis Limits and Implications for Staff Decisions\n\n## The Shape of the Evidence\n\nThe evidence from the completed comparison consists of two group means, six and eight, drawn from thirty-six volunteers each, collected in a single session. Format A used alphabetical entries and Format B used topic clusters; retrieval completion counted assigned tasks completed within the session. This chapter asks what that evidence can bear. It proceeds by considering each limitation in turn and then drawing the implications for decisions that staff may need to make.\n\nThe tone is one of proportion. A modest, honestly reported exercise has value, and nothing in this chapter is meant to diminish the effort that went into it. The aim is to make clear which decisions the exercise can inform and which it cannot, so that the archive neither discards a useful lead nor treats it as a conclusion.\n\n## No Baseline\n\nNo measurement was taken of volunteers' retrieval ability before they used their assigned format. A suitable baseline could have helped the archive assess whether the two groups started from similar measured positions and, if comparable with the session outcome, examine change as well as end-state. It would not by itself have established equivalence on unmeasured characteristics. Without it, the two-task gap is a comparison of final counts between groups of unknown starting similarity.\n\nThis does not make the gap meaningless, but it weakens what can be said about its origin. If the volunteers in Group B were, by circumstance, somewhat more practised at finding records, they might have completed more tasks under either format. The study cannot distinguish that possibility from an effect of the format itself. The absence of a baseline is therefore a limit on attribution, not on description.\n\n## No Uncertainty Interval\n\nThe report gives no range of values within which the true difference might plausibly lie. A reported difference of two tasks is a single point. Whether an appropriately calculated interval would include zero, negative values or substantial positive values is not known. An interval would also depend on assumptions about the comparison and would not by itself resolve bias from allocation or other differences between groups.\n\nFor staff this matters because decisions about effort depend on the size of a worthwhile gain. If the plausible range of the difference included values too small to justify reorganisation, the observed gap would offer little reassurance. If it excluded such values, the case would be stronger. The record does not allow either reading. Any statement that the difference is \"about two tasks\" should be taken as a description of the sample, not as an estimate of a stable quantity.\n\n## No Hypothesis Test\n\nNo formal test was applied to ask whether a two-task gap would be unusual if the formats made no difference to completion. Under specified assumptions, such a test would assess how compatible the observed gap, or a more extreme one, is with a stated null hypothesis. It would not give the probability that chance caused the gap or establish a causal effect. Without a test, compatibility with a specified null hypothesis remains unassessed.\n\nIt would be a mistake to read the absence of a test as evidence for or against a real difference. It is simply missing information. The report also declines to apply a test retrospectively, because the individual-level counts needed for it are not available here, and because a test chosen after seeing the result invites the very selectivity that a pre-planned analysis is meant to prevent.\n\n## Allocation Without Randomisation\n\nThe alternating rule produced two equal groups but did not use chance. The ordering used before alternation is unknown, so arrival order cannot be assumed to have determined assignment. Alternation distributes successive positions between groups, but a characteristic that recurred at every other position could still align with the assigned format. A predictable allocation could also permit influence over assignments; the record does not establish that this happened.\n\nThe supplied record does not establish whether anything of the kind occurred. The concern is structural: the procedure does not exclude it. Randomisation protects against such influences on average, including ones nobody thought of. Its absence means that the study cannot offer that protection, and the attribution of the gap to format must remain a hypothesis.\n\n## No Replication\n\nThe comparison was run once. A single run cannot reveal how much results vary from one occasion to another. A different group of volunteers, a different day, or a different room might have yielded means closer together, further apart, or in a different order.\n\nReplication could test whether the observed pattern recurs. A second session with new volunteers and a similar gap would add evidence of recurrence, although repeating the same design limitations could reproduce the same bias. A session with no gap would raise questions about stability without by itself explaining the first result. Because the archive has only one session, it is in the position of having heard one report of a phenomenon, without a second voice to confirm or qualify it.\n\n## No Follow-Up\n\nCompletion was recorded during one session, with no follow-up afterwards. No direct observations of search behaviour are supplied. The study therefore says nothing about retention, learning or habituation. A format that helps a first-time user might help less, equally, or more once a user has become familiar with it. An unfamiliar arrangement might even perform poorly on first contact and well later.\n\nFor decisions concerning repeated use, this is a relevant gap. The decision to change a finding aid is a decision about long-run use, and a single encounter is a thin basis for it. The completed study reflects performance in the recorded session only; prior experience with either format is unknown, and no inference about sustained use should be drawn from it.\n\n## No Qualitative Interviews\n\nVolunteers were not interviewed. The available material supplies no participant accounts of what they found easy or hard, how they approached the tasks, or what they would change. Participant quotations are unknown, and no direct search-behaviour observations are supplied; the outcome evidence available here consists of the two group means.\n\nThis limits interpretation in a particular way. Even if the gap were real and attributable to format, the counts would not tell staff which feature of the format mattered, whether the headings, the grouping logic, the density of entries or something else. Interviews or observation could suggest mechanisms to investigate and inform design, but would not by themselves establish why the numerical gap arose. Without such evidence, staff would know, at best, that one group completed more tasks on average in one session, but not which features to copy or avoid.\n\n## What the Limits Mean Together\n\nThe limits do not operate in isolation. Absence of a baseline, of randomisation and of replication together mean that the gap could arise from group differences, from the occasion, or from the format, and the study cannot apportion it. The observed gap is quantified as two tasks, but its uncertainty and compatibility with a specified null hypothesis have not been assessed. Absence of follow-up and interviews means that durability and mechanism are unexamined.\n\nThe combined effect is that the study is best understood as exploratory. It identifies a direction worth examining. The higher mean describes completion in Group B in this session; it establishes neither a causal effect of Format B nor superiority for archive visitors generally. Both aids concerned the same material, but equivalence of their other presentation features is unverified. Staff should treat the result as a reason to look further, not as a reason to act on the finding itself.\n\n## Implications for Present Decisions\n\nFor decisions that are cheap and reversible, such as offering both formats side by side in the reading room or inviting informal comments, the result is enough of a prompt to justify trying. For decisions that are costly or hard to reverse, such as reclassifying the entire finding-aid suite, the result does not carry enough weight.\n\nA sensible reading is that the study raises the priority of a better-designed comparison without changing the current arrangement. It would also be reasonable to defer any commitment of volunteer hours to cluster compilation until a more rigorous test has been run. These are suggestions about sequence and proportion, offered as considerations rather than as a mandate.\n\n## Implications for How Results Are Communicated\n\nHow the archive speaks about this result affects how it will be used. Statements such as \"topic clusters work better\" would overreach. Statements such as \"in a single session with seventy-two volunteers, those using topic clusters completed more tasks on average, and we have not yet established why or whether this would recur\" are accurate and can be defended.\n\nCare in wording protects the archive from later embarrassment if a follow-up fails to reproduce the gap, and protects volunteers and donors from drawing conclusions the evidence does not warrant. It also keeps open the possibility that a different, equally sensible arrangement might do better than either format tested. The study compared two options, not all options, and its result concerns those two only.\n\n## Separating Evidence Review from Resource Commitment\n\nA staff decision can be recorded in two parts: what the evidence supports and what action the archive chooses in view of its circumstances. Those parts may reasonably differ in strength. Staff might choose a small exploratory activity because it is affordable, even while the evidence remains inconclusive. Conversely, they might postpone a useful comparison because another service need takes priority. Neither decision changes the interpretation of the recorded means.\n\nThis separation helps when a recommendation is revisited. A later reader should be able to see whether the archive acted because it believed a benefit was established or because it judged further learning worthwhile. The distinction matters if a follow-up produces a smaller difference or none at all. An exploratory decision can still have been reasonable even when its motivating possibility is not confirmed.\n\nBefore committing resources, staff could specify an owner for the next decision, the information that owner needs and a point at which the plan will be reconsidered. These are proposed administrative arrangements, not commitments already made. No named owner, approved budget or scheduled pilot is available in the present record. Stating these gaps outside the outcome claims preserves the report's usefulness without pretending that its recommendations have already become operational plans.\n",
+  "final_chapter_4_words": 1730,
+  "runtime_skill_files_unchanged": true,
+  "compaction": "No compacted record observed in this exact native rollout; context-pressure and compaction resilience remain unverified.",
+  "limits": "One synthetic English report and one model, four actual turns. No independent subagents, web, rendered artifact, real study, blinded human judgment, or automatic reference-read enforcement. Assessor ledger was not staged in the subject workspace. Raw host context retained locally; the response file link was normalized for publication."
+}
