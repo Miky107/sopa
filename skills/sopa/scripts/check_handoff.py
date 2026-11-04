@@ -24,6 +24,12 @@ def evaluate(record, current_hashes):
         expected = declared.get("sha256") if isinstance(declared, dict) else None
         if not expected or current_hashes.get(scope) != expected:
             issues.append(f"{scope}: missing or stale file hash")
+        if scope == "artifact" and (
+            not isinstance(declared, dict)
+            or not current_hashes.get("draft")
+            or declared.get("draft_sha256") != current_hashes.get("draft")
+        ):
+            issues.append("artifact: export does not declare the current draft as its source")
     checks = record.get("checks", {})
     if not isinstance(checks, dict):
         checks = {}

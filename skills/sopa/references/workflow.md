@@ -90,7 +90,11 @@ This is a schema illustration, not a completed review. Use pending until a check
 was actually done, or not_applicable with a reason. A delegated audience/evidence
 check records its observed reviewer_id. Include names in independent_required
 only for explicitly required independent checks. For an export, add artifact
-with its relative path/hash and an artifact check tied to that hash. Run
+with its relative path/hash and `draft_sha256` identifying the source used to
+produce it, plus an artifact check tied to the export hash. Updating draft
+reviews does not refresh the export: regenerate or verify that export against
+the changed source before updating this link. Older records without the source
+link remain pending until checked. Run
 `python <installed-skill>/scripts/check_handoff.py <case>/handoff.json`.
 The checker detects stale/incomplete declarations; it does not authenticate the
 record, evaluate writing, perform a render or certify factual correctness.

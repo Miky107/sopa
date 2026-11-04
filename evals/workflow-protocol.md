@@ -10,7 +10,7 @@ runnable editorial cases in `run_evals.py`. Historical observations retain their
 own scope and cannot fill missing automated coverage by association.
 
 Run `python3 scripts/check_eval_coverage.py` and
-`python3 -m unittest discover -s tests -p 'test_eval_coverage.py'` for inventory
+`python3 -m unittest discover -s tests -p 'test_coverage.py'` for inventory
 integrity only. The checker pins both table cells and the UTF-8 SHA-256 of each
 stripped source row; changed rows require explicit editorial remapping, not
 automatic hash refresh. It validates keys, not the truth of semantic judgments.

@@ -42,6 +42,27 @@ class HelperTests(TempDirTestCase):
         record["checks"]["audience"]["reviewer_id"] = "observed-call-1"
         self.assertEqual(handoff.evaluate(record, {"draft": "current"})["status"], "ready_for_author_review")
 
+    def test_refreshed_text_reviews_do_not_refresh_an_old_export(self):
+        record = self.record()
+        record["artifact"] = {"path": "out.pdf", "sha256": "same-pdf",
+                              "draft_sha256": "current"}
+        record["checks"]["artifact"] = {"status": "passed", "sha256": "same-pdf"}
+        self.assertEqual(handoff.evaluate(record, {"draft": "current", "artifact": "same-pdf"})
+                         ["status"], "ready_for_author_review")
+        record["draft"]["sha256"] = "revised"
+        for name in handoff.CHECKS:
+            record["checks"][name]["sha256"] = "revised"
+        current = {"draft": "revised", "artifact": "same-pdf"}
+        result = handoff.evaluate(record, current)
+        self.assertEqual(result["status"], "pending")
+        self.assertTrue(any("source" in issue for issue in result["issues"]))
+        del record["artifact"]["draft_sha256"]
+        self.assertEqual(handoff.evaluate(record, current)["status"], "pending")
+        record["artifact"].update(sha256="new-pdf", draft_sha256="revised")
+        record["checks"]["artifact"]["sha256"] = "new-pdf"
+        self.assertEqual(handoff.evaluate(record, {"draft": "revised", "artifact": "new-pdf"})
+                         ["status"], "ready_for_author_review")
+
     def test_stale_export_unresolved_blockers_and_unexplained_skips_stay_pending(self):
         for change in ("export", "blocker", "skip", "malformed"):
             record = self.record()

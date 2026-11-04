@@ -1,9 +1,25 @@
 # Validation record
 
-Latest review: **0.4.36**, 3 November 2026. Earlier sections are historical
+Latest review: **0.4.37**, 3 November 2026. Earlier sections are historical
 snapshots, not claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 review areas, completed observations and outstanding acceptance concerns.
+
+## 0.4.37 export-source dependency
+
+A reproduced handoff-checker failure accepted an old export after the source
+and all source reviews were updated: each file still matched its own recorded
+hash. Artifact records now require `draft_sha256`, the source revision from
+which the export was produced or against which it was checked. A missing or
+stale source link stays pending even when the PDF's own hash and visual review
+are unchanged. Existing text-only records are unaffected; old artifact records
+need the source check before adding the link.
+
+The regression covers an initially consistent handoff, a source edit with
+refreshed content reviews but unchanged export, a missing source link, and a
+new export with matching review. This validates record consistency, not actual
+rendering or the truth of an operator's declaration. Local validation: 98 tests
+and package structure checks. Distribution checks follow the release commit.
 
 ## 0.4.36 source and recommendation scope
 
