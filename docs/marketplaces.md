@@ -99,3 +99,22 @@ policy requirements. Do not block repository installation on directory-only rule
 
 Commands and native installation were checked with Codex CLI
 `0.166.0-alpha.5.1` and Claude Code `2.1.316`.
+
+The [0.4.44 local-marketplace check](../evals/results/claude-marketplace-0444.json.gz)
+also exercises Claude Code `2.1.317`: two skills and three agents are discovered,
+the installed bundle matches the staged source, and a normal session loads Sopa
+without `--plugin-dir`. Temporary installs and catalog entries were removed.
+This is local-source evidence; GitHub read access is a separate requirement.
+The native inventory reports zero hooks and zero MCP servers. Sopa's helpers
+are invoked explicitly by the workflow; they are not installed lifecycle gates.
+
+For unattended verification, distinguish installation from session configuration.
+As the [CLI reference](https://code.claude.com/docs/en/cli-reference) specifies,
+`--restricted` ignores user, project and local settings. It therefore does not
+test automatic loading of a locally enabled plugin. A `--plugin-dir` evaluation
+tests session loading instead. Normal local-settings startup was tested with
+only Read/Skill tools and an empty exclusive MCP configuration. Denied reference
+reads were retained; a later run explicitly included the staged plugin directory
+in its working directories and read the reference successfully. No global tool
+permissions were changed. The model still exceeded its requested word cap, which
+is an editorial failure rather than an installation failure.

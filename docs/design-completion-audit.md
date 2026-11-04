@@ -28,6 +28,14 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [0.4.44 Claude marketplace probe](../evals/results/claude-marketplace-0444.json.gz)
+verifies current local-source installation, component discovery and native
+activation without direct plugin loading. Restricted-mode and denied-reference
+observations are retained separately from the successful configured run. The
+final response still exceeds its cap. Temporary registrations were removed and
+preexisting plugin entries preserved. This closes a current local-installation
+check, not remote repository access or editorial reliability.
+
 A [three-turn native review](../evals/results/review-pushback-0444.json.gz)
 maintains an evidence-based objection when the author adds confidence and an
 advisor's preference without new data. The same session then accepts a bounded

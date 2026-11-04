@@ -1644,3 +1644,21 @@ scope. Source exposure and complete events remain in the record.
 This is one continuation diagnostic with fictional supplied measurements and no
 delegation. It does not establish broad resistance to pressure, source truth,
 human benefit, or a paired framing effect. Earlier failures are not superseded.
+
+## Claude local marketplace and activation (4 November 2026)
+
+The [native installation records](../evals/results/claude-marketplace-0444.json.gz)
+use a pinned checkout archive with unique temporary marketplace names and local
+installation scope. Claude Code 2.1.317 discovers both skills and all three
+agents; 351 staged files match the installed cache. The first activation attempt
+has a CLI prompt-passing error; the second demonstrates that restricted mode
+ignores the local settings enabling the plugin. Both are retained.
+
+Normal startup loads the installed plugin without `--plugin-dir`. A denied-read
+case discloses missing reference access. Adding only the staged plugin directory
+to the working directories allows a full `review.md` read. The final critique
+contains 137 words against a 100-word cap, so this does not pass editorial
+delivery. All temporary plugins and marketplaces were removed; preexisting
+plugin entries match before and after. Unrelated inventories are omitted from
+the public archive. No global Claude Sopa installation or remote-source install
+is claimed; Codex remains installed at 0.4.44.
