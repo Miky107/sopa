@@ -117,6 +117,18 @@ The inventory now maps 53 rows directly, 12 partially and 9 not through runnable
 fixtures. This is design coverage, not a pass rate. Short fables and paragraphs
 do not establish long-form quality, human engagement or complete applications.
 
+## Passage-only delivery experiment
+
+A [matched six-run Opus trial](../evals/results/delivery-scope-trial-0461-assessment.json)
+put the passage-only branch first in the main skill's delivery paragraph. Both
+versions delivered only the paragraph in the new comparison; neither establishes
+that the earlier violation is resolved. The control invented a first experience,
+and the candidate invented a personal causal motivation. Both full-statement
+runs retained 276-word review notes; only the control returned to both reviewers.
+The candidate was discarded. These results strengthen the need to check narrative
+connections as claims rather than treating a plausible bridge as author memory.
+No runtime release or installation change follows this experiment.
+
 ## Recorded observations by version and experiment
 
 The sections below retain historical results, including failed and reverted

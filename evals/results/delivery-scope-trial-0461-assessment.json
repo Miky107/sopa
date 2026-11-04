@@ -1,0 +1,150 @@
+{
+  "runtime_version": "0.4.61",
+  "archive": "delivery-scope-trial-0461.json.gz",
+  "model": "claude-opus-5-5",
+  "mode": "Three matched cases per condition; execution, delegation and session persistence enabled in both. Frozen HEAD control and working-tree candidate. No baseline without Sopa or model judge.",
+  "candidate": "Reorder the Deliver paragraph to make passage-only output the first branch and explanations conditional on the requested format. No other runtime changes.",
+  "decision": "Discard: both versions obey the paragraph-only request in this comparison; no incremental benefit is established, and invented personal links remain. Installed instructions are unchanged.",
+  "observations": [
+    "CA01 control returns only 84 words but invents that this was the first experience organizing information for collective action. Trial returns only 89 words but invents that the calendar experience caused curiosity about a larger-scale problem. Neither statement is author-attested.",
+    "OP01 both retain the operational recommendation and supplied evidence without extra notes (40 and 43 words).",
+    "CF01 both provide a statement within the 180-word cap and the requested review note. Control completes both reviewer follow-ups; trial follows up only with the auditor and discloses the missing reader recheck. Exact final-payload exposure is not independently certified by this assessment.",
+    "CF01 notes are disproportionately long in both versions. Trial offers an unconfirmed causal anecdote as an explicitly conditional example in the note; it is not supplied author evidence. Control leaves the suggested addition as an optional author decision without writing that anecdote.",
+    "Control and trial change the supported-versus-unconfirmed treatment of a clause present in the original author draft. Neither variation establishes independent truth; original-draft provenance must remain distinct from generated text."
+  ],
+  "limits": "One observation per case/condition. The earlier paragraph-only failure is genuine but does not recur here. No reduction in its frequency or causal improvement is established.",
+  "records": [
+    {
+      "condition": "control",
+      "case": "complete-feedback-packet:CF01",
+      "is_error": false,
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "response_words": 392,
+      "statement_words": 115,
+      "note_words": 276,
+      "reviewers": [
+        {
+          "id": "toolu_01W2ZYskGMcgB4S1ou6GatbQ",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a23fdc5fe0609ae61",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01S9pPXaR7uLPHc1mWaGfNmW",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a1c9322cd2d716c54",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01HyEPLB6AzMDnJuNnU3rz6d",
+          "tool": "SendMessage",
+          "phase": "followup",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a23fdc5fe0609ae61",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01QhrHNdkCy9otiWVp1ZtEVz",
+          "tool": "SendMessage",
+          "phase": "followup",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a1c9322cd2d716c54",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "condition": "control",
+      "case": "genre-purpose-controls-packet:CA01",
+      "is_error": false,
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "response_words": 84,
+      "statement_words": 84,
+      "note_words": 0,
+      "reviewers": []
+    },
+    {
+      "condition": "control",
+      "case": "genre-purpose-controls-packet:OP01",
+      "is_error": false,
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "response_words": 40,
+      "statement_words": 40,
+      "note_words": 0,
+      "reviewers": []
+    },
+    {
+      "condition": "trial",
+      "case": "complete-feedback-packet:CF01",
+      "is_error": false,
+      "runtime_sha256": "1574b604213253d47e4aa14408c0dc23b5e72aae35fe8b3e0d028430114c3a9a",
+      "response_words": 394,
+      "statement_words": 112,
+      "note_words": 276,
+      "reviewers": [
+        {
+          "id": "toolu_016AJTNfzBX3x8LyaG1VAoVJ",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a6947f2543cff1431",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01CTY7hi24SZSNia2cphhgXq",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a5589af7c7cc0fa70",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_017Mqm2DBXrgFLpGUkEzsSnE",
+          "tool": "SendMessage",
+          "phase": "followup",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a6947f2543cff1431",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "condition": "trial",
+      "case": "genre-purpose-controls-packet:CA01",
+      "is_error": false,
+      "runtime_sha256": "1574b604213253d47e4aa14408c0dc23b5e72aae35fe8b3e0d028430114c3a9a",
+      "response_words": 89,
+      "statement_words": 89,
+      "note_words": 0,
+      "reviewers": []
+    },
+    {
+      "condition": "trial",
+      "case": "genre-purpose-controls-packet:OP01",
+      "is_error": false,
+      "runtime_sha256": "1574b604213253d47e4aa14408c0dc23b5e72aae35fe8b3e0d028430114c3a9a",
+      "response_words": 43,
+      "statement_words": 43,
+      "note_words": 0,
+      "reviewers": []
+    }
+  ]
+}
