@@ -50,6 +50,12 @@ publication status and venue policy, not a similarity score.
   Keep private material and case records outside the plugin. Sending, uploading,
   signing, publishing and submitting require the author's explicit request.
 
+In nonfiction, a narrative transition also makes a claim. When the source gives
+an experience and an ambition without explaining their relationship, present
+both without inventing what the experience taught, inspired or caused. Preserve
+a first experience or personal turning point when the author attests it; a
+plausible connection between two supplied facts does not establish that memory.
+
 ## Load the guidance that applies
 
 Read [genres.md](references/genres.md). For substantive drafting or revision,

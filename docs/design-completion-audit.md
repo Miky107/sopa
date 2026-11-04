@@ -129,6 +129,22 @@ The candidate was discarded. These results strengthen the need to check narrativ
 connections as claims rather than treating a plausible bridge as author memory.
 No runtime release or installation change follows this experiment.
 
+## Narrative connections for 0.4.62
+
+The main drafting skill now makes the evidential status of a narrative transition
+explicit: an experience plus an ambition does not establish that one caused the
+other. Author-attested first experiences and turning points remain usable.
+[Sixteen native runs](../evals/results/narrative-connection-trial-0461-assessment.json)
+compare unchanged and candidate Opus instructions and exercise the candidate in
+Codex. In two source-absence cases the Opus candidate avoids the control's added
+personal causal links; the source-presence control retains its attested link.
+Prospective scientific causality and recommendation-first reporting survive.
+
+The retained change addresses that specific fidelity issue. It does not close
+delivery failures: one candidate Opus response adds 117 words of unrequested
+commentary, and some otherwise factual openings retain unnecessary disclaimers.
+There is no private-letter acceptance or measured human engagement result.
+
 ## Recorded observations by version and experiment
 
 The sections below retain historical results, including failed and reverted

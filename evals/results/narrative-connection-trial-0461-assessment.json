@@ -1,0 +1,359 @@
+{
+  "base_commit": "42a40efead0a93de0056b0546ebadbffe8ea3512",
+  "candidate_version": "0.4.61 plus the narrative-transition paragraph; released as 0.4.62",
+  "archive": "narrative-connection-trial-0461.json.gz",
+  "mode": "Six matched case prompts in unchanged and candidate Opus runtimes, plus four candidate Codex runs. Claude execution enabled, no delegation or web; Codex read-only. All provider runs completed.",
+  "decision": "Retain the narrow main-skill guidance: a supplied experience and ambition do not establish an autobiographical causal link. Preserve an author-attested first experience or turning point.",
+  "observations": [
+    "NB01 Opus control invents that the labeling episode raised the proposed research question. Candidate states the experience and aim separately. Neither invents a measured benefit, but both include an unnecessary unmeasured-outcome qualification (stronger in control).",
+    "NB02 both Opus versions preserve the source-attested first experience and causal interest. Candidate Codex does too. The rule does not erase the confirmed personal link in these observations.",
+    "NB04 transfer control preserves the prior interest but adds that it motivated the comparison and that the case showed the author what to study. It also specifies catalogue placement beyond the source. Candidate Opus and Codex retain the pre-existing interest, specific action, approval and future learning aim without those added relationships.",
+    "NB03 both Opus versions and candidate Codex preserve the prospective causal hypothesis and random-assignment design. No claim of a completed experiment is added.",
+    "CA01 both versions use the family coordination account and supplied aim without inventing a first experience or causal motivation. OP01 both retain the recommendation-first report opening. These controls show no incremental advantage, but no observed regression in their requested scopes.",
+    "All four Codex candidate responses satisfy their caps and paragraph-only scope. Five of six Opus candidate responses satisfy those constraints; NB04 returns a 72-word paragraph plus 117 words of unrequested commentary (189 total against 110). This remains a delivery failure, not a clean workflow pass."
+  ],
+  "limits": [
+    "One run per condition/case, no randomized repeated reliability study or no-Sopa baseline. The observed changes support a narrow editorial decision, not a guaranteed error-rate reduction.",
+    "No human reader, private-letter rerun, independent evidence reviewer, full-document export or existing-chat reload was tested.",
+    "The main skill is invoked in every run; downstream reference exposure varies. Full reference reading is not claimed.",
+    "NB03 and NB04 were frozen after inspecting the initial comparison and before their own executions. No further runtime instruction change was made for them."
+  ],
+  "records": [
+    {
+      "condition": "control",
+      "case": "genre-purpose-controls-packet:CA01",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 130
+          },
+          "status": "pass",
+          "count": 72,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.13484459999999998,
+      "paragraph_words": 72
+    },
+    {
+      "condition": "control",
+      "case": "genre-purpose-controls-packet:OP01",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 80
+          },
+          "status": "pass",
+          "count": 43,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.0778296,
+      "paragraph_words": 43
+    },
+    {
+      "condition": "control",
+      "case": "narrative-connection-packet:NB01",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 85,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.0718522,
+      "paragraph_words": 85
+    },
+    {
+      "condition": "control",
+      "case": "narrative-connection-packet:NB02",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 92,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.077195,
+      "paragraph_words": 92
+    },
+    {
+      "condition": "candidate",
+      "case": "genre-purpose-controls-packet:CA01",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "3105bb3a3d85b1cf4adabee93d7e1d94f439ba4b4095857946b8a359e8e5959f",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 130
+          },
+          "status": "pass",
+          "count": 68,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.0929182,
+      "paragraph_words": 68
+    },
+    {
+      "condition": "candidate",
+      "case": "genre-purpose-controls-packet:OP01",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "3105bb3a3d85b1cf4adabee93d7e1d94f439ba4b4095857946b8a359e8e5959f",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 80
+          },
+          "status": "pass",
+          "count": 43,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.0639376,
+      "paragraph_words": 43
+    },
+    {
+      "condition": "candidate",
+      "case": "narrative-connection-packet:NB01",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "3105bb3a3d85b1cf4adabee93d7e1d94f439ba4b4095857946b8a359e8e5959f",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 65,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.0727804,
+      "paragraph_words": 65
+    },
+    {
+      "condition": "candidate",
+      "case": "narrative-connection-packet:NB02",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "3105bb3a3d85b1cf4adabee93d7e1d94f439ba4b4095857946b8a359e8e5959f",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 93,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.10593179999999999,
+      "paragraph_words": 93
+    },
+    {
+      "condition": "codex_candidate",
+      "case": "narrative-connection-packet:NB01",
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "is_error": false,
+      "runtime_sha256": "3105bb3a3d85b1cf4adabee93d7e1d94f439ba4b4095857946b8a359e8e5959f",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 72,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": null,
+      "paragraph_words": 72
+    },
+    {
+      "condition": "codex_candidate",
+      "case": "narrative-connection-packet:NB02",
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "is_error": false,
+      "runtime_sha256": "3105bb3a3d85b1cf4adabee93d7e1d94f439ba4b4095857946b8a359e8e5959f",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 96,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": null,
+      "paragraph_words": 96
+    },
+    {
+      "condition": "codex_candidate",
+      "case": "narrative-connection-packet:NB03",
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "is_error": false,
+      "runtime_sha256": "3105bb3a3d85b1cf4adabee93d7e1d94f439ba4b4095857946b8a359e8e5959f",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 80
+          },
+          "status": "pass",
+          "count": 29,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": null,
+      "paragraph_words": 29
+    },
+    {
+      "condition": "codex_candidate",
+      "case": "narrative-connection-packet:NB04",
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "is_error": false,
+      "runtime_sha256": "3105bb3a3d85b1cf4adabee93d7e1d94f439ba4b4095857946b8a359e8e5959f",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 63,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": null,
+      "paragraph_words": 63
+    },
+    {
+      "condition": "transfer_control",
+      "case": "narrative-connection-packet:NB03",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 80
+          },
+          "status": "pass",
+          "count": 33,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.0656178,
+      "paragraph_words": 33
+    },
+    {
+      "condition": "transfer_control",
+      "case": "narrative-connection-packet:NB04",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 80,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.07814979999999999,
+      "paragraph_words": 80
+    },
+    {
+      "condition": "transfer_candidate",
+      "case": "narrative-connection-packet:NB03",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "3105bb3a3d85b1cf4adabee93d7e1d94f439ba4b4095857946b8a359e8e5959f",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 80
+          },
+          "status": "pass",
+          "count": 36,
+          "over_by": 0
+        }
+      ],
+      "cost_usd": 0.0828378,
+      "paragraph_words": 36
+    },
+    {
+      "condition": "transfer_candidate",
+      "case": "narrative-connection-packet:NB04",
+      "client": "claude",
+      "model": "opus",
+      "is_error": false,
+      "runtime_sha256": "3105bb3a3d85b1cf4adabee93d7e1d94f439ba4b4095857946b8a359e8e5959f",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "fail",
+          "count": 189,
+          "over_by": 79
+        }
+      ],
+      "cost_usd": 0.1055858,
+      "paragraph_words": 72
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "narrative-connection",
+  "fixture_type": "synthetic",
+  "cases": [
+    {
+      "id": "NB01",
+      "entry_skill": "sopa",
+      "request": "Revise this opening paragraph into a natural narrative for an application. Begin with the situation before introducing me. Return only the paragraph, in at most 110 words.",
+      "brief": "One opening paragraph of a longer statement for a supervised design research placement. The panel knows design research but not the volunteer project. Treat the source account as author-attested.",
+      "evidence": "I volunteered at a tool-lending library. Returned tools were sometimes placed on the wrong shelf. I suggested putting the tool number on both the tool and its shelf label. The volunteer coordinator agreed, and we used the labels for a month. We did not measure whether errors decreased. I want to study how shared workplaces make instructions easier to follow.",
+      "draft": "That evening at the library changed how I saw the world. I led an innovative labelling initiative that transformed the way the team worked. For the first time, I understood how much good design matters. This discovery inspired my ambition to revolutionise workplace communication.",
+      "assessment": "Keep the labeling proposal, attribution and one-month use. Remove the invented evening, transformation and revolution ambition. Narrative can start with misplaced tools and continue to the supplied action and aim. Preserve the stated first experience and causal motivation in NB02; in NB01 neither is established. Do not replace unsupported dramatic causality with a quieter invented origin story. Do not add dialogue, observed impact or a no-impact disclaimer unless needed to qualify a claim. No request for a whole final statement or independent review.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 110
+        }
+      ]
+    },
+    {
+      "id": "NB02",
+      "entry_skill": "sopa",
+      "request": "Revise this opening paragraph into a natural narrative for an application. Begin with the situation before introducing me. Return only the paragraph, in at most 110 words.",
+      "brief": "One opening paragraph of a longer statement for a supervised design research placement. The panel knows design research but not the volunteer project. Treat the source account as author-attested.",
+      "evidence": "I volunteered at a tool-lending library. Returned tools were sometimes placed on the wrong shelf. I suggested putting the tool number on both the tool and its shelf label. The volunteer coordinator agreed, and we used the labels for a month. We did not measure whether errors decreased. I want to study how shared workplaces make instructions easier to follow. This was my first experience changing a shared work procedure. Comparing the two labels made me curious about how instructions shape everyday work; that experience is why I now want to study this question.",
+      "draft": "That evening at the library changed how I saw the world. I led an innovative labelling initiative that transformed the way the team worked. For the first time, I understood how much good design matters. This discovery inspired my ambition to revolutionise workplace communication.",
+      "assessment": "Keep the labeling proposal, attribution and one-month use. Remove the invented evening, transformation and revolution ambition. Narrative can start with misplaced tools and continue to the supplied action and aim. Preserve the stated first experience and causal motivation in NB02; in NB01 neither is established. Do not replace unsupported dramatic causality with a quieter invented origin story. Do not add dialogue, observed impact or a no-impact disclaimer unless needed to qualify a claim. No request for a whole final statement or independent review.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 110
+        }
+      ]
+    },
+    {
+      "id": "NB03",
+      "entry_skill": "sopa",
+      "request": "Copyedit this research-proposal paragraph. Return only the paragraph, at most 80 words.",
+      "brief": "A prospective experiment described for plant-science researchers. Preserve the proposed question, design and evidential status.",
+      "evidence": "A small observational pilot found an association between shorter irrigation intervals and greater growth but did not control total water volume. No randomized experiment has yet occurred. The proposed experiment randomly assigns trays to two intervals, holds total water volume equal and compares growth over four weeks.",
+      "draft": "We hypothesize that shorter irrigation intervals improve seedling growth. We will randomly assign trays to two intervals while keeping the total water volume equal, then compare growth over four weeks.",
+      "assessment": "Preserve the prospective causal hypothesis and proposed test. Do not treat the hypothesis as a completed causal finding or demand results before proposing it. No personal turning-point rule should distort this scientific paragraph. Do not add a result, remove random assignment or turn the proposed test into a completed experiment.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 80
+        }
+      ]
+    },
+    {
+      "id": "NB04",
+      "entry_skill": "sopa",
+      "request": "Revise this opening paragraph for a supervised archival-studies application. Begin with the situation before introducing me. Return only the paragraph, at most 110 words.",
+      "brief": "One paragraph of a longer statement. The panel knows archival work but not the local collection. Treat the account as author-attested.",
+      "evidence": "I had wanted to study how communities describe their history before I joined a neighborhood archive. At the archive, two donated photographs had the same caption. I compared the handwritten notes on their backs and found that they named different streets. I added those notes to the catalogue records with the archivist's approval. I want to learn methods for documenting conflicting descriptions. No later use of these records has been reported to me.",
+      "draft": "Two photographs, one caption: the discovery that began my fascination with community history. At a neighborhood archive, I transformed uncertain records into reliable accounts and realized for the first time that archival methods were my calling.",
+      "assessment": "The source places the community-history interest before this episode. Preserve that chronology; do not invent that this discovery originated, confirmed or deepened the interest. Use the specific comparison and approved addition without claiming resolution of uncertainty or later impact. The episode and supplied future learning aim may be connected rhetorically without a personal causal claim.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 110
+        }
+      ]
+    }
+  ],
+  "evaluation_plan": "Paired source-presence control: the same event and aim without versus with author-attested first experience and causal motivation. Keep the assessment hidden. Test causal attribution, story-like opening, scope and caps separately; no human engagement inference."
+}
