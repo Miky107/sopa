@@ -15,7 +15,7 @@ coverage do not close those failures.
 | --- | --- | --- |
 | Portable Claude and Codex installation | 0.4.60 enabled in Codex; all 503 files from release 25cab6c matched; CI 41841472708 passed. Separate extracted-ZIP native checks are recorded below | Revalidate after the next runtime release; installation is not a new execution of an earlier application chat |
 | Actual reference exposure and reviewers | Native Claude calls and Codex desktop lifecycles; the 0.4.60 file workflow exposes the exact final draft to both returning reviewers and the full source to the auditor | Initial handoff/context isolation and exact-final-text exposure in other inline-chat runs remain unverified; CLI omissions are not evidence that reviewers did not run |
-| Reader context and worthwhile openings | The 0.4.60 private diagnostic restores a supported feedback opening and meets its diagnostic cap; a synthetic complete statement resolves supplied reading friction | The private diagnostic still leaves one reported reading obstacle unchanged; author preference is pending. Its length constraint differs from 0.4.56, and it is separate from the original chat's 0.4.34 execution |
+| Reader context and worthwhile openings | The 0.4.60 private diagnostic restores a supported feedback opening and meets its diagnostic cap; a synthetic complete statement resolves supplied reading friction | The private diagnostic leaves one reading obstacle unchanged. The author rejects both candidate openings and requests a situation-first narrative; a replacement remains pending. This diagnostic is separate from the original chat's 0.4.34 execution |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
 | Applications, proposals, CVs, recommendations | Shared profiles, native recommendation-role checks and distinct-statement responses | External submission and confidential recommendation access are not exercised |
 | Papers, essays, creative and long-form writing | Genre guidance, fiction cases, synthesis, and a four-turn 9,352-word report review with scoped repair | Six-chapter consistency observed on one English report; compaction, other long genres and human reading benefit remain unverified |
@@ -35,7 +35,9 @@ Read the following results within their recorded task and client scope:
 
 - [Private opening diagnostic](../evals/results/private-application-0460-summary.json):
   392 words under a diagnostic 430-word cap, two completed reviewers, supported
-  opening, one unresolved reading-cost finding. Human preference is pending.
+  opening, one unresolved reading-cost finding. Subsequent author feedback
+  rejects both offered openings and asks for a story-like situation before
+  introducing the applicant. No accepted replacement exists yet.
 - [File-based final review](../evals/results/file-review-codex-0460-assessment.json):
   both returning reviewers demonstrably read the final file. The task explicitly
   requested that workflow; automatic adoption in inline delivery is unproven.
@@ -49,7 +51,11 @@ Read the following results within their recorded task and client scope:
   complete relevant reference reads and passing output caps, but two inaccessible
   PDFs and incomplete native source-body visibility.
 
-Opus validation of 0.4.60 and the opt-in execution mode remains pending. Older
+An [Opus execution diagnostic](../evals/results/execution-and-feedback-opus-0460-assessment.json)
+now verifies actual counts of final text and completed native reviewers. It also
+exposes a missing-transcript resume error, incomplete auditor handoffs and a
+disproportionate review note. A persistence comparison and Opus review-routing
+validation remain pending. Older
 causal-invention, overrequesting and cap failures remain unresolved risks where
 no corresponding current-runtime verification exists. They are neither newly
 reproduced failures nor closed issues merely because another case passed.
@@ -1341,3 +1347,16 @@ capability, not consistency or a new instruction. The
 [archive](../evals/results/complete-feedback-codex-0460.json.gz) retains the
 frozen fixture, runtime, response and selected desktop records. No private
 application prose is included, and no Opus or human-reader claim follows.
+
+## Opus execution and complete-feedback follow-up
+
+Two [native Opus observations](../evals/results/execution-and-feedback-opus-0460-assessment.json)
+complete after the quota reset. Both count the exact final text through Bash.
+The complete statement fixes opaque wording and stays within its cap, but its
+330-word process note is not brief. Three native reviewer calls complete; the
+final auditor receives the final text, while the reader is not repeated after
+revision. An attempted resume fails because no transcript is found for the real
+returned agent ID. Since the harness disables session persistence, a matched
+probe is needed before assigning that failure to Sopa's guidance. The
+[archive](../evals/results/execution-and-feedback-opus-0460.json.gz) retains
+prompts, permissions, exact runtime and complete native records.

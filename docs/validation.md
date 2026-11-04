@@ -19,8 +19,11 @@ The [routing assessment](../evals/results/review-routing-0460-assessment.json)
 records the narrow retained change and discarded broader rewrite. Subsequent
 native Codex checks cover complete documents, returned reviewers reading a final
 file, source research and use of earlier reading feedback. Their results and
-limits are linked in the current audit. Opus validation of this release remains
-pending, along with author preference and the documented semantic risks.
+limits are linked in the current audit. An Opus follow-up verifies final-text
+counting and reviewer calls but exposes a resume failure and editorial limits;
+review-routing validation remains pending. The author rejected both private
+opening candidates and supplied a narrative preference; no replacement has yet
+been accepted. The documented semantic risks remain open.
 
 ## 0.4.40 reader cost in opening selection
 

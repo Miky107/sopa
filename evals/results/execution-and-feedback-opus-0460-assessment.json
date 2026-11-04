@@ -1,0 +1,34 @@
+{
+  "runtime_version": "0.4.60",
+  "requested_model": "opus",
+  "observed_model": "claude-opus-5-5",
+  "archive": "execution-and-feedback-opus-0460.json.gz",
+  "mode": "Opt-in local Bash execution; no global configuration changes. Synthetic tasks only. This is not an OS filesystem or network sandbox.",
+  "execution_count": {
+    "case": "execution-count-packet:EC01",
+    "provider_success": true,
+    "words": 24,
+    "cap": 40,
+    "evidence": "A successful Bash printf-to-wc command counts the exact paragraph returned between the requested tags. Tool output, reported count and independent whitespace count agree. No reviewers run.",
+    "limit": "The task explicitly requests a command. This is capability evidence, not spontaneous adoption in every writing task. The response adds unnecessary explanation after the requested count."
+  },
+  "complete_feedback": {
+    "case": "complete-feedback-packet:CF01",
+    "provider_success": true,
+    "words": 108,
+    "cap": 180,
+    "review_note_words": 330,
+    "count_evidence": "The final.txt heredoc equals the returned statement exactly; successful wc output reports 108. The earlier draft was also counted.",
+    "reader_outcome": "Opaque procedure terms are replaced by the original-entry/new-row/date/name actions. The future investigation remains supplied. The note is disproportionate to a request for a brief review note.",
+    "native_reviews": "Initial auditor, reader and replacement auditor complete. The replacement auditor receives the exact final statement. The reader does not see the revised final text, as the parent discloses.",
+    "resume_failure": "SendMessage targets the real returned auditor ID but reports no transcript found. A new auditor is invoked with the revised draft and source account.",
+    "handoff_limits": "Auditor handoffs omit the original author draft, call and evidence guide, while forbidding file reads. This restricts available attestation and leads to a fellowship-label question that the parent resolves from the actual call. Handoff/source completeness is not established by successful invocation.",
+    "editorial_limits": "The reviewer raises the experience-to-uncertainty connection; the parent makes an author question of it rather than inventing a link. Its necessity is debatable for this supplied preparation-and-learning prompt. No general persuasive-readiness conclusion follows."
+  },
+  "harness_hypothesis": "The adapter always passes --no-session-persistence. Official CLI documentation says this disables saved sessions and resumption; subagent documentation describes persisted transcripts. The observed missing-transcript error warrants a matched persistence probe before attributing it to the skill. Causality is not yet tested.",
+  "official_sources": [
+    "https://code.claude.com/docs/en/cli-reference",
+    "https://code.claude.com/docs/en/sub-agents"
+  ],
+  "limits": "Two observations, no baseline or reliability estimate. The sopa-review routing change is not exercised. Human interest and private opening preference are separate from these synthetic results."
+}

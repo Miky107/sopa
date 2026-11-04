@@ -16,6 +16,12 @@
     "The complete candidate is shorter than the earlier 567-word diagnostic, but this run explicitly asks for a 430-word maximum. Do not attribute the difference causally to the runtime version.",
     "The original case files are unchanged. An author-preference question comparing the two opening types is pending; no human preference is recorded."
   ],
+  "later_author_feedback": {
+    "date": "2026-11-04",
+    "response": "The author rejected both candidate opening types and requested a story-like opening that does not introduce the applicant initially.",
+    "scope": "Preference for this document, not a universal application formula or a human-reader study.",
+    "next_step": "Develop a situation-first opening from attested events. A question requesting a concrete remembered moment is pending; no scene or dialogue may be invented."
+  },
   "limits": [
     "One private offline diagnostic, not a new writing turn in the original application chat.",
     "Initial reviewer handoffs are absent from returned desktop child pages; exact final-text exposure and complete source exposure are unverified.",
