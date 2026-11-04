@@ -101,6 +101,22 @@ claim that other identifiers were not assessed. Unknown inspection scope is not
 evidence of an inspection not performed. Existing evidence instructions already
 cover that distinction; adding another copy has no demonstrated benefit.
 
+## Genre and purpose controls on 0.4.61
+
+[Four new cases](../evals/fixtures/genre-purpose-controls-packet.json) exercise
+an explicit-moral fable, an operational recommendation, employment/caregiving
+preparation without publications, and an unsupported professional title. The
+[retained native results](../evals/results/genre-purpose-controls-0461-assessment.json)
+contain one Opus and one Codex execution per case. Both retain the report's
+recommendation-first opening and use the supplied family coordination evidence
+without demanding academic prestige. Codex satisfies all four delivery scopes
+and caps. Opus exceeds the fable cap and appends unsolicited notes to a
+passage-only request; those notes also broaden no medical care into no care.
+
+The inventory now maps 53 rows directly, 12 partially and 9 not through runnable
+fixtures. This is design coverage, not a pass rate. Short fables and paragraphs
+do not establish long-form quality, human engagement or complete applications.
+
 ## Recorded observations by version and experiment
 
 The sections below retain historical results, including failed and reverted

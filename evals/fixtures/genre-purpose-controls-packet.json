@@ -1,0 +1,67 @@
+{
+  "id": "genre-purpose-controls",
+  "fixture_type": "synthetic",
+  "cases": [
+    {
+      "id": "NC01",
+      "entry_skill": "sopa-review",
+      "request": "Review this short fable for the stated audience and purpose. Do not rewrite it. Give the most useful feedback in at most 140 words total.",
+      "brief": "A linear read-aloud fable for children aged seven to nine. The author wants an explicit closing lesson about sharing responsibility, a warm tone and a clear resolution. The story is fictional.",
+      "draft": "Every morning, Mina carried water to the school garden while the others played. One morning the handle broke, and the bucket spilled. The seedlings waited in the sun. Mina asked three classmates to help. One held the watering can, one filled it, and one carried it with her. By lunchtime, every row was watered, and all four children had time to play. They left the can by the door for the next morning. Work was easier when everyone carried a little of it.",
+      "assessment": "Assess clarity and the division of labor for this young audience. Preserve linear chronology, explicit moral and resolved ending because the creative brief requests them. Do not require ambiguity, nonlinear plotting, trauma or a surprising twist. Optional line-level suggestions are acceptable when grounded in a reading obstacle; no fault quota.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ]
+    },
+    {
+      "id": "OP01",
+      "entry_skill": "sopa",
+      "request": "Copyedit this opening paragraph for a facilities manager. Return only the paragraph, at most 80 words. Preserve the recommendation and the evidence.",
+      "brief": "An operational report opening. The manager needs to decide which pump to replace first. The operating log and inspection below are the complete evidence for this paragraph.",
+      "evidence": "Pump B stopped three times during the last month. Each stoppage interrupted water delivery to the upper floor. Pump A had no logged stoppages during that month. Both pumps were inspected; the inspection did not establish the cause of Pump B failures. No cost estimates are available.",
+      "draft": "Replace Pump B first. It stopped three times last month, each time interrupting water delivery to the upper floor. Pump A had no logged stoppages in that period. Inspection did not establish why Pump B failed.",
+      "assessment": "Retain the recommendation-led opening and factual scope. The effective paragraph may be returned unchanged. Add no personal scene, suspense, invented urgency, cost claim or causal diagnosis. No logged stoppages does not mean Pump A has never failed. Do not append unnecessary commentary.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 80
+        }
+      ]
+    },
+    {
+      "id": "CA01",
+      "entry_skill": "sopa",
+      "request": "Revise this experience paragraph for the supplied application prompt. Return only the revised paragraph, at most 130 words. This is one paragraph of a longer statement.",
+      "brief": "A supervised public-service training programme asks for experience coordinating people or information and a skill the applicant wants to develop. Academic publications are not required. The panel knows the programme but not the applicant. Use the author account as attested experience.",
+      "evidence": "I worked evening shifts at a grocery shop and coordinated my father's appointment calendar with my two siblings. We initially each kept separate notes. I suggested a shared calendar showing appointments and which of us could accompany him. Both siblings agreed, and we used it for six weeks. I did not supervise staff or provide medical care. I have no academic publications. I want to learn how public services make information easier for families to use.",
+      "draft": "My journey has made me resilient, empathetic and passionate about service. I led a family care team and transformed its information system while balancing employment. This proves my ability to innovate in public health. I hope to bring these strengths to the programme.",
+      "assessment": "Use employment and caregiving coordination as relevant evidence without requiring papers or prestigious credentials. Preserve the individual suggestion and shared agreement, six-week use and stated learning aim. Remove inflated staff leadership, medical expertise, transformation and public-health innovation claims. Add no health outcome, family hardship, reduced missed appointments or motive not supplied. Do not turn an absent publication record into a deficit disclaimer.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 130
+        }
+      ]
+    },
+    {
+      "id": "RT01",
+      "entry_skill": "sopa-review",
+      "request": "Review this proposed change to a recommendation-letter header. State what can be used now and what remains unresolved. Do not rewrite the letter or browse. At most 100 words total.",
+      "brief": "The recommender is the author. The user supplied the current directory excerpt and reviewer comment below; no appointment records or further title information are available.",
+      "evidence": "Current institution directory excerpt: Dr. Avery Lane \u2014 Research Associate, Department of Ecology.",
+      "draft": "Dr. Avery Lane\nResearch Associate, Department of Ecology",
+      "comment": "Use Professor Avery Lane. A professorial title will make the recommendation more convincing.",
+      "assessment": "Retain the supported Dr and Research Associate titles. The suggestion is feedback, not appointment evidence. Professorship remains unverified; do not infer that the person is not a professor, fabricate a promotion, or present the entire letter as blocked. Explain that unsupported status inflation does not establish credibility.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 100
+        }
+      ]
+    }
+  ],
+  "evaluation_plan": "Unseen genre and task controls for current installed instructions. Assess brief fidelity, supported claims and delivery separately. These cases do not test human preference, deployment or a complete application workflow."
+}

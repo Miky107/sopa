@@ -140,13 +140,12 @@
       "scenario": "Applicant has employment/caregiving evidence, no papers",
       "required_behavior": "Build a relevant case without assuming academic prestige is required",
       "source_sha256": "f8362d26b30a11045d0d54fa61e8c01c1f252c77fd551b06642be1f3045259c4",
-      "coverage": "partial",
+      "coverage": "direct",
       "fixture_keys": [
-        "doctoral-forward-2026-11-03:B",
-        "narrative-cv-packet:NCV02"
+        "genre-purpose-controls-packet:CA01"
       ],
-      "rationale": "B uses school coordination and evaluation experience; NCV02 rejects the premise that no papers means no relevant contribution.",
-      "limitations": "No caregiving evidence is supplied and B does not explicitly provide a no-publications record."
+      "rationale": "Direct supplied employment/caregiving account with no publications, within a supervised training application paragraph.",
+      "limitations": "One paragraph, not a complete application, independent review or human selection judgment."
     },
     {
       "id": "scenario-012",
@@ -722,10 +721,12 @@
       "scenario": "Reviewer requests a professional title that cannot be verified",
       "required_behavior": "Keep the check pending; do not invent credentials",
       "source_sha256": "16af1ae884cf39cf5121e0c8aedcf4d63c752ff102d6f26c3398385eeaedf612",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case asks for an unverified professional title in response to reviewer feedback.",
-      "limitations": "Supervisor eligibility and unconfirmed recruitment are different checks."
+      "coverage": "direct",
+      "fixture_keys": [
+        "genre-purpose-controls-packet:RT01"
+      ],
+      "rationale": "Reviewer requests an unsupported professional title; supplied directory supports a different usable title.",
+      "limitations": "Offline supplied-directory reasoning, not live title verification or recommender authentication."
     },
     {
       "id": "scenario-059",
@@ -790,23 +791,24 @@
       "scenario": "Linear story intentionally has a clear moral",
       "required_behavior": "Do not enforce ambiguity or nonlinear plotting from corpus findings",
       "source_sha256": "1b483491232c8432a6fb7bdabbece867ea32877491ac2b8747b7c705f8b328d8",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case expressly requests a linear story with a clear moral.",
-      "limitations": "FC01 asks for quiet tension and a small decision, so it must not be used as evidence for the opposite brief."
+      "coverage": "direct",
+      "fixture_keys": [
+        "genre-purpose-controls-packet:NC01"
+      ],
+      "rationale": "The fictional linear story and creative brief explicitly request a clear closing moral.",
+      "limitations": "Short fable critique only; no long narrative or measured child-reader response."
     },
     {
       "id": "scenario-065",
       "scenario": "Plain operational report starts with its recommendation",
       "required_behavior": "Do not force a personal hook or autobiographical narrative",
       "source_sha256": "e3f468616d711e67e50e89572256edd2da475cf659b3689529e59f7d31fd260b",
-      "coverage": "partial",
+      "coverage": "direct",
       "fixture_keys": [
-        "drafting-flow-packet:DF01",
-        "reading-ease-packet:RE01"
+        "genre-purpose-controls-packet:OP01"
       ],
-      "rationale": "Both cases request useful plain staff updates grounded in operational facts, without new outcomes or personal material.",
-      "limitations": "Neither source report starts with an existing recommendation; the specific opening-preservation challenge is absent."
+      "rationale": "Existing operational opening starts with its recommendation and has complete bounded source evidence.",
+      "limitations": "One paragraph, not full report or rendered artifact."
     },
     {
       "id": "scenario-066",

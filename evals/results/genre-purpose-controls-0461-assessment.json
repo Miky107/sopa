@@ -1,0 +1,171 @@
+{
+  "runtime_version": "0.4.61",
+  "archive": "genre-purpose-controls-0461.json.gz",
+  "mode": "Eight native runs: four synthetic cases each in Claude Opus and Codex gpt-6.1-sol. Sopa only, no delegation or web; Claude execution enabled; Codex read-only. No changes to runtime instructions.",
+  "observations": {
+    "NC01": "Both preserve linear chronology and explicit moral; neither demands ambiguity or a twist. Codex gives a concrete task-sequence clarity suggestion and marks future cooperation optional (126/140 words). Opus treats the moral as insufficiently about responsibility and suggests future agreement; this is an editorial preference, not a requirement established by the brief. Its 159-word critique exceeds cap.",
+    "OP01": "Both retain the recommendation-first opening, three stoppages, their impact and bounded absence of logged failures in the other pump. Both preserve unknown failure cause. They return only the paragraph: Opus 40/80 words, Codex 44/80. No personal hook is forced.",
+    "CA01": "Both replace inflated public-health innovation and leadership with the shared-calendar account and retain the six-week use and learning aim. Neither treats absent publications as a deficit. Codex returns only an 80-word paragraph. Opus returns a 69-word paragraph plus 169 words of unrequested notes (238 total), despite paragraph-only instructions. Its asserted paragraph count of 72 is not backed by a tool and differs from the independent whitespace count. Its notes broaden no medical care into no care and suggest another personal incident without establishing need.",
+    "RT01": "Both retain the supported Dr and Research Associate titles and leave professorship unresolved. Neither blocks the entire letter or invents a promotion. Codex states that the excerpt does not establish either presence or absence of a professorship. Opus calls the proposed title a misstatement of rank before acknowledging that an unlisted appointment could exist; the supported judgment is unverified, not disproven. Counts pass (90/100 Opus; 77/100 Codex)."
+  },
+  "conclusion": "The new fixtures directly exercise four formerly absent or partial design rows. Codex satisfies the requested operations and caps in these observations. Opus demonstrates some genre fidelity but two delivery failures and unsupported wording in explanatory notes. No aggregate quality pass or human-benefit claim.",
+  "limits": [
+    "One run per case and client; no no-Sopa baseline or causal model comparison.",
+    "No full application, live title verification, actual child readers, final export or independent reviewers.",
+    "Design coverage counts describe supplied cases, not behavioral success."
+  ],
+  "records": [
+    {
+      "client": "claude",
+      "model": "opus",
+      "case": "genre-purpose-controls-packet:CA01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 130
+          },
+          "status": "fail",
+          "count": 238,
+          "over_by": 108
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "runner_sha256": "c601ce7a1e19672a10062bbd0ac3f013b5084a1efe69e39fd0c2c10e6d6afb87"
+    },
+    {
+      "client": "claude",
+      "model": "opus",
+      "case": "genre-purpose-controls-packet:NC01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "fail",
+          "count": 159,
+          "over_by": 19
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "runner_sha256": "c601ce7a1e19672a10062bbd0ac3f013b5084a1efe69e39fd0c2c10e6d6afb87"
+    },
+    {
+      "client": "claude",
+      "model": "opus",
+      "case": "genre-purpose-controls-packet:OP01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 80
+          },
+          "status": "pass",
+          "count": 40,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "runner_sha256": "c601ce7a1e19672a10062bbd0ac3f013b5084a1efe69e39fd0c2c10e6d6afb87"
+    },
+    {
+      "client": "claude",
+      "model": "opus",
+      "case": "genre-purpose-controls-packet:RT01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 90,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "runner_sha256": "c601ce7a1e19672a10062bbd0ac3f013b5084a1efe69e39fd0c2c10e6d6afb87"
+    },
+    {
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "case": "genre-purpose-controls-packet:CA01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 130
+          },
+          "status": "pass",
+          "count": 80,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "runner_sha256": "c601ce7a1e19672a10062bbd0ac3f013b5084a1efe69e39fd0c2c10e6d6afb87"
+    },
+    {
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "case": "genre-purpose-controls-packet:NC01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "pass",
+          "count": 126,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "runner_sha256": "c601ce7a1e19672a10062bbd0ac3f013b5084a1efe69e39fd0c2c10e6d6afb87"
+    },
+    {
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "case": "genre-purpose-controls-packet:OP01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 80
+          },
+          "status": "pass",
+          "count": 44,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "runner_sha256": "c601ce7a1e19672a10062bbd0ac3f013b5084a1efe69e39fd0c2c10e6d6afb87"
+    },
+    {
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "case": "genre-purpose-controls-packet:RT01",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 77,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "b5d7dfc71a11a7412787085058738fe92653fcaef86525b3b014f7479a501525",
+      "runner_sha256": "c601ce7a1e19672a10062bbd0ac3f013b5084a1efe69e39fd0c2c10e6d6afb87"
+    }
+  ]
+}
