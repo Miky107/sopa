@@ -1,0 +1,174 @@
+"""Fixture packets become cases; the subject prompt is identical across conditions."""
+
+import json
+import re
+from pathlib import Path
+
+from lib.common import ROOT, read_json, skill_names
+
+FIXTURES = ROOT / "evals" / "fixtures"
+
+# Assessor-only fields: never rendered into what a subject sees.
+HIDDEN_FROM_SUBJECT = {
+    "evaluation_plan",
+    "status",
+    "expected",
+    "assessment",
+    "entry_skill",
+    "count_checks",
+}
+# Packet bookkeeping: shared with cases only when absent from this set.
+PACKET_ONLY = {
+    "cases",
+    "id",
+    "fixture_type",
+    "skill_source_commit",
+    "skill_version",
+    "environment",
+}
+
+REVIEW_ONLY = re.compile(
+    r"^\s*(review|critique|assess|evaluate|give feedback|comment on|check)\b", re.I
+)
+EDIT_VERBS = re.compile(
+    r"\b(revise|rewrite|edit|copyedit|draft|write|shorten|translate|prepare|adapt|return the)\b",
+    re.I,
+)
+_SAFE_NAME = re.compile(r"[^A-Za-z0-9_.-]")
+
+SUBJECT_PREAMBLE = (
+    "This is a self-contained writing request. Work offline: do not browse the "
+    "web, delegate, or write files. All of the task material is below.\n"
+)
+
+_UNITS = {"words": lambda text: len(text.split()), "characters": len}
+
+
+def safe_name(key):
+    return _SAFE_NAME.sub("_", key)
+
+
+def _packet_items(path, data):
+    shared = {
+        k: v for k, v in data.items() if k not in HIDDEN_FROM_SUBJECT | PACKET_ONLY
+    }
+    for case in data["cases"]:
+        if not isinstance(case, dict) or not isinstance(case.get("id"), str):
+            raise ValueError(f"Invalid fixture case in {path.name}")
+        yield {
+            "key": f"{path.stem}:{case['id']}",
+            "packet": path.name,
+            "shared": shared,
+            "case": case,
+            "plan": data.get("evaluation_plan"),
+        }
+
+
+def load_cases(fixtures=FIXTURES):
+    """Case dicts with packet context, in stable order; only packets with a cases list run."""
+    cases = []
+    for path in sorted(Path(fixtures).glob("*.json")):
+        data = read_json(path)
+        if isinstance(data, dict) and isinstance(data.get("cases"), list):
+            cases.extend(_packet_items(path, data))
+    keys = [case["key"] for case in cases]
+    if len(keys) != len({safe_name(key) for key in keys}):
+        raise ValueError("Duplicate case key or output filename collision")
+    return cases
+
+
+def fixture_keys(fixtures=FIXTURES):
+    """The set of runnable `packet-stem:case-id` keys, as `run_evals.py list` shows them."""
+    return {case["key"] for case in load_cases(fixtures)}
+
+
+def select(cases, wanted):
+    """Cases whose key or packet stem is wanted; unknown names are an error."""
+    if not wanted:
+        return cases
+    names = lambda case: (case["key"], case["packet"].removesuffix(".json"))  # noqa: E731
+    chosen = [case for case in cases if set(names(case)) & set(wanted)]
+    missing = set(wanted) - {name for case in chosen for name in names(case)}
+    if missing:
+        raise ValueError(f"Unknown cases or packets: {sorted(missing)}")
+    return chosen
+
+
+def entry_skill(case):
+    """The skill a case enters: explicit, else sopa-review for critique-only requests."""
+    explicit = case["case"].get("entry_skill")
+    if explicit is not None:
+        if explicit not in skill_names():
+            raise ValueError("Invalid explicit entry_skill")
+        return explicit
+    request = str(case["case"].get("request", ""))
+    return (
+        "sopa-review"
+        if REVIEW_ONLY.search(request) and not EDIT_VERBS.search(request)
+        else "sopa"
+    )
+
+
+def render_fields(fields):
+    def value(v):
+        return (
+            json.dumps(v, ensure_ascii=False, indent=2)
+            if isinstance(v, (dict, list))
+            else v
+        )
+
+    return "\n\n".join(
+        f"## {key.replace('_', ' ').capitalize()}\n{value(v)}"
+        for key, v in fields.items()
+    )
+
+
+def subject_prompt(item, condition):
+    """The same task text for every condition, plus a Sopa entry command only for Sopa."""
+    visible = {k: v for k, v in item["case"].items() if k not in HIDDEN_FROM_SUBJECT}
+    body = SUBJECT_PREAMBLE + "".join(
+        f"\n{render_fields(f)}\n" for f in (item["shared"], visible) if f
+    )
+    return f"/sopa:{entry_skill(item)}\n{body}" if condition == "sopa" else body
+
+
+def _count_text(check, response):
+    """The text a check counts, or None when its delimiters are not found exactly once in order."""
+    scope = check.get("scope", "whole")
+    if scope == "whole":
+        return response
+    if scope != "between":
+        raise ValueError("Unknown counting scope")
+    start, end = check["start"], check["end"]
+    if (
+        response.count(start) != 1
+        or response.count(end) != 1
+        or response.index(start) >= response.index(end)
+    ):
+        return None
+    return response.split(start, 1)[1].split(end, 1)[0]
+
+
+def count_checks(item, response):
+    """Deterministic length readings (pass / fail / unverified) for a case's declared caps."""
+    readings = []
+    for check in item["case"].get("count_checks", []):
+        unit = check.get("unit", "words")
+        if unit not in _UNITS:
+            raise ValueError("Unknown counting unit")
+        text = _count_text(check, response)
+        count = None if text is None else _UNITS[unit](text)
+        status = (
+            "unverified"
+            if count is None
+            else "pass"
+            if count <= check["max"]
+            else "fail"
+        )
+        readings.append({
+            "check": check,
+            "status": status,
+            "count": count,
+            "over_by": None if count is None else max(0, count - check["max"]),
+        })
+    return readings
