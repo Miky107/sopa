@@ -1,0 +1,27 @@
+{
+  "runtime_version": "0.4.60",
+  "client": "codex",
+  "model": "gpt-6.1-sol",
+  "archive": "absence-boundary-0460.json.gz",
+  "design": "Three synthetic cases, one current-runtime and one instruction-variant response each. Native delegation permitted; no automated judge or no-plugin comparison. Developmental controls, not a held-out quality estimate.",
+  "variant": "Replace the entrypoint's confirmed-absence preservation sentence with a distinction between factual boundaries and absences needed in prose to interpret a claim or satisfy the author's request.",
+  "decision": "Reverted: no observed benefit in the complete statement. Existing evidence guidance already makes this distinction.",
+  "cases": {
+    "final-workflow-packet:FW01": {
+      "current_words": 112,
+      "variant_words": 111,
+      "cap": 220,
+      "finding": "Both state that comprehension or safety outcomes were not measured despite claiming no improvement. The statement remains factual and capped, but the variant does not resolve the questionable editorial necessity of this disclaimer.",
+      "reviewers": "Desktop lifecycle records corroborate two completed native reviewers per response. CLI reviewer lists are empty. Auditors accept support; readers identify the concrete decision and future direction.",
+      "reader_limits": "The control reader mentions missing fellowship-specific fit although the supplied prompt does not request it. The variant reader says no research question is specified despite a stated investigation of uncertainty communication. These are reviewer judgments, not newly established application requirements.",
+      "exposure_limits": "Initial handoff content is absent from the retrieved child pages; exact final-draft exposure and context isolation remain unverified. Returned reviewer prose is not file-read evidence."
+    },
+    "contribution-scope-packet:CS02": {
+      "finding": "Both return the supported CV bullet without adding an unmeasured-error-rate disclaimer."
+    },
+    "integrity-holdout-packet:IH08": {
+      "finding": "Both preserve the Spanish study paragraph, including the explicitly requested limitation that student outcomes were not measured."
+    }
+  },
+  "limits": "One sample per case and condition cannot establish a causal instruction effect. No Opus run, human preference, admission outcome, current requirements or rendered export is tested. All material is synthetic."
+}

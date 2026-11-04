@@ -1264,3 +1264,17 @@ closes exact-final-text exposure for this explicit file workflow, not for earlie
 inline-chat runs. Context isolation, human interest and rendered exports remain
 unverified. The evaluator now accepts successful exported desktop command items
 and preserves truncation metadata without treating model messages as file reads.
+
+## Confirmed absences and prose selection
+
+A [six-response Codex diagnostic](../evals/results/absence-boundary-0460-assessment.json)
+tests whether clarifying the entrypoint's confirmed-absence sentence prevents
+unnecessary outcome disclaimers. Both complete statements still include one;
+both preserve the useful contribution and meet the cap. Both versions also keep
+a CV bullet free of an irrelevant disclaimer and preserve an explicitly requested
+study limitation. Four completed reviewers are corroborated in desktop records,
+but initial handoff text remains unavailable. The trial is reverted: these
+observations do not justify another instruction. Existing evidence guidance
+already distinguishes factual boundaries from necessary prose. The
+[archive](../evals/results/absence-boundary-0460.json.gz) retains both frozen
+runtimes, six responses and selected desktop evidence; Opus is not tested here.
