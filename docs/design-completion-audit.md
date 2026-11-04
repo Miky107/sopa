@@ -88,6 +88,17 @@ and contains 158 words, below 190. Its author-supplied enjoyment was preserved.
 This supports the specific repair without proving dependable reference loading,
 uniform prose quality or causal improvement from one instruction change.
 
+A [reverted entry-point experiment](../evals/results/core-evidence-selection-reverted.json)
+added a short evidence-selection rule to both skills, then tested four native
+Claude responses without delegation. It did not reliably remove unnecessary
+cautions or unsupported personal causation, so the extra instructions were
+removed rather than accumulated. The runtime remains 0.4.38. Counts also found
+a 120-word summary under a 115-word cap and a 77-word review under a 70-word cap.
+The 45-word explanation met its own limit. The harness now supports a final-field
+`after` selector and explicit inferential-history case caps; alternate output
+boundaries remain unverified rather than guessed. This improves detection, not
+the model's adherence to caps. These failures remain unresolved behavior.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

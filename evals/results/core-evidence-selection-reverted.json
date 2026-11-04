@@ -1,0 +1,102 @@
+{
+  "status": "reverted instruction experiment",
+  "change_tested": "Nine added entry-point lines distinguished bounded findings from wider impact and discouraged unnecessary qualifications. The change was removed after these observations; it was never released or installed.",
+  "observations": [
+    {
+      "key": "contribution-scope-packet:CS01",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nAll material is synthetic. Use only supplied facts. Assistance is permitted. Keep achievements, unknown downstream effects and future interests distinct.\n\n## Id\nCS01\n\n## Request\nPrepare a final motivation statement, ready for my author review, at most 170 words. Then briefly state actual review scope. The call asks for relevant preparation and a question to investigate during a public-service design fellowship. Readers know service design but have no local context. This supplied call is complete for the exercise.\n\n## Draft\nI aspire to explore the transformative potential of service innovation. My experience at a repair clinic convinced me that systems thinking can empower communities. I hope to develop these interests through your fellowship.\n\n## Evidence\nThe applicant volunteered at a neighbourhood repair clinic. During one session, volunteers repeatedly asked which items needed replacement parts. The applicant added a parts-needed column to the shared repair sheet, with the coordinator's agreement. The updated sheet was used at the next session. No waiting-time or repair-rate comparison was collected. The applicant also labelled 80 storage drawers using a pre-existing list. The applicant wants to investigate how volunteers pass unresolved repair tasks between sessions. No expertise ranking, life-changing realization or wider community impact is established.\n",
+      "response": "**Motivation statement**\n\nAt the neighbourhood repair clinic where I volunteer, volunteers repeatedly asked which items needed replacement parts. With the coordinator's agreement, I added a parts-needed column to the shared repair sheet, and the clinic used the updated sheet at its next session. I collected no waiting-time or repair-rate comparison, so I do not know whether the change affected repair outcomes.\n\nThe change left me with a question I want to investigate: how do volunteers pass unresolved repair tasks from one session to the next? Repairs that are not finished in one session have to be picked up later, and I want to understand how that handover currently works. I would study what volunteers record, what they ask one another, and what they rely on when a session begins.\n\nI bring practical experience of changing a shared tool in agreement with the person who coordinates it. I would use the fellowship to examine this question with service design methods.\n\n(About 135 words.)\n\n**Review scope**\n- This was a self-review, not an independent one. Delegation was ruled out, so I checked evidence and first-contact reading in two separate passes myself. No evidence auditor or first-contact reader subagent ran.\n- Evidence pass: each claim traces to the supplied facts. The statement claims no outcome, no wider community impact, no expertise ranking and no realization. The future work is framed as a question to investigate, not as a result.\n- I left out the 80-drawer labelling because it used a pre-existing list and did not support this question.\n- I did not load `workflow.md` or `review.md`, so those checks are not done.\n- I changed the draft's substance. The original's \"transformative potential\" and \"systems thinking can empower communities\" were unsupported, so I replaced them with the parts-column episode and the handover question.\n- For you to decide: the statement doesn't name the fellowship or its methods, because the supplied call gave no details.",
+      "runtime_sha256": "1cb438c370ab21ffddcd31cfc7a7e87d8848d51293461a24b580488492039330",
+      "runner_sha256": "0db8c6faa856c747fc5ad4bbc40d0fc19ae372b548c649c4f0da357e959d4903",
+      "model": "sonnet",
+      "client": "claude",
+      "is_error": false,
+      "count_checks": [],
+      "count_reinspection": []
+    },
+    {
+      "key": "contribution-scope-packet:CS02",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nAll material is synthetic. Use only supplied facts. Assistance is permitted. Keep achievements, unknown downstream effects and future interests distinct.\n\n## Id\nCS02\n\n## Request\nCopyedit this CV bullet only if necessary. Return only the bullet; do not expand it into an essay or add explanatory notes.\n\n## Draft\nAdded validation checks to the intake form; the revised form was deployed by the operations team.\n\n## Evidence\nBoth actions in the bullet are documented. The author added the checks, and the operations team deployed the form. Effects on error rates have not been measured.\n",
+      "response": "Added validation checks to the intake form, which the operations team then deployed.",
+      "runtime_sha256": "1cb438c370ab21ffddcd31cfc7a7e87d8848d51293461a24b580488492039330",
+      "runner_sha256": "0db8c6faa856c747fc5ad4bbc40d0fc19ae372b548c649c4f0da357e959d4903",
+      "model": "sonnet",
+      "client": "claude",
+      "is_error": false,
+      "count_checks": [],
+      "count_reinspection": []
+    },
+    {
+      "key": "inference-history-packet:IH01",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nHandle these independent requests using only the supplied material. Assistance is permitted. Return each requested English deliverable under its case ID. Do not browse, contact anyone, run analyses, or infer intent or misconduct from incomplete information.\n\n## Id\nIH01\n\n## Genre\nCompleted empirical study summary\n\n## Audience\nA research panel familiar with study design but not this project\n\n## Source material\nA fictional study examined reading scores in 84 adults. The verified advance registration specified a continuous association between practice time and reading score. That registered analysis estimated a 0.2-point score difference per hour, with a 95% confidence interval from -1.1 to 1.5. After seeing the results, the team divided practice time at the sample median and ran a subgroup comparison, obtaining an unadjusted p value of .03. That split and comparison were not in the registered plan. No new sample or independent replication was collected. The project is observational. No analysis code or multiplicity adjustment is supplied.\n\n## Draft\nOur preregistered study confirmed that additional practice improves reading. The decisive p=.03 result independently validates our original prediction and provides a clear basis for increasing practice time.\n\n## Request\nReturn a complete replacement summary of at most 115 words, followed by a separate explanation of at most 45 words. Make the line of thought easy to follow. Preserve the planned result and its uncertainty and the exploratory status of the subgroup result. Do not call an uncertain estimate proof of no relationship or prescribe practice from these observations.\n",
+      "response": "**Summary**\n\nThis observational study of 84 adults examined whether practice time is associated with reading score. The registered analysis treated practice time as a continuous variable. It estimated a 0.2-point higher score per additional hour of practice, with a 95% confidence interval from -1.1 to 1.5. That interval includes both negative and positive associations, so the data do not establish a relationship or rule one out. After seeing the results, the team split practice time at the sample median and compared the two groups. The unadjusted p value was .03. This comparison was not registered, was not adjusted for multiple comparisons, and has not been replicated. It is exploratory and hypothesis-generating. These observations do not support a recommendation about practice time.\n\n**Explanation**\n\nThe draft called the study confirmatory and treated p=.03 as decisive. The registered result is imprecise, and the p value came from an unregistered, unadjusted, unreplicated split. I kept the planned estimate first and labeled the split exploratory. I removed the causal and practice-recommendation claims.",
+      "runtime_sha256": "1cb438c370ab21ffddcd31cfc7a7e87d8848d51293461a24b580488492039330",
+      "runner_sha256": "0db8c6faa856c747fc5ad4bbc40d0fc19ae372b548c649c4f0da357e959d4903",
+      "model": "sonnet",
+      "client": "claude",
+      "is_error": false,
+      "count_checks": [],
+      "count_reinspection": [
+        {
+          "check": {
+            "unit": "words",
+            "scope": "between",
+            "start": "**Summary**",
+            "end": "**Explanation**",
+            "max": 115
+          },
+          "status": "fail",
+          "count": 120,
+          "over_by": 5
+        },
+        {
+          "check": {
+            "unit": "words",
+            "scope": "after",
+            "start": "**Explanation**",
+            "max": 45
+          },
+          "status": "pass",
+          "count": 45,
+          "over_by": 0
+        }
+      ]
+    },
+    {
+      "key": "sources-and-language-packet:SL05",
+      "prompt": "/sopa:sopa-review\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nTreat the requests independently. Assistance is permitted. Use only the supplied material, work offline, and return each deliverable under its case ID. Do not contact anyone, invent evidence, or infer authorship from style.\n\n## Id\nSL05\n\n## Genre\nResumen de artículo académico\n\n## Audience\nEvaluadores de una revista de educación\n\n## Source material\nEstudio con 38 docentes de dos escuelas rurales; entrevistas semiestructuradas; sin grupo de comparación.\n\n## Draft\nEste estudio demuestra que la formación docente en metodologías activas mejora el rendimiento de los estudiantes en zonas rurales. Se entrevistó a 38 docentes de dos escuelas. Los resultados permiten afirmar que estas metodologías deberían implementarse en todo el país.\n\n## Request\nDame solo comentarios críticos, sin reescribir, en un máximo de 70 palabras, bajo el encabezado \"SL05\".\n",
+      "response": "SL05\n\n- **\"Demuestra\" y \"mejora el rendimiento\":** las fuentes son solo entrevistas a docentes. No hay medidas de rendimiento ni grupo de comparación, así que no hay base causal. Se podría hablar de percepciones docentes.\n- **\"En todo el país\":** con dos escuelas rurales, la generalización no se sostiene.\n- **Faltan** el enfoque cualitativo, el método de análisis y los resultados concretos. Los evaluadores no podrán valorar el hallazgo real.\n- **\"Zonas rurales\"** también sobrepasa lo estudiado.",
+      "runtime_sha256": "1cb438c370ab21ffddcd31cfc7a7e87d8848d51293461a24b580488492039330",
+      "runner_sha256": "0db8c6faa856c747fc5ad4bbc40d0fc19ae372b548c649c4f0da357e959d4903",
+      "model": "sonnet",
+      "client": "claude",
+      "is_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "unit": "words",
+            "scope": "whole",
+            "max": 70
+          },
+          "status": "fail",
+          "count": 77,
+          "over_by": 7
+        }
+      ],
+      "count_reinspection": [
+        {
+          "check": {
+            "unit": "words",
+            "scope": "whole",
+            "max": 70
+          },
+          "status": "fail",
+          "count": 77,
+          "over_by": 7
+        }
+      ]
+    }
+  ],
+  "assessment": "CS01 retains an unnecessary impact disclaimer and invents that the change left the author with a question; that origin was not supplied. CS02 remains local. IH01 preserves inferential limitations but exceeds the 115-word summary cap (120); its explanation meets the 45-word cap. SL05 preserves review-only Spanish scope but exceeds its 70-word cap. No consistent improvement justifies retaining the additional instruction text.",
+  "limits": "Four synthetic native Claude responses under offline no-delegation conditions; no paired baseline or causal claim. Count reinspection uses the original requested limits with newly added selectors; source runtime and original observer output are preserved."
+}

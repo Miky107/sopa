@@ -61,6 +61,18 @@ class PromptTests(unittest.TestCase):
 
 
 class CountCheckTests(unittest.TestCase):
+    def test_final_field_counts_all_trailing_text_and_rejects_ambiguous_boundaries(self):
+        case = item("Return summary and explanation.", count_checks=[
+            {"max": 3, "unit": "words", "scope": "after", "start": "**Explanation**"}])
+        def reading(text):
+            return evals_cases.count_checks(case, text)[0]
+        self.assertEqual(reading("**Explanation** One two three.")["status"], "pass")
+        self.assertEqual(reading("**Explanation** One two three. Extra note.")["status"], "fail")
+        for text in ("No heading", "**Explanation** One **Explanation** Two"):
+            self.assertEqual(reading(text)["status"], "unverified")
+        case["case"]["count_checks"][0]["start"] = ""
+        self.assertEqual(reading("Some text")["status"], "unverified")
+
     def test_scopes_and_units_are_checked_separately(self):
         case = item("Edit.", count_checks=[
             {"max": 3, "unit": "words"},

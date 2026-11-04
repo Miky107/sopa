@@ -86,7 +86,10 @@ Authored `count_checks` can bound the whole output or one uniquely delimited
 field. Word counts use whitespace-separated tokens; character counts use Unicode
 code points, including whitespace. Whole-output counts include headings. Missing,
 reversed, or duplicated delimiters yield **unverified**, not pass. Delimiters are
-excluded from a between-field count. These conventions may differ from a venue's
+excluded from a between-field count. The `after` scope counts everything after
+one unique opening delimiter through the end of the response, including any
+trailing notes. It does not guess a boundary when a heading is absent. These
+conventions may differ from a venue's
 counting rules. Most historical fixtures lack structured count metadata; a model
 judge's cap estimate is not a deterministic count. Never apply an explanation-only
 cap to an uncapped passage. Deterministic counts do not assess editorial quality.

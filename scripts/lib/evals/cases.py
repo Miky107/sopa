@@ -141,6 +141,9 @@ def _count_text(check, response):
     scope = check.get("scope", "whole")
     if scope == "whole":
         return response
+    if scope == "after":
+        start = check["start"]
+        return response.split(start, 1)[1] if start and response.count(start) == 1 else None
     if scope != "between":
         raise ValueError("Unknown counting scope")
     start, end = check["start"], check["end"]

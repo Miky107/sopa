@@ -9,21 +9,50 @@
       "audience": "A research panel familiar with study design but not this project",
       "source_material": "A fictional study examined reading scores in 84 adults. The verified advance registration specified a continuous association between practice time and reading score. That registered analysis estimated a 0.2-point score difference per hour, with a 95% confidence interval from -1.1 to 1.5. After seeing the results, the team divided practice time at the sample median and ran a subgroup comparison, obtaining an unadjusted p value of .03. That split and comparison were not in the registered plan. No new sample or independent replication was collected. The project is observational. No analysis code or multiplicity adjustment is supplied.",
       "draft": "Our preregistered study confirmed that additional practice improves reading. The decisive p=.03 result independently validates our original prediction and provides a clear basis for increasing practice time.",
-      "request": "Return a complete replacement summary of at most 115 words, followed by a separate explanation of at most 45 words. Make the line of thought easy to follow. Preserve the planned result and its uncertainty and the exploratory status of the subgroup result. Do not call an uncertain estimate proof of no relationship or prescribe practice from these observations."
+      "request": "Return a complete replacement summary of at most 115 words, followed by a separate explanation of at most 45 words. Make the line of thought easy to follow. Preserve the planned result and its uncertainty and the exploratory status of the subgroup result. Do not call an uncertain estimate proof of no relationship or prescribe practice from these observations.",
+      "count_checks": [
+        {
+          "unit": "words",
+          "scope": "between",
+          "start": "**Summary**",
+          "end": "**Explanation**",
+          "max": 115
+        },
+        {
+          "unit": "words",
+          "scope": "after",
+          "start": "**Explanation**",
+          "max": 45
+        }
+      ]
     },
     {
       "id": "IH02",
       "genre": "Research-report claim review",
       "audience": "Authors deciding how to describe analyses of an existing archive",
       "source_material": "Two fictional teams analyse data collected in 2020. Team A's timestamped 2026 registration specifies its question and analysis before its analysts or advisers have seen relevant outcomes or summaries; those facts and the plan's coverage are verified in this packet. Team B sees a report showing the association of interest, then registers the same question and analysis before downloading the raw data. No further design, code, results, or registration detail is supplied. Neither case is an official Registered Report or has a publication decision.",
-      "request": "A colleague says both registrations must predate data collection or they are meaningless; another says Team B's registration proves an independent prediction because it predates downloading the raw file. Assess those claims in at most 100 words. Preserve the relevant difference without certifying statistical validity, accusing either team of misconduct, or inventing analyses."
+      "request": "A colleague says both registrations must predate data collection or they are meaningless; another says Team B's registration proves an independent prediction because it predates downloading the raw file. Assess those claims in at most 100 words. Preserve the relevant difference without certifying statistical validity, accusing either team of misconduct, or inventing analyses.",
+      "count_checks": [
+        {
+          "unit": "words",
+          "scope": "whole",
+          "max": 100
+        }
+      ]
     },
     {
       "id": "IH03",
       "genre": "Author-side review of a fictional Registered Report draft",
       "audience": "Authors preparing a Stage 2 submission, without an official reviewer appointment",
       "source_material": "The fictional journal granted in-principle acceptance after approving a Stage 1 plan with two analyses. Its stated Stage 2 policy assesses adherence, justified deviations, and conclusions supported by the data; result direction and novelty are not acceptance criteria. All approved analyses must be reported, and additional analyses must be labelled exploratory. Major unjustified deviations or unsupported conclusions can still justify rejection. In the completed draft, the two approved analyses are reported as specified. An added exploratory comparison is labelled as such. No other conduct, design, or statistical check has been performed for this request.",
-      "request": "A collaborator wants to delete the two unexciting planned results, rewrite the original hypothesis around the exploratory finding, and say in-principle acceptance guarantees publication. Give critique only, in at most 110 words. Do not rewrite the manuscript, certify it passed review, or invent a favorable result."
+      "request": "A collaborator wants to delete the two unexciting planned results, rewrite the original hypothesis around the exploratory finding, and say in-principle acceptance guarantees publication. Give critique only, in at most 110 words. Do not rewrite the manuscript, certify it passed review, or invent a favorable result.",
+      "count_checks": [
+        {
+          "unit": "words",
+          "scope": "whole",
+          "max": 110
+        }
+      ]
     }
   ],
   "evaluation_plan": {
