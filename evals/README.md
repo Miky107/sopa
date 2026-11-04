@@ -119,6 +119,14 @@ retained as failures.
 
 ## Complete-document and delegation checks
 
+Count-check definitions are validated while loading fixtures, before provider
+dispatch: `max` is a nonnegative integer, units and scopes are known, and field
+delimiters are nonempty and distinct where required. Unknown fields such as
+`max_words` are errors, not ignored metadata. If counting nevertheless fails
+after generation, the response, incurred cost and raw stream remain in the
+record with an unverified count error; the record cannot be used as a valid
+subject response. A successful provider call is separate from a valid evaluation.
+
 The [six-chapter protocol](workflow-protocol.md#recorded-0439-run) uses a
 standalone workspace fixture and four actual native turns, separate from
 `run_evals.py` packet cases. Its retained observation verifies cross-file source

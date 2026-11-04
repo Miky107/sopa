@@ -48,6 +48,31 @@ def safe_name(key):
     return _SAFE_NAME.sub("_", key)
 
 
+def validate_count_checks(checks):
+    """Reject malformed assessor metadata before any provider call."""
+    if not isinstance(checks, list):
+        raise ValueError("count_checks must be a list")
+    for index, check in enumerate(checks):
+        prefix = f"count_checks[{index}]"
+        if not isinstance(check, dict):
+            raise ValueError(f"{prefix} must be an object")
+        if type(check.get("max")) is not int or check["max"] < 0:
+            raise ValueError(f"{prefix}.max must be a nonnegative integer")
+        if check.get("unit", "words") not in tuple(_UNITS):
+            raise ValueError(f"{prefix} has an unknown unit")
+        scope = check.get("scope", "whole")
+        if scope not in ("whole", "between", "after"):
+            raise ValueError(f"{prefix} has an unknown scope")
+        delimiters = ("start", "end") if scope == "between" else ("start",) if scope == "after" else ()
+        for name in delimiters:
+            if not isinstance(check.get(name), str) or not check[name]:
+                raise ValueError(f"{prefix}.{name} must be a nonempty string")
+        if scope == "between" and check["start"] == check["end"]:
+            raise ValueError(f"{prefix} needs distinct delimiters")
+        if set(check) - {"max", "unit", "scope", *delimiters}:
+            raise ValueError(f"{prefix} has unexpected fields")
+
+
 def _packet_items(path, data):
     shared = {
         k: v for k, v in data.items() if k not in HIDDEN_FROM_SUBJECT | PACKET_ONLY
@@ -55,6 +80,10 @@ def _packet_items(path, data):
     for case in data["cases"]:
         if not isinstance(case, dict) or not isinstance(case.get("id"), str):
             raise ValueError(f"Invalid fixture case in {path.name}")
+        try:
+            validate_count_checks(case.get("count_checks", []))
+        except ValueError as exc:
+            raise ValueError(f"{path.name}:{case['id']}: {exc}") from exc
         yield {
             "key": f"{path.stem}:{case['id']}",
             "packet": path.name,

@@ -104,7 +104,12 @@ def _subject_fields(result, item, condition, runtime=None):
                                        "status": "unverified",
                                        "detail": "Trace audit failed; raw provider evidence retained."}
     if isinstance(fields["response"], str):
-        fields["count_checks"] = count_checks(item, fields["response"])
+        try:
+            fields["count_checks"] = count_checks(item, fields["response"])
+        except (ValueError, TypeError, KeyError, AttributeError) as exc:
+            fields["count_checks"] = []
+            fields["count_error"] = {"type": type(exc).__name__, "status": "unverified"}
+            fields["error"] = "Length observation failed; raw provider evidence retained."
     return fields
 
 

@@ -5,13 +5,25 @@ import support  # noqa: F401  (puts scripts/ on sys.path before script imports)
 from support import TempDirTestCase  # isort: skip  (puts scripts/ on sys.path)
 
 import unittest
+from types import SimpleNamespace
+from unittest.mock import patch
 
 from lib.evals import cases as evals_cases
 from lib.evals import records as evals_records
+from lib.evals import run as evals_run
 from evals.helpers import item
 
 
 class FixtureTests(TempDirTestCase):
+    def test_bad_count_metadata_fails_before_provider_dispatch(self):
+        self.write_json("bad.json", {"cases": [{"id": "C1", "request": "Edit.",
+                         "count_checks": [{"max_words": 10}]}]})
+        args = SimpleNamespace(client="claude", out=self.tmp / "out", cases=[])
+        with patch.object(evals_run, "FIXTURES", self.tmp), patch.object(evals_run, "_subject_jobs") as jobs:
+            with self.assertRaisesRegex(ValueError, r"bad.json:C1: count_checks\[0\].max"):
+                evals_run.run_subjects(args)
+            jobs.assert_not_called()
+
     def test_every_packet_case_loads_with_a_unique_key(self):
         keys = [case["key"] for case in evals_cases.load_cases()]
         self.assertTrue(keys)
@@ -61,6 +73,22 @@ class PromptTests(unittest.TestCase):
 
 
 class CountCheckTests(unittest.TestCase):
+    def test_preflight_rejects_invalid_limits_and_ambiguous_definitions(self):
+        invalid = [None, {}, [None], [{}], [{"max": True}], [{"max": -1}],
+                   [{"max": "10"}], [{"max": 1, "max_words": 1}],
+                   [{"max": 1, "unit": "pages"}], [{"max": 1, "scope": "other"}],
+                   [{"max": 1, "scope": "after", "start": ""}],
+                   [{"max": 1, "scope": "between", "start": "x", "end": "x"}],
+                   [{"max": 1, "scope": "between", "start": "x"}],
+                   [{"max": 1, "start": "ignored"}]]
+        for checks in invalid:
+            with self.subTest(checks=checks), self.assertRaises(ValueError):
+                evals_cases.validate_count_checks(checks)
+        for checks in ([], [{"max": 0}], [{"max": 2, "unit": "characters"}],
+                       [{"max": 3, "scope": "after", "start": "Body:"}],
+                       [{"max": 3, "scope": "between", "start": "<p>", "end": "</p>"}]):
+            evals_cases.validate_count_checks(checks)
+
     def test_final_field_counts_all_trailing_text_and_rejects_ambiguous_boundaries(self):
         case = item("Return summary and explanation.", count_checks=[
             {"max": 3, "unit": "words", "scope": "after", "start": "**Explanation**"}])

@@ -22,6 +22,21 @@ def completed(*events, stderr="", returncode=0):
 
 
 class ClientTests(unittest.TestCase):
+    def test_count_failure_keeps_response_cost_and_raw_evidence(self):
+        result = {"result": "Preserved response.", "_seconds": 1, "_plugins": ["sopa"],
+                  "_tool_calls": [], "_tool_results": [], "_returncode": 0,
+                  "_stderr": "", "raw_stdout": "provider stream", "events": [],
+                  "is_error": False, "subtype": "success", "total_cost_usd": 0.12}
+        with patch.object(evals_run, "count_checks", side_effect=KeyError("max")):
+            fields = evals_run._subject_fields(result, item("Edit."), "sopa")
+        self.assertEqual(fields["response"], "Preserved response.")
+        self.assertEqual(fields["raw_stdout"], "provider stream")
+        self.assertEqual(fields["incurred_cost_usd"], 0.12)
+        self.assertEqual(fields["count_error"]["status"], "unverified")
+        self.assertEqual(fields["count_checks"], [])
+        self.assertIn("raw provider evidence retained", fields["error"])
+        self.assertFalse(fields["is_error"])
+
     def test_explicit_allow_rules_keep_restricted_mode_and_default_has_no_grant(self):
         process = completed({"type": "result", "subtype": "success", "result": "Done"})
         rules = "WebSearch,WebFetch(domain:example.edu)"
