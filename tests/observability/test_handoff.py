@@ -66,6 +66,41 @@ class HelperTests(TempDirTestCase):
             with self.subTest(limits=limits), self.assertRaises(ValueError):
                 handoff.measure_limits(limits, "text")
 
+    def test_ambiguous_or_overlapping_field_boundaries_keep_handoff_pending(self):
+        record = self.record()
+        record_path = self.tmp / "handoff.json"
+        source = self.tmp / "draft.md"
+        cases = [
+            ("ABC", "between", "AB", "BC"),
+            ("ababaXEND", "between", "aba", "END"),
+            ("STARTXababa", "between", "START", "aba"),
+            ("ababaX", "after", "aba", None),
+        ]
+        for text, scope, start, end in cases:
+            with self.subTest(text=text, scope=scope):
+                source.write_text(text, encoding="utf-8")
+                digest = hashlib.sha256(source.read_bytes()).hexdigest()
+                record["draft"]["sha256"] = digest
+                for check in record["checks"].values():
+                    check["sha256"] = digest
+                record["length_limits"] = [{"unit": "words", "max": 100,
+                                            "scope": scope, "start": start,
+                                            **({"end": end} if end else {})}]
+                record_path.write_text(json.dumps(record))
+                report = handoff.inspect_record(record_path)
+                self.assertEqual(report["status"], "pending")
+                self.assertEqual(report["length_checks"][0]["status"], "unverified")
+                self.assertIsNone(report["length_checks"][0]["count"])
+
+    def test_adjacent_boundaries_select_an_empty_field_without_losing_whitespace(self):
+        limit = {"unit": "characters", "max": 0, "scope": "between",
+                 "start": "<body>", "end": "</body>"}
+        self.assertEqual(handoff.measure_limits([limit], "<body></body>")[0]["count"], 0)
+        self.assertEqual(handoff.measure_limits([limit], "<body></body>")[0]["status"], "pass")
+        reading = handoff.measure_limits([limit], "<body> </body>")[0]
+        self.assertEqual(reading["count"], 1)
+        self.assertEqual(reading["status"], "fail")
+
     def test_mandatory_independence_requires_delegated_mode_and_identifier(self):
         record = self.record()
         record["independent_required"] = ["audience"]

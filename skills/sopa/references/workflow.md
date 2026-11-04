@@ -107,7 +107,9 @@ use the measured counts, not the model's estimate. For a whole 200-word draft:
 For separate fields in the same source, add `scope: "between"`, `start` and
 `end` containing exact, unique existing delimiters. `scope: "after"` counts
 everything after one unique `start`, including trailing notes. Missing,
-duplicated or reversed boundaries stay unverified and keep the handoff pending.
+duplicated (including overlapping occurrences), reversed or overlapping
+boundaries stay unverified and keep the handoff pending. Adjacent delimiters
+select an empty field; characters between delimiters include whitespace.
 Whole-source counts include headings; field delimiters themselves are excluded.
 Words are whitespace-separated tokens; `unit: "characters"` counts Unicode
 code points including whitespace. Use the venue's counting rules when different;

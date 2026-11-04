@@ -20,6 +20,13 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+The [handoff boundary check](../evals/results/handoff-boundaries-development.json)
+exposed four false-ready cases caused by overlapping or ambiguously repeated
+field delimiters. Version 0.4.44 keeps all four pending while preserving empty
+fields and character-count whitespace. CLI before/after evidence and regression
+tests verify the fix. This strengthens an invoked helper; it does not establish
+that every writing session uses it or declares the correct venue limits.
+
 A [reader-calibration experiment](../evals/results/reader-calibration-reverted.json.gz)
 compares the same excerpt under preparation and replication criteria. The
 unchanged reader treats metrics as optional for the first and necessary for the

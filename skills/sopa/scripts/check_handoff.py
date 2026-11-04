@@ -31,13 +31,15 @@ def measure_limits(limits, text):
                 raise ValueError("A field limit needs a nonempty start delimiter")
             if scope == "between" and (not isinstance(end, str) or not end):
                 raise ValueError("A between-field limit needs a nonempty end delimiter")
-            if text.count(start) != 1 or (scope == "between" and (
-                    text.count(end) != 1 or text.index(start) >= text.index(end))):
+            start_at = text.find(start)
+            content_at = start_at + len(start)
+            end_at = text.find(end) if scope == "between" else len(text)
+            if (start_at < 0 or text.find(start, start_at + 1) != -1
+                    or (scope == "between" and (
+                        end_at < content_at or text.find(end, end_at + 1) != -1))):
                 selected = None
             else:
-                selected = text.split(start, 1)[1]
-                if scope == "between":
-                    selected = selected.split(end, 1)[0]
+                selected = text[content_at:end_at]
         count = None if selected is None else len(selected.split()) if unit == "words" else len(selected)
         readings.append({"limit": limit, "count": count,
                          "status": "unverified" if count is None else

@@ -1610,3 +1610,19 @@ controls pass exactly at the limit. Both variants are reverted, with their exact
 instructions preserved. Production runtime and the installed version stay at
 0.4.43. These direct-role experiments neither verify coordinator handoffs nor
 resolve earlier full-flow calibration and support failures.
+
+## 0.4.44 unambiguous handoff fields (4 November 2026)
+
+The length helper previously accepted overlapping delimiters and missed repeated
+delimiter occurrences that overlap each other: Python's `str.count` counts only
+non-overlapping matches. It could mark an ambiguously selected field as passing
+and the handoff as ready. Selection now requires one occurrence of each marker
+and an end marker beginning at or after the complete start marker.
+
+The [before/after CLI record](../evals/results/handoff-boundaries-development.json)
+contains four invalid field cases and two controls. All four previously exited
+zero with ready status; all now exit one with pending status and an unverified
+count. Adjacent markers still select an empty field, and a space still counts
+against a character cap. Two regression tests bring the suite to 113 passing
+tests. The synthetic passed-review declarations isolate mechanical consistency;
+this is not evidence of prose quality, real reviews or automatic helper use.

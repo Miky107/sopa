@@ -1,0 +1,373 @@
+{
+  "date": "2026-11-04",
+  "controller": "import hashlib,json,subprocess,sys\nfrom pathlib import Path\nrepo=Path.cwd();root=Path('/tmp/sopa-boundary-0444');root.mkdir(exist_ok=False)\nold=root/'previous.py';old.write_bytes(subprocess.check_output(['git','show','b31aa29:skills/sopa/scripts/check_handoff.py']))\ncurrent=repo/'skills/sopa/scripts/check_handoff.py'\ncases=[('crossing','ABC','between','AB','BC',100),('repeated-start','ababaXEND','between','aba','END',100),('repeated-end','STARTXababa','between','START','aba',100),('repeated-after','ababaX','after','aba',None,100),('empty','<body></body>','between','<body>','</body>',0),('space','<body> </body>','between','<body>','</body>',0)]\nresults=[]\nfor name,text,scope,start,end,cap in cases:\n folder=root/name;folder.mkdir();draft=folder/'draft.md';draft.write_text(text);digest=hashlib.sha256(draft.read_bytes()).hexdigest()\n record={'draft':{'path':'draft.md','sha256':digest},'checks':{n:{'status':'passed','sha256':digest,**({'mode':'self'} if n in ['audience','evidence'] else {})} for n in ['purpose','audience','evidence','meaning','requirements']},'independent_required':[],'blockers':[],'length_limits':[{'unit':'characters','max':cap,'scope':scope,'start':start,**({'end':end} if end else {})}]}\n path=folder/'handoff.json';path.write_text(json.dumps(record));runs=[]\n for variant,script in [('0.4.43',old),('development',current)]:\n  p=subprocess.run([sys.executable,str(script),str(path)],capture_output=True,text=True);runs.append({'variant':variant,'script_sha256':hashlib.sha256(script.read_bytes()).hexdigest(),'returncode':p.returncode,'stdout':p.stdout,'stderr':p.stderr})\n results.append({'case':name,'text':text,'record':record,'runs':runs})\nreport={'date':'2026-11-04','controller':Path(__file__).read_text(),'baseline_ref':'b31aa29','results':results,'limits':'Synthetic passed-review declarations isolate boundary/count consistency. No prose quality or real reviewer execution is certified.'}\n(repo/'evals/results/handoff-boundaries-development.json').write_text(json.dumps(report,indent=2)+'\\n')\nfor r in results:print(r['case'],[(x['variant'],x['returncode'],json.loads(x['stdout'])['status']) for x in r['runs']])\n",
+  "baseline_ref": "b31aa29",
+  "results": [
+    {
+      "case": "crossing",
+      "text": "ABC",
+      "record": {
+        "draft": {
+          "path": "draft.md",
+          "sha256": "b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78"
+        },
+        "checks": {
+          "purpose": {
+            "status": "passed",
+            "sha256": "b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78"
+          },
+          "audience": {
+            "status": "passed",
+            "sha256": "b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78",
+            "mode": "self"
+          },
+          "evidence": {
+            "status": "passed",
+            "sha256": "b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78",
+            "mode": "self"
+          },
+          "meaning": {
+            "status": "passed",
+            "sha256": "b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78"
+          },
+          "requirements": {
+            "status": "passed",
+            "sha256": "b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78"
+          }
+        },
+        "independent_required": [],
+        "blockers": [],
+        "length_limits": [
+          {
+            "unit": "characters",
+            "max": 100,
+            "scope": "between",
+            "start": "AB",
+            "end": "BC"
+          }
+        ]
+      },
+      "runs": [
+        {
+          "variant": "0.4.43",
+          "script_sha256": "652575688283152eb3e9d144dab5126e9512b5583c19d19f6a1b48c14fcfed47",
+          "returncode": 0,
+          "stdout": "{\n  \"status\": \"ready_for_author_review\",\n  \"issues\": [],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 100,\n        \"scope\": \"between\",\n        \"start\": \"AB\",\n        \"end\": \"BC\"\n      },\n      \"count\": 1,\n      \"status\": \"pass\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "variant": "development",
+          "script_sha256": "b7c59a085ee01a53d8f9675f8071fd7b3c04a7fe71015734369d4aeeeaa83c66",
+          "returncode": 1,
+          "stdout": "{\n  \"status\": \"pending\",\n  \"issues\": [\n    \"length limit 1: unverified\"\n  ],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 100,\n        \"scope\": \"between\",\n        \"start\": \"AB\",\n        \"end\": \"BC\"\n      },\n      \"count\": null,\n      \"status\": \"unverified\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "case": "repeated-start",
+      "text": "ababaXEND",
+      "record": {
+        "draft": {
+          "path": "draft.md",
+          "sha256": "53216a8d3d5168e8b2f62f45e0174bbc23644f321db4e51d39d89eccef3d1d9d"
+        },
+        "checks": {
+          "purpose": {
+            "status": "passed",
+            "sha256": "53216a8d3d5168e8b2f62f45e0174bbc23644f321db4e51d39d89eccef3d1d9d"
+          },
+          "audience": {
+            "status": "passed",
+            "sha256": "53216a8d3d5168e8b2f62f45e0174bbc23644f321db4e51d39d89eccef3d1d9d",
+            "mode": "self"
+          },
+          "evidence": {
+            "status": "passed",
+            "sha256": "53216a8d3d5168e8b2f62f45e0174bbc23644f321db4e51d39d89eccef3d1d9d",
+            "mode": "self"
+          },
+          "meaning": {
+            "status": "passed",
+            "sha256": "53216a8d3d5168e8b2f62f45e0174bbc23644f321db4e51d39d89eccef3d1d9d"
+          },
+          "requirements": {
+            "status": "passed",
+            "sha256": "53216a8d3d5168e8b2f62f45e0174bbc23644f321db4e51d39d89eccef3d1d9d"
+          }
+        },
+        "independent_required": [],
+        "blockers": [],
+        "length_limits": [
+          {
+            "unit": "characters",
+            "max": 100,
+            "scope": "between",
+            "start": "aba",
+            "end": "END"
+          }
+        ]
+      },
+      "runs": [
+        {
+          "variant": "0.4.43",
+          "script_sha256": "652575688283152eb3e9d144dab5126e9512b5583c19d19f6a1b48c14fcfed47",
+          "returncode": 0,
+          "stdout": "{\n  \"status\": \"ready_for_author_review\",\n  \"issues\": [],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 100,\n        \"scope\": \"between\",\n        \"start\": \"aba\",\n        \"end\": \"END\"\n      },\n      \"count\": 3,\n      \"status\": \"pass\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "variant": "development",
+          "script_sha256": "b7c59a085ee01a53d8f9675f8071fd7b3c04a7fe71015734369d4aeeeaa83c66",
+          "returncode": 1,
+          "stdout": "{\n  \"status\": \"pending\",\n  \"issues\": [\n    \"length limit 1: unverified\"\n  ],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 100,\n        \"scope\": \"between\",\n        \"start\": \"aba\",\n        \"end\": \"END\"\n      },\n      \"count\": null,\n      \"status\": \"unverified\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "case": "repeated-end",
+      "text": "STARTXababa",
+      "record": {
+        "draft": {
+          "path": "draft.md",
+          "sha256": "0662a3db42e8dd1c388e4e974a54e76f8479dc625b3a7f6544d5e1d093e8610b"
+        },
+        "checks": {
+          "purpose": {
+            "status": "passed",
+            "sha256": "0662a3db42e8dd1c388e4e974a54e76f8479dc625b3a7f6544d5e1d093e8610b"
+          },
+          "audience": {
+            "status": "passed",
+            "sha256": "0662a3db42e8dd1c388e4e974a54e76f8479dc625b3a7f6544d5e1d093e8610b",
+            "mode": "self"
+          },
+          "evidence": {
+            "status": "passed",
+            "sha256": "0662a3db42e8dd1c388e4e974a54e76f8479dc625b3a7f6544d5e1d093e8610b",
+            "mode": "self"
+          },
+          "meaning": {
+            "status": "passed",
+            "sha256": "0662a3db42e8dd1c388e4e974a54e76f8479dc625b3a7f6544d5e1d093e8610b"
+          },
+          "requirements": {
+            "status": "passed",
+            "sha256": "0662a3db42e8dd1c388e4e974a54e76f8479dc625b3a7f6544d5e1d093e8610b"
+          }
+        },
+        "independent_required": [],
+        "blockers": [],
+        "length_limits": [
+          {
+            "unit": "characters",
+            "max": 100,
+            "scope": "between",
+            "start": "START",
+            "end": "aba"
+          }
+        ]
+      },
+      "runs": [
+        {
+          "variant": "0.4.43",
+          "script_sha256": "652575688283152eb3e9d144dab5126e9512b5583c19d19f6a1b48c14fcfed47",
+          "returncode": 0,
+          "stdout": "{\n  \"status\": \"ready_for_author_review\",\n  \"issues\": [],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 100,\n        \"scope\": \"between\",\n        \"start\": \"START\",\n        \"end\": \"aba\"\n      },\n      \"count\": 1,\n      \"status\": \"pass\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "variant": "development",
+          "script_sha256": "b7c59a085ee01a53d8f9675f8071fd7b3c04a7fe71015734369d4aeeeaa83c66",
+          "returncode": 1,
+          "stdout": "{\n  \"status\": \"pending\",\n  \"issues\": [\n    \"length limit 1: unverified\"\n  ],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 100,\n        \"scope\": \"between\",\n        \"start\": \"START\",\n        \"end\": \"aba\"\n      },\n      \"count\": null,\n      \"status\": \"unverified\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "case": "repeated-after",
+      "text": "ababaX",
+      "record": {
+        "draft": {
+          "path": "draft.md",
+          "sha256": "f1c264223bd95ff3833c19a1decea575784b996556bb63edf06a5af267d8a9ad"
+        },
+        "checks": {
+          "purpose": {
+            "status": "passed",
+            "sha256": "f1c264223bd95ff3833c19a1decea575784b996556bb63edf06a5af267d8a9ad"
+          },
+          "audience": {
+            "status": "passed",
+            "sha256": "f1c264223bd95ff3833c19a1decea575784b996556bb63edf06a5af267d8a9ad",
+            "mode": "self"
+          },
+          "evidence": {
+            "status": "passed",
+            "sha256": "f1c264223bd95ff3833c19a1decea575784b996556bb63edf06a5af267d8a9ad",
+            "mode": "self"
+          },
+          "meaning": {
+            "status": "passed",
+            "sha256": "f1c264223bd95ff3833c19a1decea575784b996556bb63edf06a5af267d8a9ad"
+          },
+          "requirements": {
+            "status": "passed",
+            "sha256": "f1c264223bd95ff3833c19a1decea575784b996556bb63edf06a5af267d8a9ad"
+          }
+        },
+        "independent_required": [],
+        "blockers": [],
+        "length_limits": [
+          {
+            "unit": "characters",
+            "max": 100,
+            "scope": "after",
+            "start": "aba"
+          }
+        ]
+      },
+      "runs": [
+        {
+          "variant": "0.4.43",
+          "script_sha256": "652575688283152eb3e9d144dab5126e9512b5583c19d19f6a1b48c14fcfed47",
+          "returncode": 0,
+          "stdout": "{\n  \"status\": \"ready_for_author_review\",\n  \"issues\": [],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 100,\n        \"scope\": \"after\",\n        \"start\": \"aba\"\n      },\n      \"count\": 3,\n      \"status\": \"pass\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "variant": "development",
+          "script_sha256": "b7c59a085ee01a53d8f9675f8071fd7b3c04a7fe71015734369d4aeeeaa83c66",
+          "returncode": 1,
+          "stdout": "{\n  \"status\": \"pending\",\n  \"issues\": [\n    \"length limit 1: unverified\"\n  ],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 100,\n        \"scope\": \"after\",\n        \"start\": \"aba\"\n      },\n      \"count\": null,\n      \"status\": \"unverified\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "case": "empty",
+      "text": "<body></body>",
+      "record": {
+        "draft": {
+          "path": "draft.md",
+          "sha256": "0c62c11e910d7c0d6b6c9800b70e78bfd9220e1f78bd7bb34ae4c3646d05f6e5"
+        },
+        "checks": {
+          "purpose": {
+            "status": "passed",
+            "sha256": "0c62c11e910d7c0d6b6c9800b70e78bfd9220e1f78bd7bb34ae4c3646d05f6e5"
+          },
+          "audience": {
+            "status": "passed",
+            "sha256": "0c62c11e910d7c0d6b6c9800b70e78bfd9220e1f78bd7bb34ae4c3646d05f6e5",
+            "mode": "self"
+          },
+          "evidence": {
+            "status": "passed",
+            "sha256": "0c62c11e910d7c0d6b6c9800b70e78bfd9220e1f78bd7bb34ae4c3646d05f6e5",
+            "mode": "self"
+          },
+          "meaning": {
+            "status": "passed",
+            "sha256": "0c62c11e910d7c0d6b6c9800b70e78bfd9220e1f78bd7bb34ae4c3646d05f6e5"
+          },
+          "requirements": {
+            "status": "passed",
+            "sha256": "0c62c11e910d7c0d6b6c9800b70e78bfd9220e1f78bd7bb34ae4c3646d05f6e5"
+          }
+        },
+        "independent_required": [],
+        "blockers": [],
+        "length_limits": [
+          {
+            "unit": "characters",
+            "max": 0,
+            "scope": "between",
+            "start": "<body>",
+            "end": "</body>"
+          }
+        ]
+      },
+      "runs": [
+        {
+          "variant": "0.4.43",
+          "script_sha256": "652575688283152eb3e9d144dab5126e9512b5583c19d19f6a1b48c14fcfed47",
+          "returncode": 0,
+          "stdout": "{\n  \"status\": \"ready_for_author_review\",\n  \"issues\": [],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 0,\n        \"scope\": \"between\",\n        \"start\": \"<body>\",\n        \"end\": \"</body>\"\n      },\n      \"count\": 0,\n      \"status\": \"pass\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "variant": "development",
+          "script_sha256": "b7c59a085ee01a53d8f9675f8071fd7b3c04a7fe71015734369d4aeeeaa83c66",
+          "returncode": 0,
+          "stdout": "{\n  \"status\": \"ready_for_author_review\",\n  \"issues\": [],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 0,\n        \"scope\": \"between\",\n        \"start\": \"<body>\",\n        \"end\": \"</body>\"\n      },\n      \"count\": 0,\n      \"status\": \"pass\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "case": "space",
+      "text": "<body> </body>",
+      "record": {
+        "draft": {
+          "path": "draft.md",
+          "sha256": "5b25a75d1ba22e127f287d8fed96f2bba608c6c5607e3714bdf0f51bc56b2f3b"
+        },
+        "checks": {
+          "purpose": {
+            "status": "passed",
+            "sha256": "5b25a75d1ba22e127f287d8fed96f2bba608c6c5607e3714bdf0f51bc56b2f3b"
+          },
+          "audience": {
+            "status": "passed",
+            "sha256": "5b25a75d1ba22e127f287d8fed96f2bba608c6c5607e3714bdf0f51bc56b2f3b",
+            "mode": "self"
+          },
+          "evidence": {
+            "status": "passed",
+            "sha256": "5b25a75d1ba22e127f287d8fed96f2bba608c6c5607e3714bdf0f51bc56b2f3b",
+            "mode": "self"
+          },
+          "meaning": {
+            "status": "passed",
+            "sha256": "5b25a75d1ba22e127f287d8fed96f2bba608c6c5607e3714bdf0f51bc56b2f3b"
+          },
+          "requirements": {
+            "status": "passed",
+            "sha256": "5b25a75d1ba22e127f287d8fed96f2bba608c6c5607e3714bdf0f51bc56b2f3b"
+          }
+        },
+        "independent_required": [],
+        "blockers": [],
+        "length_limits": [
+          {
+            "unit": "characters",
+            "max": 0,
+            "scope": "between",
+            "start": "<body>",
+            "end": "</body>"
+          }
+        ]
+      },
+      "runs": [
+        {
+          "variant": "0.4.43",
+          "script_sha256": "652575688283152eb3e9d144dab5126e9512b5583c19d19f6a1b48c14fcfed47",
+          "returncode": 1,
+          "stdout": "{\n  \"status\": \"pending\",\n  \"issues\": [\n    \"length limit 1: fail\"\n  ],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 0,\n        \"scope\": \"between\",\n        \"start\": \"<body>\",\n        \"end\": \"</body>\"\n      },\n      \"count\": 1,\n      \"status\": \"fail\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "variant": "development",
+          "script_sha256": "b7c59a085ee01a53d8f9675f8071fd7b3c04a7fe71015734369d4aeeeaa83c66",
+          "returncode": 1,
+          "stdout": "{\n  \"status\": \"pending\",\n  \"issues\": [\n    \"length limit 1: fail\"\n  ],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"characters\",\n        \"max\": 0,\n        \"scope\": \"between\",\n        \"start\": \"<body>\",\n        \"end\": \"</body>\"\n      },\n      \"count\": 1,\n      \"status\": \"fail\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    }
+  ],
+  "limits": "Synthetic passed-review declarations isolate boundary/count consistency. No prose quality or real reviewer execution is certified."
+}
