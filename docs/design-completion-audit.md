@@ -1085,3 +1085,17 @@ Opus still exceeds the cap and overrequests technical or personal background;
 Codex's two responses meet the cap and distinguish the openings appropriately.
 This corrects the handoff contract without claiming reliable adjudication,
 independence across host context, human benefit or an overall editorial pass.
+
+## Adjudication and response-budget experiment
+
+Six [native Opus calls](../evals/results/adjudication-budget-trial-0458-assessment.json)
+compare 0.4.58 with an entrypoint reminder to adjudicate findings and select only
+those fitting the response budget. One learning-placement verdict improves, but
+the variant introduces a faster-solver paraphrase unsupported by iteration counts
+and an unstated applicant reflection in the fellowship case. All six responses
+exceed their caps. The variant was reverted; the
+[archive](../evals/results/adjudication-budget-trial-0458.json.gz) retains the traces.
+The standard Claude adapter exposes reading and requested delegation, without
+Bash or a counter. These failures establish response noncompliance in that
+environment; they do not establish whether a tool-capable workflow invokes and
+uses deterministic counts. That capability needs a separately recorded probe.
