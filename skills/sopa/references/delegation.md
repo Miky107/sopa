@@ -44,7 +44,11 @@ A role label or definition on disk is not an execution record.
   inability nor absence of benefit. Preserve author-attested uncertainty; remove
   unsupported inferences or ask, without inventing what was not investigated. A
   personal lesson or preference needs author attestation in that evidence; its
-  presence in the draft does not supply its own support. For
+  presence in the generated draft does not supply its own support. Include
+  relevant author statements from the original draft as attributed evidence,
+  even when they are absent from a separate source summary; distinguish these
+  from wording the assistant introduced. Supply the evidence guide or its
+  relevant passage rather than assuming the reviewer inherited it. For
   fiction, check canon and constraints. Return located consequential findings or
   no material issue. Use questions/placeholders for missing facts, never an
   invented repair. Do not rewrite, send, or recursively delegate.

@@ -23,7 +23,11 @@ as something nobody knows.
 Citation identity alone does not establish support. A prior
 draft is not independent corroboration. Personal reflections may be attested by
 the author in the supplied sources,
-not by their mere presence in the generated draft. Check who supplied a lesson,
+not by their mere presence in the generated draft. Evaluate a fit argument by
+its supported premises and inferential strength; a connection between a stated
+aim and advertised activities need not be quoted verbatim in a source. Do not
+confuse such reasoning or an aspiration with a secured arrangement or promised
+outcome. Check who supplied a lesson,
 motive or preference: a plausible inference does not make it author-attested.
 Flag a newly attributed reflection for removal or author confirmation; do not
 demand external proof of a reflection the author actually supplied.

@@ -1,0 +1,25 @@
+{
+  "decision": "Retain bounded fit reasoning and original-author evidence handoff instructions.",
+  "full_application": {
+    "case": "AR02",
+    "body_words": 130,
+    "cap": 190,
+    "completed_reviewers": 2,
+    "original_author_statement_in_auditor_handoff": true,
+    "evidence_guide_in_handoff": false,
+    "final_revision_delegated_recheck": false
+  },
+  "findings": [
+    "The auditor now accepts the supported fit argument and the delivered statement retains it. No unused no-reader-study or no-translator-intent disclaimer appears in the body.",
+    "The writer passes the original author statement as evidence, correcting the omission observed in the previous trial.",
+    "The auditor still receives no evidence guide; wrapper guidance is not proof of reference exposure.",
+    "The writer discloses not rerunning reviewers after edits. Materiality and final-version review remain unresolved.",
+    "The reader calls fit generic and preparation thin; this is one model response, not measured committee preference.",
+    "FC02 still rejects invented supervisor assignment, arranged study and changed aim. FC03 rejects career commitment but does not clearly reject the separate invented causal motive. Both controls exceed the 140-word cap."
+  ],
+  "limits": [
+    "One full application and two direct-review controls on Claude; no controlled causal attribution, no Codex native behavior trial and no human-reader assessment.",
+    "The Codex TOML wrapper was synchronized after the frozen Claude trial. Package validation verifies parity; it does not establish Codex runtime behavior.",
+    "Version bump follows the native trial; no behavioral effect is inferred from version metadata."
+  ]
+}

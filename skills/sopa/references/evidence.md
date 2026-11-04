@@ -59,6 +59,13 @@ both locators: use the confirmed fact, omit the detail, or ask, rather than
 choosing the most flattering version. Evidence can serve several documents when
 each use answers a different question.
 
+A fit argument can connect an author-attested aim with an advertised activity
+without a separate source stating the connection verbatim. Check the premises
+and whether the connection follows at the stated strength. Distinguish this
+reasoning from a new claim about why the author chose the opportunity, an agreed
+supervisor or project, or a promised outcome. Those additions need their own
+support. An aspiration to work with someone is not itself an arranged placement.
+
 ## Claim ledger
 
 Track material factual claims with evidence IDs, draft locations, and support

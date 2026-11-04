@@ -464,6 +464,21 @@ of a reasonable fit link. Keep the runtime unchanged until the handoff and
 coordinator disposition are tested at that scope. A successful excerpt review
 cannot establish that a complete revision preserves its strongest material.
 
+## Original-author evidence and fit reasoning
+
+Version 0.4.52 asks the coordinator to include relevant statements from the
+original author draft in evidence handoffs, distinguished from generated prose.
+The evidence guide and both auditor wrappers distinguish a reasoned fit link
+from an invented motive, secured arrangement or promised outcome.
+
+A [native Claude trial](../evals/results/fit-handoff-assessment.json) retained
+the original author statement in the auditor handoff and preserved the fit
+argument in the delivered application. The auditor explicitly accepted it.
+The [full archive](../evals/results/fit-handoff-development.json.gz) also records
+the failures: no evidence-guide handoff, no final delegated recheck, oversized
+direct-review controls and incomplete criticism of a new causal motive. This
+supports the bounded correction, not uniform compliance or human preference.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual
