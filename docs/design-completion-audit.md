@@ -28,6 +28,15 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [opening alignment trial](../evals/results/opening-alignment-assessment.json)
+retains [nine native responses](../evals/results/opening-alignment-reverted.json.gz).
+The proposed entrypoint alignment still produced an unsupported demand for a
+measured outcome, and was reverted. Three Claude responses without Sopa also
+show that demand and confuse a prospective aim with demonstrated experience;
+all exceed their caps. Other internal Claude plugins remained loaded. This
+shows the failures are not exclusive to Sopa, without isolating their cause or
+establishing an improvement. The installed runtime remains 0.4.49.
+
 Installed release `50c32ec434a1c9685824170a0553ac220f5937a8` was checked
 against every tracked file, with zero mismatches. The installed text-only
 checker measured 187 words against 180 and exited 1. This validates the installed

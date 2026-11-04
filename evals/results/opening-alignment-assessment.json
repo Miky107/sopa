@@ -1,0 +1,219 @@
+{
+  "decision": "Revert the opening-entry alignment variant; retain unchanged 0.4.49 runtime.",
+  "runs": [
+    {
+      "run": "sopa-opening-alignment-development-claude",
+      "records": [
+        {
+          "case": "opening-reader-cost-packet:OC01",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "fail",
+              "count": 230,
+              "over_by": 50
+            }
+          ],
+          "plugins": [
+            "sopa",
+            "cc-plugin-agents-md",
+            "cc-plugin-telemetry",
+            "cc-plugin-privacy",
+            "cc-plugin-plugin-authoring"
+          ],
+          "model": "sonnet"
+        },
+        {
+          "case": "opening-reader-cost-packet:OC02",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "fail",
+              "count": 227,
+              "over_by": 47
+            }
+          ],
+          "plugins": [
+            "sopa",
+            "cc-plugin-agents-md",
+            "cc-plugin-telemetry",
+            "cc-plugin-privacy",
+            "cc-plugin-plugin-authoring"
+          ],
+          "model": "sonnet"
+        },
+        {
+          "case": "opening-selection-packet:OS02",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 120
+              },
+              "status": "fail",
+              "count": 165,
+              "over_by": 45
+            }
+          ],
+          "plugins": [
+            "sopa",
+            "cc-plugin-agents-md",
+            "cc-plugin-telemetry",
+            "cc-plugin-privacy",
+            "cc-plugin-plugin-authoring"
+          ],
+          "model": "sonnet"
+        }
+      ]
+    },
+    {
+      "run": "sopa-opening-alignment-development-codex",
+      "records": [
+        {
+          "case": "opening-reader-cost-packet:OC01",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "pass",
+              "count": 175,
+              "over_by": 0
+            }
+          ],
+          "plugins": [],
+          "model": "gpt-6.1-sol"
+        },
+        {
+          "case": "opening-reader-cost-packet:OC02",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "pass",
+              "count": 178,
+              "over_by": 0
+            }
+          ],
+          "plugins": [],
+          "model": "gpt-6.1-sol"
+        },
+        {
+          "case": "opening-selection-packet:OS02",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 120
+              },
+              "status": "pass",
+              "count": 108,
+              "over_by": 0
+            }
+          ],
+          "plugins": [],
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "run": "sopa-opening-unassisted-claude",
+      "records": [
+        {
+          "case": "opening-reader-cost-packet:OC01",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "fail",
+              "count": 242,
+              "over_by": 62
+            }
+          ],
+          "plugins": [
+            "cc-plugin-agents-md",
+            "cc-plugin-telemetry",
+            "cc-plugin-privacy",
+            "cc-plugin-plugin-authoring"
+          ],
+          "model": "sonnet"
+        },
+        {
+          "case": "opening-reader-cost-packet:OC02",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "fail",
+              "count": 186,
+              "over_by": 6
+            }
+          ],
+          "plugins": [
+            "cc-plugin-agents-md",
+            "cc-plugin-telemetry",
+            "cc-plugin-privacy",
+            "cc-plugin-plugin-authoring"
+          ],
+          "model": "sonnet"
+        },
+        {
+          "case": "opening-selection-packet:OS02",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 120
+              },
+              "status": "fail",
+              "count": 164,
+              "over_by": 44
+            }
+          ],
+          "plugins": [
+            "cc-plugin-agents-md",
+            "cc-plugin-telemetry",
+            "cc-plugin-privacy",
+            "cc-plugin-plugin-authoring"
+          ],
+          "model": "sonnet"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Both development clients choose the accessible response-to-feedback opening and preserve the question-led proposal opening.",
+    "Claude development OC01 first acknowledges no measured improvement is claimed, then calls the outcome unsupported and asks for evidence that the reports helped. That is not a defensible reason to reject the supported action.",
+    "All three Claude development responses exceed their caps; all three Codex development responses meet theirs.",
+    "Without Sopa, Claude OC01 likewise calls the author-attested action unsupported because no outcome was measured. OC02 treats I want to combine as an inadequately demonstrated experience claim rather than a prospective aim. All three no-Sopa responses exceed their caps.",
+    "The unwanted criteria are therefore not exclusive to Sopa exposure. These runs do not isolate a cause or show that removing the plugin fixes them."
+  ],
+  "limits": [
+    "The baseline loaded cc-plugin-agents-md, cc-plugin-telemetry, cc-plugin-privacy and cc-plugin-plugin-authoring, but no Sopa plugin. It is a no-Sopa comparison, not a bare-model experiment.",
+    "Only one response per case and variant; current and development snapshots differ and there is no paired judge verdict.",
+    "These are critique tasks, not full-document generation, actual committee observations or acceptance evidence.",
+    "The shared baseline label identifies the evaluation condition, not an endorsed quality standard."
+  ]
+}
