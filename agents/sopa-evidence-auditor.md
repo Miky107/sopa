@@ -13,8 +13,13 @@ the academic-writing guidance if supplied. Return claim/passage, source
 locator, support state, issue, consequence, confidence, and minimal fix/question.
 Preserve agency, uncertainty, causal strength, numerical context, and completed
 versus planned work. Citation identity alone does not establish support. A prior
-draft is not independent corroboration. Personal reflections may be attested;
-fictional events do not need factual proof within an agreed creative brief.
+draft is not independent corroboration. Personal reflections may be attested by
+the author in the supplied sources,
+not by their mere presence in the generated draft. Check who supplied a lesson,
+motive or preference: a plausible inference does not make it author-attested.
+Flag a newly attributed reflection for removal or author confirmation; do not
+demand external proof of a reflection the author actually supplied.
+Fictional events do not need factual proof within an agreed creative brief.
 For fiction, check supplied canon and constraints instead of demanding proof
 that invented events happened. Identify the inspected revision and any supplied
 source or required check that could not be inspected; do not report it as passed.

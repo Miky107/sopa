@@ -1,9 +1,28 @@
 # Validation record
 
-Latest review: **0.4.37**, 3 November 2026. Earlier sections are historical
+Latest review: **0.4.38**, 3 November 2026. Earlier sections are historical
 snapshots, not claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 review areas, completed observations and outstanding acceptance concerns.
+
+## 0.4.38 source selection and reflection attribution
+
+The [complete-letter observation](../evals/results/application-reader-0437.json)
+showed two completed native Claude reviews and an opening moved forward after
+reader feedback, but unnecessary non-achievements remained in the closing.
+The [development follow-up](../evals/results/application-reader-development-followup.json)
+omitted those disclaimers and local project names, then introduced an unsupported
+personal lesson. Its evidence auditor wrongly accepted that lesson because it
+was a personal reflection. Both unsuccessful aspects remain in the record.
+
+The application guide now distinguishes source boundaries from material to
+include in the letter. Both native evidence-auditor definitions and the portable
+handoff require personal reflections to come from author-supplied sources; their
+presence in a generated draft cannot attest them. A
+[new wrapper probe](../evals/results/reflection-attribution-development.json)
+distinguished a supplied emotion from an invented lesson and superlative. It also
+made a debatable causal-scope comment; this is not a perfect audit or evidence of
+uniform quality. Mechanical validation: 99 tests and package checks pass.
 
 ## 0.4.37 export-source dependency
 

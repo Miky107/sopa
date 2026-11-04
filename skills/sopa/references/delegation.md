@@ -39,7 +39,9 @@ record of the observed invocation, completion or failure, and returned findings.
 A role label or definition on disk is not an execution record.
 
 - Evidence/consistency reviewer: compare material claims, agency, numbers,
-  uncertainty, source support and requirements with the supplied evidence; for
+  uncertainty, source support and requirements with the supplied evidence. A
+  personal lesson or preference needs author attestation in that evidence; its
+  presence in the draft does not supply its own support. For
   fiction, check canon and constraints. Return located consequential findings or
   no material issue. Use questions/placeholders for missing facts, never an
   invented repair. Do not rewrite, send, or recursively delegate.

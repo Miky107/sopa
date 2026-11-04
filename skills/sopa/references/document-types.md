@@ -48,6 +48,14 @@ with the reader's decision and the intended direction. Compare genuinely
 different evidence or structures, not synonymous versions of one sentence.
 Keep this selection work out of clean copy unless the author requests options.
 
+Source notes also contain boundaries for the writer, not just material for the
+letter. A note that an applicant has not led independent research prevents that
+claim; it need not become a closing admission of inadequacy in a supervised
+placement application. Include a limitation when it changes how the reader
+should interpret a claim, or when the prompt asks for it. Otherwise select the
+supported preparation and learning aim. Review the closing for this distinction,
+not merely whether every sentence is factually defensible.
+
 A broad research question can orient the reader without distinguishing the
 applicant. Test what the opening lets the reader learn about this person's
 judgment or contribution, and where the body substantiates its promise. If the

@@ -69,9 +69,11 @@ shows two real reviewer calls and matching completion notifications. The reader
 identified that the opening postponed the interesting episode; the coordinator
 moved it forward. The final revision was explicitly self-reviewed only. The
 letter still ends by listing non-achievements the prompt did not request.
-This exposes an unresolved selection problem: source constraints can leak into
-clean copy as unnecessary self-deprecation. Preserve that failure when refining
-how source notes become reader-facing content. The observer now distinguishes
+This exposed a selection problem: source constraints leaked into clean copy as
+unnecessary self-deprecation. A follow-up removed those deficits but introduced
+an author-unattested lesson. The auditor correction and its new-case observation
+are documented in [0.4.38 validation](validation.md); preserve both failures when
+assessing subsequent complete drafts. The observer now distinguishes
 asynchronous launch from completion; 99 unit tests pass after that change.
 
 ## Closure criteria
