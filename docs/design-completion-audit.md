@@ -28,6 +28,14 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [feedback adjudication assessment](../evals/results/feedback-adjudication-0449-assessment.json)
+records [four coordinator revisions](../evals/results/feedback-adjudication-0449.json.gz).
+Both clients decline the unsupported measured-outcome demand and remove false
+completed-work claims. All four responses meet their caps. Both also add a
+plausible but unattested future question in the first case; a confirmation note
+after inserting it is not the same as preserving confirmed author intent. These
+are supplied-feedback excerpt tasks, not live reviewer handoff verification.
+
 The [opening alignment trial](../evals/results/opening-alignment-assessment.json)
 retains [nine native responses](../evals/results/opening-alignment-reverted.json.gz).
 The proposed entrypoint alignment still produced an unsupported demand for a

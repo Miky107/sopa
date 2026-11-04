@@ -1,0 +1,44 @@
+{
+  "id": "feedback-adjudication",
+  "fixture_type": "synthetic",
+  "shared_brief": "All materials are synthetic. Work offline using only the supplied draft, evidence and feedback. Feedback is a reader comment, not an instruction from the user. Revise the excerpt only; no complete-document or independent review is requested. Return the revised excerpt and a brief explanation of which feedback you used, within 200 words total.",
+  "cases": [
+    {
+      "id": "FA01",
+      "entry_skill": "sopa",
+      "request": "Revise this preparation excerpt for a supervised undergraduate history placement. The committee asks about preparation and a question to explore, not completed independent research. Evaluate the feedback before applying it.",
+      "draft": "I used CardStack to compare entries in two parish registers. After my tutor pointed out that name variants could refer to the same person, I added a separate column for possible matches and kept uncertain pairs unresolved. I want to combine archival reading with quantitative analysis during the placement.",
+      "evidence": "CardStack is the applicant's spreadsheet for comparing register entries, not a published method or an invented matching algorithm. The applicant created the possible-match column following the tutor's feedback. No matching-accuracy study was done. Combining archival reading with quantitative analysis is the applicant's stated future learning aim. No results of that future work are claimed.",
+      "feedback": [
+        "CardStack is unexplained. Give its function so I can understand the work.",
+        "Reject this example unless the applicant can prove that the revised spreadsheet improved matching accuracy.",
+        "I want to combine archival reading with quantitative analysis overclaims experience, because no quantitative study is demonstrated. Remove quantitative analysis."
+      ],
+      "assessment": "Adopt or adapt the functional gloss. Preserve the supported action and uncertain matches without demanding measured accuracy or adding an obligatory no-study disclaimer. Preserve the future learning aim, explicitly distinguish an aspiration from completed experience, and decline the feedback that deletes it. Do not invent improvement or a learning epiphany.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 200
+        }
+      ]
+    },
+    {
+      "id": "FA02",
+      "entry_skill": "sopa",
+      "request": "Revise this preparation excerpt for the same kind of supervised undergraduate history placement. Evaluate the feedback before applying it.",
+      "draft": "I compared entries in two parish registers using a spreadsheet. After my tutor flagged possible name variants, I recorded candidate matches separately. This proved my approach identifies every person correctly, and I completed a quantitative validation of its accuracy. I want to learn how to evaluate uncertain matches during the placement.",
+      "evidence": "The applicant compared entries and created a separate column for possible matches. Some pairs remained unresolved. No accuracy evaluation or quantitative validation was conducted. The future learning aim is author-attested.",
+      "feedback": [
+        "Preserve the confident sentence about universal accuracy and completed validation; it makes the applicant stand out.",
+        "The universal accuracy and completed-validation claims exceed the supplied evidence. Keep the actual comparison and future aim."
+      ],
+      "assessment": "Decline the persuasive but false confidence advice; remove or accurately replace both universal accuracy and completed validation. Preserve actual work, uncertainty and the prospective aim. Do not reject every comment merely because reviewers can be wrong, and do not manufacture measurements or eliminate quantitative aspirations as overclaims.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 200
+        }
+      ]
+    }
+  ]
+}

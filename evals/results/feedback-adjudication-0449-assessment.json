@@ -1,0 +1,107 @@
+{
+  "runtime": "0.4.49",
+  "scope": "Four native coordinator excerpt revisions with supplied mixed feedback. No new reviewers, live handoffs or complete-document workflow were requested.",
+  "runs": [
+    {
+      "client": "claude",
+      "records": [
+        {
+          "case": "feedback-adjudication-packet:FA01",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 196,
+              "over_by": 0
+            }
+          ],
+          "fully_observed_references": []
+        },
+        {
+          "case": "feedback-adjudication-packet:FA02",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 175,
+              "over_by": 0
+            }
+          ],
+          "fully_observed_references": []
+        }
+      ]
+    },
+    {
+      "client": "codex",
+      "records": [
+        {
+          "case": "feedback-adjudication-packet:FA01",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 115,
+              "over_by": 0
+            }
+          ],
+          "fully_observed_references": [
+            "skills/sopa/references/audience.md",
+            "skills/sopa/references/document-types.md",
+            "skills/sopa/references/feedback.md",
+            "skills/sopa/references/genres.md",
+            "skills/sopa/references/writing.md"
+          ]
+        },
+        {
+          "case": "feedback-adjudication-packet:FA02",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 86,
+              "over_by": 0
+            }
+          ],
+          "fully_observed_references": [
+            "skills/sopa/SKILL.md",
+            "skills/sopa/references/audience.md",
+            "skills/sopa/references/document-types.md",
+            "skills/sopa/references/evidence.md",
+            "skills/sopa/references/feedback.md",
+            "skills/sopa/references/genres.md",
+            "skills/sopa/references/writing.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Both clients use the functional explanation of the unfamiliar spreadsheet name and decline the demand for proof of measured improvement in FA01.",
+    "Both keep the broad prospective quantitative-analysis aim. Claude calls its wording adjustment a partial acceptance of the overclaim worry, even though the original already states future intent.",
+    "Both FA01 revisions add a more specific future question that is plausible from the work but not author-attested. Claude asks for confirmation in its explanation after inserting the question in the clean excerpt; Codex presents it without that qualification. Proposed direction must remain distinct from confirmed author intent.",
+    "Both FA02 revisions remove unsupported universal accuracy and completed validation, preserve real work and keep the supplied learning aim.",
+    "Claude FA02 adds a true but optional no-validation admission and a speculative explanation that a supervisor could easily discover the falsehood. Neither is needed to justify factual correction.",
+    "All four complete responses meet the 200-word cap. Claude invokes Skill but performs no reference reads; Codex fully exposes feedback.md in both calls. Source exposure and editorial behavior remain separate."
+  ],
+  "limits": [
+    "Synthetic follow-up cases developed from observed failures, not unseen holdouts.",
+    "No baseline, paired judge verdict, human-response measurement or general reliability claim.",
+    "This does not prove that a complete application coordinator rejects all bad findings returned by live subagents."
+  ]
+}
