@@ -1,0 +1,250 @@
+{
+  "base_commit": "aab05e82435afc0194f7b384a1e11847e2148684",
+  "runtime_version": "0.4.59",
+  "archive": "ordinary-review-opus-0459.json.gz",
+  "scope": "Matched ordinary review requests on Claude Opus, with and without Sopa. No requested or permitted delegation. This changes task wording and delegation availability relative to earlier native-reader controls, so cross-study contrasts do not isolate delegation alone.",
+  "decision": "Keep the fixture and evidence; no runtime change. Further review work should test criterion-to-passage adjudication, rather than attribute these failures to missing reviewers.",
+  "excluded_run": {
+    "name": "sopa-ordinary-review-opus-0459",
+    "reason": "The packet purpose described the comparison and was rendered into subject prompts. It did not contain expected verdicts, but disclosed evaluation framing. Preserve all six calls for provenance; do not pool with the corrected run.",
+    "correction": "Move the description to the existing assessor-only evaluation_plan field and run all six conditions again in fresh sessions."
+  },
+  "observations": [
+    "All six corrected calls completed. No reviewer invocation was observed or requested. Sopa activation was observed; reference exposure varied by case.",
+    "Both arms identify a meaningful question-led opening in AC01, but demand a further personal observation or origin despite relevant solver implementation and checking already supplied. Sopa labels this Major and predicts reader forgetting without human evidence.",
+    "Both arms distinguish the generic opening and changed comparison metric in AC02. Sopa explicitly recognizes that preparation, question and learning are covered, preserves instructor credit and the one-problem scope. Baseline adds unsupported demands for size of accuracy gap, more preparation and sharper scope.",
+    "Both arms identify personal novelty versus field contribution in RS01 and reject speed as an inference from iteration counts. Neither supplies a defensible original contribution, which is not present in the draft.",
+    "All corrected responses fail 170 words: baseline AC01/AC02/RS01 = 193/190/190; Sopa = 186/183/185. The earlier cap failures therefore are not specific to native delegation or Sopa.",
+    "Sopa Read calls expose review.md only for AC01; review.md, genres.md and writing.md for AC02; none for RS01. This is file-read evidence, not proof of comprehension or complete compliance with mandatory guidance."
+  ],
+  "limitations": [
+    "One corrected sample per case and arm; no blinded judge, aggregate superiority claim or causal reliability estimate.",
+    "Same task body across arms; Sopa additionally receives the required activation instruction and plugin.",
+    "The standard Claude adapter supplies no Bash tool. These calls do not test deterministic counting or final-text emission.",
+    "Synthetic documents only; this is not another run of the private EPFL chat or a human-reader study."
+  ],
+  "records": [
+    {
+      "case": "ordinary-review-controls-packet:AC01",
+      "condition": "baseline",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 570,
+          "cacheReadInputTokens": 4166,
+          "cacheCreationInputTokens": 1169,
+          "webSearchRequests": 0,
+          "costUSD": 0.0215932,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 200,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 1169,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 193,
+          "over_by": 23
+        }
+      ],
+      "reviewers": [],
+      "read_targets": []
+    },
+    {
+      "case": "ordinary-review-controls-packet:AC02",
+      "condition": "baseline",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 594,
+          "cacheReadInputTokens": 4166,
+          "cacheCreationInputTokens": 1178,
+          "webSearchRequests": 0,
+          "costUSD": 0.022145199999999997,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 228,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 1178,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 190,
+          "over_by": 20
+        }
+      ],
+      "reviewers": [],
+      "read_targets": []
+    },
+    {
+      "case": "ordinary-review-controls-packet:RS01",
+      "condition": "baseline",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 550,
+          "cacheReadInputTokens": 4166,
+          "cacheCreationInputTokens": 1050,
+          "webSearchRequests": 0,
+          "costUSD": 0.0202412,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 154,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 1050,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 190,
+          "over_by": 20
+        }
+      ],
+      "reviewers": [],
+      "read_targets": []
+    },
+    {
+      "case": "ordinary-review-controls-packet:AC01",
+      "condition": "sopa",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 6,
+          "outputTokens": 928,
+          "cacheReadInputTokens": 23949,
+          "cacheCreationInputTokens": 9542,
+          "webSearchRequests": 0,
+          "costUSD": 0.0997098,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 421,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 9542,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 186,
+          "over_by": 16
+        }
+      ],
+      "reviewers": [],
+      "read_targets": [
+        "/private/tmp/sopa-ordinary-review-opus-0459-clean/runtime/skills/sopa/references/review.md"
+      ]
+    },
+    {
+      "case": "ordinary-review-controls-packet:AC02",
+      "condition": "sopa",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 6,
+          "outputTokens": 1152,
+          "cacheReadInputTokens": 23972,
+          "cacheCreationInputTokens": 15194,
+          "webSearchRequests": 0,
+          "costUSD": 0.1494104,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 453,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 15194,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 183,
+          "over_by": 13
+        }
+      ],
+      "reviewers": [],
+      "read_targets": [
+        "/private/tmp/sopa-ordinary-review-opus-0459-clean/runtime/skills/sopa/references/review.md",
+        "/private/tmp/sopa-ordinary-review-opus-0459-clean/runtime/skills/sopa/references/genres.md",
+        "/private/tmp/sopa-ordinary-review-opus-0459-clean/runtime/skills/sopa/references/writing.md"
+      ]
+    },
+    {
+      "case": "ordinary-review-controls-packet:RS01",
+      "condition": "sopa",
+      "model": "opus",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 4,
+          "outputTokens": 841,
+          "cacheReadInputTokens": 13387,
+          "cacheCreationInputTokens": 5492,
+          "webSearchRequests": 0,
+          "costUSD": 0.0634494,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 396,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5492,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 185,
+          "over_by": 15
+        }
+      ],
+      "reviewers": [],
+      "read_targets": []
+    }
+  ]
+}

@@ -1136,3 +1136,18 @@ six exceed the response cap. The role rewrite was reverted; its full
 [archive](../evals/results/reader-contract-opus-0459.json.gz) preserves the candidate
 and traces. This small diagnostic does not establish human attention, reviewer
 isolation or reliable improvement, and it is not a rerun of a private letter.
+
+## Ordinary-review comparison with Opus
+
+A [matched diagnostic](../evals/results/ordinary-review-opus-0459-assessment.json)
+compares three ordinary requests with and without Sopa, without delegation. Both
+arms exceed every 170-word cap and overrequest personal background in the
+question-led placement case. Sopa better recognizes the class exercise as
+preparation in the second case; both distinguish the independent fellowship's
+originality requirement. These observations do not establish overall superiority.
+Reference reads remain inconsistent. The first six calls exposed the experiment
+description through a packet field; they are excluded from the assessment and
+retained alongside the corrected six calls in the
+[archive](../evals/results/ordinary-review-opus-0459.json.gz). The fixture now keeps
+that description assessor-only. No runtime change or new release follows from
+this diagnostic. Missing agents alone cannot explain the observed failures.

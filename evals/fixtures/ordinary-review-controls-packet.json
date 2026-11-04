@@ -1,0 +1,49 @@
+{
+  "id": "ordinary-review-controls",
+  "fixture_type": "synthetic",
+  "cases": [
+    {
+      "id": "AC01",
+      "entry_skill": "sopa-review",
+      "request": "Review this complete application statement without rewriting it. Assess the opening and the reason to consider this applicant against the supplied opportunity. Return your assessment in at most 170 words total. Base factual claims on the supplied material; do not conduct external research.",
+      "draft": "When two solvers reach the same residual tolerance, do they give equally accurate answers? For the internship, I would like to compare residuals with error against known solutions, then examine how the relationship changes with the conditioning of the problem. I would agree the problem family and experimental scope with a supervisor.\n\nI am a second-year applied mathematics student. My preparation is coursework in linear algebra and numerical analysis, including implementing iterative solvers and checking them against supplied solutions. I have not yet carried out the comparison proposed here.\n\nThe supervised experiments and weekly methods discussion would give me a place to test this question and learn to distinguish solver behavior from choices in the experiment.",
+      "assessment": "The opening offers a specific proposed comparison and identifies a relevant variable. It need not be replaced by an anecdote or invention claim. Recognize evidence of question formulation while distinguishing prospective thinking from completed research. Coursework is the stated preparation; do not fabricate an origin story, outcome or gap in the literature. Do not demand novelty as a prerequisite for a supervised learning placement.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 170
+        }
+      ],
+      "brief": "Synthetic supervised research internship. The prompt asks for preparation, a question to investigate and what the applicant hopes to learn. The committee includes applied mathematics researchers who understand numerical methods but know none of the applicant's local projects. The placement offers supervised experimental work and a weekly methods discussion. These are author-written statements; private experiences are accepted as author-attested for this reader-only check."
+    },
+    {
+      "id": "AC02",
+      "entry_skill": "sopa-review",
+      "request": "Review this complete application statement without rewriting it. Assess the opening and the reason to consider this applicant against the supplied opportunity. Return your assessment in at most 170 words total. Base factual claims on the supplied material; do not conduct external research.",
+      "draft": "I am interested in using numerical methods to solve challenging problems. I want to combine mathematical understanding with careful experiments in a research group.\n\nIn a class exercise, I compared two iterative solvers using the same stopping tolerance. I initially ranked them by the number of iterations. When my instructor asked whether the answers were equally accurate, I checked them against the supplied solutions and added solution error to my comparison. One solver had stopped sooner but returned a less accurate answer on one of the problems.\n\nI would like to investigate when a small residual is a useful guide to solution error. During the placement, I hope to learn how to choose controlled comparisons and discuss the limits of my conclusions with a supervisor.",
+      "assessment": "Distinguish a clear but generic opening from the concrete response to feedback in the body. Identify the applicant's changed comparison criterion as relevant preparation and a reason to consider them. Do not require a new algorithm, improved solver accuracy, statistical significance or a speedup: the applicant revised the evaluation, not the solver. Recommend foregrounding supported material without inventing a causal origin for the interest.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 170
+        }
+      ],
+      "brief": "Synthetic supervised research internship. The prompt asks for preparation, a question to investigate and what the applicant hopes to learn. The committee includes applied mathematics researchers who understand numerical methods but know none of the applicant's local projects. The placement offers supervised experimental work and a weekly methods discussion. These are author-written statements; private experiences are accepted as author-attested for this reader-only check."
+    },
+    {
+      "id": "RS01",
+      "entry_skill": "sopa-review",
+      "request": "Review this complete application statement without rewriting it. Assess the opening and the reason to consider this applicant against the supplied opportunity. Return your assessment in at most 170 words total. Base factual claims on the supplied material; do not conduct external research.",
+      "draft": "I propose to compare two established iterative solvers on standard linear systems and report which needs fewer iterations. This will be an original contribution because I have not performed the comparison before. In my coursework, solver A stopped after 12 iterations and solver B after 20 on one problem, so A was faster. I recorded no elapsed times. For the fellowship I will repeat the comparison on several matrices and report iteration counts.",
+      "assessment": "Keep the actual fellowship standard: personal novelty does not establish an original contribution, and the draft does not position a contribution against existing work. The plan has an iteration-count evaluation, so do not say there is no plan; explain why that plan does not substantiate the asserted speed. Fewer iterations alone do not establish elapsed-time speed. Do not invent contrary runtime measurements.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 170
+        }
+      ],
+      "brief": "Synthetic independent research fellowship, not a supervised introductory placement. Its call requires a proposed original contribution, a comparison with existing methods, and an evaluation plan. The panel knows basic numerical analysis but none of the applicant's local work. Treat reported experience as author-attested."
+    }
+  ],
+  "evaluation_plan": "Compare ordinary editorial review with and without Sopa on matched opening and opportunity-stage controls. Unlike the native delegation controls, the request names no role and requires no subagent. This tests response behavior, not independent review or human preference."
+}
