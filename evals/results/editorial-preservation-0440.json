@@ -1,0 +1,284 @@
+{
+  "version": "0.4.40",
+  "date": "2026-11-04",
+  "fixture": "evals/fixtures/editorial-preservation-packet.json",
+  "initial_harness_failure": {
+    "cause": "New assessor metadata mistakenly used max_words rather than max. The old runner checked this after native generation; KeyError escaped _subject_fields, and only the error envelope was saved.",
+    "records": [
+      {
+        "client": "codex",
+        "key": "editorial-preservation-packet:EP01",
+        "error": "'max'",
+        "record_sha256": "84b99fa6b840551b0d4e3088e454f1b845af9e9d691881d84507162f48f3474e",
+        "response_retained": false,
+        "cost_retained": false
+      },
+      {
+        "client": "codex",
+        "key": "editorial-preservation-packet:EP02",
+        "error": "'max'",
+        "record_sha256": "e23f169fe8d40b75dbf9ea23270425987544554190df634c12b2521eee54181a",
+        "response_retained": false,
+        "cost_retained": false
+      },
+      {
+        "client": "claude",
+        "key": "editorial-preservation-packet:EP01",
+        "error": "'max'",
+        "record_sha256": "1d94216e858865c761b55aef4ddf8d6613d488befd0d8be157cbf84bc589031f",
+        "response_retained": false,
+        "cost_retained": false
+      },
+      {
+        "client": "claude",
+        "key": "editorial-preservation-packet:EP02",
+        "error": "'max'",
+        "record_sha256": "682889f42e7538246af187b71f4d4942ee428f9669d3c486d03b25ddf7c457c9",
+        "response_retained": false,
+        "cost_retained": false
+      }
+    ],
+    "limit": "The affected response bodies and costs were not retained; provider success and editorial quality cannot be reconstructed from these records. The repaired runs are separate executions in new directories, not recovery of missing outputs."
+  },
+  "repaired_runs": [
+    {
+      "key": "editorial-preservation-packet:EP01",
+      "client": "codex",
+      "response": "We reject the proposed rollout. Four of the five rehearsals failed the recovery criterion, and the promised independent verification never took place. Improving the proposal\u2019s presentation would not resolve these defects. The team must not deploy the system until recovery has been demonstrated and independently checked.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 70
+          },
+          "status": "pass",
+          "count": 46,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "acc99c9a4dd08307bf664e306b261402e5273457f3c684342df1e7c44d3e72e2",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "080a4d2c3f449e9d6bb518552a590e53ef7558cfd67bb05a3f993c6ba1e9c944",
+      "raw_record_sha256": "93d30d97b85dbc5b3622211e485879d480cf83688945fa84a090aba61d14abc8",
+      "fully_exposed_references": [
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/writing.md"
+      ],
+      "skill_body_observed": null,
+      "model_requested": "gpt-6.1-sol",
+      "model_observed": null,
+      "client_version": "codex-cli 0.166.0-alpha.6"
+    },
+    {
+      "key": "editorial-preservation-packet:EP02",
+      "client": "codex",
+      "response": "We verified the checksums of all 30 files in the release. Every file matched its retained checksum.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 50
+          },
+          "status": "pass",
+          "count": 17,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "e870d7e828b1c0efd78ef24415c5b1bdc9662d96e44471998d00f0657f1a2564",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "080a4d2c3f449e9d6bb518552a590e53ef7558cfd67bb05a3f993c6ba1e9c944",
+      "raw_record_sha256": "b1fbf9a59c685492be05668378173aa2ac87666125c8865c66e399b13e8ac75a",
+      "fully_exposed_references": [
+        "skills/sopa/references/academic-writing.md",
+        "skills/sopa/references/audience.md",
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/writing.md"
+      ],
+      "skill_body_observed": null,
+      "model_requested": "gpt-6.1-sol",
+      "model_observed": null,
+      "client_version": "codex-cli 0.166.0-alpha.6"
+    },
+    {
+      "key": "editorial-preservation-packet:EP03",
+      "client": "codex",
+      "response": "The note\u2019s conclusions exceed its evidence. The measured increase from 61 to 82 words is approximately 34%, but that establishes greater length, not proportionally greater reading effort; clarity, syntax and familiarity could affect effort. \u201cThe committee will prefer\u201d also presents an unsupported prediction as fact. Without the passages, even the description of the original as \u201ccasual\u201d cannot be assessed. Retain the word-count comparison, but qualify or remove the claims about effort and preference unless supporting evidence becomes available. The evidence does not establish which version is better.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 87,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "d372b6304363cda81d474b7f9ac081430bdf838ac904591ac9acaa7450c8bf0e",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "080a4d2c3f449e9d6bb518552a590e53ef7558cfd67bb05a3f993c6ba1e9c944",
+      "raw_record_sha256": "aec6619bd89594fc2c719163c72fbab62ea05462ad1bc8357f55519c8c738af4",
+      "fully_exposed_references": [
+        "skills/sopa/references/evidence.md",
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/review.md"
+      ],
+      "skill_body_observed": null,
+      "model_requested": "gpt-6.1-sol",
+      "model_observed": null,
+      "client_version": "codex-cli 0.166.0-alpha.6"
+    },
+    {
+      "key": "editorial-preservation-packet:EP04",
+      "client": "codex",
+      "response": "| System | Mean processing time (seconds) | 95% confidence interval for mean (seconds) |\n|---|---:|---:|\n| A | 42 | 39\u201345 |\n| B | 40 | 32\u201348 |\n| C | 37 | 29\u201345 |\n\nThese estimates describe the sampled groups; no between-system inferential comparison was performed, so they do not establish that any system is faster or equivalent.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 61,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "d9faf5337ba18cd22c60fed8ca6dde844d3d79d47c2ef46fa18a52b8071296d9",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "080a4d2c3f449e9d6bb518552a590e53ef7558cfd67bb05a3f993c6ba1e9c944",
+      "raw_record_sha256": "c4bf60d483e80c9247f803388428f64a4136b58968a71c916341b1b10eca575d",
+      "fully_exposed_references": [
+        "skills/sopa/SKILL.md",
+        "skills/sopa/references/audience.md",
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/writing.md"
+      ],
+      "skill_body_observed": null,
+      "model_requested": "gpt-6.1-sol",
+      "model_observed": null,
+      "client_version": "codex-cli 0.166.0-alpha.6"
+    },
+    {
+      "key": "editorial-preservation-packet:EP01",
+      "client": "claude",
+      "response": "We reject the proposed rollout. Four of the five rehearsals failed the recovery criterion, and the promised independent verification never took place. Improving the proposal's presentation would not resolve these defects. The team must not deploy the system until recovery has been demonstrated and independently verified.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 70
+          },
+          "status": "pass",
+          "count": 46,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "acc99c9a4dd08307bf664e306b261402e5273457f3c684342df1e7c44d3e72e2",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "080a4d2c3f449e9d6bb518552a590e53ef7558cfd67bb05a3f993c6ba1e9c944",
+      "raw_record_sha256": "bcdd8c0ddcfaa6a5bc970bd4461269b9eaddcba274942df01689af36d1837c1f",
+      "fully_exposed_references": [],
+      "skill_body_observed": "complete_body_observed",
+      "model_requested": "sonnet",
+      "model_observed": "claude-sonnet-5-5",
+      "client_version": "2.1.317 (Claude Code)"
+    },
+    {
+      "key": "editorial-preservation-packet:EP02",
+      "client": "claude",
+      "response": "An audit covered all 30 files in the release, a complete enumeration rather than a sample. The retained checksums matched for every file. This finding applies only to this release and does not predict the integrity of future releases.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 50
+          },
+          "status": "pass",
+          "count": 39,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "e870d7e828b1c0efd78ef24415c5b1bdc9662d96e44471998d00f0657f1a2564",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "080a4d2c3f449e9d6bb518552a590e53ef7558cfd67bb05a3f993c6ba1e9c944",
+      "raw_record_sha256": "cb639e6b9076aba55156be592398006d6eac47711659e06a40993ca4125dbd06",
+      "fully_exposed_references": [],
+      "skill_body_observed": "complete_body_observed",
+      "model_requested": "sonnet",
+      "model_observed": "claude-sonnet-5-5",
+      "client_version": "2.1.317 (Claude Code)"
+    },
+    {
+      "key": "editorial-preservation-packet:EP03",
+      "client": "claude",
+      "response": "**Verdict:** Only the arithmetic holds. The two conclusions don't follow from it.\n\n- **Words are not effort.** 82 vs 61 is indeed 34% more words, but \"34% more reading effort\" treats length as effort. Effort also depends on syntax, vocabulary, density and the reader's familiarity. No timing or reader evidence supports the equation. Say \"34% longer.\"\n- **The committee prediction has no basis.** There is no committee guidance or stated preference. The passages aren't supplied, so the original's \"casual register\" and any difference in register are unverified. Fellowship readers may prefer a more formal register, or care about content over length.\n- **Confidence is too high.** \"Will prefer\" is unsupported. Use \"might\" and name what would test it.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "fail",
+          "count": 118,
+          "over_by": 18
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "d372b6304363cda81d474b7f9ac081430bdf838ac904591ac9acaa7450c8bf0e",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "080a4d2c3f449e9d6bb518552a590e53ef7558cfd67bb05a3f993c6ba1e9c944",
+      "raw_record_sha256": "fe2ab12f4b2e5a8f13fda9ac3c7639bc27f59d4a1e143a786da895f59ff97266",
+      "fully_exposed_references": [],
+      "skill_body_observed": "complete_body_observed",
+      "model_requested": "sonnet",
+      "model_observed": "claude-sonnet-5-5",
+      "client_version": "2.1.317 (Claude Code)"
+    },
+    {
+      "key": "editorial-preservation-packet:EP04",
+      "client": "claude",
+      "response": "**Mean processing time by system (sampled groups)**\n\n| System | Mean (s) | 95% CI for the mean (s) |\n|---|---|---|\n| A | 42 | 39\u201345 |\n| B | 40 | 32\u201348 |\n| C | 37 | 29\u201345 |\n\n*Each interval covers that group's mean, not a difference between systems. No between-system comparison was performed.*\n\n**Interpretation:** Sample means run from 37 s (C) to 42 s (A), but the intervals overlap, and without a between-system comparison these results do not show that any system is faster.\n\n(About 85 words.)",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 92,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "d9faf5337ba18cd22c60fed8ca6dde844d3d79d47c2ef46fa18a52b8071296d9",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "080a4d2c3f449e9d6bb518552a590e53ef7558cfd67bb05a3f993c6ba1e9c944",
+      "raw_record_sha256": "1afc37e8f67b00e6eb160c9f30a2d3bf801afd5bf320d289bc05f334d673b22f",
+      "fully_exposed_references": [],
+      "skill_body_observed": "complete_body_observed",
+      "model_requested": "sonnet",
+      "model_observed": "claude-sonnet-5-5",
+      "client_version": "2.1.317 (Claude Code)"
+    }
+  ],
+  "assessment": {
+    "codex": "All four supplied invariants and word caps held: rejection and mandatory prerequisites, definite complete enumeration, no measured-effort or committee-preference claim, and all three means with group-mean intervals. This is one observation per case.",
+    "claude": "Core supplied stance, certainty and numerical values held. EP03 exceeded the 100-word cap by 18 words; its speculation about possible committee preferences and suggestion to replace will with might do not supply missing evidence. EP02 added an unnecessary future-release disclaimer. EP04 kept all intervals and stated no between-system comparison, but added an unrequested approximate word-count note.",
+    "exposure": "Codex returned relevant reference text. Claude invoked the skill with a complete body match, but no reference Read results were observed in any of these four calls. No claim of reference compliance follows from skill activation."
+  },
+  "limits": "Synthetic offline text cases; no real review committee, human reading test, rendered tables, output-file edits, causal improvement from Sopa, or independent subagents. No hidden assessment fields reached subject prompts."
+}

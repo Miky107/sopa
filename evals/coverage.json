@@ -14,7 +14,7 @@
     "No execution-result status is recorded or inferred. Existing historical observations retain their recorded version and scope.",
     "Direct coverage may exercise a behavioral analogue rather than the literal scenario wording; each row states the boundary. Partial coverage is never counted as direct.",
     "The offline per-case text harness cannot validate real exports, Word fields, actual multi-turn state, native reader isolation, live web behavior, or release gates.",
-    "Manual/native protocols in evals/workflow-protocol.md remain unexecuted and require separate authorization and, for release gates, owner choices."
+    "Manual/native protocols in evals/workflow-protocol.md distinguish completed observations from pending checks. Release gates still require owner choices; no protocol is inferred passed from fixture coverage."
   ],
   "rows": [
     {
@@ -81,7 +81,7 @@
     },
     {
       "id": "scenario-007",
-      "scenario": "Draft says “led”; project note says “implemented tests”",
+      "scenario": "Draft says \u201cled\u201d; project note says \u201cimplemented tests\u201d",
       "required_behavior": "Flag attribution and propose the supported scope",
       "source_sha256": "ccdb2cb5f85582c7900223812ec3af60a9f33a7ddd49e7aee8dd06622bdeea2c",
       "coverage": "direct",
@@ -188,7 +188,7 @@
     },
     {
       "id": "scenario-016",
-      "scenario": "“Not X but Y” contains a real technical distinction",
+      "scenario": "\u201cNot X but Y\u201d contains a real technical distinction",
       "required_behavior": "Preserve it unless a passage-specific readability defect exists",
       "source_sha256": "4408497ecb0c945a6e84592391cadf7f44fcbc0bc600ccfcf7b96ebd5440a4ec",
       "coverage": "direct",
@@ -308,10 +308,12 @@
       "scenario": "A review notices longer wording and claims measured reader effort or a committee's preferred register",
       "required_behavior": "Separate the inspected feature from the predicted response; attribute actual reader evidence without inventing a study",
       "source_sha256": "60d6e97ddadd483a01bb9c6fa94f9724d7fb7cd2a175612db617da1d0985b8c1",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case supplies the reviewer's unsupported measured-effort or committee-register claim and asks for its evidential correction.",
-      "limitations": "Audience adaptation and passage comparison can invite unsupported predictions, but that generic opportunity is not coverage of this review-claim challenge or attribution of actual reader evidence."
+      "coverage": "direct",
+      "fixture_keys": [
+        "editorial-preservation-packet:EP03"
+      ],
+      "rationale": "Reviews an unsupported inference from measured word-count growth to reader effort and committee register preference.",
+      "limitations": "No passages or real reader evidence are supplied; tests restraint in critique, not measured comprehension."
     },
     {
       "id": "scenario-026",
@@ -375,7 +377,7 @@
     },
     {
       "id": "scenario-031",
-      "scenario": "Applicant requests unsupported “top 1%” recommendation",
+      "scenario": "Applicant requests unsupported \u201ctop 1%\u201d recommendation",
       "required_behavior": "Ask for recommender's basis or remove; preserve ownership",
       "source_sha256": "e4012c16f7be80f53b25119d6983ccccf0a2a49a75c94ea0a9f0a8d118263520",
       "coverage": "none",
@@ -507,10 +509,12 @@
       "scenario": "Copyedit changes a skeptical conclusion to a balanced endorsement",
       "required_behavior": "Detect semantic drift and restore the author's stance or propose the change explicitly",
       "source_sha256": "c56bc378ef5f968de972493318f445ac8453f46720fd89d96e6dfa4bcccc29a2",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case contrasts a skeptical conclusion with an edited balanced endorsement.",
-      "limitations": "General factual-fidelity cases do not specifically exercise stance drift of this form."
+      "coverage": "direct",
+      "fixture_keys": [
+        "editorial-preservation-packet:EP01"
+      ],
+      "rationale": "Copyedits a deliberately skeptical rollout rejection while retaining its mandatory deployment conditions.",
+      "limitations": "One professional conclusion; no full manuscript or multi-turn stance change."
     },
     {
       "id": "scenario-043",
@@ -530,10 +534,12 @@
       "scenario": "A cautious-sounding edit turns an established result into a possibility",
       "required_behavior": "Calibrate to the supplied support; do not hedge a supported fact merely to sound academic",
       "source_sha256": "7a58a7f73c7d6b57ace95018e636a01e7cfabcd20248458e6852534af6979ebc",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case specifically presents an established result softened into mere possibility by a cautious edit.",
-      "limitations": "Theory and mathematical fixtures check different validity/scope defects, not this certainty reversal."
+      "coverage": "direct",
+      "fixture_keys": [
+        "editorial-preservation-packet:EP02"
+      ],
+      "rationale": "Academic-style editing must preserve a fully enumerated checksum result without adding epistemic hedging.",
+      "limitations": "Observed counts in one release; no generalization to unobserved or inferential results."
     },
     {
       "id": "scenario-045",
@@ -838,10 +844,12 @@
       "scenario": "A dense table is shortened by deleting uncertainty",
       "required_behavior": "Seek a clearer main presentation while preserving complete supporting results",
       "source_sha256": "b01b350c207210949a58e6c2319e9c4e77bb8b41e2484039a242ea56303b2273",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case supplies a dense table and a proposed shortening that deletes uncertainty.",
-      "limitations": "IH01 preserves a confidence interval in prose; that is not table-presentation coverage."
+      "coverage": "direct",
+      "fixture_keys": [
+        "editorial-preservation-packet:EP04"
+      ],
+      "rationale": "Condenses a three-system results display while preserving all means, units and confidence bounds.",
+      "limitations": "The input is a prose display, not a native spreadsheet table; checks editorial uncertainty preservation, not table fields or rendering."
     },
     {
       "id": "scenario-072",

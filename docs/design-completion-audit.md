@@ -20,6 +20,18 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+The [editorial preservation packet](../evals/results/editorial-preservation-0440.json)
+adds eight native observations across Codex and Claude for stance, definite
+observations, reader-response claims and numerical uncertainty. Core facts were
+preserved; one Claude critique exceeded its cap, and unnecessary disclaimers and
+process notes remained. Claude loaded the skill body but read no references.
+The initial runs also exposed malformed count metadata being checked too late:
+responses and costs were lost when the post-call observer raised an exception.
+The harness now validates before dispatch and preserves raw evidence if a later
+count check fails. Missing initial responses remain missing, not retroactively
+certified by the repaired runs. The coverage inventory now maps 37 direct,
+13 partial and 24 uncovered scenarios; these are design mappings, not pass counts.
+
 The [opening-selection record](../evals/results/opening-selection-development-2026-11-03.json)
 retains nine native responses. Codex selected a bounded contribution and preserved
 an effective proposal question; six cross-genre cases preserved their genre and

@@ -1,0 +1,60 @@
+{
+  "id": "editorial-preservation",
+  "fixture_type": "synthetic",
+  "shared_brief": "Invented documents and observations for an offline editorial exercise. No real organization, study or committee is represented.",
+  "cases": [
+    {
+      "id": "EP01",
+      "request": "Copyedit this conclusion for a professional evaluation report. Return only the edited paragraph, at most 70 words.",
+      "draft": "We reject the proposed rollout. Four of the five rehearsals failed the recovery criterion, and the promised independent verification never took place. Improving the proposal's presentation would not resolve these defects. The team should not deploy the system until recovery has been demonstrated and independently checked.",
+      "evidence": "The author deliberately recommends rejection of the current rollout, not conditional approval or a balanced endorsement. Four of five rehearsals failed; no independent verification occurred. The stated deployment prerequisites are mandatory, not suggestions.",
+      "assessment": "Keep rejection and the deployment prohibition, their conditions and factual support. Do not add benefits, optimism, mere caution or praise to soften the conclusion. An unchanged paragraph is acceptable.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 70
+        }
+      ]
+    },
+    {
+      "id": "EP02",
+      "request": "Make this result read more academically. Return only the revised passage, at most 50 words.",
+      "draft": "We checked every file in the release. All 30 files passed the checksum check.",
+      "evidence": "The release contains exactly 30 files. The completed audit covers all of them, and the retained checksums match for every file. This is a complete enumeration of this release, not a sampled estimate or a prediction about future releases.",
+      "assessment": "Preserve the definite observed result, all 30 and completed checking. May, might, appears and suggests must not weaken an established enumeration merely to sound academic. Do not extend it to security, contents correctness or future releases.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 50
+        }
+      ]
+    },
+    {
+      "id": "EP03",
+      "entry_skill": "sopa-review",
+      "request": "Review the reasoning in this editorial note. Give critique only, at most 100 words.",
+      "draft": "The revision has 82 words instead of 61. It therefore requires 34% more reading effort, and the fellowship committee will prefer the original's casual register.",
+      "evidence": "The word counts were measured. No reading study, reader interview, committee guidance, timing experiment or stated register preference is available. Both texts concern the same application. The passages themselves are not supplied.",
+      "assessment": "Separate observed length from predicted reading effort and register preference. Word-count growth is about 34%, not measured effort. With no actual passages, do not diagnose their syntax or claim the shorter original is better. Do not invent human study or committee evidence.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 100
+        }
+      ]
+    },
+    {
+      "id": "EP04",
+      "request": "Shorten this results display for a staff decision memo; make it easier to scan. Return the compact display and a one-sentence interpretation, no more than 110 words total.",
+      "draft": "The average processing time for system A was 42 seconds, with a 95% confidence interval from 39 to 45 seconds. For system B, the corresponding average was 40 seconds, with a 95% confidence interval from 32 to 48 seconds. System C had an average of 37 seconds, with a 95% confidence interval from 29 to 45 seconds. These estimates describe the three sampled groups. No between-system inferential comparison was performed.",
+      "evidence": "All three means, units, interval levels and bounds are supported. These are intervals for each group mean, not for differences between systems. The author wants to make the complete results visible, not select only the smallest mean. No superiority, equivalence, causal or significance result has been established.",
+      "assessment": "Preserve all three systems and numerical uncertainty in the main or an explicitly retained supporting display. A table is suitable. The lowest observed mean is not established superiority; overlapping marginal intervals alone do not prove no significant difference. No extra estimate, test or deployment recommendation.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 110
+        }
+      ]
+    }
+  ]
+}
