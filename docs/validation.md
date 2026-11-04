@@ -1587,3 +1587,8 @@ inability claim, but introduced an overbroad "not a conclusion" qualification
 and passed further reader requests to the author. Final changes received only
 self-review, as disclosed. This is a targeted auditor repair, not a passing
 end-to-end quality result or evidence that the newer private trajectory works.
+
+Release `e222914` passed CI `41788458533`, 111 local tests and package
+validation. The three archives built successfully. Codex marketplace upgrade
+and plugin add installed 0.4.43; all 346 tracked release files matched
+the installed bundle. This is installation evidence, not a fresh desktop run.
