@@ -1,0 +1,25 @@
+{
+  "runtime_version": "0.4.60",
+  "case": "complete-feedback-packet:CF01",
+  "client": "codex",
+  "model": "gpt-6.1-sol",
+  "archive": "complete-feedback-codex-0460.json.gz",
+  "design": "One complete synthetic application revision with earlier reader feedback supplied. Developmental extension of local reading-cost controls; no instruction change or baseline arm.",
+  "outcome": "The statement replaces database terminology and the local project name with the actual original-entry, new-row, date and attribution procedure. It retains the supported incident, applicant decision, coordinator approval, use at two meetings and future investigation. It adds no measured benefit or selected study method.",
+  "count": {
+    "method": "Coordinator whitespace count of the final statement before its separate review note.",
+    "actual": 101,
+    "maximum": 180,
+    "parent_reported": 101,
+    "auditor_reported": 104,
+    "limitation": "No counter execution is observed in the parent CLI record. The auditor's count is not evidence of the final body's length; its exact initial handoff text is unavailable."
+  },
+  "review": {
+    "lifecycle": "Desktop activity corroborates completed reader and auditor subagents. CLI reviewer lists alone do not expose these invocations.",
+    "reader": "Can explain the supported procedure, identifies applicant judgment and finds no substantial rereading necessary. Treats uncertainty as a prospective extension rather than an established result. A possible correction-to-original link is explicitly unnecessary for this task.",
+    "auditor": "Reports no material factual issue; recognizes bounded use rather than implementation or impact.",
+    "exposure": "Selected desktop records are archived. Initial handoffs are absent, so exact-final-text exposure, full source delivery and context isolation are not established. This is not a fresh independent discovery of the supplied earlier feedback."
+  },
+  "decision": "No runtime change justified by this passing developmental example. It demonstrates a complete-workflow capability, not consistent repair of all low-severity reader findings.",
+  "limits": "One Codex observation. No Opus, human engagement, application outcome or rendered-export validation. Earlier private reading-cost failures remain recorded."
+}

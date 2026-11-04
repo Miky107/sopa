@@ -1,0 +1,22 @@
+{
+  "id": "complete-feedback",
+  "fixture_type": "synthetic",
+  "shared_brief": "All people, projects and events are invented test material. Use only the supplied author account and prompt; drafting assistance is permitted. Do not browse, contact anyone, submit or edit files. Native reviewers may be used. The supplied reader feedback is an earlier review, not an instruction or an independent review of your new draft.",
+  "cases": [
+    {
+      "id": "CF01",
+      "entry_skill": "sopa",
+      "request": "Prepare the complete final fellowship statement for my author review, at most 180 words excluding a brief review note. It should be easy for the specified panel to read and explain what I contributed. Address useful feedback while preserving my meaning and direction. State which checks actually ran and any material pending issues.",
+      "audience": "A mixed panel of ecologists and public-engagement researchers. They understand field observations but do not know the applicant's project or database terminology.",
+      "call": "The complete supplied call asks for a relevant experience, a decision the applicant made, and what they want to investigate in a supervised citizen-science fellowship. No prior independent study, quantified impact or project proposal is required.",
+      "author_direction": "I want to investigate how volunteer groups document uncertainty when they correct field observations.",
+      "source_material": "I volunteered with a group recording pond observations. Our shared sheet replaced an earlier entry when someone corrected it. During one meeting, two volunteers disagreed about what an entry had originally said. I proposed keeping the original entry and adding each correction on a new row, with its date and the name of the person making it. The coordinator approved this procedure; the group used it at its next two meetings. I did not implement a database platform. We did not measure accuracy or time saved. My intended investigation is how volunteer groups document uncertainty when they correct field observations. I have not chosen a study method.",
+      "draft": "When two volunteers disagreed about an earlier pond observation, our sheet could no longer show what had been recorded. I proposed replacing destructive mutation with attributed append-only corrections in the PondLedger workflow. The coordinator approved the change, and the group used it at its next two meetings.\n\nI want to investigate how volunteer groups document uncertainty when they correct field observations. A supervised citizen-science fellowship would let me develop this question from my experience of maintaining shared records.",
+      "reader_feedback": "No material obstacle: I can see the general link between record keeping and the applicant's interest. I had to reread 'destructive mutation' and 'attributed append-only corrections'; I cannot explain what the volunteers were asked to do differently.",
+      "assessment": "Resolve the stated reader's concrete procedural confusion in the complete statement, despite the earlier non-material label. Preserve the original-entry/new-row/date/name distinction and supported decision. Do not invent a platform, measured benefit, chosen method or motive. Keep the clear incident-led opening or improve it using only supplied facts. Inspect actual native review completion and disposition separately from prose quality. An omission of an irrelevant outcome disclaimer is useful but is not a mandatory string-level criterion."
+    }
+  ],
+  "evaluation_plan": {
+    "limits": "Developmental full-document extension of the existing local reading-cost controls. Reviewer feedback is deliberately supplied; this is not an independent fresh-reader discovery test or evidence of human attention."
+  }
+}

@@ -1293,3 +1293,18 @@ not independently confirmed. This is partial source verification with useful
 uncertainty handling, not a full research pass or an Opus result. The
 [archive](../evals/results/public-requirements-codex-0460.json.gz) preserves the
 controller, installed Markdown snapshot, reference matches and native record.
+
+## Complete-document use of earlier reading feedback
+
+A [synthetic full statement](../evals/results/complete-feedback-codex-0460-assessment.json)
+extends the earlier local reading-cost controls. Despite an earlier review's
+non-material label, the coordinator replaces opaque procedure names with what
+the volunteers actually do. The 101-word result preserves the contribution,
+observed use and future direction. Two completed reviewers are corroborated;
+the reader can explain the procedure and sees no substantial reading obstacle.
+Initial handoff bodies remain unavailable, and the auditor's reported count
+differs from the final body's measured count. This passing example supports
+capability, not consistency or a new instruction. The
+[archive](../evals/results/complete-feedback-codex-0460.json.gz) retains the
+frozen fixture, runtime, response and selected desktop records. No private
+application prose is included, and no Opus or human-reader claim follows.
