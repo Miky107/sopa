@@ -1527,3 +1527,17 @@ proposes converting unavailable latency data into a claim that latency was not
 recorded. The exact runtime, prompts and native records remain in the archive;
 these observations support continued work on faithful, proportionate review,
 not a new release or a claim of reliable editorial performance.
+
+## Counting does not bind final delivery
+
+A [five-case native Opus trial](../evals/results/review-count-trial-0463-assessment.json)
+replaces generic counting advice with explicit execution, trimming and recounting.
+All five cases execute a counter and obtain an under-cap draft, compared with
+none executing a counter in the preceding unchanged control. Four then deliver
+different, longer prose exceeding the cap. Only one final response passes, the
+same pass count as control. The native adapter does not rewrite the result.
+
+The candidate is discarded; its exact instructions and tool traces are retained.
+The next repair must address the transition from verified draft to final output,
+not treat a successful counter invocation as successful delivery. Factual
+interpretation and proportionality defects remain visible in the same records.

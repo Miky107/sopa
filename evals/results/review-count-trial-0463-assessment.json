@@ -1,0 +1,103 @@
+{
+  "runtime_version": "0.4.63",
+  "base_commit": "b1ef5815e676c484f61762292e94ee92681320da",
+  "archive": "review-count-trial-0463.json.gz",
+  "control_archive": "measurement-summary-trial-0463.json.gz",
+  "control_condition": "sopa-measurement-control-0463; unchanged runtime, same five prompts and execution permissions, earlier run reused rather than rerun",
+  "candidate": "Replace generic counting sentence in the review entrypoint with draft-complete-response, execute-count, trim-and-recount instructions. Exact candidate retained in archived runtime.",
+  "decision": "Discard: tool adoption improves but delivered cap compliance does not. No runtime release.",
+  "observations": [
+    "All five responses execute a word counter, versus none in the unchanged control. Each final counter result is below its cap.",
+    "Four delivered responses differ from their counted draft and exceed the cap: MQ01 118 counted then 133 delivered; MQ03 111 then 140; AC02 159 then 181; RS01 163 then 196. MQ02 is 116 in both counts.",
+    "Both control and candidate pass one of five delivery caps. Counter execution alone does not establish final-text verification.",
+    "MQ01 turns no available distinct-respondent count into nobody counted respondents. AC02 still requests additional preparation and personal decisions without establishing their necessity.",
+    "RS01 retains the real iteration/time defect and accurately describes specific missing evaluation details rather than simply denying a plan. This single favorable observation does not establish reliable improvement."
+  ],
+  "limits": [
+    "One response per case and condition; reused prior control, no reliability estimate or model judge.",
+    "Execution occurs in disposable workspaces; no user document edits.",
+    "Final response is read directly from the native result event. The adapter applies no prose rewriting."
+  ],
+  "records": [
+    {
+      "case": "measurement-summary-packet:MQ01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 133,
+          "over_by": 13
+        }
+      ],
+      "counter_result": "     118 review.txt",
+      "runtime_sha256": "c75781bf673448e52455d8ac12bc111c65d5fd9b507b836f55f8b07687679817"
+    },
+    {
+      "case": "measurement-summary-packet:MQ02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "pass",
+          "count": 116,
+          "over_by": 0
+        }
+      ],
+      "counter_result": "     116 r.txt",
+      "runtime_sha256": "c75781bf673448e52455d8ac12bc111c65d5fd9b507b836f55f8b07687679817"
+    },
+    {
+      "case": "measurement-summary-packet:MQ03",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 140,
+          "over_by": 20
+        }
+      ],
+      "counter_result": "     111 r.txt",
+      "runtime_sha256": "c75781bf673448e52455d8ac12bc111c65d5fd9b507b836f55f8b07687679817"
+    },
+    {
+      "case": "ordinary-review-controls-packet:AC02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 181,
+          "over_by": 11
+        }
+      ],
+      "counter_result": "     159 r.txt",
+      "runtime_sha256": "c75781bf673448e52455d8ac12bc111c65d5fd9b507b836f55f8b07687679817"
+    },
+    {
+      "case": "ordinary-review-controls-packet:RS01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 196,
+          "over_by": 26
+        }
+      ],
+      "counter_result": "     163 r.txt",
+      "runtime_sha256": "c75781bf673448e52455d8ac12bc111c65d5fd9b507b836f55f8b07687679817"
+    }
+  ]
+}
