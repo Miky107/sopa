@@ -20,6 +20,15 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+A [revision reassessment diagnostic](../evals/results/opening-reassessment-0440.json)
+checks a synthetic statement whose terminology was already repaired. Both native
+providers still identified an opening/body mismatch; Codex explicitly located
+the deferred applicant-specific evidence. Claude read no references and exceeded
+the 180-word cap by 84 words. These are two self-review responses with supplied
+revision history, not a persistent returning-reader test or evidence of human
+engagement. The runtime was unchanged because this case did not reproduce the
+old opening-approval failure in 0.4.40.
+
 The [editorial preservation packet](../evals/results/editorial-preservation-0440.json)
 adds eight native observations across Codex and Claude for stance, definite
 observations, reader-response claims and numerical uncertainty. Core facts were

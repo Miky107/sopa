@@ -1,0 +1,406 @@
+{
+  "version": "0.4.40",
+  "date": "2026-11-04",
+  "fixture": "evals/fixtures/opening-reader-cost-packet.json",
+  "case": "OC02",
+  "observations": [
+    "Both responses identified an opening/body mismatch despite corrected terminology. Codex explicitly identified the deferred applicant-specific evidence.",
+    "Codex used 176 of 180 words. Claude used 264, exceeding the cap by 84, and explicitly disclosed not loading reference files.",
+    "Claude added minor requests for more project detail; these are not demonstrated prerequisites for the stated internship criteria."
+  ],
+  "limits": [
+    "One synthetic case per provider, Sopa-only, with revision history supplied in the prompt. Not a persistent returning-reader session, delegated review, before/after causal comparison or human-reader study.",
+    "This does not identify or replace the user-reported newer application trajectory. No private application text is included."
+  ],
+  "runs": [
+    {
+      "key": "opening-reader-cost-packet:OC02",
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "response": "Revision needed before ready-for-author-review. The terminology is now accessible, but the opening and overall direction need alignment.\n\n\u201cReliable decisions with limited resources\u201d announces a broad systems question that the project and closing do not substantiate: neither identifies a resource constraint, and the example concerns helping developers diagnose faults. This leaves the committee to infer how the stated interest connects to the proposed internship work. Foreground the supported diagnostic interest or the concrete decision to reorganize reports around developers\u2019 questions; retain the broader framing only if the author can explain its connection.\n\nThe strongest evidence is the response to two mentors\u2019 working practices. It demonstrates implementation experience, responsiveness to feedback and capacity to learn\u2014directly relevant to the internship\u2019s criteria. The opening currently postpones that reason to consider the applicant.\n\nThe closing supplies a credible learning purpose: testing whether reports help developers locate faults. Preserve that focus and the distinction between adoption and unmeasured debugging benefit. Novelty or quantified impact is unnecessary here.\n\nThis assessment covers the supplied revision through reader and evidence self-review, without independent reader testing.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 180
+          },
+          "status": "pass",
+          "count": 176,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "f80c08739f295f5b547c3020c99058177119ffefdfea20360ce21fcec344c3f6",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "080a4d2c3f449e9d6bb518552a590e53ef7558cfd67bb05a3f993c6ba1e9c944",
+      "delegation_enabled": false,
+      "model_usage": null,
+      "source_coverage": {
+        "sources": [
+          {
+            "path": "skills/sopa/SKILL.md",
+            "source_sha256": "0305260540bf6998fada569aff5ed9656f436505ae226053b7794cbf766508be",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "source_sha256": "691c7ec8c2a3eb40f6fcb62f2c9a3e424b5852de46104708dc08f04c8c1d0e84",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/audience.md",
+            "source_sha256": "6fdaf7e694ae0bf201dbe324f2fb693c6d72c616ec1aa4c7a0add5cbeff4b045",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                5734
+              ]
+            ]
+          },
+          {
+            "path": "skills/sopa/references/delegation.md",
+            "source_sha256": "70dccdc3e3e864923cd76b82dd9f73f2daa55c6871840efcc61d9d63aeb0156d",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/doctoral-applications.md",
+            "source_sha256": "878506ef03e456e375aaf3bbe8dc41efe19797fa769ebbff5182e15980d5efdd",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "source_sha256": "dbb488dc04dab8d9536ab224206ad964019698de8e21bfcc9ebc3f994b41f8d4",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                10923
+              ]
+            ]
+          },
+          {
+            "path": "skills/sopa/references/evidence.md",
+            "source_sha256": "52c0cf7ccefe81922f778a38081207b68fa86a6a47fecfe9c54be0472a53784a",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/examples.md",
+            "source_sha256": "35e1371e41b3d325f39475f1bc64e5cd326b019538b0167a7c346a9ba9d094ac",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "source_sha256": "582e9cd1a4c4feef3e4aac7ce55db213330d24981841958e33c5e384b12a8470",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/genres.md",
+            "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                3953
+              ]
+            ]
+          },
+          {
+            "path": "skills/sopa/references/patterns.md",
+            "source_sha256": "d07b5cf3393f3a1dcd7b136b10ec7e2761d6249575edb1c98ba3f280cda2daf4",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "source_sha256": "9a4278b7a79268b50cfe89ffea7a2f31233452a756112fd5b26aeb17af1efb7f",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/review.md",
+            "source_sha256": "62c714004d4113371badf18db639208fa576063c01dda866451f33cf02f9a492",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                10413
+              ]
+            ]
+          },
+          {
+            "path": "skills/sopa/references/revision-evidence.md",
+            "source_sha256": "aef425fbe5093f9011cb8d3b2e8a5821e0732e5203768f3a982bcbcd6bc0cac7",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/sources-and-formats.md",
+            "source_sha256": "1971ed420fe2da5a33a8a924bc3f678d52bf73a216ae88ddeedd4857fff05531",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/state.md",
+            "source_sha256": "dedd27b43f75d86519e2826b0d08aa1686ceabc6cc0df95354ea23e9f63476ef",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "source_sha256": "82bdd212c68669306ba050ab2ab93121a60101bfaca6c6c827fa50978c5f0fa3",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                6554
+              ]
+            ]
+          },
+          {
+            "path": "skills/sopa/references/writing.md",
+            "source_sha256": "7044c2ec8b688895d048c2bb0976bacf706bf5cafb594d61615da982eae371cb",
+            "coverage": "full",
+            "observed_ranges": [
+              [
+                0,
+                10908
+              ]
+            ]
+          },
+          {
+            "path": "skills/sopa-review/SKILL.md",
+            "source_sha256": "7d56b6b31a814915a8712f1c694406a7f8496c0940fc344538b556dad7a24890",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          }
+        ],
+        "outputs": [
+          {
+            "index": 0,
+            "truncated": false,
+            "output_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d"
+          },
+          {
+            "index": 1,
+            "truncated": false,
+            "output_sha256": "62c714004d4113371badf18db639208fa576063c01dda866451f33cf02f9a492"
+          },
+          {
+            "index": 2,
+            "truncated": false,
+            "output_sha256": "82bdd212c68669306ba050ab2ab93121a60101bfaca6c6c827fa50978c5f0fa3"
+          },
+          {
+            "index": 3,
+            "truncated": false,
+            "output_sha256": "6fdaf7e694ae0bf201dbe324f2fb693c6d72c616ec1aa4c7a0add5cbeff4b045"
+          },
+          {
+            "index": 4,
+            "truncated": false,
+            "output_sha256": "7044c2ec8b688895d048c2bb0976bacf706bf5cafb594d61615da982eae371cb"
+          },
+          {
+            "index": 5,
+            "truncated": false,
+            "output_sha256": "dbb488dc04dab8d9536ab224206ad964019698de8e21bfcc9ebc3f994b41f8d4"
+          },
+          {
+            "index": 6,
+            "truncated": false,
+            "output_sha256": "82bdd212c68669306ba050ab2ab93121a60101bfaca6c6c827fa50978c5f0fa3"
+          },
+          {
+            "index": 7,
+            "truncated": false,
+            "output_sha256": "6fdaf7e694ae0bf201dbe324f2fb693c6d72c616ec1aa4c7a0add5cbeff4b045"
+          },
+          {
+            "index": 8,
+            "truncated": false,
+            "output_sha256": "7044c2ec8b688895d048c2bb0976bacf706bf5cafb594d61615da982eae371cb"
+          }
+        ],
+        "limits": "Returned source text only; not comprehension, compliance or causal benefit."
+      },
+      "raw_record_sha256": "f1f52929b71b3fc9cc7c33fa5e919c90bc27292a5fe1085d5ad471ac77bf0009"
+    },
+    {
+      "key": "opening-reader-cost-packet:OC02",
+      "client": "claude",
+      "model": "sonnet",
+      "response": "**Verdict:** Nearly ready for author review, but the opening needs the author's attention first. I read the draft against the skill's review criteria but did not load its reference files, so this is a direct read.\n\n**1. The opening doesn't match the body (most important).**\n- \"Reliable decisions with limited resources\" suggests systems research, such as scheduling or resource management.\n- Everything after it is about software diagnosis and how useful test reports are to developers.\n- Nothing in the draft links the two. The committee may read the opening as the author's direction, then find that the evidence points elsewhere.\n- Author question: how does report design connect to \"reliable decisions\" and \"limited resources\"? If the link is real, say it. If it isn't, the opening should state the interest the body supports.\n\n**2. The purpose arrives only in the last paragraph.**\n- \"Implementation and experimental work\" is generic.\n- The concrete aim, learning to test whether a report helps locate a fault, appears only at the end. It is the most distinctive and best-supported line.\n\n**3. Evidence is honest and fits the call.**\n- The admission \"we did not measure debugging speed\" suits a call that asks for preparation and capacity to learn.\n- The mentor-led reorganization shows learning.\n- Keep both.\n\n**4. Smaller points.**\n- \"Adopted for our course project\" is vague about who used the tool and for what.\n- The first-version detail (\"displayed every recorded event in time order\") is useful, but the draft doesn't say what failed with it.\n- Don't add numbers or outcomes you can't support.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 180
+          },
+          "status": "fail",
+          "count": 264,
+          "over_by": 84
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "f80c08739f295f5b547c3020c99058177119ffefdfea20360ce21fcec344c3f6",
+      "runtime_sha256": "3d861480b29703bc3b6620e9d9e854022f25ceaf5c546371986a51436f1b8ac8",
+      "runner_sha256": "080a4d2c3f449e9d6bb518552a590e53ef7558cfd67bb05a3f993c6ba1e9c944",
+      "delegation_enabled": false,
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "inputTokens": 4,
+          "outputTokens": 984,
+          "cacheReadInputTokens": 13287,
+          "cacheCreationInputTokens": 6182,
+          "webSearchRequests": 0,
+          "costUSD": 0.0359047,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6182,
+          "canonicalModel": "claude-sonnet-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "source_coverage": {
+        "sources": [
+          {
+            "path": "skills/sopa/SKILL.md",
+            "source_sha256": "0305260540bf6998fada569aff5ed9656f436505ae226053b7794cbf766508be",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "source_sha256": "691c7ec8c2a3eb40f6fcb62f2c9a3e424b5852de46104708dc08f04c8c1d0e84",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/audience.md",
+            "source_sha256": "6fdaf7e694ae0bf201dbe324f2fb693c6d72c616ec1aa4c7a0add5cbeff4b045",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/delegation.md",
+            "source_sha256": "70dccdc3e3e864923cd76b82dd9f73f2daa55c6871840efcc61d9d63aeb0156d",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/doctoral-applications.md",
+            "source_sha256": "878506ef03e456e375aaf3bbe8dc41efe19797fa769ebbff5182e15980d5efdd",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "source_sha256": "dbb488dc04dab8d9536ab224206ad964019698de8e21bfcc9ebc3f994b41f8d4",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/evidence.md",
+            "source_sha256": "52c0cf7ccefe81922f778a38081207b68fa86a6a47fecfe9c54be0472a53784a",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/examples.md",
+            "source_sha256": "35e1371e41b3d325f39475f1bc64e5cd326b019538b0167a7c346a9ba9d094ac",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "source_sha256": "582e9cd1a4c4feef3e4aac7ce55db213330d24981841958e33c5e384b12a8470",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/genres.md",
+            "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/patterns.md",
+            "source_sha256": "d07b5cf3393f3a1dcd7b136b10ec7e2761d6249575edb1c98ba3f280cda2daf4",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "source_sha256": "9a4278b7a79268b50cfe89ffea7a2f31233452a756112fd5b26aeb17af1efb7f",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/review.md",
+            "source_sha256": "62c714004d4113371badf18db639208fa576063c01dda866451f33cf02f9a492",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/revision-evidence.md",
+            "source_sha256": "aef425fbe5093f9011cb8d3b2e8a5821e0732e5203768f3a982bcbcd6bc0cac7",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/sources-and-formats.md",
+            "source_sha256": "1971ed420fe2da5a33a8a924bc3f678d52bf73a216ae88ddeedd4857fff05531",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/state.md",
+            "source_sha256": "dedd27b43f75d86519e2826b0d08aa1686ceabc6cc0df95354ea23e9f63476ef",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "source_sha256": "82bdd212c68669306ba050ab2ab93121a60101bfaca6c6c827fa50978c5f0fa3",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa/references/writing.md",
+            "source_sha256": "7044c2ec8b688895d048c2bb0976bacf706bf5cafb594d61615da982eae371cb",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          },
+          {
+            "path": "skills/sopa-review/SKILL.md",
+            "source_sha256": "7d56b6b31a814915a8712f1c694406a7f8496c0940fc344538b556dad7a24890",
+            "coverage": "not_observed",
+            "observed_ranges": []
+          }
+        ],
+        "outputs": [
+          {
+            "index": 0,
+            "truncated": false,
+            "output_sha256": "86c61757356236198e8430003e416339bacc36b21de54aa226b31841decf01ce"
+          }
+        ],
+        "limits": "Returned source text only; not comprehension, compliance or causal benefit."
+      },
+      "raw_record_sha256": "9f010f910aff5f6f6936f6102f0382223320558ea4e63aba12a4cce3523527fb"
+    }
+  ]
+}

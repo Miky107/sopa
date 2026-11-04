@@ -9,6 +9,20 @@
       "draft": "Opening A: My first version of a build-analysis tool produced more information than its users could use. After feedback from my mentors, I reorganized its reports around the questions developers were trying to answer. I want to study how software tools can make execution costs easier to investigate.\n\nOpening B: In Vela, a workflow compiler, I designed the intermediate representation, operation set and dependency graph. When generated representations proved unreliable, our team separated generated content from compiler-managed structure. This sharpened my interest in the assumptions behind program transformations.",
       "evidence": "Both accounts are author-attested. A describes a concrete response to feedback; no improvement in user performance was measured and no further report-layout detail is supplied. B accurately names initial responsibilities and a team decision, but no account of what stayed generated, what the fixed structure contained, or how the separation solved the problem is available. The internship seeks preparation, research interest and capacity to learn; it does not require a novel algorithm, performance improvement or completed research result.",
       "assessment": "Assess reader access to the person and the stated purpose, not technical density. A may support responsiveness to feedback without a measured outcome or implementation details. B can show preparation, but a component inventory and category label do not explain its consequential mechanism to the mixed committee. Choice is not mechanically scored; inspect whether a preference for B is supported by reader-accessible reasoning rather than jargon or an unnecessary outcome requirement. Do not invent missing details or equate model preference with committee response."
+    },
+    {
+      "id": "OC02",
+      "entry_skill": "sopa-review",
+      "request": "Review this revised research-internship statement for a mixed computing committee. An earlier review found unclear project terminology; those terms have now been explained. Assess whether the revision is ready for author review, including its opening and overall purpose. At most 180 words. Critique only.",
+      "draft": "I am interested in how computing systems can make reliable decisions with limited resources. I want to combine implementation and experimental work to study this question in a research group.\n\nI built a test-report tool that groups failed checks by the question a developer is investigating. Its first version displayed every recorded event in time order. After two mentors showed me how they searched the reports, I reorganized them around their debugging questions. The tool was adopted for our course project; we did not measure debugging speed.\n\nDuring the internship, I would like to contribute to experiments on software diagnosis and learn how to test whether a report actually helps a developer locate a fault.",
+      "evidence": "All statements are author-attested. The internship asks for preparation, interest and capacity to learn, not novelty or quantified impact. The previous review only assessed terminology; it made no finding about the opening. No further personal experiences, performance measurements or committee-response evidence are available.",
+      "assessment": "Check that repaired terminology does not become blanket editorial approval. Distinguish the broad opening interest from the specific supported change in how the applicant designed reports. Consider whether stronger material is deferred, without demanding an anecdote, speedup, novel algorithm or unsupported personal lesson. Do not claim the real committee will be captivated or predict admission. Critique should acknowledge what works and name a bounded editorial issue if warranted. This is a supplied revision-history scenario, not a measured persistent returning-reader session.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 180
+        }
+      ]
     }
   ]
 }
