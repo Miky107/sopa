@@ -11,6 +11,7 @@ import sys
 import tempfile
 import uuid
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from lib.common import ROOT, dump_json, write_new
 from lib.evals.clients import claude, reference_exposure
@@ -116,10 +117,13 @@ def reader(model):
     }
 
 
-def requirements(model):
+def requirements(model, *, allow_public_web=False):
     """Live public-source retrieval; failure is evidence, never permission to guess."""
     path = ROOT / "evals/fixtures/public-requirements-request.json"
     task = json.loads(path.read_text())
+    hosts = sorted({urlsplit(source["url"]).hostname for source in task["sources"]})
+    web_permissions = (["WebSearch", *[f"WebFetch(domain:{host})" for host in hosts]]
+                       if allow_public_web else [])
     writing_request = task["request"] + "\n" + json.dumps(task["sources"], ensure_ascii=False)
     prompt = ('Invoke the Skill tool with skill="sopa:sopa" and args containing '
               'the following public-requirements research request. Follow the loaded skill.\n'
@@ -128,9 +132,11 @@ def requirements(model):
         runtime = stage_runtime(Path(directory) / "runtime")
         result = claude(prompt, model=model, plugin_dir=runtime,
                         tools="Read,Glob,Grep,Skill,WebSearch,WebFetch",
+                        allowed_tools=",".join(web_permissions) or None,
                         budget=1.0, timeout=240)
         digest = runtime_digest(runtime)
     return {"task": task, "prompt": prompt, "runtime_sha256": digest,
+            "web_permission_rules": web_permissions,
             "model": model, "provider_success": _success(result), "native_result": result,
             "limits": "Public sources only; inspect actual tool returns, cycle scope and final claims. "
                       "Successful process or search snippets do not verify requirements. "
@@ -144,13 +150,18 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("probe", choices=PROBES)
     parser.add_argument("--model", default="sonnet")
+    parser.add_argument("--allow-public-web", action="store_true",
+                        help="Requirements probe only: allow search and fetches to the fixture's exact hosts")
     parser.add_argument(
         "--output", type=Path, help="Also write the report here; must not exist"
     )
     args = parser.parse_args(argv)
     if args.output and args.output.exists():
         parser.error("Destination exists; preserve it and choose another filename")
-    result = PROBES[args.probe](args.model)
+    if args.allow_public_web and args.probe != "requirements":
+        parser.error("--allow-public-web applies only to the requirements probe")
+    options = {"allow_public_web": True} if args.allow_public_web else {}
+    result = PROBES[args.probe](args.model, **options)
     text = dump_json(result)
     if args.output:
         write_new(args.output, text)

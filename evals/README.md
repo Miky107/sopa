@@ -129,6 +129,15 @@ It preserves native failures and tool results;
 inspect retrieval, cycle and scope before treating any stated rule as verified.
 Keep the raw output outside the repository because it includes host context.
 
+Add `--allow-public-web` to grant WebSearch and WebFetch for the fixture's
+three exact source hosts in that process. This opt-in retains `--restricted`;
+it changes no global settings and grants no additional file access. Redirects
+to other hosts and downloaded PDFs outside the workspace can still fail.
+The default invocation retains the ungranted-access exercise. The flag is
+rejected for other probes. The [reviewed live run](results/public-requirements-allowed-0439.json)
+records partial retrieval, missing reference reads and failed word caps;
+it is not a successful end-to-end research check.
+
 `--allow-subagents` enables native delegation for an isolated subject run, adds
 Claude's Agent tool, and sets Codex's current `agents.enabled` option. It also
 replaces the default no-delegation preamble with explicit permission. The flag

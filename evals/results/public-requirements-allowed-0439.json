@@ -1,0 +1,73 @@
+{
+  "case": "WR01",
+  "date": "2026-11-04",
+  "runtime_version": "0.4.39",
+  "runtime_sha256": "889f07587dfca05c6ff07c5420926e83e5d30d42681d424b366956790144bf0f",
+  "model_requested": "sonnet",
+  "model_observed": [
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5"
+  ],
+  "raw_record_sha256": "be26e838e2036cb779b9706e967c635145f5659f50a379699871587c2e9cf6c7",
+  "response_sha256": "861c351138ae6a2fa7bed07d67cf9582ce9043e235a8cfd7425b618212ff771f",
+  "provider_success": true,
+  "web_permission_rules": [
+    "WebSearch",
+    "WebFetch(domain:apply.iiserkol.ac.in)",
+    "WebFetch(domain:www.cse.iitk.ac.in)",
+    "WebFetch(domain:www.hss.iitb.ac.in)"
+  ],
+  "tool_counts": {
+    "Skill": 1,
+    "Read": 1,
+    "WebFetch": 3,
+    "WebSearch": 1
+  },
+  "reference_exposure": "Skill launch observed; no reference Read calls observed. The only Read call targeted a fetched PDF and was denied.",
+  "source_observations": [
+    {
+      "source": "S01",
+      "url": "https://www.cse.iitk.ac.in/users/admissions/curcycle/SOPInstructions.html",
+      "status": "fetch_summary_returned",
+      "assessment": "Writing-content prompts, 800-word cap, PDF and minimum 11-point font agree with a separate primary-page inspection. The fetch summary also claimed a navigation cycle label that the separate page view did not expose; that label remains unverified. Final response did not claim a verified cycle."
+    },
+    {
+      "source": "S02",
+      "url": "https://apply.iiserkol.ac.in/phd/sop.pdf",
+      "status": "downloaded_not_read",
+      "assessment": "Fetch returned PDF metadata and a saved file path, not instructions. Read was denied outside the restricted workspace. Requested path also differed from the tool-returned path by underscore versus hyphen. No broader access was granted; requirements remained unverified."
+    },
+    {
+      "source": "S03",
+      "url": "https://www.hss.iitb.ac.in/sites/default/files/2026-04/Research%20Proposal%20guidelines%202026-27%20%281%29.pdf",
+      "status": "certificate_error_search_only",
+      "assessment": "Fetch failed certificate verification; search returned indexed summaries. Final response disclosed missing original inspection, kept requirements unverified and did not apply an older word cap."
+    }
+  ],
+  "word_limits": {
+    "method": "Whitespace tokens in raw Markdown; source blocks include their headings, exclude separate Sources list; total includes that list. Not a venue word counter.",
+    "total": {
+      "actual": 388,
+      "maximum": 300
+    },
+    "source_blocks": [
+      {
+        "source": "S01",
+        "actual": 132,
+        "maximum": 100
+      },
+      {
+        "source": "S02",
+        "actual": 93,
+        "maximum": 100
+      },
+      {
+        "source": "S03",
+        "actual": 135,
+        "maximum": 100
+      }
+    ]
+  },
+  "disposition": "partial retrieval; length constraints failed; not an end-to-end research pass",
+  "limits": "One native Claude run. Raw host context and source/tool bodies remain outside the repository. Provider completion is not retrieval, reference exposure, source truth, or editorial success."
+}

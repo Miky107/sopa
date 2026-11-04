@@ -11,7 +11,7 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
 | Applications, proposals, CVs, recommendations | Shared profiles, native recommendation-role checks and distinct-statement responses | External submission and confidential recommendation access are not exercised |
 | Papers, essays, creative and long-form writing | Genre guidance, fiction cases and source-comparison synthesis | Large-document behavior remains limited to the recorded workspace exercises |
-| Current requirements and source grounding | Requirements reference, offline policy cases, and a native permission-denied web probe | Unavailable-source disclosure observed; successful live extraction remains unverified in the new probe |
+| Current requirements and source grounding | Offline policy cases, denied-access probe, and an explicitly permitted native web run | One fetched summary checked against its primary page; two originals unread, no reference reads, and word caps failed; see public-requirements-allowed-0439.json |
 | Human reading ease and voice | Reader guidance and model diagnostics | Human benefit remains unmeasured; avoid claiming it from model scores |
 | Review dispositions and final artifacts | Hash checks, native render history, stale-check tests | Ensure evidence of correctness is not represented as persuasive readiness |
 | ChatGPT web portability | Self-contained standalone archives | Distinguish uploaded instructions from native agent/tool capabilities |

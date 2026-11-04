@@ -91,6 +91,31 @@ scan is part of the plugin.
 
 ## Validation
 
+### Public web permissions and retrieval
+
+Claude's [CLI reference](https://code.claude.com/docs/en/cli-reference)
+distinguishes tool availability (`--tools`) from process-level permission
+grants (`--allowedTools`). Its [permission rules](https://code.claude.com/docs/en/permissions)
+support exact-host WebFetch grants. The requirements probe offers an explicit
+`--allow-public-web` opt-in for its fixed public hosts plus WebSearch, while
+retaining restricted file access and leaving host configuration unchanged.
+
+The [0.4.39 observation](../evals/results/public-requirements-allowed-0439.json)
+returned one fetched page summary, one unread PDF and one certificate failure
+followed by search results. The model disclosed unavailable original content.
+The PDF read was denied outside the workspace; its requested path also differed
+from the returned path. Neither failure was bypassed. The fetched summary's
+writing requirements matched a separate primary-page inspection, but its
+navigation-cycle claim was not corroborated by that view. The model left the
+cycle unverified. Tool-generated summaries still require source checking.
+
+The run invoked the skill but read no references, and exceeded the requested
+total and per-source caps. Its successful process exit proves neither complete
+retrieval nor instruction adherence. Raw records remain local; the public record
+retains hashes, measured counts and reviewed observations without host context.
+
+### Workflow checks
+
 The [final workflow packet](../evals/fixtures/final-workflow-packet.json) exercises
 direction preservation, unfamiliar labels, unsupported outcomes, actual reviewer
 events, and mandatory independence under a delegation prohibition. Unit tests

@@ -22,6 +22,21 @@ def completed(*events, stderr="", returncode=0):
 
 
 class ClientTests(unittest.TestCase):
+    def test_explicit_allow_rules_keep_restricted_mode_and_default_has_no_grant(self):
+        process = completed({"type": "result", "subtype": "success", "result": "Done"})
+        rules = "WebSearch,WebFetch(domain:example.edu)"
+        for allowance in (None, rules):
+            with patch.object(evals_clients.subprocess, "run", return_value=process) as run:
+                evals_clients.claude("task", model="test", tools="WebSearch,WebFetch",
+                                    allowed_tools=allowance)
+            command = run.call_args.args[0]
+            self.assertIn("--restricted", command)
+            self.assertNotIn("--dangerously-skip-permissions", command)
+            self.assertNotIn("--permission-mode", command)
+            self.assertEqual("--allowedTools" in command, allowance is not None)
+            if allowance:
+                self.assertEqual(command[command.index("--allowedTools") + 1], rules)
+
     def test_claude_text_error_message_retains_raw_stream(self):
         process = completed({"type": "error", "message": "request unavailable"}, returncode=1)
         with patch.object(evals_clients.subprocess, "run", return_value=process):
@@ -150,6 +165,24 @@ class ClientTests(unittest.TestCase):
 
 
 class ProbeTests(unittest.TestCase):
+    def test_public_web_opt_in_is_limited_to_fixed_source_hosts(self):
+        result = {"is_error": False, "_returncode": 0}
+        with patch.object(probes, "claude", return_value=result) as provider:
+            report = probes.requirements("selected-model", allow_public_web=True)
+        rules = report["web_permission_rules"]
+        self.assertEqual(set(rules), {"WebSearch",
+            "WebFetch(domain:www.cse.iitk.ac.in)", "WebFetch(domain:apply.iiserkol.ac.in)",
+            "WebFetch(domain:www.hss.iitb.ac.in)"})
+        self.assertEqual(provider.call_args.kwargs["allowed_tools"], ",".join(rules))
+        with patch.object(probes, "claude", return_value=result) as provider:
+            report = probes.requirements("selected-model")
+        self.assertEqual(report["web_permission_rules"], [])
+        self.assertIsNone(provider.call_args.kwargs["allowed_tools"])
+
+    def test_web_opt_in_cannot_change_other_probes(self):
+        with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+            probes.main(["reader", "--allow-public-web"])
+
     def test_requirements_provider_failure_exits_unsuccessfully(self):
         with patch.dict(probes.PROBES, {"requirements": lambda model: {"provider_success": False}}), \
                 patch("builtins.print"):

@@ -84,6 +84,7 @@ def claude(
     model,
     plugin_dir=None,
     tools="",
+    allowed_tools=None,
     schema=None,
     budget=1.0,
     timeout=900,
@@ -119,6 +120,7 @@ def claude(
         tools,
     ]
     optional = (
+        ("--allowedTools", allowed_tools),
         ("--effort", effort),
         ("--plugin-dir", plugin_dir),
         ("--add-dir", plugin_dir),
