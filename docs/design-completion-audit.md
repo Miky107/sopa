@@ -19,7 +19,7 @@ coverage do not close those failures.
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
 | Applications, proposals, CVs, recommendations | Shared profiles, native recommendation-role checks and distinct-statement responses | External submission and confidential recommendation access are not exercised |
 | Papers, essays, creative and long-form writing | Genre guidance, fiction cases, synthesis, and a four-turn 9,352-word report review with scoped repair | Six-chapter consistency observed on one English report; compaction, other long genres and human reading benefit remain unverified |
-| Current requirements and source grounding | Offline policy cases, denied-access probe, and an explicitly permitted native web run | One fetched summary checked against its primary page; two originals unread, no reference reads, and word caps failed; see public-requirements-allowed-0439.json |
+| Current requirements and source grounding | Offline policy cases, denied-access probe, and live Claude/Codex research runs; the 0.4.60 Codex run reads three complete references and meets all caps | First original and cycle independently checked; two requested PDFs remain inaccessible. Native web metadata does not expose complete page bodies; see public-requirements-codex-0460-assessment.json |
 | Human reading ease and voice | Reader guidance and model diagnostics | Human benefit remains unmeasured; avoid claiming it from model scores |
 | Review dispositions and final artifacts | Hash checks, native render history, stale-check tests; tracked Word result and accepted PDF observed on 0.4.57 | Ensure evidence of correctness is not represented as persuasive readiness |
 | ChatGPT web portability | Self-contained standalone archives | Distinguish uploaded instructions from native agent/tool capabilities |
@@ -1278,3 +1278,18 @@ observations do not justify another instruction. Existing evidence guidance
 already distinguishes factual boundaries from necessary prose. The
 [archive](../evals/results/absence-boundary-0460.json.gz) retains both frozen
 runtimes, six responses and selected desktop evidence; Opus is not tested here.
+
+## Live requirements research with installed Codex guidance
+
+A [native public-source exercise](../evals/results/public-requirements-codex-0460-assessment.json)
+uses a copy of installed 0.4.60 skills, read-only files and explicitly enabled
+live web. Three relevant reference files are fully exposed; the response meets
+both total and per-source caps. Independent inspection confirms the first
+source's content, cycle and passed deadline. Two requested PDFs remain
+inaccessible, and the response labels indexed information and applicability
+gaps rather than treating them as verified requirements. Complete web bodies
+are absent from the native event stream; a retrieved portal's cycle label is
+not independently confirmed. This is partial source verification with useful
+uncertainty handling, not a full research pass or an Opus result. The
+[archive](../evals/results/public-requirements-codex-0460.json.gz) preserves the
+controller, installed Markdown snapshot, reference matches and native record.

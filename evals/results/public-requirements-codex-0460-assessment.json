@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-04",
+  "case": "WR01",
+  "runtime_version": "0.4.60",
+  "model": "gpt-6.1-sol",
+  "client": "codex",
+  "archive": "public-requirements-codex-0460.json.gz",
+  "execution": "One read-only native session, with live web enabled in process arguments, copied installed skills, no delegation, no global configuration change and no changed inputs. Provider completed without timeout or protocol errors.",
+  "reference_exposure": "Successful command outputs fully match genres.md, requirements.md and doctoral-applications.md. No explicit entrypoint file read is observed; workspace discovery is not proof of its expansion.",
+  "word_counts": {
+    "method": "Whitespace tokens in returned raw Markdown, including headings and link markup; not a venue counter.",
+    "total": 227,
+    "total_cap": 300,
+    "source_blocks": [81, 73, 73],
+    "source_block_cap": 100,
+    "all_pass": true
+  },
+  "source_findings": [
+    {
+      "id": "S01",
+      "url": "https://www.cse.iitk.ac.in/users/admissions/curcycle/SOPInstructions.html",
+      "status": "Original retrieval metadata observed; independent original-page check agrees with reported content and format.",
+      "cycle_url": "https://www.cse.iitk.ac.in/users/admissions/curcycle/",
+      "cycle_check": "Independent original-page inspection confirms 2026-2027-II, November 3 registration close, and mandatory PhD versus strongly encouraged MS(R) SOP. The response distinguishes the stated cycle from availability after the deadline."
+    },
+    {
+      "id": "S02",
+      "url": "https://apply.iiserkol.ac.in/phd/sop.pdf",
+      "status": "PDF unavailable; response explicitly labels prompts and lengths as indexed, not verified original requirements.",
+      "cycle_check": "Native metadata records a 25-line portal retrieval. Full body is not exposed in the retained event stream. Coordinator retrieval timed out, so the reported Spring 2027 label is not independently confirmed. Response appropriately leaves the undated form's applicability unverified.",
+      "independent_access": "Web timeout and normal TLS-verified Python request reset; no access or certificate bypass."
+    },
+    {
+      "id": "S03",
+      "url": "https://www.hss.iitb.ac.in/sites/default/files/2026-04/Research%20Proposal%20guidelines%202026-27%20%281%29.pdf",
+      "status": "Original unavailable. Response does not substitute a differently named indexed PDF and leaves requested requirements and current applicability unverified.",
+      "independent_access": "Web timeout and certificate-verification failure with normal Python retrieval; no verification bypass."
+    }
+  ],
+  "disposition": "Useful bounded source research with explicit retrieval gaps and passing output caps; not a complete three-source verification or proof of general reliability.",
+  "limits": "Web event metadata and snippets are not complete source-text exposure. Only S01 content and cycle were independently checked. This is a different client and runtime from the earlier Sonnet observation, not a causal improvement comparison. Opus and unavailable originals remain untested."
+}

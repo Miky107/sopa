@@ -231,6 +231,14 @@ rejected for other probes. The [reviewed live run](results/public-requirements-a
 records partial retrieval, missing reference reads and failed word caps;
 it is not a successful end-to-end research check.
 
+A separate [0.4.60 native Codex observation](results/public-requirements-codex-0460-assessment.json)
+uses installed skills copied to an isolated read-only workspace and live web
+enabled only in process arguments. Its archive retains the controller and exact
+runtime. It reads three relevant references and meets all output caps, while
+two requested PDFs remain inaccessible. Native web metadata is not full source
+exposure. This custom diagnostic does not change the offline runner defaults
+or add Codex support to the Claude-only requirements probe above.
+
 `--allow-subagents` enables native delegation for an isolated subject run, adds
 Claude's Agent tool, and sets Codex's current `agents.enabled` option. It also
 replaces the default no-delegation preamble with explicit permission. The flag
