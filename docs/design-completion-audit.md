@@ -1056,3 +1056,18 @@ pre-closing interpretation concern. The variant remains reverted: exposure gain
 in one pair does not establish net reliability, and the observed overrun is not
 proof that reading additional references caused it. No global model setting or
 installed runtime changed.
+
+## Opus opening review and stage calibration
+
+Six [native reviewer workflows](../evals/results/reader-stage-opus-trial-0457-assessment.json)
+compare current and experimental stage-sensitive wrappers. Each completes one
+reader with the exact draft, but all final responses exceed the declared cap.
+Both openings are distinguished appropriately; unnecessary demands for an origin
+anecdote or textbook background remain. One development handoff seeds the very
+objection the child then repeats. Its coordinator discloses that contamination,
+but the agreement is not independent evidence. A new independent-fellowship
+control retains the stricter stated contribution requirement, while both variants
+misclassify unmeasured speed as contradiction rather than insufficient support.
+The stage paragraph was reverted; [full traces](../evals/results/reader-stage-opus-trial-0457.json.gz)
+retain the failures. The next design question is neutral handoff and adjudication,
+not whether the reviewer was invoked or received the draft.

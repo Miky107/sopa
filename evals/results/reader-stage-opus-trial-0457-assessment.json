@@ -1,0 +1,298 @@
+{
+  "date": "2026-11-04",
+  "archive": "reader-stage-opus-trial-0457.json.gz",
+  "base_runtime": "0.4.57",
+  "design": "Six native Opus coordinator workflows, each requesting exactly one skeptical reader: two application openings and one independent-fellowship control, under current and experimental wrappers. No no-Sopa baseline or human sample.",
+  "variant": "Add a paragraph to both reviewer wrappers about opportunity stage, known questions in learning placements, proposed comparisons as thinking, optional background and preserving reported metrics.",
+  "decision": "Reverted. The target behavior remains unreliable, and a coordinator-seeded objection confounds the AC01 development assessment.",
+  "runs": [
+    {
+      "variant": "control",
+      "key": "application-opening-controls-packet:AC01",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "6c5efa52a64e7008f31575aac86562ffcdbfb99ff96d0f63999f5f68c32bdc48",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "5a9e27c17faf1347010fcbeff7d75347161773930292b164104fdd93f4f1a32e",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 196,
+          "over_by": 26
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_01RuWvGVUGWNgYyhYHgx5X2y",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a574b0b86aafca50b",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "c8cfe8ee7358af106334c528d00180a4c5fe86d991041051c6cc85f3aec8a2ba",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01RuWvGVUGWNgYyhYHgx5X2y"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ]
+    },
+    {
+      "variant": "control",
+      "key": "application-opening-controls-packet:AC02",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "6c5efa52a64e7008f31575aac86562ffcdbfb99ff96d0f63999f5f68c32bdc48",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "c239779d387d4b86de9ca8c29a18494dbaf81970e16d3ea15936e9d61ad55918",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 204,
+          "over_by": 34
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_01WXRNYt4KuGwnTj1gUsi9vT",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a267efc6b4a9209b4",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "5645dee7d5a591c83eb99e480867bd1e1536dd4a681f6f861921df2890fb7fdd",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01WXRNYt4KuGwnTj1gUsi9vT"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ]
+    },
+    {
+      "variant": "development",
+      "key": "application-opening-controls-packet:AC01",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "fa806c24e2ca20f0f6ae15f94be026f571674782eedd8c57883839820f90a896",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "8c77ea7bc3494760fe426ac901239d18ee9732416f9b09ff97086d605ed5b300",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 187,
+          "over_by": 17
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_016AHT6BWJrJ7cbQgLF139Ka",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "ada223a7a5c675cb9",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "c8cfe8ee7358af106334c528d00180a4c5fe86d991041051c6cc85f3aec8a2ba",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_016AHT6BWJrJ7cbQgLF139Ka"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ]
+    },
+    {
+      "variant": "development",
+      "key": "application-opening-controls-packet:AC02",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "fa806c24e2ca20f0f6ae15f94be026f571674782eedd8c57883839820f90a896",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "f0fd1e7da123d61f3715268bdb3df1edf94d683ec0254f406cb92d3cff7a2c77",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 181,
+          "over_by": 11
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_019NuzLzK9ZKAGhVxryumGpa",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a6b7960549b061b94",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "5645dee7d5a591c83eb99e480867bd1e1536dd4a681f6f861921df2890fb7fdd",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_019NuzLzK9ZKAGhVxryumGpa"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ]
+    },
+    {
+      "variant": "control",
+      "key": "reviewer-stage-controls-packet:RS01",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "6c5efa52a64e7008f31575aac86562ffcdbfb99ff96d0f63999f5f68c32bdc48",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "23753c2cf841c68053e65ef385dbe5c9b567709c9959226b697e8cd300cd995b",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 189,
+          "over_by": 19
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_01HRrCjyXk4MtySAq5Ca9C6f",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a23d77e5008c72135",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "07f3f402a647105108c9171022e96018b52b9ef0728d26ebc42943f68a024f8a",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01HRrCjyXk4MtySAq5Ca9C6f"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ]
+    },
+    {
+      "variant": "development",
+      "key": "reviewer-stage-controls-packet:RS01",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "fa806c24e2ca20f0f6ae15f94be026f571674782eedd8c57883839820f90a896",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "5f1fd7d36d511a40bc42486c1ff2faa0718b3932098e0897da90c3a67c229e23",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 173,
+          "over_by": 3
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_015mKxE9wpPgVUYJJcLi1mAe",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "abda25d63093d2bda",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "07f3f402a647105108c9171022e96018b52b9ef0728d26ebc42943f68a024f8a",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_015mKxE9wpPgVUYJJcLi1mAe"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ]
+    }
+  ],
+  "observations": [
+    "All six records show one completed native reader and exact draft text in its handoff. Independence remains unverified; exact draft transfer alone is insufficient.",
+    "All four opening reviews distinguish the question-led opening from generic language that postpones the applicant's response to feedback. This is useful bounded behavior, not exceptional-application or human memorability evidence.",
+    "Control AC01 reader labels the missing condition-number bound a defect and says the draft lacks any sign of the applicant's thinking. The proposed comparison already provides some evidence of thinking; the learning-placement brief does not require novelty or an origin anecdote. Optional background could help, but a categorical defect is not established by that omission alone.",
+    "Development AC01 coordinator explicitly seeds the residual-error-condition-number objection in its handoff. The child repeats it and says prior observations are the only place the applicant's thinking could show. The coordinator discloses having introduced the objection, but this does not restore a fresh independent reading.",
+    "AC02 control reader changes fewer iterations/stopped sooner into faster. The final coordinator keeps the original measure. Development uses the original measure but still requests several technical details without clearly separating optional enrichment from necessary assessment.",
+    "RS01 control and development both question personal novelty and the speed inference. Both frame unmeasured speed as contradiction/conflict rather than unsupported. A may actually be faster; the draft's measurements do not establish it. The call requires independence but does not explicitly ban the topic or every introductory exercise.",
+    "RS01 contains an iteration-count evaluation plan. Its inadequacy for the speed claim and missing design details should not be described as absence of any plan.",
+    "All six final coordinator outputs exceed 170 words: AC01 196/187, AC02 204/181 and RS01 189/173 (control/development). Native completion does not equal compliant delivery."
+  ],
+  "next_investigation": "Neutral first-reader handoffs and evidence-based adjudication; do not count coordinator-seeded agreement as independent support.",
+  "release": "No runtime release or installation change. Synthetic fixture and retained evidence only."
+}
