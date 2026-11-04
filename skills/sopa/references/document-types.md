@@ -110,7 +110,10 @@ supporting each material assessment with a chain: observation context, episode,
 the applicant's action, what it supports for this decision. Keep observation,
 records, and applicant-reported information distinct. A grade can be set in
 context through observed work; workplace achievement alone does not show research
-independence. Keep "no basis for judgment" when accurate. "Top 1%" needs a real
+independence. Use "no basis for judgment" when the form asks for an assessment
+the recommender cannot make. Otherwise scope the actual endorsement to observed
+work; do not volunteer deficits in unclaimed qualities or repeat disclaimers
+that weaken a supported recommendation. "Top 1%" needs a real
 reference population and the recommender's confirmation; when the form asks,
 check comparison group, period, group size, and rating meaning, deriving no
 percentile from an anecdote. Never invent endorsement strength, quotations,

@@ -38,8 +38,10 @@ retain five development-runtime responses: anonymous proposal versus named CV,
 close-third fiction, advisory versus mandatory program guidance, and official
 reviewer restrictions versus permitted author feedback. Inspect the prompts and
 responses for their exact scope. These cases neither render artifacts nor verify
-live institutional policy. Recommendation materials still need a dedicated
-end-to-end behavior check.
+live institutional policy. Recommendation role checks now cover an authorized recommender draft and an
+applicant briefing under a no-drafting rule; see the
+[initial and follow-up responses](../evals/results/recommendation-roles-development.json).
+The follow-up removes unsolicited limitations while retaining the endorsement.
 
 The [requirements probe](../evals/results/requirements-unavailable-development.json)
 invoked the native skill and attempted three fetches and three searches. All six
@@ -50,8 +52,8 @@ adapter now preserves that event and the raw stream, with regression coverage.
 Do not reconstruct or count the lost attempt as a completed source review.
 
 Mechanical validation after the adapter changes: 97 tests pass and package
-structure validation passes. The two guidance edits and new observations are
-not yet a newly installed runtime release. Research, packaging and historical
+structure validation passes. The source and recommendation guidance changes are prepared for 0.4.36;
+installation verification follows publication. Research, packaging and historical
 artifact checks retain the limits recorded in their respective source records.
 
 ## Closure criteria

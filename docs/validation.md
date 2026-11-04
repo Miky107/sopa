@@ -1,9 +1,34 @@
 # Validation record
 
-Latest review: **0.4.35**, 3 November 2026. Earlier sections are historical
+Latest review: **0.4.36**, 3 November 2026. Earlier sections are historical
 snapshots, not claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 review areas, completed observations and outstanding acceptance concerns.
+
+## 0.4.36 source and recommendation scope
+
+Local validation: 97 tests, package structure checks and all three upload
+archives pass. Native installation and CI must be checked for the release commit
+before treating these local checks as distribution evidence.
+
+The Claude adapter now retains string-valued error events instead of crashing
+before saving the provider stream. A live requirements probe attempted six web
+calls, all denied by the restricted host; it explicitly left the sources and
+cycles unverified. See the [retained observation](../evals/results/requirements-unavailable-development.json).
+Provider completion is distinct from successful retrieval.
+
+Five [profile observations](../evals/results/profile-boundaries-development.json)
+cover fiction, document anonymity, advisory guidance and reviewer-role policies.
+The initial [recommendation observations](../evals/results/recommendation-roles-development.json)
+preserve actual endorsement and applicant authorship boundaries, but expose an
+unnecessary disclaimer about unclaimed leadership and ranking. The guidance now
+reserves unavailable judgments for questions the form actually asks, while
+scoping endorsements to observed work. The retained same-case follow-up removes
+those unsolicited disclaimers and preserves the evidence and endorsement.
+
+New citations require verification before insertion; existing author-supplied
+citations may remain with verification status recorded separately. This avoids
+both invented references and silent alteration of the author's source record.
 
 ## 0.4.35 evidence selection and review scope
 
