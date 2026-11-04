@@ -13,7 +13,7 @@ coverage do not close those failures.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.50 enabled in Codex; all 382 tracked release files matched; CI 41801861305 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
+| Portable Claude and Codex installation | 0.4.51 enabled in Codex; all 386 tracked release files matched; CI 41803608905 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
 | Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | 0.4.46 private complete-letter run retained supported feedback evidence and two observed reviewers assessed it; repetition, length and author preference remain unresolved; the user's reported newer trajectory is still unidentified |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
@@ -27,6 +27,10 @@ coverage do not close those failures.
 | Clean release and privacy | Signed conventional commits; synthetic public fixtures | Keep personal trajectories external; validate final release and document limits |
 
 ## Observed behavior and limits
+
+Installed release `ca0a527bd82383ace1bdcee79a8f95fe4e6f84f0` was verified enabled in
+Codex with zero mismatches across 386 tracked files. This is installation
+evidence, separate from the two development workflow observations.
 
 The [final-review follow-up trial](../evals/results/final-review-assessment.json)
 retains [two native Claude applications](../evals/results/final-review-development.json.gz).
