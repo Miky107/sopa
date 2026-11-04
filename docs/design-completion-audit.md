@@ -28,6 +28,14 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [handoff reference split](../evals/results/handoff-reference-split.json)
+moves optional checker schemas, hash declarations and Unicode counting details
+into a separately linked reference. The editorial workflow drops from 1,120 to
+708 whitespace-separated words while preserving its editorial core verbatim;
+the moved technical block is also unchanged. Both standalone archives can
+reconstruct the new reference through the bundled bounded reader. This verifies
+progressive disclosure and distribution, not model adherence or writing quality.
+
 The [guidance-reuse probe](../evals/results/guidance-reuse-reverted.json) tested
 an entrypoint instruction to reuse fully read, unchanged references. Completed
 read commands still revisited six guides, versus five in the baseline; full-file

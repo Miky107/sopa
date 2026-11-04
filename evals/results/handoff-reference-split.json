@@ -1,0 +1,23 @@
+{
+  "kind": "progressive_disclosure_package_verification",
+  "version": "0.4.47",
+  "workflow_words_before": 1120,
+  "workflow_words_after": 708,
+  "editorial_core_preserved_exactly": true,
+  "technical_block_preserved_exactly": true,
+  "standalone_references": [
+    {
+      "archive": "sopa-skill.zip",
+      "chunks": 2,
+      "reference_sha256": "6e52ae2bca75ef6206cf0a24934f60f310e45c29b5a30feddc5f0df65720d07f",
+      "complete_reference_reconstructed": true
+    },
+    {
+      "archive": "sopa-review-skill.zip",
+      "chunks": 2,
+      "reference_sha256": "6e52ae2bca75ef6206cf0a24934f60f310e45c29b5a30feddc5f0df65720d07f",
+      "complete_reference_reconstructed": true
+    }
+  ],
+  "limitations": "Packaging and exact content preservation only. No new model run, reduction in actual reference rereads, or editorial-quality improvement is established."
+}

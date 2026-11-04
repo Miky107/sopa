@@ -120,7 +120,7 @@ Check purpose and opening, reader context, evidence, meaning, current requiremen
 and the final artifact. Resolve material findings before claiming completion;
 do not merely summarize them after exporting. A material edit makes affected
 reviews and exports stale: recheck them against the delivered revision.
-The optional [handoff checker](scripts/check_handoff.py) verifies recorded scope,
+The optional [handoff checker](references/handoff-record.md) verifies recorded scope,
 current hashes and pending checks; it does not judge prose or certify facts.
 
 ## Deliver

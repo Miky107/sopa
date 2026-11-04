@@ -1,0 +1,66 @@
+# Optional handoff record and checker
+
+Use this when keeping or checking a local handoff record. Ordinary prose
+delivery needs no JSON record. Editorial review stays in
+[workflow.md](workflow.md); this helper checks declarations, not writing quality.
+
+When keeping a local handoff record is useful, the optional
+[checker](../scripts/check_handoff.py) verifies its declared hashes and scope.
+Place the record next to the case's files, with relative paths inside that folder:
+
+```json
+{
+  "draft": {"path": "draft.md", "sha256": "ACTUAL_DRAFT_SHA256"},
+  "checks": {
+    "purpose": {"status": "passed", "sha256": "ACTUAL_DRAFT_SHA256"},
+    "audience": {"status": "passed", "sha256": "ACTUAL_DRAFT_SHA256", "mode": "self"},
+    "evidence": {"status": "passed", "sha256": "ACTUAL_DRAFT_SHA256", "mode": "self"},
+    "meaning": {"status": "passed", "sha256": "ACTUAL_DRAFT_SHA256"},
+    "requirements": {"status": "passed", "sha256": "ACTUAL_DRAFT_SHA256"}
+  },
+  "independent_required": [],
+  "blockers": []
+}
+```
+
+This is a schema illustration, not a completed review. Use pending until a check
+was actually done, or not_applicable with a reason. A delegated audience/evidence
+check records its observed reviewer_id. Include names in independent_required
+only for explicitly required independent checks. For an export, add artifact
+with its relative path/hash and `draft_sha256` identifying the source used to
+produce it, plus an artifact check tied to the export hash. Updating draft
+reviews does not refresh the export: regenerate or verify that export against
+the changed source before updating this link. Older records without the source
+link remain pending until checked. Run
+`python <installed-skill>/scripts/check_handoff.py <case>/handoff.json`.
+
+When using this record for a capped UTF-8 text draft, add `length_limits` and
+use the measured counts, not the model's estimate. For a whole 200-word draft:
+
+```json
+{"length_limits": [{"unit": "words", "max": 200}]}
+```
+
+For separate fields in the same source, add `scope: "between"`, `start` and
+`end` containing exact, unique existing delimiters. `scope: "after"` counts
+everything after one unique `start`, including trailing notes. Missing,
+duplicated (including overlapping occurrences), reversed or overlapping
+boundaries stay unverified and keep the handoff pending. Adjacent delimiters
+select an empty field; characters between delimiters include whitespace.
+Whole-source counts include headings; field delimiters themselves are excluded.
+Words are whitespace-separated tokens; `unit: "characters"` counts Unicode
+code points including whitespace. `unit: "utf8_bytes"` counts encoded UTF-8
+bytes, and `unit: "utf16_units"` counts UTF-16 code units without adding a byte
+order mark. Select a unit from the actual requirement, not from the label
+"characters" alone. A supplementary-plane symbol occupies one code point,
+two UTF-16 units and four UTF-8 bytes. Counts preserve source line endings,
+combining marks and whitespace; they do not normalize text. Declare simultaneous
+limits separately, since passing a word cap cannot offset a failed byte cap.
+Use the venue's counting rules when different;
+these conventions cannot certify an unknown portal counter. This reads source
+text only, not Word/PDF internals or rendered pages. Do not add checker markup to
+the clean document merely to create delimiters. Every count uses the current
+draft bytes and remains subject to the draft's hash and review checks.
+
+The checker detects stale/incomplete declarations; it does not authenticate the
+record, evaluate writing, perform a render or certify factual correctness.

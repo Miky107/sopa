@@ -75,5 +75,5 @@ request. Respect passage-only and length limits, counting capped fields separate
 Do not force every lens into a section. For a final-document review, state actual
 review scope and consequential pending checks, including unmet independence.
 Tie findings to the inspected revision; material edits reopen affected checks.
-The optional [handoff checker](../sopa/scripts/check_handoff.py) detects stale
+The optional [handoff checker](../sopa/references/handoff-record.md) detects stale
 recorded checks, not semantic truth. Save notes only in an authorized case space.
