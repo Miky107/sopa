@@ -1682,3 +1682,7 @@ tests verify no normalization. The suite contains 115 passing tests.
 Synthetic passed-review declarations isolate mechanical counting. No actual
 portal, Word/PDF content, page inventory or author-review quality is certified,
 and the change does not force a model to invoke the optional helper.
+
+Release `45da26c` passed CI `41792279542`, 115 tests, package validation and
+three archive builds. Codex marketplace upgrade and plugin add installed
+0.4.45; all 353 tracked release files matched its installed cache.
