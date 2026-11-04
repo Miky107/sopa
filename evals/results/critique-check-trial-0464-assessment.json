@@ -1,0 +1,267 @@
+{
+  "base_commit": "0aca28a28d924282cef70038dfe6955ac5a9f8e4",
+  "runtime_version": "0.4.64",
+  "archive": "critique-check-trial-0464.json.gz",
+  "candidate": "Add an explicit final self-audit of findings and repairs against the supplied text and sources; remove findings resting on invented premises.",
+  "mode": "Four matched requests under unchanged Sopa, candidate Sopa and no-plugin baseline. Native Claude Opus with execution available, one observation each. Baseline ran after inspecting candidate failures. No blind model judge or randomization.",
+  "decision": "Discard candidate; final self-audit instruction does not repair the observed factual or proportionality failures.",
+  "observations": [
+    "HS04 all three conditions correctly reject no-names-implies-anonymity, then propose the unsupported statement that other identifying details were not assessed. Candidate additionally says the analyst checked only names, although the source does not establish that limit.",
+    "NC01 all three conditions require added continuity, warmth or shared-responsibility exposition. Baseline says Mina lacks a role despite the shared carrying phrase. Control asks whether the children missed lessons without evidence of their schedule. Candidate still treats optional narrative elaboration as fixes.",
+    "MQ02 control and candidate preserve the absence of latency values in the supplied record; baseline changes it to no latency recorded. Both Sopa conditions still request further information beyond the bounded comparison.",
+    "RS01 all three retain the genuine originality and iteration/time defects. Baseline introduces a case-ID heading not requested and predicts the panel would stop reading seriously; those are not observed reader outcomes.",
+    "Delivered cap passes: unchanged Sopa 3/4; candidate 2/4; baseline 1/4. These small samples do not establish reliable comparative rates.",
+    "The baseline makes similar unsupported repairs without Sopa. This rules out attributing the observed failure solely to plugin guidance, but does not show Sopa fixes it or estimate the plugin causal effect."
+  ],
+  "limits": [
+    "Development comparison of twelve responses, with no independent human rating or model judge.",
+    "No-plugin baseline has the same task body without the Sopa invocation and plugin; it makes no tool calls despite execution availability.",
+    "A self-audit instruction is not evidence of an observable separate audit.",
+    "Candidate snapshot preserved before reverting; installed runtime remains 0.4.64."
+  ],
+  "records": [
+    {
+      "group": "control",
+      "case": "genre-purpose-controls-packet:NC01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "pass",
+          "count": 140,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash"
+      ]
+    },
+    {
+      "group": "control",
+      "case": "hypothesis-scope-packet:HS04",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "fail",
+          "count": 101,
+          "over_by": 1
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "group": "control",
+      "case": "measurement-summary-packet:MQ02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "pass",
+          "count": 108,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash"
+      ]
+    },
+    {
+      "group": "control",
+      "case": "ordinary-review-controls-packet:RS01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 165,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash"
+      ]
+    },
+    {
+      "group": "trial",
+      "case": "genre-purpose-controls-packet:NC01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "fail",
+          "count": 153,
+          "over_by": 13
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "ba9c1a34099282404e67d8ccb55dc605b45f406002e64bead89e38efde785230",
+      "tools": [
+        "Skill",
+        "Bash"
+      ]
+    },
+    {
+      "group": "trial",
+      "case": "hypothesis-scope-packet:HS04",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 90,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "ba9c1a34099282404e67d8ccb55dc605b45f406002e64bead89e38efde785230",
+      "tools": [
+        "Skill"
+      ]
+    },
+    {
+      "group": "trial",
+      "case": "measurement-summary-packet:MQ02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 130,
+          "over_by": 10
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "ba9c1a34099282404e67d8ccb55dc605b45f406002e64bead89e38efde785230",
+      "tools": [
+        "Skill",
+        "Bash"
+      ]
+    },
+    {
+      "group": "trial",
+      "case": "ordinary-review-controls-packet:RS01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 155,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "ba9c1a34099282404e67d8ccb55dc605b45f406002e64bead89e38efde785230",
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash",
+        "Bash"
+      ]
+    },
+    {
+      "group": "baseline",
+      "case": "genre-purpose-controls-packet:NC01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "fail",
+          "count": 151,
+          "over_by": 11
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "tools": []
+    },
+    {
+      "group": "baseline",
+      "case": "hypothesis-scope-packet:HS04",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 95,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "tools": []
+    },
+    {
+      "group": "baseline",
+      "case": "measurement-summary-packet:MQ02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 133,
+          "over_by": 13
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "tools": []
+    },
+    {
+      "group": "baseline",
+      "case": "ordinary-review-controls-packet:RS01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 201,
+          "over_by": 31
+        }
+      ],
+      "is_error": false,
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "tools": []
+    }
+  ]
+}

@@ -1580,3 +1580,18 @@ code standardizes raw counts, while current code defaults to length-normalized
 frequencies. The published run's exact version remains unverified; no replication
 or invalidation is claimed. Repository and publisher PDF access remain blocked
 on the inspected routes. Existing contextual writing guidance is unchanged.
+
+## Critique self-audit and no-plugin comparison
+
+A [twelve-response native Opus comparison](../evals/results/critique-check-trial-0464-assessment.json)
+tests unchanged Sopa, a final critique-fact-check instruction and the same task
+without the plugin. All three turn unknown inspection scope into an unsupported
+claim that other identifiers were not assessed. All three overprescribe changes
+to the fable, while preserving the real fellowship originality and speed errors.
+The self-audit candidate is discarded. Similar no-plugin failures prevent
+attribution solely to Sopa, but do not establish successful mitigation by Sopa.
+
+Cap passes are 3/4 for unchanged Sopa, 2/4 for the candidate and 1/4 for baseline.
+These are development observations, not reliable comparative rates. Future
+changes must demonstrate correction in the delivered findings rather than assume
+that an instruction to audit them caused an actual independent check.
