@@ -29,6 +29,25 @@ class SnapshotTests(RunTestCase):
             self.subject("baseline"), self.case, "baseline",
             {**self.manifest, "delegation_enabled": True}))
 
+    def test_persistence_is_frozen_and_reuse_checks_both_directions(self):
+        record = self.subject("baseline")
+        retained_record = {**record, "codex_session_persistence": True}
+        retained_manifest = {**self.manifest, "codex_session_persistence": True}
+        self.assertFalse(evals_records.response_matches(record, self.case, "baseline", retained_manifest))
+        self.assertFalse(evals_records.response_matches(retained_record, self.case, "baseline", self.manifest))
+        self.assertTrue(evals_records.response_matches(retained_record, self.case, "baseline", retained_manifest))
+        self.args.persist_codex_session = True
+        with self.assertRaisesRegex(ValueError, "configuration changed"):
+            evals_runtime.snapshot_run(self.out, [self.case], self.args, self.staged)
+
+    def test_persistence_is_rejected_for_non_codex_subjects(self):
+        self.args.persist_codex_session = True
+        self.args.client = "claude"
+        with patch.object(evals_run, "_run_jobs") as launch:
+            with self.assertRaisesRegex(ValueError, "requires --client codex"):
+                evals_run.run_subjects(self.args)
+            launch.assert_not_called()
+
     def test_snapshot_is_immutable_and_includes_runtime(self):
         self.assertEqual(evals_runtime.snapshot_cases(self.out), [self.case])
         self.assertEqual(evals_runtime.runtime_digest(self.out / "runtime"), self.manifest["runtime_sha256"])

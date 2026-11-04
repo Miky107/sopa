@@ -171,13 +171,12 @@ def _codex_workspace(root, prompt, plugin_dir):
     return work, prompt
 
 
-def _codex_command(binary, model, schema_path=None, allow_subagents=False):
+def _codex_command(binary, model, schema_path=None, allow_subagents=False, persist_session=False):
     command = [
         binary,
         "exec",
         "--ignore-user-config",
         "--ignore-rules",
-        "--ephemeral",
         "--skip-git-repo-check",
         "--sandbox",
         "read-only",
@@ -189,21 +188,23 @@ def _codex_command(binary, model, schema_path=None, allow_subagents=False):
         "-c",
         f"agents.enabled={str(allow_subagents).lower()}",
     ]
+    if not persist_session:
+        command.append("--ephemeral")
     if schema_path is not None:
         command += ["--output-schema", str(schema_path)]
     return [*command, "-"]
 
 
 def codex(prompt, *, model, plugin_dir=None, binary="codex", timeout=300, schema=None,
-          allow_subagents=False):
-    """One ephemeral read-only Codex session; a provider error is reported, never retried."""
+          allow_subagents=False, persist_session=False):
+    """One read-only Codex session, ephemeral by default; a provider error is reported, never retried."""
     with tempfile.TemporaryDirectory(prefix="sopa-codex-") as temporary:
         work, prompt = _codex_workspace(Path(temporary), prompt, plugin_dir)
         schema_path = work / "output-schema.json" if schema is not None else None
         if schema_path is not None:
             schema_path.write_text(json.dumps(schema))
         started = time.time()
-        process, timed_out = _execute(_codex_command(binary, model, schema_path, allow_subagents),
+        process, timed_out = _execute(_codex_command(binary, model, schema_path, allow_subagents, persist_session),
                                       prompt, work, timeout)
     events, errors = _events(process.stdout)
     completed = [
@@ -270,7 +271,8 @@ def _claude_subject(prompt, args, runtime):
 
 def _codex_subject(prompt, args, runtime):
     return codex(prompt, model=args.model, plugin_dir=runtime, binary=args.binary,
-                 allow_subagents=getattr(args, "allow_subagents", False))
+                 allow_subagents=getattr(args, "allow_subagents", False),
+                 persist_session=getattr(args, "persist_codex_session", False))
 
 
 CLIENTS = {

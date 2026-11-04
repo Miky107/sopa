@@ -1,0 +1,69 @@
+{
+  "kind": "codex_session_persistence_probe",
+  "runtime_version": "0.4.57",
+  "native_observations": 1,
+  "requested_session_persistence": true,
+  "count_checks": [
+    {
+      "check": {
+        "scope": "whole",
+        "max": 170
+      },
+      "status": "pass",
+      "count": 161,
+      "over_by": 0
+    }
+  ],
+  "desktop_evidence": {
+    "parent_id": "01a1a672-6714-7ed1-9afa-7a8e5c6e3db3",
+    "child_id": "01a1a672-a4e5-7430-8cdf-b782ef0a0c78",
+    "lifecycle": [
+      {
+        "type": "subAgentActivity",
+        "id": "call_a5795506d6e84907b5d240e4e54758f9",
+        "kind": "started",
+        "agentThreadId": "01a1a672-a4e5-7430-8cdf-b782ef0a0c78",
+        "agentPath": "/root/sopa_skeptical_reader"
+      },
+      {
+        "type": "subAgentActivity",
+        "id": "subagent-completed-01a1a672-a4f2-7d50-aadc-07aee8bdd8af",
+        "kind": "completed",
+        "agentThreadId": "01a1a672-a4e5-7430-8cdf-b782ef0a0c78",
+        "agentPath": "/root/sopa_skeptical_reader"
+      }
+    ],
+    "child_findings": [
+      {
+        "type": "agentMessage",
+        "id": "msg_0a9b72e6374362f2016aeb1f6c0e4887d183eedeac5b5f9e53",
+        "text": "- **Opening appeal:** Clear but generic. It establishes a relevant interest in numerical methods and experimental research, without yet giving the committee a distinctive reason to consider this applicant.\n- **Applicant-specific reason to consider:** The class exercise supplies that reason: after the instructor\u2019s question, the applicant checked accuracy and revised the comparison. The supporting passage is \u201cI checked them against the supplied solutions and added solution error to my comparison.\u201d This shows responsiveness to guidance and willingness to reconsider a convenient metric\u2014relevant preparation for supervised work. It does not establish independent research ability or broad numerical expertise.\n- **Apparent purpose:** The statement answers all three requested elements: preparation through a concrete exercise, a question about residuals and solution error, and learning goals involving controlled comparisons and supervised interpretation. The proposed question gives clear direction; the classroom episode provides evidence about the person.\n- **Material comprehension obstacle:** None. The committee can follow the example without knowing the local project. The draft does not explicitly say whether the stopping tolerance was residual-based, so the link between the exercise and the proposed question is slightly implicit, but the overall motivation remains understandable.",
+        "phase": "final_answer"
+      }
+    ]
+  },
+  "spawn_metadata": [
+    {
+      "call_id": "call_a5795506d6e84907b5d240e4e54758f9",
+      "arguments_except_message": {
+        "task_name": "sopa_skeptical_reader",
+        "fork_turns": "none"
+      },
+      "message_representation": "encrypted; exact draft not readable",
+      "message_sha256": "08945a50bb8e388f12f8356a732f9040419846b8015edc552edd201425c37c63"
+    }
+  ],
+  "findings": [
+    "The opted-in run creates a saved session accessible through the desktop thread reader. One child start and one completion are observed; its final critique is retrievable.",
+    "The raw saved parent record contains a spawn_agent call with fork_turns none. Its message argument is encrypted, so exact draft payload identity is not established.",
+    "The reader distinguishes the generic opening from the concrete changed evaluation criterion, preserves the instructor's role and identifies no material comprehension obstacle.",
+    "The parent response contains 161 words against 170. This is a single observation, not evidence that persistence changes prose quality."
+  ],
+  "limits": [
+    "Persistent session files are kept in normal Codex storage; no automatic host-log scanning or copying is added to the runner.",
+    "Desktop lifecycle evidence is retained separately from the CLI stream. An enabled persistence flag is not itself reviewer completion or source-exposure proof.",
+    "Fresh fork means no inherited conversation history requested; host skills and tools are not proven absent.",
+    "Default subjects and all judges remain ephemeral. Runtime writing instructions and installed version are unchanged."
+  ],
+  "official_reference": "https://learn.chatgpt.com/docs/developer-commands?surface=cli"
+}

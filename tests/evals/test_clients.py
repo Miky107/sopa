@@ -132,6 +132,14 @@ class ClientTests(unittest.TestCase):
         self.assertTrue(result["is_error"])
         self.assertEqual(result["_tool_calls"][0]["input"]["subagent_type"], "reader")
 
+    def test_codex_persistence_is_explicit_and_keeps_other_boundaries(self):
+        default = evals_clients._codex_command("codex", "test")
+        retained = evals_clients._codex_command("codex", "test", persist_session=True)
+        self.assertIn("--ephemeral", default)
+        self.assertEqual([arg for arg in default if arg != "--ephemeral"], retained)
+        for arg in ("--ignore-user-config", "--ignore-rules", "read-only"):
+            self.assertIn(arg, retained)
+
     def test_codex_uses_current_explicit_agent_toggle(self):
         for enabled in (False, True):
             command = evals_clients._codex_command("codex", "test", allow_subagents=enabled)

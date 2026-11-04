@@ -933,6 +933,34 @@ This closes an observation gap for conflicting tracked result versions, not
 live Word interoperability, citation-manager refresh, general editing reliability
 or persuasive writing. No runtime instruction or installed version changes.
 
+## Opening controls and retained Codex diagnostics
+
+Four [opening controls](../evals/results/application-opening-controls-0457-assessment.json)
+check a concrete prospective question against a generic opening that postpones
+an applicant's actual decision. Both clients retain the question-led opening
+and locate the stronger material in the second statement. Claude asks for more
+detail and an unresolved research point; Codex explicitly calibrates its verdict
+to supervised learning. These judgments do not establish what a real committee
+prefers. Claude exceeds both 170-word caps; Codex meets both. Claude's reader
+calls and complete inline handoffs are observed. The original Codex sessions are
+ephemeral and their CLI streams cannot corroborate the reported reviewers.
+
+The runner now offers `--persist-codex-session` for explicit diagnostic use,
+leaving ordinary subjects and judges ephemeral. It preserves normal Codex session
+storage without changing configuration or authentication. The manifest freezes
+the requested mode; resume and baseline reuse reject mode mismatches in both
+directions. The runner does not collect unrelated host logs.
+
+One [persistent follow-up](../evals/results/application-opening-persistent-0457-assessment.json)
+is retrievable through the desktop: one reader starts, completes and returns a
+critique of the opening and applicant judgment. The saved spawn metadata requests
+`fork_turns: none`; its message is encrypted, so exact handoff identity remains
+unverified. The parent stays within 170 words. Persistence improves access to
+observed lifecycle evidence; it is not a writing-quality intervention. The
+[full follow-up archive](../evals/results/application-opening-persistent-0457.json.gz)
+retains the separate desktop evidence alongside CLI records. Installed runtime
+remains 0.4.57.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

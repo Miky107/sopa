@@ -224,3 +224,24 @@ provider success is separate from cap compliance. The
 [initial observations](results/counting-capability-0440.json) include a successful
 102-word count followed by delivery of the same over-limit text. Permission
 rules are not an OS sandbox, and available tools do not prove their use.
+
+## Retaining a Codex diagnostic session
+
+Codex subjects remain ephemeral by default. For a synthetic trace investigation,
+`run --client codex --persist-codex-session` omits `--ephemeral`, allowing Codex
+to retain its own session files under its normal session storage. This is an
+explicit opt-in: prompts and responses may remain there after the temporary
+workspace is deleted. It does not change user configuration, authentication,
+read-only sandboxing, agent enablement or the default behavior of judges.
+The flag is rejected for Claude. The manifest and response record freeze the
+requested mode; resume and baseline reuse reject a mode mismatch in either
+direction. Existing records without this field mean the original ephemeral mode.
+
+The [official CLI reference](https://learn.chatgpt.com/docs/developer-commands?surface=cli)
+and installed CLI help describe `--ephemeral` as suppressing session rollout
+persistence. Omitting it is not proof that a particular reviewer ran or received
+the final draft. Use the `thread.started` ID from the raw exec events to locate
+the saved session and inspect actual lifecycle/child records separately. The
+runner neither scans unrelated sessions nor automatically copies host session
+logs into evaluation archives. Preserve only the relevant diagnostic evidence,
+with provenance and any unreadable/encrypted payload limits stated explicitly.

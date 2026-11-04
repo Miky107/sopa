@@ -83,6 +83,7 @@ def _manifest(items, args, plugin_dir):
         "subject_budget_enforced": args.client == "claude",
         "client": args.client,
         "delegation_enabled": getattr(args, "allow_subagents", False),
+        **({"codex_session_persistence": True} if getattr(args, "persist_codex_session", False) else {}),
         **({"subject_effort": args.effort} if args.effort else {}),
         "cases": [item["key"] for item in items],
         "cases_sha256": digest_json(items),
@@ -91,7 +92,9 @@ def _manifest(items, args, plugin_dir):
         ),
         "subject_prompts": {item["key"]: {c: subject_prompt(item, c, getattr(args, "allow_subagents", False)) for c in CONDITIONS}
                             for item in items},
-        "isolation": client.isolation,
+        "isolation": (client.isolation.replace("ephemeral read-only workspace",
+                      "temporary read-only workspace; session persistence requested")
+                      if getattr(args, "persist_codex_session", False) else client.isolation),
         "activation": client.activation,
     }
 
