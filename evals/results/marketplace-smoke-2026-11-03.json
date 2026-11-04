@@ -1,0 +1,171 @@
+{
+  "version": "0.4.32",
+  "namespace": "sopa-review-0432-x25vkhqu",
+  "source": "temporary local catalog",
+  "source_sha256": {
+    "plugin.json": "f48e0cea70bc31514572f12f937031674e5350a9ffe389fe033f8041fbfd4104",
+    "agents/sopa-evidence-auditor.md": "0418f6313f368950fc818f250d39153e19bd5994265866a3d2e656197efb6c3c",
+    "agents/sopa-skeptical-reader.md": "19730fc1bbd46838319d2d13d97686fffc0ef4daa876754835e73aaacccff06b",
+    "agents/sopa-requirements.md": "72fd2320a8c6036240844aca023a9bfa81e4e7ec59bebd3974bffc02a168aef4",
+    ".claude-plugin/marketplace.json": "834f8dae66d922ecece7e3d9f8de81f2a31f59a625446d909137f0c1af5bfeb2",
+    ".claude-plugin/plugin.json": "32946cf25da471b00a84175e7647203a796135e9f3913ab5800a58b428504a72",
+    "assets/sopa.svg": "8d6f303bad60def9619787907263c5c7ea8db5ff3368f9126adcbd7453915475",
+    ".codex-plugin/plugin.json": "07f6c676878db8d02044c2020fc28f6cc08f019c40024677048e4e9eaee77336",
+    "skills/sopa/SKILL.md": "afcd01070ddf925eabd20679c8f260f344c9af9f6520cf6688ffd5e666f20910",
+    "skills/sopa-review/SKILL.md": "1c5b235a27733dea9a35cd9b5549b9530f14be9082495e507a955739342c53b9",
+    "skills/sopa/references/examples.md": "35e1371e41b3d325f39475f1bc64e5cd326b019538b0167a7c346a9ba9d094ac",
+    "skills/sopa/references/requirements.md": "9a4278b7a79268b50cfe89ffea7a2f31233452a756112fd5b26aeb17af1efb7f",
+    "skills/sopa/references/audience.md": "a23261083e551daa109f7af0eff11d0a6848c43ecc7660515bba105b3fe00533",
+    "skills/sopa/references/sources-and-formats.md": "c721a4f3b0426a120057de0c626c0b3e4bca27c33f3bf261bf6dde49140a41c5",
+    "skills/sopa/references/evidence.md": "448bbfaebbf75906bc8572db3ed830a12b241aae18b48516197157cf30fc7860",
+    "skills/sopa/references/genres.md": "4dc6a2421ddb40cf02ecc60ef244a6a6503ba1d75dffd5820ad5ae77d659f3f6",
+    "skills/sopa/references/academic-writing.md": "11d085203a62c8bf78c24d07f4391cae6e40c6897b8473189a6c8f8ef1a92772",
+    "skills/sopa/references/state.md": "3ab01d7443b067d5eab32dec418b01d13de71dd2597e5fe17b7610b9207f011b",
+    "skills/sopa/references/delegation.md": "ff25d93af6e6b21a5e6dd7ef2ce7913105b5f5329ed86afba13a1a38ef1f0d8d",
+    "skills/sopa/references/patterns.md": "d07b5cf3393f3a1dcd7b136b10ec7e2761d6249575edb1c98ba3f280cda2daf4",
+    "skills/sopa/references/doctoral-applications.md": "878506ef03e456e375aaf3bbe8dc41efe19797fa769ebbff5182e15980d5efdd",
+    "skills/sopa/references/writing.md": "d6dba163a04d8f112662eea65007087612a4dc85b9d25a21a88cad3e2349fc81",
+    "skills/sopa/references/document-types.md": "5aa9507539953348ad4f9d42b166ba5e35051dc61c1932a0b1860e9d4f0bee0e",
+    "skills/sopa/references/review.md": "173a7f81f5ccc37c22800035d21a6646a120faf571c08c5858825096b8b5aabb",
+    "skills/sopa/references/feedback.md": "582e9cd1a4c4feef3e4aac7ce55db213330d24981841958e33c5e384b12a8470",
+    "skills/sopa/references/revision-evidence.md": "aef425fbe5093f9011cb8d3b2e8a5821e0732e5203768f3a982bcbcd6bc0cac7",
+    ".agents/plugins/marketplace.json": "8a6608efeca35405c826180f90df106fb9ef2703297d330b11194989bdd13662"
+  },
+  "claims": "Installer/file fidelity smoke only, not model invocation or Git authentication.",
+  "commands": [
+    {
+      "argv": [
+        "codex",
+        "--version"
+      ],
+      "returncode": 0,
+      "output": "codex-cli 0.166.0-alpha.5.1\n"
+    },
+    {
+      "argv": [
+        "codex",
+        "plugin",
+        "marketplace",
+        "add",
+        "<TEMP>/catalog",
+        "--json"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"marketplaceName\": \"sopa-review-0432-x25vkhqu\",\n  \"installedRoot\": \"/private<TEMP>/catalog\",\n  \"alreadyAdded\": false\n}\n"
+    },
+    {
+      "argv": [
+        "codex",
+        "plugin",
+        "add",
+        "sopa@sopa-review-0432-x25vkhqu",
+        "--json"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"pluginId\": \"sopa@sopa-review-0432-x25vkhqu\",\n  \"name\": \"sopa\",\n  \"marketplaceName\": \"sopa-review-0432-x25vkhqu\",\n  \"version\": \"0.4.32\",\n  \"installedPath\": \"<USER_HOME>/.codex/plugins/cache/sopa-review-0432-x25vkhqu/sopa/0.4.32\",\n  \"authPolicy\": \"ON_INSTALL\"\n}\n"
+    },
+    {
+      "argv": [
+        "claude",
+        "--version"
+      ],
+      "returncode": 0,
+      "output": "2.1.317 (Claude Code)\n"
+    },
+    {
+      "argv": [
+        "claude",
+        "plugin",
+        "marketplace",
+        "add",
+        "<TEMP>/catalog",
+        "--json"
+      ],
+      "returncode": 0,
+      "output": "{\"command\":\"marketplace-add\",\"outcome\":\"ok\",\"marketplace\":\"sopa-review-0432-x25vkhqu\",\"message\":\"Successfully added marketplace: sopa-review-0432-x25vkhqu (declared in user settings)\"}\n"
+    },
+    {
+      "argv": [
+        "claude",
+        "plugin",
+        "install",
+        "sopa@sopa-review-0432-x25vkhqu",
+        "--json"
+      ],
+      "returncode": 0,
+      "output": "{\"command\":\"install\",\"outcome\":\"ok\",\"plugin\":\"sopa@sopa-review-0432-x25vkhqu\",\"pluginId\":\"sopa@sopa-review-0432-x25vkhqu\",\"scope\":\"user\",\"message\":\"Successfully installed plugin: sopa@sopa-review-0432-x25vkhqu (scope: user)\"}\n"
+    },
+    {
+      "argv": [
+        "codex",
+        "plugin",
+        "remove",
+        "sopa@sopa-review-0432-x25vkhqu",
+        "--json"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"pluginId\": \"sopa@sopa-review-0432-x25vkhqu\",\n  \"name\": \"sopa\",\n  \"marketplaceName\": \"sopa-review-0432-x25vkhqu\"\n}\n"
+    },
+    {
+      "argv": [
+        "codex",
+        "plugin",
+        "marketplace",
+        "remove",
+        "sopa-review-0432-x25vkhqu",
+        "--json"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"marketplaceName\": \"sopa-review-0432-x25vkhqu\",\n  \"installedRoot\": null\n}\n"
+    },
+    {
+      "argv": [
+        "claude",
+        "plugin",
+        "uninstall",
+        "sopa@sopa-review-0432-x25vkhqu",
+        "--json"
+      ],
+      "returncode": 0,
+      "output": "{\"command\":\"uninstall\",\"outcome\":\"ok\",\"plugin\":\"sopa@sopa-review-0432-x25vkhqu\",\"pluginId\":\"sopa@sopa-review-0432-x25vkhqu\",\"scope\":\"user\",\"keptData\":false,\"message\":\"Successfully uninstalled plugin: sopa (scope: user)\"}\n"
+    },
+    {
+      "argv": [
+        "claude",
+        "plugin",
+        "marketplace",
+        "remove",
+        "sopa-review-0432-x25vkhqu",
+        "--json"
+      ],
+      "returncode": 0,
+      "output": "{\"command\":\"marketplace-remove\",\"outcome\":\"ok\",\"marketplace\":\"sopa-review-0432-x25vkhqu\",\"message\":\"Successfully removed marketplace: sopa-review-0432-x25vkhqu\"}\n"
+    }
+  ],
+  "installed_files": {
+    "codex": {
+      "compared": 22,
+      "mismatches": 0,
+      "skills": [
+        "sopa",
+        "sopa-review"
+      ]
+    },
+    "claude": {
+      "compared": 22,
+      "mismatches": 0,
+      "skills": [
+        "sopa",
+        "sopa-review"
+      ]
+    }
+  },
+  "cleanup": {
+    "codex_plugin": true,
+    "codex_catalog": true,
+    "claude_plugin": true,
+    "claude_catalog": true
+  },
+  "codex_version": "codex-cli 0.166.0-alpha.5.1",
+  "claude_version": "2.1.317 (Claude Code)"
+}
