@@ -5,7 +5,7 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.38 installed; 311 tracked files matched; release CI 41776514920 passed | Revalidate after the next runtime release |
+| Portable Claude and Codex installation | 0.4.39 installed; 314 tracked files matched at release; CI 41778101380 passed | Revalidate after the next runtime release |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
 | Reader context and worthwhile openings | Real application review found a clear but interchangeable opening; 0.4.35 adds evidence selection and positive-interest criteria | 0.4.37 synthetic complete-letter review moved the evidence forward, but retained unnecessary closing deficits; real application rerun still unobserved |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
@@ -106,6 +106,14 @@ well as hashes and review status. A
 declarations, while separately passing its explanation. This closes a mechanical
 handoff gap when the helper is invoked with the actual caps. It does not prove
 that every model invokes it or declares the right venue convention.
+
+A [four-turn native Codex session](../evals/results/multiturn-revision-0439.json)
+now tests a real source correction and a later narrow change in edit permission.
+All four responses share the observed session ID. Earlier count findings were
+superseded, only the authorized abstract changed, and the remaining manuscript
+issues kept readiness pending. Source/file hashes and a 65-word abstract verify
+those observations. This closes the short continuation gap; long-context and
+compaction behavior remain unverified by this run.
 
 ## Closure criteria
 

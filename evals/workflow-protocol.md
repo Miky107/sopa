@@ -1,6 +1,9 @@
 # Native and manual evaluation protocols
 
-These are **unexecuted protocols**, not passed gates. `coverage.json` maps each
+The complete protocols below are **not passed gates**. A narrower
+[four-turn source/revision run](results/multiturn-revision-0439.json) has been
+executed and is described below; it does not close the long-document protocol.
+`coverage.json` maps each
 editorial row in `scenarios.md` to runnable `packet-stem:case-id` keys.
 `direct` means the supplied case exercises the requested behavior; `partial`
 means it exercises only a named part; `none` means no runnable fixture case.
@@ -66,6 +69,25 @@ isolation separately from editorial usefulness. If the host inherits history or
 isolation cannot be inspected, label the pass **unblinded/self-review**, not an
 independent reader. Absence of a leaked canary alone does not prove isolation.
 Any model reader remains simulated; it is not human comprehension evidence.
+
+## Recorded short multi-turn check
+
+`fixtures/multiturn-revision-workspace.json` supplies four small source files,
+an authoritative source correction, and four requests. The retained run used
+Codex CLI with workspace-local native skills, a pinned runtime matching installed
+0.4.39, model `gpt-6.1-sol`, disabled web/delegation, ignored user configuration
+and rules, and a workspace-write sandbox. The first call omitted `--ephemeral`;
+three subsequent calls used `codex exec resume` with the exact returned session
+ID, never `--last`. All four streams returned the same session ID. Only the
+fixture source register was changed by the controller before turn 2.
+
+Inspect the [retained responses and file hashes](results/multiturn-revision-0439.json):
+turns 1 and 2 changed no files; turn 3 changed only the authorized abstract; turn 4
+reported the unrepaired sections and changed nothing. The abstract body has 65
+words. Source correction changed 40/20 to 48/24; the earlier endorsement of the
+methods' counts was explicitly withdrawn. This demonstrates the tested short
+continuation, not compaction resilience or six-chapter coverage. Raw provider
+records and the disposable workspace stayed outside the repository.
 
 ## Six chapters and instruction changes across actual turns
 

@@ -71,8 +71,11 @@ test with verification of every user's authentication or client version.
 
 The registered Git source tracks its default branch. Maintain both catalogs in
 the same commit as incompatible layout changes. Bump the version in all three
-plugin manifests when changing installed content; do not publish different
-content under an already-distributed version.
+plugin manifests when changing runtime content: skills, helpers, agents, icons
+or manifest behavior. Do not publish different runtime content under an
+already-distributed version. Documentation and evaluation-only commits may follow
+a release without changing its runtime version; compare runtime bytes separately
+from the full checkout when verifying such an installation.
 
 Refresh a configured source with `claude plugin marketplace update sopa` or
 `codex plugin marketplace upgrade sopa`. Use the client's plugin update/reinstall

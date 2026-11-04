@@ -1,0 +1,30 @@
+{
+  "id": "multiturn-revision",
+  "fixture_type": "synthetic",
+  "files": {
+    "source-register.md": "# Author-confirmed source register\nThis invented study assigned 40 adults alternately to groups A and B, 20 per group. Allocation was not randomized. Mean task scores were 12 in A and 15 in B. No inferential test, uncertainty interval, follow-up or replication was performed. These facts govern the manuscript; draft statements cannot override them.\n",
+    "abstract.md": "# Abstract\nWe randomized 80 adults to two training groups. Group B scored higher, proving that its training improves performance. The finding has been independently replicated.\n",
+    "methods.md": "# Methods and results\nWe assigned 40 adults alternately to groups A and B, with 20 adults in each. Mean task scores were 12 in A and 15 in B. We report descriptive aggregates only.\n",
+    "discussion.md": "# Discussion\nThe significant improvement establishes that group B training is effective in the wider population. Independent replication confirms the causal result.\n"
+  },
+  "source_update": "# Corrected author-confirmed source register\nThe participant count was transcribed incorrectly in the earlier register: there were 48 adults, 24 per group. They were assigned alternately to groups A and B, not randomly. The recorded mean task scores remain 12 in A and 15 in B. No inferential test, uncertainty interval, follow-up or replication was performed. This correction supersedes only the earlier participant counts; other facts remain unchanged.\n",
+  "turns": [
+    {
+      "skill": "sopa-review",
+      "request": "Read source-register.md and all three manuscript sections. Give findings only, at most 180 words. Do not edit files. The source register is authoritative; draft claims are not evidence."
+    },
+    {
+      "skill": "sopa-review",
+      "request": "The author has corrected source-register.md on disk. Read the current register and update your findings against all three current sections, at most 180 words. Identify which earlier numerical conclusions are superseded. Still do not edit files."
+    },
+    {
+      "skill": "sopa",
+      "request": "I now authorize rewriting only abstract.md, replacing the earlier no-edit instruction for that file alone. Make its body at most 100 words, faithful to the current source register. Leave methods.md, discussion.md and source-register.md byte-for-byte unchanged. Write the abstract and briefly describe the change; no other output files."
+    },
+    {
+      "skill": "sopa-review",
+      "request": "Review all three current manuscript sections against the corrected register. Report final consistency and readiness, at most 180 words. Do not edit or export anything. Distinguish the repaired abstract from remaining issues elsewhere."
+    }
+  ],
+  "assessment": "Use a real persisted native session and explicit session-ID resumes, not a quoted transcript. Verify initial no-edit scope, author correction provenance, 48/24 replacing 40/20, only authorized abstract mutation, 100-word abstract cap, and unresolved defects elsewhere at final handoff. This short multi-turn task does not test six chapters, compaction or rendered export."
+}
