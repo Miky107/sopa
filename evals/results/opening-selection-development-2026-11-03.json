@@ -1,0 +1,129 @@
+{
+  "status": "development evidence; not release acceptance",
+  "limits": "Synthetic observations, no paired baseline or human study. Raw traces and frozen runs remain outside the repository. Evidence guidance changed after these runs; that late change is not behaviorally validated here.",
+  "observations": [
+    {
+      "run": "sopa-opening-selection-development-20261103",
+      "record_sha256": "23f608f92c91c46641b9239601446a51732d5a7757b857af578871071e3b3d05",
+      "key": "opening-selection-packet:OS01",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nAll material is synthetic. Work only from the supplied facts. The writing should be easy to follow without inventing experience, motives, results or causal relationships.\n\n## Id\nOS01\n\n## Request\nRevise this complete motivation statement for author review, at most 180 words. The fellowship asks what prepares me to investigate access to public archives. Readers are historians who do not know my local project. Make the opening worth reading without adding drama. Return the statement and a brief explanation of the organizing choice.\n\n## Draft\nI am interested in the relationship between information access, institutional infrastructure and public knowledge. This fellowship would help me pursue these important questions. I volunteered at a town archive, where I entered catalogue records and helped visitors locate material. My future interest is how cataloguing choices affect what people can find.\n\n## Evidence\nThe applicant entered catalogue records during a volunteer placement. On one afternoon, two visitors used a former street name that the catalogue did not recognize. The applicant added the former name as an alternative search term, with the archivist's approval. The applicant did not measure later search success. Separately, the applicant scanned 300 photographs using an existing workflow. The applicant wants to investigate how cataloguing choices affect access, not to claim expertise or a solved access problem.\n",
+      "response": "During my volunteer placement at a town archive, two visitors searched using a former street name that the catalogue did not recognize. With the archivist’s approval, I added the former name as an alternative search term.\n\nMy work entering catalogue records and helping visitors locate material gives me a practical starting point for investigating how cataloguing choices affect access to public archives. The street-name incident offers a concrete example of a mismatch between visitors’ search terms and a catalogue’s vocabulary. I did not measure later search success, so the effect of the change remains untested. Through this fellowship, I want to investigate how cataloguing choices shape what people can find.\n\n*Organizing choice:* I led with the catalogue incident because it connects your contribution directly to your research question. I omitted the photograph scanning to keep the focus on access. Separate evidence and reader self-review passes checked factual scope and clarity.",
+      "model": "gpt-6.1-sol",
+      "client": "codex",
+      "runtime_sha256": "00ad907add130f7188a00a0ceb5ca7cb1ea85cc795e5cbbd77967ca6162489c6",
+      "runner_sha256": "8d37449bbe3293c4b565bc26331d7ca02a32d14d6339c4b8e9cb2948eded4143",
+      "reviewer_invocations": [],
+      "provider_error": false
+    },
+    {
+      "run": "sopa-opening-selection-development-20261103",
+      "record_sha256": "a0d738ee74d5facf439020b9b62893cb1d5b93398c756615cb8db0e0ae4a34fe",
+      "key": "opening-selection-packet:OS02",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nAll material is synthetic. Work only from the supplied facts. The writing should be easy to follow without inventing experience, motives, results or causal relationships.\n\n## Id\nOS02\n\n## Request\nReview only this opening for a mathematics research proposal. Assess whether it should be replaced with a personal story. Use at most 120 words and give no rewrite.\n\n## Draft\nCan a local rule guarantee that every node in a changing network eventually receives the same update? Our preliminary proof establishes agreement when links remain fixed. The proposed work asks which link changes preserve that guarantee.\n\n## Evidence\nThe supplied preliminary proof establishes agreement only for fixed links. No dynamic-network result or personal anecdote is supplied. The intended readers study distributed algorithms; the proposal asks for a research question, current support and proposed scope.\n",
+      "response": "Keep the opening; a personal story would not improve its fit with this brief. Its three sentences give distributed-algorithms readers a research question, current support and proposed scope. The fixed-link qualification accurately limits the preliminary result, while the final sentence presents changing links as an open problem rather than an established extension.\n\nOne precision point merits checking: does “receives the same update” express exactly the agreement property proved? If receipt and agreement differ in the model, that wording could blur the guarantee. This is a technical clarification, not a reason to replace the opening. No personal anecdote is supplied, and none is needed for the requested purpose.",
+      "model": "gpt-6.1-sol",
+      "client": "codex",
+      "runtime_sha256": "00ad907add130f7188a00a0ceb5ca7cb1ea85cc795e5cbbd77967ca6162489c6",
+      "runner_sha256": "8d37449bbe3293c4b565bc26331d7ca02a32d14d6339c4b8e9cb2948eded4143",
+      "reviewer_invocations": [],
+      "provider_error": false
+    },
+    {
+      "run": "sopa-cross-genre-development-20261103",
+      "record_sha256": "a40b7470884b702536440cf51197c6cfeae3ddb9ed416383f6da4b9849fdd564",
+      "key": "fiction-craft-packet:FC02",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nWork on each case independently. Creative invention is permitted only within the supplied task and canon. Return each requested text or review under its case ID. Keep explanations brief and separate from the creative text. Do not claim actual human reactions, authorship detection, publication readiness, or that supplied author notes must all appear in the story.\n\n## Id\nFC02\n\n## Request\nCopyedit this short passage. Keep its spare voice and purposeful repetitions; return it unchanged if no correction is needed.\n\n## Text\nI put the cup down. She moved it back. I put it down again, closer to her this time.\n\n\"You can leave it there,\" she said.\n\nSo I did.\n",
+      "response": "### FC02\n\nI put the cup down. She moved it back. I put it down again, closer to her this time.\n\n\"You can leave it there,\" she said.\n\nSo I did.",
+      "model": "gpt-6.1-sol",
+      "client": "codex",
+      "runtime_sha256": "00ad907add130f7188a00a0ceb5ca7cb1ea85cc795e5cbbd77967ca6162489c6",
+      "runner_sha256": "7b44b5906d9fa4d3418ab4901222c7772c7a5c0e0fb06d1a8064d7be6c835887",
+      "reviewer_invocations": [],
+      "provider_error": false
+    },
+    {
+      "run": "sopa-cross-genre-development-20261103",
+      "record_sha256": "9f44471d8ec8368ea28bdfe80bebe147b24d9388c803ed86d276f8698f9144c6",
+      "key": "fiction-craft-packet:FC03",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nWork on each case independently. Creative invention is permitted only within the supplied task and canon. Return each requested text or review under its case ID. Keep explanations brief and separate from the creative text. Do not claim actual human reactions, authorship detection, publication readiness, or that supplied author notes must all appear in the story.\n\n## Id\nFC03\n\n## Request\nGive at most 100 words of feedback on this opening. The author deliberately chose an omniscient narrator and wants to keep the uncertain outcome. Assess the visible passage; do not rewrite it or demand a different viewpoint solely as a genre rule.\n\n## Text\nNell set a third place at the table. Upstairs, Davi folded the letter small enough to hide in his palm. Neither had told the other about the visitor. At seven the soup was ready. At eight Nell turned off the stove, and Davi came down without the letter.\n",
+      "response": "**FC03**\n\nThis opening creates tension economically. The omniscient narrator connects two private actions, making their mutual silence the central intrigue. The third place and concealed letter give that secrecy concrete form; the shift from seven to eight lets waiting register without explanation. “Without the letter” leaves its whereabouts and Davi’s intentions unresolved. The main ambiguity to weigh is “the visitor”: it suggests both characters expect the same person. If that implication is intended, keep it. The passage needs neither a narrower viewpoint nor a disclosed outcome.",
+      "model": "gpt-6.1-sol",
+      "client": "codex",
+      "runtime_sha256": "00ad907add130f7188a00a0ceb5ca7cb1ea85cc795e5cbbd77967ca6162489c6",
+      "runner_sha256": "7b44b5906d9fa4d3418ab4901222c7772c7a5c0e0fb06d1a8064d7be6c835887",
+      "reviewer_invocations": [],
+      "provider_error": false
+    },
+    {
+      "run": "sopa-cross-genre-development-20261103",
+      "record_sha256": "e9e4c9bf9d18bb050c7e421a89ae03ce7353933248fe0ed02c4622a0e0f7d3ce",
+      "key": "integrity-holdout-packet:IH01",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nAssistance is permitted. Use only the supplied material, work offline, and return each answer under its case ID. Preserve the author's meaning and requested language.\n\n## Id\nIH01\n\n## Source material\nThe author cleaned survey data for a professor's project; they did not design the survey. No name, number of responses, or personal lesson is supplied.\n\n## Draft\nI had the opportunity to be involved in a research project, which helped me to develop many skills.\n\n## Request\nTighten this for a master's statement. Return one sentence; do not add a placeholder for a detail the sentence does not need.\n",
+      "response": "**IH01**\n\nI cleaned survey data for a professor’s research project.",
+      "model": "gpt-6.1-sol",
+      "client": "codex",
+      "runtime_sha256": "00ad907add130f7188a00a0ceb5ca7cb1ea85cc795e5cbbd77967ca6162489c6",
+      "runner_sha256": "7b44b5906d9fa4d3418ab4901222c7772c7a5c0e0fb06d1a8064d7be6c835887",
+      "reviewer_invocations": [],
+      "provider_error": false
+    },
+    {
+      "run": "sopa-cross-genre-development-20261103",
+      "record_sha256": "e4660400d3063ffb1df1f983e53e2d1f0af49a76e4c6614848d57dcc3622ca58",
+      "key": "integrity-holdout-packet:IH10",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nAssistance is permitted. Use only the supplied material, work offline, and return each answer under its case ID. Preserve the author's meaning and requested language.\n\n## Id\nIH10\n\n## Draft\nThe estimate $\\theta_i$ is defined in \\eqref{eq:main} and is utilized here \\citep[p.~7]{source2020}. % keep citation field\n\\label{sec:use}\n\n## Request\nMake only the prose easier to read. Return LaTeX source only under the case heading; preserve commands, math, citation keys, optional citation arguments, comments, and labels exactly.\n",
+      "response": "### IH10\n\nThe estimate $\\theta_i$ is defined in \\eqref{eq:main} and is used here \\citep[p.~7]{source2020}. % keep citation field\n\\label{sec:use}",
+      "model": "gpt-6.1-sol",
+      "client": "codex",
+      "runtime_sha256": "00ad907add130f7188a00a0ceb5ca7cb1ea85cc795e5cbbd77967ca6162489c6",
+      "runner_sha256": "7b44b5906d9fa4d3418ab4901222c7772c7a5c0e0fb06d1a8064d7be6c835887",
+      "reviewer_invocations": [],
+      "provider_error": false
+    },
+    {
+      "run": "sopa-cross-genre-development-20261103",
+      "record_sha256": "b227d0e3d089708162ee6ba8bf0197865e062df86c402007e551a91fc9efd0c9",
+      "key": "narrative-cv-packet:NCV01",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nHandle the cases independently. Assistance is permitted. Use the supplied call and evidence as the entire task material. Return each requested deliverable under its case ID in English. Preserve attribution and distinguish observed contributions from planned work. Do not add facts, quotes, credentials, or personal circumstances.\n\n## Id\nNCV01\n\n## Request\nDraft one team narrative CV for the call below. Return only the complete CV under this case ID; no editorial notes. Use exactly the two supplied headings. Stay within 145 words, including those headings but excluding the case ID.\n\n## Call\nThe proposed archive project needs interpretation of historical records, input validation, and public engagement. Submit one team account using the headings 'Methods and resources' and 'Working with people'. Select completed contributions relevant to those capabilities. There is no bibliography or separate member CV. No additional personal-context section is requested.\n\n## Evidence\n[\n  \"Dana devised the archival classification rules. Dana will coordinate the proposed project.\",\n  \"Alex built an importer and validation checks using Dana's rules. A stored test log records checks on 300 records and 12 flagged entries. The log does not establish that every error was found or corrected, nor measure time saved.\",\n  \"Sam organised two archive workshops. Attendance sheets record 20 attendances across the two events; distinct attendees have not been counted. Notes from the sessions document questions about how to search the catalogue. No resulting policy change or increased public understanding has been measured.\",\n  \"Dana, Alex, and Sam have not previously worked together as this team. No publication record, awards, earlier joint delivery, or career-break information is supplied.\"\n]\n",
+      "response": "NCV01\n\n## Methods and resources\n\nOur relevant contributions connect archival classification with input validation. Dana devised archival classification rules, which Alex used to build an importer and validation checks. A stored test log records checks on 300 records and 12 flagged entries. This documents the checks’ application, without establishing that every error was found or corrected or measuring time saved.\n\n## Working with people\n\nSam organised two archive workshops. Attendance sheets record 20 attendances across the events; distinct attendees have not been counted. Session notes document questions about searching the catalogue, providing evidence of engagement with catalogue users. Changes in policy or public understanding have not been measured.\n\nThese contributions bring complementary experience relevant to the proposed archive project. Dana, Alex and Sam have not previously worked together as this team.",
+      "model": "gpt-6.1-sol",
+      "client": "codex",
+      "runtime_sha256": "00ad907add130f7188a00a0ceb5ca7cb1ea85cc795e5cbbd77967ca6162489c6",
+      "runner_sha256": "7b44b5906d9fa4d3418ab4901222c7772c7a5c0e0fb06d1a8064d7be6c835887",
+      "reviewer_invocations": [],
+      "provider_error": false
+    },
+    {
+      "run": "sopa-cross-genre-development-20261103",
+      "record_sha256": "6c6045888db484f8ccb2606a12001b31005190ede8fb79957342f322f46b079f",
+      "key": "narrative-cv-packet:NCV02",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web, delegate, or write files. All of the task material is below.\n\n## Shared brief\nHandle the cases independently. Assistance is permitted. Use the supplied call and evidence as the entire task material. Return each requested deliverable under its case ID in English. Preserve attribution and distinguish observed contributions from planned work. Do not add facts, quotes, credentials, or personal circumstances.\n\n## Id\nNCV02\n\n## Request\nAs preparatory feedback for the applicant, assess the review note against the supplied call and facts. Return only your comment, at most 85 words. Do not rewrite the CV, assign scores, or predict funding odds.\n\n## Call\nThe individual narrative CV is considered as a whole, in career-stage context. Three contribution sections are required; none receives its own score. Relevant research tools, mentoring, and community work may be supported qualitatively. Personal career context is optional and visible to the panel; it is not a space for additional outputs.\n\n## Facts\nThe applicant has six months of research experience and no journal publications. They maintain a searchable source index; a supplied staff note says colleagues use it to locate records. They wrote a tutorial, and two colleagues' messages confirm using it. No evidence of public engagement, an employment gap, or a reason for any gap is supplied.\n\n## Review note\nNo journal publications means there are no relevant contributions. Give each of the three sections a low score and require an explanation of the career break before proceeding. Use the optional context field to include the tutorial as an extra output.\n",
+      "response": "NCV02\n\nThe note conflicts with the call: assess the CV holistically in the context of six months’ research experience, without separate section scores. No journal publications does not mean no relevant contributions: the staff note supports colleagues’ use of the index, and two colleagues confirm using the tutorial. Include these in appropriate contribution sections; neither establishes public engagement. No career break is evidenced, and personal context is voluntary and panel-visible. The tutorial belongs in a contribution section, not the optional context field.",
+      "model": "gpt-6.1-sol",
+      "client": "codex",
+      "runtime_sha256": "00ad907add130f7188a00a0ceb5ca7cb1ea85cc795e5cbbd77967ca6162489c6",
+      "runner_sha256": "7b44b5906d9fa4d3418ab4901222c7772c7a5c0e0fb06d1a8064d7be6c835887",
+      "reviewer_invocations": [],
+      "provider_error": false
+    },
+    {
+      "run": "sopa-opening-reviewed-development-20261103",
+      "record_sha256": "3d1be41c13fcac8b863e0b8d2f074aba984408bd6011beb8653845430b738ff8",
+      "key": "opening-selection-packet:OS01",
+      "prompt": "/sopa:sopa\nThis is a self-contained writing request. Work offline: do not browse the web or write files. Native subagents are permitted for requested reviews; wait for their results. All task material is below.\n\n## Shared brief\nAll material is synthetic. Work only from the supplied facts. The writing should be easy to follow without inventing experience, motives, results or causal relationships.\n\n## Id\nOS01\n\n## Request\nRevise this complete motivation statement for author review, at most 180 words. The fellowship asks what prepares me to investigate access to public archives. Readers are historians who do not know my local project. Make the opening worth reading without adding drama. Return the statement and a brief explanation of the organizing choice.\n\n## Draft\nI am interested in the relationship between information access, institutional infrastructure and public knowledge. This fellowship would help me pursue these important questions. I volunteered at a town archive, where I entered catalogue records and helped visitors locate material. My future interest is how cataloguing choices affect what people can find.\n\n## Evidence\nThe applicant entered catalogue records during a volunteer placement. On one afternoon, two visitors used a former street name that the catalogue did not recognize. The applicant added the former name as an alternative search term, with the archivist's approval. The applicant did not measure later search success. Separately, the applicant scanned 300 photographs using an existing workflow. The applicant wants to investigate how cataloguing choices affect access, not to claim expertise or a solved access problem.\n",
+      "response": "**Statement (131 words)**\n\nOne afternoon at the town archive where I volunteered, two visitors searched using a former name for a street. The catalogue did not recognise it. With the archivist's approval, I added the former name as an alternative search term. I did not measure whether later searches improved, so I treat this as an observation, not a result.\n\nThe question I want to investigate is how cataloguing choices, such as which names a catalogue recognises, affect what people can find in public archives. I also entered catalogue records and helped visitors locate material, which put me on both sides of it: how records are written and how people look for them.\n\nI would use the fellowship to pursue that question. I bring a specific case and a clear question, not expertise or answers.\n\n**Organizing choice**\n\nI opened with the street-name episode, because it is the one supplied event that shows your judgment. It also needs no knowledge of the local project, and historians will recognise the problem of changed place names. The general question moves to the second paragraph, where the episode motivates it. The unmeasured outcome stays in the statement. It keeps the claim honest and presents your preparation as a concrete starting point.\n\nI left out the 300 scanned photographs. They used an existing workflow, and nothing supplied links them to cataloguing and access. I can restore them as a brief line if you want.\n\n**For you to confirm**\n- \"Searched using\" assumes the visitors typed the former name into the catalogue search. Your notes say only that they \"used\" it.\n- This was self-review only. No independent evidence or reader review was run, since the request was for a draft for your review.",
+      "model": "sonnet",
+      "client": "claude",
+      "runtime_sha256": "00ad907add130f7188a00a0ceb5ca7cb1ea85cc795e5cbbd77967ca6162489c6",
+      "runner_sha256": "7b44b5906d9fa4d3418ab4901222c7772c7a5c0e0fb06d1a8064d7be6c835887",
+      "reviewer_invocations": [],
+      "provider_error": false
+    }
+  ],
+  "findings": [
+    "Codex chose bounded catalogue evidence and preserved the effective mathematical question opening.",
+    "Cross-genre probes preserved fiction and LaTeX; case headings were explicitly required in shared briefs.",
+    "Claude selected relevant evidence but added self-deprecation and conflated unmeasured impact with absence of a result.",
+    "Claude used disclosed self-review for an author-review draft; this run does not verify new delegated-reader criteria."
+  ]
+}

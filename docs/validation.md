@@ -1,9 +1,34 @@
 # Validation record
 
-Latest review: **0.4.34**, 3 November 2026. Earlier sections are historical
+Latest review: **0.4.35**, 3 November 2026. Earlier sections are historical
 snapshots, not claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 review areas, completed observations and outstanding acceptance concerns.
+
+## 0.4.35 evidence selection and review scope
+
+Application guidance now compares supported organizing evidence before polishing
+an opening. Reader handoffs assess the positive reason to consider the person,
+separately from clarity and factual defects. Follow-up reviews revisit purpose
+and opening without being labelled fresh readings. Evidence guidance distinguishes
+completed contributions from unmeasured downstream impact and discourages
+invented self-deprecation. Other genres retain their own opening criteria.
+
+The [development record](../evals/results/opening-selection-development-2026-11-03.json)
+preserves nine native responses, including Claude's overcautious wording. The
+[new contribution packet](../evals/results/contribution-scope-0435.json) preserves
+four further responses on different facts. Both providers foreground a bounded
+contribution and preserve a CV bullet. Claude invokes both scoped reviewers; the
+reader identifies thin preparation and a missing connection, rather than treating
+factual validity as persuasive strength. Subsequent wording edits receive
+disclosed self-review. Codex claims reviews, but its exec stream still cannot
+verify their invocation. These are useful diagnostics, not a proof that generic
+openings or overly defensive prose have been eliminated.
+
+Desktop child-lifecycle items are now recorded separately from review verdicts,
+and an observation-parser failure retains the original provider response and
+trace. All 94 unit tests, package validation and distribution builds pass. The
+broader [design completion audit](design-completion-audit.md) remains active.
 
 ## 0.4.34 harness and final-document workflow
 

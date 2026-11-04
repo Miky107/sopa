@@ -30,8 +30,11 @@ not automatically an installed skill.
 
 The build rewrites the review entry's sibling links to bundled local references.
 The maintained source has one reference library; standalone distributions are
-self-contained copies generated from that library. Neither web archive includes
-native agent definitions, local scripts, hooks, or personal case files.
+self-contained copies generated from that library. Archives include the two
+optional standard-library Python helpers linked by the skills; their execution
+depends on the host's available tools. They include no native agent definitions,
+hooks or personal case files. The instructions also work through ordinary host
+read tools when Python execution is unavailable.
 
 ## Plugin distribution
 
