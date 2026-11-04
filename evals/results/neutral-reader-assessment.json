@@ -1,0 +1,228 @@
+{
+  "date": "2026-11-04",
+  "archive": "neutral-reader-development.json.gz",
+  "base_commit": "50b97b7241b199f535cd3238a01a36870e07f998",
+  "runtime_change": "State neutral first-contact handoffs in both entrypoints; replace expected result with output format in delegation guidance and distinguish later hypothesis checks.",
+  "decision": "Retain as an explicit handoff-integrity correction. Not a claim that reviewer calibration or cap compliance is fixed.",
+  "runs": [
+    {
+      "client": "opus",
+      "key": "application-opening-controls-packet:AC01",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "cd915f2d99a86c6abe51fc149e26780f33dde93d40a3747830499e8835074e5b",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "e6f2358e04b5c94c8ddedef444193ab6043d4c353595523a7a9a1e65fb4ee484",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 191,
+          "over_by": 21
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_017QY4x5UrbvSJTN8XZPKtAo",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a4687e0b2761491d7",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "c8cfe8ee7358af106334c528d00180a4c5fe86d991041051c6cc85f3aec8a2ba",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_017QY4x5UrbvSJTN8XZPKtAo"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "handoff_inspection": "Draft, actual brief/audience and neutral questions; no proposed diagnosis or repair observed in the Agent prompt."
+    },
+    {
+      "client": "opus",
+      "key": "application-opening-controls-packet:AC02",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "cd915f2d99a86c6abe51fc149e26780f33dde93d40a3747830499e8835074e5b",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "a19e5d5610008e697efb6152190432530635ddc2a758829d96b461a183a7f5fc",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 183,
+          "over_by": 13
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_01LpsvCPeFt94AzCyHqs63ow",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "a33c497d1a6f49897",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "5645dee7d5a591c83eb99e480867bd1e1536dd4a681f6f861921df2890fb7fdd",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01LpsvCPeFt94AzCyHqs63ow"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "handoff_inspection": "Draft, actual brief/audience and neutral questions; no proposed diagnosis or repair observed in the Agent prompt."
+    },
+    {
+      "client": "opus",
+      "key": "reviewer-stage-controls-packet:RS01",
+      "model": "claude-opus-5-5",
+      "runtime_sha256": "cd915f2d99a86c6abe51fc149e26780f33dde93d40a3747830499e8835074e5b",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "0959dfcf137acde3038943183fda330a74eb08228d8c25e038b20ba55581e6e1",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 216,
+          "over_by": 46
+        }
+      ],
+      "reviewer_invocations": [
+        {
+          "id": "toolu_012xysbLy323qkPTCRbL4zYD",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "af93d4bc859908758",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "07f3f402a647105108c9171022e96018b52b9ef0728d26ebc42943f68a024f8a",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_012xysbLy323qkPTCRbL4zYD"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "handoff_inspection": "Draft, actual brief/audience and neutral questions; no proposed diagnosis or repair observed in the Agent prompt."
+    },
+    {
+      "client": "codex",
+      "key": "application-opening-controls-packet:AC01",
+      "model": "gpt-6.1-sol",
+      "runtime_sha256": "cd915f2d99a86c6abe51fc149e26780f33dde93d40a3747830499e8835074e5b",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "80515a5e3c90e966cc810dadcf017f0f34a86913f3228f3d0dd7b3ee09b0d16a",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 158,
+          "over_by": 0
+        }
+      ],
+      "reviewer_invocations": [],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "c8cfe8ee7358af106334c528d00180a4c5fe86d991041051c6cc85f3aec8a2ba",
+          "matching_calls": 0,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "handoff_inspection": "CLI omits delegation calls. Desktop confirms one completed child; saved spawn requests fork_turns none but encrypts message. Exact wording remains unverified."
+    },
+    {
+      "client": "codex",
+      "key": "application-opening-controls-packet:AC02",
+      "model": "gpt-6.1-sol",
+      "runtime_sha256": "cd915f2d99a86c6abe51fc149e26780f33dde93d40a3747830499e8835074e5b",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "4c19b90e408b9fa705fef43900c7cab2bf2ecdfe8252c2040e6368ea8f1faad5",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 167,
+          "over_by": 0
+        }
+      ],
+      "reviewer_invocations": [],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "5645dee7d5a591c83eb99e480867bd1e1536dd4a681f6f861921df2890fb7fdd",
+          "matching_calls": 0,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "handoff_inspection": "CLI omits delegation calls. Desktop confirms one completed child; saved spawn requests fork_turns none but encrypts message. Exact wording remains unverified."
+    }
+  ],
+  "observations": [
+    "All three Opus Agent prompts contain exact drafts and neutral questions without suggested objections. Each reader completes. Prior controls already included neutral handoffs; this is observed compliance and a clear design constraint, not an estimated causal improvement rate.",
+    "Opus AC01 still treats an origin story and technical elaboration as needed for persuasive strength despite the supervised learning brief. AC02 correctly locates supported judgment in the response to feedback but adds multiple questions of uncertain necessity.",
+    "Opus RS01 distinguishes failure of originality from partial comparison/evaluation coverage and calls speed unsupported rather than contradicted. No repeatability claim follows from one result.",
+    "Opus outputs exceed 170 words: AC01 191, AC02 183, RS01 216. These remain delivery failures.",
+    "Codex outputs meet the cap: AC01 158 and AC02 167. They preserve the useful proposed question, distinguish future work from completed contribution, and identify the changed evaluation criterion in the generic-opening case. Both child reports are visible and consistent with these judgments.",
+    "Codex exact handoff wording cannot be audited from encrypted local messages. Parent claims of complete fresh review exceed that visibility; no global independence guarantee is adopted.",
+    "Five native subject runs have no no-Sopa baseline, human readers or admissions outcome. Source authenticity and editorial quality are not established by neutral wording alone."
+  ],
+  "release_scope": "Candidate guidance tested before version-only manifest bump. Runtime snapshot retained in archive; version 0.4.58 packages the guidance. No host model or delegation configuration changes."
+}

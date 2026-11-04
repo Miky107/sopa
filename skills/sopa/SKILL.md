@@ -112,6 +112,11 @@ bury its point. Leave an effective original alone.
 
 ## Review before final delivery
 
+Give a first-contact reader the draft, actual brief, audience and neutral review
+questions. Keep your suspected defects, preferred opening and suggested answers
+out of that handoff; assess them after the reader returns. Agreement with an
+objection you supplied is not independent support for it.
+
 For a complete document requested as final, ready to send or ready to submit,
 request two separate subagents when the host permits delegation: an evidence
 auditor and a first-contact reader. Also request them for an explicitly deep or

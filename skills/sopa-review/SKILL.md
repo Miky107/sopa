@@ -64,6 +64,11 @@ in [delegation](../sopa/references/delegation.md). Respect a prohibition or miss
 capability; use identified self-review passes instead. Unmet user-required
 independence remains pending. Roles on disk are not observed invocations.
 
+Give a first-contact reader the draft, actual brief, audience and neutral review
+questions. Keep your suspected defects, preferred opening and suggested answers
+out of that handoff; assess them after the reader returns. Agreement with an
+objection you supplied is not independent support for it.
+
 Lead with the verdict and the findings that most change the work. For each,
 give a passage, criterion or source, reader consequence and minimal repair or
 author question. Distinguish factual defects, possible interpretations and

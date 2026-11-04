@@ -34,7 +34,7 @@ questions rather than impose an academic evidence workflow on a story.
 ## Portable handoffs
 
 Give each reviewer a focused task, the current draft revision/hash, actual genre
-criteria, permitted sources/tools, expected result and a stop boundary. Keep a
+criteria, permitted sources/tools, output format and a stop boundary. Keep a
 record of the observed invocation, completion or failure, and returned findings.
 A role label or definition on disk is not an execution record.
 
@@ -68,7 +68,10 @@ A role label or definition on disk is not an execution record.
 
 Request fresh context for the first reader when the host supports it; otherwise
 restrict the handoff and disclose inherited context. Do not send writer rationale,
-answer keys, source dossiers or earlier scores to the first reader. A new agent
+answer keys, source dossiers, suspected defects or earlier scores to the first
+reader. Questions should elicit the reader's own assessment, not suggest your
+preferred objection or repair. Assess those hypotheses after the first reading;
+a targeted follow-up is an informed check, not independent discovery. A new agent
 may still inherit host skills, memory or tools; do not call it blind without
 checking. Keep evidence research and first reading separate.
 
@@ -80,7 +83,7 @@ the changed revision before final export.
 
 Handoff: role/question, brief/profile, current revision, allowed source paths and
 status, necessary reference content or readable absolute path, constraints, actual
-tool availability, and expected result. Do not assume loaded skills or chat
+tool availability, and output format. Do not assume loaded skills or chat
 history are inherited. Keep the first reader free of author rationale and previous
 scores where possible; disclose when this is not achieved.
 

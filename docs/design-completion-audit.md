@@ -1071,3 +1071,17 @@ misclassify unmeasured speed as contradiction rather than insufficient support.
 The stage paragraph was reverted; [full traces](../evals/results/reader-stage-opus-trial-0457.json.gz)
 retain the failures. The next design question is neutral handoff and adjudication,
 not whether the reviewer was invoked or received the draft.
+
+## Neutral first-contact handoffs
+
+Version 0.4.58 makes neutral handoff questions explicit in both entrypoints,
+keeping the coordinator's diagnosis and preferred repair for later adjudication.
+Delegation guidance now asks for an output format rather than an expected result.
+Five [native development workflows](../evals/results/neutral-reader-assessment.json)
+retain three inspected neutral Opus handoffs and two completed Codex children.
+The [archive](../evals/results/neutral-reader-development.json.gz) includes selected
+desktop evidence; encrypted Codex messages prevent an exact handoff-wording audit.
+Opus still exceeds the cap and overrequests technical or personal background;
+Codex's two responses meet the cap and distinguish the openings appropriately.
+This corrects the handoff contract without claiming reliable adjudication,
+independence across host context, human benefit or an overall editorial pass.
