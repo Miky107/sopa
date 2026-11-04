@@ -1517,3 +1517,8 @@ citation metadata, preserves protected structures and leaves the source intact.
 Both final page images were independently inspected. Liberation Serif still
 substitutes for Times New Roman, as disclosed. One rerun does not establish
 causal improvement or dependable behavior; live field refresh remains untested.
+
+Release `0c999c2` passed CI `41786370895`, 111 local tests, package validation
+and all three archive builds. Codex marketplace upgrade and plugin add
+installed 0.4.42; all 342 tracked release files matched its cache byte-for-byte.
+This verifies installation, not a new desktop writing trajectory.
