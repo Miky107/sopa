@@ -1,55 +1,52 @@
 # Select the writing profile
 
-Use the author's actual task, not the document's label alone. A profile is a set
-of purpose, audience, constraints, evidence rules, structure, and review criteria;
-it is not a new agent or a mandatory questionnaire. Infer it where possible.
+Choose the profile from the author's actual task, not the document's label. A
+profile bundles purpose, audience, constraints, evidence rules, structure, and
+review criteria; infer it rather than running a questionnaire.
 
 | Profile | Success criteria | Reference |
 | --- | --- | --- |
 | Research manuscript | Defensible contribution, correct source/result relationships, transparent methods and limits | [academic-writing.md](academic-writing.md) |
-| Literature review / conceptual essay | Faithful synthesis, explicit reasoning, fair treatment of disagreement and scope | [academic-writing.md](academic-writing.md) |
-| Application / recommendation / proposal | Relevant preparation or feasible plan matched to actual criteria; accurate personal contribution | [document-types.md](document-types.md) |
-| CV / resume / narrative or team contribution account | Relevant, attributed evidence of capability in the requested format; distinguish individual and collective contributions | CV section of [document-types.md](document-types.md) |
-| Academic writing sample | The author's assessable scholarly reasoning in a permitted, coherent piece or excerpt | Writing-sample section of [document-types.md](document-types.md), plus the relevant scholarly profile |
-| Practice-led / artistic research proposal | An assessable relationship between making, inquiry, critical documentation, and proposed contribution | Proposal section of [document-types.md](document-types.md); use the actual route's creative/written requirements |
-| Professional report / technical explanation | Correct, comprehensible information sufficient for the reader's decision or task | Guidance below and [writing.md](writing.md) |
-| Argumentative / personal nonfiction | A clear position or inquiry, evidence appropriate to its claims, identifiable author perspective | [writing.md](writing.md) and [evidence.md](evidence.md) |
-| Fiction / narrative / creative work | Intended reader experience, coherent viewpoint and world, consequential choices; invention within scope | Guidance below and [writing.md](writing.md) |
-| Other or hybrid | Define criteria from the actual brief, examples, and audience | Use only relevant lenses; ask if materially ambiguous |
+| Literature review / conceptual essay | Faithful synthesis, explicit reasoning, fair handling of disagreement and scope | [academic-writing.md](academic-writing.md) |
+| Application / recommendation / proposal | Preparation or a feasible plan matched to actual criteria; accurate personal contribution | [document-types.md](document-types.md) |
+| CV / resume / narrative or team contribution account | Relevant, attributed evidence of capability in the requested format, separating individual from collective work | CV section of [document-types.md](document-types.md) |
+| Academic writing sample | The author's assessable scholarly reasoning in a permitted, coherent piece or excerpt | Writing-sample section of [document-types.md](document-types.md), plus the scholarly profile |
+| Practice-led / artistic research proposal | An assessable relationship among making, inquiry, critical documentation, and proposed contribution | Proposal section of [document-types.md](document-types.md), and the route's actual requirements |
+| Professional report / technical explanation | Correct, comprehensible information for the reader's decision or task | Below; [writing.md](writing.md) |
+| Argumentative / personal nonfiction | A clear position or inquiry, evidence fit for its claims, identifiable author perspective | [writing.md](writing.md); [evidence.md](evidence.md) |
+| Fiction / narrative / creative work | Intended reader experience, coherent viewpoint and world, consequential choices; invention within scope | Below; [writing.md](writing.md) |
+| Other or hybrid | Criteria from the actual brief, examples, and audience | Relevant lenses only; ask if materially ambiguous |
 
-The shared core can serve additional genres without claiming specialist mastery
-of every discipline. Venue rules and the author's creative brief override default
-structures. Do not force IMRaD on a theoretical paper, a persuasive conclusion on
-a poem, or an autobiography into a technical report.
+The shared core serves other genres without claiming specialist mastery. Venue
+rules and the creative brief override default structures: a theoretical paper
+needs no IMRaD, and a poem no persuasive conclusion.
 
 ## Professional and explanatory writing
 
-Identify the reader's decision or task and their prior knowledge. Lead with the
-finding, requested action, or orientation that helps them proceed. Separate
-observations, estimates, assumptions, recommendations, and unresolved questions.
-Explain necessary terms and give an example when abstraction creates ambiguity.
-For instructions, check prerequisites, sequence, failure conditions, and expected
-outcomes. Do not add an anecdotal hook to a concise operational message.
+Identify the reader's decision or task and prior knowledge; lead with the
+finding, request, or orientation they need to proceed. Separate
+observations, estimates, assumptions, recommendations, and open questions.
+Explain necessary terms, with an example where abstraction is ambiguous.
+For instructions, check prerequisites, sequence, failure conditions, and
+expected outcomes. Give operational messages no anecdotal hook.
 
 ## Creative and narrative writing
 
 Establish whether the user wants invention, critique, continuation, or editing;
-retain the agreed voice, point of view, timeline, world constraints, and canon.
-Invention is welcome when authorized by the creative task. Real-world factual
-assertions, attributed quotations, and representations of existing sources still
-need care. Do not mistake an unreliable narrator or purposeful ambiguity for an
-authorial factual error.
+retain the agreed voice, point of view, timeline, world, and canon. Invention follows the "Only supported facts" commitment in SKILL.md; treat attributed
+quotations and representations of existing sources as factual claims. Read an
+unreliable narrator or purposeful ambiguity as craft, not authorial error.
 
 Track what characters want, know, choose, and change; check chronology, spatial
-continuity, planted information, and consequences. Investigate a tidy resolution
-or an explanation of a theme when it weakens the requested effect, without
-requiring ambiguity or nonlinear plotting for its own sake. Preserve deliberate
-repetition, rhythm, imagery, fragments, and genre conventions. Do not add random
-sensory details or trauma to manufacture individuality.
+continuity, planted information, and consequences. Question a tidy resolution
+or explained theme only when it weakens the requested effect. Preserve deliberate
+repetition, rhythm, imagery, fragments, and genre conventions, and draw
+individuality from the work's own choices rather than random sensory details or
+added trauma.
 
 ## Minimum writing contract
 
-Purpose; audience; genre/profile; output language; target if any; draft stage;
-requested edit depth; source/creative boundaries; length or format; author intent
-that must remain; known constraints. A short local edit can establish these
-implicitly. A research manuscript or long narrative benefits from an explicit brief.
+Purpose; audience; genre or profile; output language; target; draft
+stage; requested edit depth; source or creative boundaries; length or format;
+fixed author intent; known constraints. A short edit can imply
+these; a manuscript or long narrative benefits from an explicit brief.

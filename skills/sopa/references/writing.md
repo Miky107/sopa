@@ -1,165 +1,168 @@
 # Purpose, argument, reader, and voice
 
+Contents: intent · openings · paragraph jobs · reading effort · conclusions ·
+voice · meaning checks.
+
 ## Establish intent before polishing
 
-Write a private working brief: what should this reader understand, believe, do,
-question, or experience? What is the author's actual position, and what must not
-change? Select evidence, examples, or scenes for their function. Do not neutralize
-an argument, add optimism, or soften a conclusion because balanced prose sounds
-more polished. Use a provisional plain style if voice samples are unavailable.
-
-Distinguish developmental editing (purpose and structure), substantive editing
-(reasoning and emphasis), line editing (expression), and copyediting (correctness).
-Honor the requested level. Flag a deeper issue without silently expanding a local
-copyedit into a new argument.
+Begin with a private brief: what should this reader understand, believe, do,
+question, or experience; what does the author hold; and what must stay
+unchanged? Keep argument, outlook, and conclusion as firm as the author made
+them, however polished balance would sound. Without voice samples, use a
+provisional plain style. Edit at the requested depth (developmental: purpose and
+structure; substantive: reasoning and emphasis; line: expression; copyediting:
+correctness). State the level you are working at, and report a deeper problem
+found at a lower level as a note rather than writing a new argument into a
+local edit.
 
 ## Open with something the audience needs
 
-A useful opening can establish a problem, finding, question, decision, request,
-scene, or tension. Its form depends on the genre. A scientific introduction needs
-a justified problem and contribution; an application needs a reason to consider
-this person; a report may lead with its finding; fiction can withhold information
-intentionally. A memorable opening need not be dramatic, personal, or surprising.
-
-Remove throat-clearing when it postpones the point. Do not turn this into a rule
-against background: context may be essential. Pay off the opening in the body.
-Curiosity comes from a relevant unknown or consequence, not manufactured suspense.
-Never invent an anecdote, hardship, discovery, or motivation for factual writing.
+By genre, an opening establishes a problem, finding, question, decision,
+request, scene, or tension: a justified problem and contribution in a scientific
+introduction, a reason to consider this person in an application, the finding in
+a report. Fiction may withhold on purpose. Memorable need not mean dramatic,
+personal, or surprising. Cut throat-clearing that postpones the point but keep
+needed background, pay the opening off in the body, and draw curiosity from a
+relevant unknown or consequence, not manufactured suspense. Factual writing uses
+only anecdotes, hardships, discoveries, and motives the author supplied.
 
 ## Give each paragraph and section a job
 
-Make a reverse outline: paragraph → main point/function → support → reader's next
-question. Diagnose repetition, unsupported transitions, missing bridges, and
-sections with no contribution. Descriptive and methodological paragraphs can be
-necessary; each paragraph need not make a novel claim or end with a moral.
+A reverse outline (each paragraph's function, support, and the reader's next
+question) exposes repetition, unsupported transitions, missing bridges, and idle
+sections. Descriptive and methodological paragraphs can be necessary; a
+paragraph need not make a novel claim or end with a moral.
 
-For an argument, connect claim, support, and the warrant explaining why the support
-matters. Address relevant objections instead of automatic both-sides balance.
-For personal writing, connect experience, choice, consequence, and relevance where
-true. For narrative, track agency, scene change, and consequence without forcing
-a lesson. Preserve chronological structure when time is explanatory.
-
-Place the link between evidence and its relevance close enough for the reader to
-follow it. Sometimes this means interleaving experience and target fit; sometimes
-a separate synthesis section works better. Do not impose one paragraph pattern.
-Explain acronyms or unfamiliar project labels at first relevant use. If a project
-name has no meaningful expansion, provide a short descriptive gloss, not an
-invented expansion. Use professional titles according to verified facts and genre.
+An argument connects claim, support, and warrant, answering relevant objections rather than balancing by reflex. Personal writing
+connects experience, choice, consequence, and relevance where true; narrative
+tracks agency, scene change, and consequence without forcing a lesson. Keep
+chronological order when time explains. Place evidence near its relevance,
+interleaved with target fit or in a separate synthesis as the passage requires,
+and introduce acronyms, project labels, and titles at first relevant use
+([audience.md](audience.md)).
 
 ## Manage reading effort
 
-Use [audience.md](audience.md) to separate domain expertise from knowledge of
-private projects, people, and prior events. Test the context the reader actually
-has, rather than repairing an unclear passage from the author's chat history.
+Judge clarity by the context the reader has, not the author's chat
+history ([audience.md](audience.md) separates domain from local knowledge).
+Favor identifiable actors and concrete relations; where they burden this reader,
+unpack noun stacks, ambiguous modifiers, distant subjects and verbs, compressed
+comparisons, and unfamiliar word combinations, even at the cost of a few words.
+Keep terms of art, equations, useful passives, and precision, and set length by
+the reader rather than a universal cap.
 
-Favor identifiable actors and concrete relations. Unpack noun stacks, ambiguous
-modifiers, distant subjects and verbs, compressed comparisons, and unfamiliar
-word combinations when they burden the intended reader. A few extra words can
-make a sentence easier. Preserve terms of art, equations, useful passive voice,
-and technical precision. Do not enforce a universal word or sentence-length cap.
+When a sentence is hard to follow, check whether its opening refers back to
+something already said; if the reader must infer the bridge, state the link or
+reorder so given information comes before new
+([Haviland and Clark 1974](https://web.stanford.edu/~clark/1970s/Haviland,%20S.E.%20_%20Clark,%20H.H.%20_What's%20new_%20Acquiring%20new%20information%20as%20a%20process%20in%20comprehension_%201974.pdf),
+summary seen).
 
-Transitions should carry a relation: cause, contrast, consequence, extension,
-qualification, or chronology. Adding a connector does not create the relation.
-Lists need distinct items and a reason to be lists. Read aloud or use a fresh
-reader to catch rhythm problems; do not generate random sentence lengths.
+A transition should carry a relation (cause, contrast, consequence, extension,
+qualification, chronology), which a connector alone does not create. A list
+needs distinct items and a reason to be one. Read aloud or use a fresh reader to
+catch rhythm problems, and vary sentences with the thought, not at random.
 
 ### Make the text inviting to follow
 
-Judge ease of reading separately from grammatical correctness and visual polish.
-A flawless sentence can still obscure the thought or make the reader work too
-hard. Ask where a reader must reread, hold an unresolved reference, reconstruct
-a relationship, or wait for a point. Locate the cause before changing the prose.
-Do not label smoothness, formality, or correctness as proof of artificial authorship.
+Ease of reading is separate from correctness and polish. Where a reader
+must reread, hold an unresolved reference, reconstruct a relationship, or wait
+for the point, locate the cause before changing the prose. Never present
+smoothness, formality, or correctness as evidence of AI authorship; they are none.
 
-Separate understanding, experienced ease, and a reason to continue. A paragraph
-can be easy to decode yet offer only repeated abstractions. Check what each step
-adds for this reader: useful information, a developing argument, an experience,
-or a consequential question. Locate a loss of movement before proposing a repair.
-Methods, routine instructions, quiet description, and deliberate withholding can
-serve their purpose without a dramatic hook. Do not force suspense into them.
+Understanding, experienced ease, and a reason to continue differ: easily decoded
+text can still offer only repeated abstractions. Ask what each step adds for this
+reader (information, a developing argument, an experience, a consequential
+question) and find where movement stalls before repairing it. Methods, routine
+instructions, quiet description, and deliberate withholding can work without a
+hook or forced suspense. Tracing a short sequence (what the reader has, what
+arrives, why it matters, what follows) can suggest orientation before a
+demanding concept, emphasis where the takeaway lands, or subjects nearer their
+actions: options, not templates, especially across languages.
 
-When useful, inspect a short sequence: what is already available to the reader;
-what new idea arrives; what makes that idea relevant; and what the next sentence
-does with it. Put orientation before a demanding new concept when it helps.
-Place emphasis where the intended takeaway lands. Keep subjects and their actions
-close enough to follow. These are revision options, not compulsory word order,
-sentence-ending, or paragraph templates, especially across languages.
+Remove ceremonial introductions, redundant reassurance, and content-free summaries;
+prefer stable terms to elegant synonyms; and choose the register (formal,
+technical, lyrical, conversational) for this author, reader, and task. Never add
+mistakes, slang, intimate anecdotes, or random cadence to seem human: each
+fabricates a defect or a fact.
 
-Preserve a person's direct phrasing, purposeful repetitions, stance, and rhythm
-when they work. Remove ceremonial introductions, redundant reassurance, and
-content-free summaries that interrupt the thought. Stable terminology often
-reads better than cycling through elegant synonyms. Natural writing can be
-formal, technical, lyrical, or conversational; choose the register for this
-author, reader, and task. Do not manufacture mistakes, slang, intimate anecdotes,
-or random cadence to make prose seem human.
+On the straight-through reread, ask whether the reader can tell what happens,
+why it matters, and how the thought develops; prefer a supported example or
+relationship to more adjectives. Readability scores, reading aloud, and model
+preference raise questions but measure no engagement; more words show neither
+greater reading effort nor the audience's preferred register. Keep
+editorial prediction distinct from reader feedback without hedging clean copy.
 
-For a substantial edit, reread the revised passage continuously, without editorial
-notes. Can the intended reader identify what happens, why it matters, and how the
-thought develops? Check a supported example or relationship before adding more
-adjectives. Keep an already effective passage. A readability score, reading aloud,
-or model's preference can suggest a question; none measures reader engagement.
-A larger word count does not itself demonstrate greater reading effort or show
-which register the audience prefers. Distinguish editorial prediction from actual
-reader feedback without filling the clean text with hedges.
+Ceremonial wording, an explanation after every implication, or equally
+conclusive paragraph endings flatten emphasis, so locally smoother sentences can
+make a less inviting passage. Compare original and revision for effort,
+movement, and voice; keep the original wherever a change brings this reader no
+identifiable benefit.
 
-Include a qualification in clean copy when it changes a relevant interpretation,
-serves the author's purpose, or is required by the brief. Do not turn every absent
-result, approval, or later step in the working record into a sentence. When the
-text already keeps a claim prospective or bounded, an extra status disclaimer
-may add no useful information; keep that check in review notes unless the reader
-needs it. Retain limitations and contrary evidence that affect the actual claim.
-
-Check what polishing does to the whole passage. Ceremonial wording, an explanation
-after every implication, or an equally conclusive ending for every paragraph can
-slow the thought and flatten emphasis. A locally smoother sentence can make the
-sequence less inviting. Compare the original and revision for effort, movement,
-and recognizable voice; keep the original when the change has no identifiable
-benefit for this reader. Do not make every sentence sound equally important.
+Put a qualification in clean copy when it changes a relevant interpretation,
+serves the author's purpose, or the brief requires it. The working record's absent
+results, pending approvals, and later steps belong in review notes unless the
+reader needs them; a claim already prospective or bounded needs no status
+disclaimer. Retain limitations and contrary evidence that affect the claim.
 
 ## Conclude proportionately
 
-Resolve the question, argument, request, or narrative movement the work established.
-A conclusion may state an implication, limitation, next action, or resonant ending.
-Do not append an unearned universal lesson or impact claim. Reports can end with
-an action; research can end with a bounded implication; fiction can remain open.
+Resolve the question, argument, request, or narrative movement the work set up,
+with an implication, limitation, next action, or resonant ending: an action for a
+report, a bounded implication for research, openness for fiction. Stop at what
+the work has earned, short of a universal lesson or impact claim.
 
 ## Preserve voice and meaning
 
-Use supplied unassisted samples when relevant, ideally in a similar genre/language.
-Note directness, vocabulary, rhythm, technical density, humor, and expressions the
-author recognizes. Do not infer identity or impose a prestige register. Translation
-must retain stance, scope, attribution, uncertainty, and culturally meaningful
-choices while fitting the target language. In dialect or multilingual work, clarify
-an actual reader obstacle rather than treating difference as error.
+From relevant unassisted samples, ideally of similar genre and language, note
+directness, vocabulary, rhythm, technical density, humor, and expressions the
+author recognizes; base voice on them rather than inferred identity, and keep the author's register over a prestige one. A translation keeps stance,
+scope, attribution, uncertainty, and culturally meaningful choices while fitting
+the target language. In dialect or multilingual work, repair actual reader
+obstacles; difference is not error.
 
-After editing, compare thesis, causal strength, numbers, qualifiers, agency,
-completion status, and concluding implications with the original. Report intended
-substantive changes and reverse unintended ones. Reading smoothly is not proof of
-meaning preservation. Keep strong original passages unchanged.
+Edit each language by its own norms. English plain-language advice (active
+voice, short sentences, first person) does not transfer automatically: Spanish
+academic prose commonly uses the impersonal *se*, and French, German, or
+Portuguese venues have their own conventions. Correct clear errors such as
+Spanish *dequeísmo* or *queísmo*, unidiomatic calques from English, and
+inconsistent person within a section. Treat a long sentence or a passive
+construction as a candidate for review only when agreement or reference becomes
+unclear. Keep the author's national variety of the language; do not normalize
+toward one country's vocabulary or spelling. In Spanish, keep connectives that mark information structure (*sin embargo*,
+*es decir*, *por tanto*) rather than stripping or adding them mechanically.
+A worked Spanish example is in [examples.md](examples.md).
 
-Preserve the force of instructions and commitments while adjusting tone. Track
-what is required, permitted, recommended, intended, or merely possible, including
-conditions and negation. Do not soften an instruction into advice or turn an
-option into a requirement for smoother wording. Interpret verbs in context;
-there is no universal replacement table for modals. If the intended force is
-unclear, preserve the wording or raise the consequential ambiguity.
+### Check meaning after editing
 
-Resolve problems identified in your own proposed wording before returning clean
-copy. If a change adds an unsupported condition or stronger claim, restore the
-supported scope in the text itself. A caveat after the revision does not repair
-it. Keep consequential unconfirmed alternatives outside clean copy, and offer
-them only when useful to the requested work.
+To apply the meaning commitment in SKILL.md, check thesis, causal strength,
+numbers, qualifiers, agency, completion status, and concluding implications
+against the original; smooth reading does not show that meaning survived. When
+adjusting tone, keep the force of instructions and commitments: track what is
+required, permitted, recommended, intended, or merely possible, including
+conditions and negation. Read modal verbs in context,
+as no replacement table holds; where force is unclear, keep the wording or raise
+the ambiguity.
 
-In factual revisions, inspect information introduced while making wording more
-explicit. A plausible cause, motive, or procedural choice needs support from the
-evidence or agreed factual brief; a sequence of events alone does not supply it.
-Keep directly entailed clarifications. Put an unconfirmed interpretation outside
-clean copy as a question or proposal when consequential to the task. Adding an
-uncertainty marker does not itself supply evidence for a new explanation.
-An author's stated lesson or aspiration does not by itself identify the cause of
-an outcome. Do not turn that reflection into a causal diagnosis. Attributing an
-explanation to the author or team also asserts something about their beliefs;
-labeling it their interpretation does not remove the need for support.
+Edits that look like grammar fixes still move meaning: LLM edits have been
+reported to flatten committed stances to neutral ones, add adjectives, and drop
+first-person pronouns ([Abdulhai et al. 2026](https://arxiv.org/abs/2603.18161),
+abstract seen). Compare stance polarity, first-person commitments, and added
+evaluative adjectives with the original, and restore any the author did not ask
+for.
 
-For repetitive or AI-like patterns, consult [patterns.md](patterns.md). Inspect
-what a pattern does in context; do not optimize for passing authorship detectors.
+Fix your own wording before returning clean copy. If a change adds an
+unsupported condition or stronger claim, restore the supported scope in the text
+itself; a trailing caveat does not repair it. Offer consequential unconfirmed
+alternatives outside clean copy, and only when useful.
+
+In factual revisions, inspect what became explicit. A plausible cause, motive, or
+procedural choice needs support from the evidence or agreed brief; neither a
+sequence of events nor an uncertainty marker supplies it. Keep directly entailed
+clarifications, and raise a consequential unconfirmed interpretation outside
+clean copy as a question or proposal. An author's stated lesson or aspiration
+does not identify an outcome's cause, so keep reflection from becoming
+causal diagnosis. Attributing an explanation to the author or team asserts
+their beliefs and needs support even when labeled their interpretation.
+
+For AI-like patterns, see [patterns.md](patterns.md), and write for the reader
+rather than for authorship detectors.
