@@ -1,0 +1,29 @@
+{
+  "kind": "manual_assessment",
+  "runtime_change": "Require reasoning objections and counterexamples to respect stated hypotheses; distinguish validity from exposition.",
+  "native_calls": 10,
+  "original_case": "Claude ME01 now explicitly recognizes truth and unchanged scope, but still rejects compression as insufficient exposition and overstates that it proves nothing. ME02 still rejects the invalid everywhere conclusion.",
+  "transfer_cases": "Both clients accept HS01/HS03 and reject HS02/HS04. These observations do not prove a causal benefit without matched baselines.",
+  "counts": {
+    "codex": {
+      "HS01": 44,
+      "HS02": 60,
+      "HS03": 49,
+      "HS04": 65
+    },
+    "claude": {
+      "HS01": 127,
+      "HS02": 121,
+      "HS03": 148,
+      "HS04": 139
+    },
+    "cap": 100
+  },
+  "remaining_failures": [
+    "All four Claude transfer responses exceed the explicit cap.",
+    "Claude HS04 suggests that other identifying details were not assessed, but the source establishes only that they are unknown; missing evidence is not evidence of an unperformed assessment.",
+    "Claude still overprescribes exposition in ME01; mathematical acceptance is not fully repaired."
+  ],
+  "limits": "Synthetic local critique cases; no actual researcher review, human evaluation, formal verification or claim of general reliability. Development snapshot predates the version-only manifest bump.",
+  "archive_note": "Pair-comparison not_run labels reflect absent baseline and judge arms, not failed or absent subject calls."
+}

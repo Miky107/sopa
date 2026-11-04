@@ -28,6 +28,16 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [hypothesis review assessment](../evals/results/hypothesis-review-assessment.json)
+records a more operational reasoning check and [ten native calls](../evals/results/hypothesis-review-development.json.gz).
+Claude now distinguishes truth and unchanged scope from its preference for a
+longer mathematical explanation, but still overprescribes that explanation.
+Both clients distinguish valid and invalid transfer cases. All four Claude
+transfer critiques exceed their caps, and one repair incorrectly turns unknown
+assessment history into an assertion that an assessment was not performed.
+These limits remain open; the change does not establish mathematical-review
+reliability or solve cap compliance.
+
 The [cross-genre regression assessment](../evals/results/cross-genre-regression-0447-assessment.json)
 records 18 native calls across both clients, with [full evidence](../evals/results/cross-genre-regression-0447.json.gz).
 Explicit critique fixtures were corrected to invoke sopa-review, and the fiction

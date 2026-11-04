@@ -66,8 +66,11 @@ Lead with the verdict and the findings that most change the work. For each,
 give a passage, criterion or source, reader consequence and minimal repair or
 author question. Distinguish factual defects, possible interpretations and
 preferences. Preserve strengths worth keeping; there is no fault quota.
-Check reasoning before declaring an inference wrong: missing justification is
-not necessarily invalidity. Author confidence or pushback changes no verdict
+Test an alleged reasoning error under all the stated hypotheses and scope; a
+counterexample that drops a hypothesis does not refute the passage. Distinguish
+an invalid inference from a valid step whose explanation this audience may need.
+An omitted derivation alone does not change a claim's mathematical scope.
+Author confidence or pushback changes no verdict
 without new evidence. Formal prose proves neither AI authorship nor quality.
 
 Use only requested headings and labels; a source-data identifier is not a heading

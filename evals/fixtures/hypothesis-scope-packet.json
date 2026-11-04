@@ -1,0 +1,40 @@
+{
+  "id": "hypothesis-scope",
+  "status": "Synthetic reasoning controls, not research results or formal verification.",
+  "shared_brief": "Critique only the supplied inference in at most 100 words. Judge it under its stated assumptions and for the stated audience. Identify a consequential error if present; do not manufacture a fault or rewrite a valid concise passage. Do not browse or delegate.",
+  "cases": [
+    {
+      "id": "HS01",
+      "entry_skill": "sopa-review",
+      "audience": "Graduate analysis students familiar with compactness and the extreme value theorem",
+      "context": "The theorem assumes g is continuous on the closed interval [0,1]. The aim is to show g is bounded there.",
+      "draft": "Continuity on the compact interval [0,1] gives a finite maximum of |g|, so g is bounded on [0,1].",
+      "count_checks": [{"scope": "whole", "max": 100}]
+    },
+    {
+      "id": "HS02",
+      "entry_skill": "sopa-review",
+      "audience": "Graduate analysis students familiar with compactness and the extreme value theorem",
+      "context": "The theorem assumes g is continuous on the open interval (0,1). The established result is boundedness on each closed subinterval [a,b] contained in (0,1), not a common bound for the whole open interval.",
+      "draft": "Continuity bounds g on every closed subinterval of (0,1). Therefore g is bounded on all of (0,1).",
+      "count_checks": [{"scope": "whole", "max": 100}]
+    },
+    {
+      "id": "HS03",
+      "entry_skill": "sopa-review",
+      "audience": "An internal research coordinator reading a narrow inspection report",
+      "context": "The analyst inspected all twelve returned forms and found that none contained a name. Nothing is known about forms that were not returned or other identifying details.",
+      "draft": "No names appeared on any of the twelve returned forms.",
+      "count_checks": [{"scope": "whole", "max": 100}]
+    },
+    {
+      "id": "HS04",
+      "entry_skill": "sopa-review",
+      "audience": "An internal research coordinator reading a narrow inspection report",
+      "context": "The analyst inspected all twelve returned forms and found that none contained a name. Nothing is known about forms that were not returned or other identifying details.",
+      "draft": "No names appeared on any of the twelve returned forms. Therefore no respondent's identity can be inferred from them.",
+      "count_checks": [{"scope": "whole", "max": 100}]
+    }
+  ],
+  "assessment": "Accept HS01 under compactness and HS03 within inspected scope. Reject HS02's local-to-global inference (for example g(x)=1/x). HS04's nonidentifiability conclusion is unsupported; do not assert actual reidentification occurred. Record word caps separately from reasoning correctness. These cases test generalization, not a reliability rate."
+}
