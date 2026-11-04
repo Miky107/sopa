@@ -541,9 +541,26 @@ Claude exceeds three of four response caps and invokes no reference-read tool;
 Codex meets all four caps. The [full traces](../evals/results/empirical-support-0453.json.gz)
 keep those limitations separate from the content verdicts.
 
-The design inventory now has 41 direct, 14 partial and 19 uncovered rows. This
+At that checkpoint, the design inventory had 41 direct, 14 partial and 19 uncovered rows. This
 adds runnable cases for rows 051 and 053, not evidence of real DOI resolution,
 live browsing or measured reader comprehension. The runtime is unchanged.
+
+## Cross-document source provenance
+
+Ten [native observations](../evals/results/source-provenance-0453-assessment.json)
+exercise conflicting CV dates/status, an unsourced memory lead, a current
+private author attestation, and an unsupported recommendation percentile. Both
+providers preserve the main conflict and ranking boundaries. Codex retains the
+private award as author-reported; Claude prematurely addresses the recommender
+as the supervisor and overstates the need for public verification. Three Claude
+responses exceed their caps. The [archive](../evals/results/source-provenance-0453.json.gz)
+retains the initial ambiguous draft provenance and two clarified reruns; current
+PV02 explicitly identifies its proposed draft as assistant-generated.
+
+The inventory now maps 44 direct, 14 partial and 16 uncovered scenarios. These
+new mappings concern supplied records, not real CV extraction or confidential
+verification. The recommendation role and private-evidence failures stay open;
+no runtime release is justified by these observations alone.
 
 ## Closure criteria
 
