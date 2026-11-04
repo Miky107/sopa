@@ -1,0 +1,104 @@
+{
+  "kind": "reverted_capped_critique_instruction",
+  "native_calls": 6,
+  "results": [
+    {
+      "case": "hypothesis-scope-packet:HS01",
+      "provider_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "fail",
+          "count": 110,
+          "over_by": 10
+        }
+      ]
+    },
+    {
+      "case": "claim-status-packet:CS02",
+      "provider_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "fail",
+          "count": 141,
+          "over_by": 41
+        }
+      ]
+    },
+    {
+      "case": "hypothesis-scope-packet:HS04",
+      "provider_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "fail",
+          "count": 107,
+          "over_by": 7
+        }
+      ]
+    },
+    {
+      "case": "fiction-craft-packet:FC03",
+      "provider_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 100,
+          "over_by": 0
+        }
+      ]
+    },
+    {
+      "case": "hypothesis-scope-packet:HS02",
+      "provider_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "fail",
+          "count": 105,
+          "over_by": 5
+        }
+      ]
+    },
+    {
+      "case": "hypothesis-scope-packet:HS03",
+      "provider_error": false,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 97,
+          "over_by": 0
+        }
+      ]
+    }
+  ],
+  "decision": "Revert the expanded reporting instruction. Responses shortened, but four of six still exceed the 100-word cap and an unsupported repair persists. Do not treat this small stochastic sample as a causal gain.",
+  "remaining_content_error": "HS04 turns unknown assessment history into a claim that other identifiers were not assessed.",
+  "cap_scope": "Whole final critique, including labels and scope notes, according to each supplied request.",
+  "limitations": [
+    "Claude native restricted evaluator; no shell counting tool supplied.",
+    "Two exact cap passes do not establish reliable delivery.",
+    "No new installed runtime version; the original skill text is restored."
+  ]
+}

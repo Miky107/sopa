@@ -28,6 +28,13 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [capped-critique instruction trial](../evals/results/capped-critique-assessment.json)
+produced shorter responses but only two of six met their 100-word caps. One
+critique again invented an unperformed assessment from missing evidence. The
+expanded reporting instruction was reverted; [full trial evidence](../evals/results/capped-critique-reverted.json.gz)
+is retained. This restricted Claude evaluation supplied no shell counter, and
+the result is neither a causal estimate nor a new release.
+
 The [record-status reanalysis](../evals/results/record-status-reanalysis.json)
 separates completed subject records, judge records and valid paired comparisons.
 The ten existing hypothesis-review calls now remain visible as completed despite
