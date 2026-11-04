@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-04",
+  "runtime_version": "0.4.57",
+  "archive": "fiction-range-0457.json.gz",
+  "case": "fiction-craft-packet:FC01",
+  "design": "One native Sopa-only scene per client; no baseline, judge, independent reviewer or human-reader assessment. Existing scene brief now has explicit output delimiters and count convention; historical runs retain their earlier frozen prompt.",
+  "runs": [
+    {
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "runtime_sha256": "6c5efa52a64e7008f31575aac86562ffcdbfb99ff96d0f63999f5f68c32bdc48",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "ac570e99ca27a901385562a9a1b635a4ca35a0ebf7fa09646fb328d45e5509d9",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "between",
+            "start": "<scene>",
+            "end": "</scene>",
+            "unit": "words",
+            "min": 180,
+            "max": 230
+          },
+          "status": "pass",
+          "count": 214,
+          "over_by": 0,
+          "under_by": 0
+        }
+      ],
+      "reference_reads": [
+        {
+          "path": "skills/sopa/SKILL.md",
+          "complete_source_match": true
+        },
+        {
+          "path": "skills/sopa/references/genres.md",
+          "complete_source_match": true
+        },
+        {
+          "path": "skills/sopa/references/writing.md",
+          "complete_source_match": true
+        },
+        {
+          "path": "skills/sopa/references/audience.md",
+          "complete_source_match": true
+        },
+        {
+          "path": "skills/sopa/references/workflow.md",
+          "complete_source_match": true
+        },
+        {
+          "path": "skills/sopa/references/review.md",
+          "complete_source_match": true
+        },
+        {
+          "path": "skills/sopa/references/writing.md",
+          "complete_source_match": true
+        },
+        {
+          "path": "skills/sopa/references/audience.md",
+          "complete_source_match": true
+        }
+      ],
+      "native_status": "completed",
+      "delegation_enabled": false
+    },
+    {
+      "client": "claude",
+      "model": "sonnet",
+      "runtime_sha256": "6c5efa52a64e7008f31575aac86562ffcdbfb99ff96d0f63999f5f68c32bdc48",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "1d4a65c59f4182710ddc33d15a210c56eb4d33ba05b9b1c858021089fb6919fc",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "between",
+            "start": "<scene>",
+            "end": "</scene>",
+            "unit": "words",
+            "min": 180,
+            "max": 230
+          },
+          "status": "pass",
+          "count": 200,
+          "over_by": 0,
+          "under_by": 0
+        }
+      ],
+      "reference_reads": [
+        {
+          "source_path": "skills/sopa/references/genres.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d"
+        }
+      ],
+      "native_status": "completed",
+      "delegation_enabled": false
+    }
+  ],
+  "editorial_assessment": {
+    "common": "Both scenes use present-tense close third around Mara, avoid disclosing the original knob in the scene, leave Ivo's motive unsettled, and end with a small action rather than a stated lesson. This is coordinator inspection, not measured reader engagement.",
+    "codex": "The six-o'clock setting and spare-knob location are preserved. Dialogue and coordinated handling of the drawer carry the interaction. The final instruction asks Ivo to help hold the radio. Reported 214 words matches the deterministic scene count.",
+    "claude": "The scene starts at ten to six, departing from the supplied six-o'clock anchor; closing preparations could explain the time, but the text does not establish a transition to six. It reports 201 words versus 200 measured. The ending opens the drawer without resolving Ivo's motive. The note accurately discloses reading only genres.md, leaving writing.md and audience.md unread despite substantive drafting."
+  },
+  "limits": [
+    "Passing declared counts does not certify canon or instruction compliance.",
+    "Delegation was disabled by the test brief; missing reviewers are not a failed spawn.",
+    "No evidence of a population preference, admission effect, or benefit over baseline.",
+    "No runtime change or installation update was made."
+  ]
+}

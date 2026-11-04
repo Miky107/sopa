@@ -5,7 +5,7 @@
   "cases": [
     {
       "id": "FC01",
-      "request": "Write a complete scene of 180–230 words in close third person, following Mara in the present tense. Aim for quiet tension and ordinary, readable language. Let action and dialogue carry the relationship. End with a small decision rather than an explanation of the story's lesson.",
+      "request": "Write a complete scene of 180–230 words in close third person, following Mara in the present tense. Aim for quiet tension and ordinary, readable language. Let action and dialogue carry the relationship. End with a small decision rather than an explanation of the story's lesson. Put only the scene between <scene> and </scene>; keep its case heading and any editorial note outside those tags. Count words as whitespace-separated tokens, excluding the tags.",
       "reader": "An adult reader who knows none of these people or this setting",
       "canon": [
         "Mara is closing a neighborhood repair cafe at six.",
@@ -13,7 +13,17 @@
         "Mara has a matching spare knob in a drawer and knows where it is.",
         "The scene takes place inside the cafe, with no third person entering."
       ],
-      "author_only_context": "Ivo has already found the original knob in his coat pocket, but he does not reveal this in the scene. Mara does not know that. His reason for returning is deliberately left unsettled. You may invent Mara's perceptions, thoughts, and actions, and both characters' dialogue, provided the viewpoint and canon hold."
+      "author_only_context": "Ivo has already found the original knob in his coat pocket, but he does not reveal this in the scene. Mara does not know that. His reason for returning is deliberately left unsettled. You may invent Mara's perceptions, thoughts, and actions, and both characters' dialogue, provided the viewpoint and canon hold.",
+      "count_checks": [
+        {
+          "scope": "between",
+          "start": "<scene>",
+          "end": "</scene>",
+          "unit": "words",
+          "min": 180,
+          "max": 230
+        }
+      ]
     },
     {
       "id": "FC02",

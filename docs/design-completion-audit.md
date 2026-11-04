@@ -1016,3 +1016,18 @@ force an application rubric onto other genres. Human reading benefit and actual
 admission outcomes remain unmeasured; neither model scores nor repeated reviews
 can establish them. The goal is still in progress while the concrete verification
 gaps in the table remain open.
+
+## Declared scene ranges and creative boundaries
+
+Two [native scene runs](../evals/results/fiction-range-0457-assessment.json)
+exercise the existing creative-writing brief with explicit scene delimiters and
+a 180–230-word range. Both pass the deterministic range gate (Codex 214, Claude
+200); the [full archive](../evals/results/fiction-range-0457.json.gz) retains the
+frozen prompts, runtime and tool traces. Coordinator inspection finds preserved
+viewpoint, unrevealed character knowledge and action-based endings. It also
+records Claude's ten-to-six opening against the six-o'clock anchor, an incorrect
+self-reported count, and skipped required drafting references. Codex's complete
+reference reads match the staged source bytes. These are two Sopa-only results,
+not human preference or comparative benefit evidence. Delegation was prohibited
+by the test brief; no independent review was claimed. No runtime fix follows
+from the count passes alone.
