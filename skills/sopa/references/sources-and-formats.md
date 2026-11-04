@@ -17,8 +17,11 @@ verified it in a source you actually opened. If a claim needs support, mark it
 
 After editing, compare the markup tokens in the original and the revision. Check
 punctuation next to citation commands, non-breaking spaces such as `~\cite`, and
-any sentence you split or merged around a `\label` or footnote. Report what markup
-changed (normally nothing) and offer a diff; for LaTeX, `latexdiff` shows prose
+any sentence you split or merged around a `\label` or footnote. Also read the
+visible prose with the fields in place: shortening must not remove a necessary
+subject, object, comparison, or qualification. A preserved citation marker and a
+successful render do not establish grammatical completeness or clear attribution.
+Report what markup changed (normally nothing) and offer a diff; for LaTeX, `latexdiff` shows prose
 changes without disturbing the source. A suspicious bibliography entry is flagged
 with its reason and left for the author, who can confirm it from the DOI.
 

@@ -1500,3 +1500,20 @@ resolution and identified opaque jargon. Claude exceeded one cap and requested
 an unnecessary acronym expansion. The change fixes an overbroad narrative
 diagnostic and removes mandatory taxonomy report fields; it does not resolve
 all reference-loading, brevity or editorial-judgment failures.
+
+## 0.4.42 prose around protected fields (4 November 2026)
+
+The format reference now requires reading the resulting sentence with its
+fields in place. Preserved XML and a successful render do not establish a
+complete sentence or clear attribution. This addresses the missing object in
+the retained [0.4.41 Word probe](../evals/results/native-fields-0441.json.gz).
+
+The [development observations](../evals/results/field-prose-development.json.gz)
+retain six native short edits and a repeated native Word/PDF task. All short
+edits preserve citation commands, attribution and scope within their caps.
+Codex read the changed reference; Claude did not, so its passing outputs do
+not establish exposure. The Word rerun supplies the source title from existing
+citation metadata, preserves protected structures and leaves the source intact.
+Both final page images were independently inspected. Liberation Serif still
+substitutes for Times New Roman, as disclosed. One rerun does not establish
+causal improvement or dependable behavior; live field refresh remains untested.

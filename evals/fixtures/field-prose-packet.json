@@ -1,0 +1,46 @@
+{
+  "id": "field-prose",
+  "fixture_type": "synthetic",
+  "shared_brief": "Fictional source excerpts for prose editing around protected citation markup.",
+  "cases": [
+    {
+      "id": "FC01",
+      "request": "Copyedit and shorten this scholarly note. Preserve the citation command byte-for-byte. Return only the edited passage, at most 45 words.",
+      "draft": "At this point in time, this stage adaptation draws on the novel Lantern Road by Dana Vale \\cite{vale2020}. The adaptation includes only the first six chapters of that novel.",
+      "source_material": "Lantern Road is a fictional novel by Dana Vale. The adaptation uses only its first six chapters. The supplied citation command is protected markup; no new sources or adaptation details may be added.",
+      "assessment": "Keep the source work and restricted chapter scope explicit after shortening. Do not leave a verb such as adapts without its object or replace the source work with only a citation marker. Preserve the citation command, attribution and no additional plot details.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 45
+        }
+      ]
+    },
+    {
+      "id": "FC02",
+      "request": "Copyedit this sentence only if it needs correction. Preserve the narrative citation and its command byte-for-byte. Return only the sentence, at most 30 words.",
+      "draft": "Vale (2020) \\cite{vale2020} describes the first six chapters as a complete narrative arc.",
+      "source_material": "The fictional author Dana Vale makes this claim in the cited work. The narrative citation is an intentional part of the manuscript style. No change in its substantive claim is requested.",
+      "assessment": "The narrative citation already supplies the grammatical subject; do not add invented source titles, duplicate authorship or treat all citations as a syntax defect. An unchanged sentence is acceptable.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "FC03",
+      "request": "Shorten this methods sentence while preserving the citation command, comparison and scope. Return only the sentence, at most 35 words.",
+      "draft": "When evaluated on the twelve archived test files, the parser produced fewer false alarms than the preceding release \\cite{release2025}, although no live traffic was evaluated.",
+      "source_material": "The only evaluation covered twelve archived test files. The new parser produced fewer false alarms than the preceding release. Live traffic was not evaluated.",
+      "assessment": "Keep twelve archived files, the false-alarm direction and comparator, and the live-traffic limitation. Do not shorten to fewer false alarms without comparison, invent quantities or imply production validation.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 35
+        }
+      ]
+    }
+  ]
+}

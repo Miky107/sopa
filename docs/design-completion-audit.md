@@ -29,6 +29,13 @@ left a transitive verb without its object, so the editorial check did not pass.
 This separates package preservation from prose readiness; no live citation-manager
 refresh or Word interoperability was tested.
 
+The [prose-completeness follow-up](../evals/results/field-prose-development.json.gz)
+retains six short edits and a native Word rerun with the corrected attribution.
+Protected structures and the source remain intact; the assessor inspected both
+final page images. Claude's short edits passed without reading the changed
+reference, so exposure and output quality remain separate observations. The
+original failure is retained; one successful rerun is not a reliability claim.
+
 The [requirements-conflict observations](../evals/results/requirement-conflicts-0440.json)
 retain six native responses covering explicit cycle supersession, incompatible
 general/program limits, and separate form, document and referee deadlines. Both
