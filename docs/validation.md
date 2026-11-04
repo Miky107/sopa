@@ -1,9 +1,26 @@
 # Validation record
 
-Latest review: **0.4.40**, 4 November 2026. Earlier sections are historical
-snapshots, not claims about the current runtime. The
+Current installed runtime: **0.4.60**, verified 4 November 2026. Use the
+[design completion audit](design-completion-audit.md#current-evidence-and-open-decisions)
+for current observations and open decisions. The versioned records below are
+historical snapshots, not blanket claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
-review areas, completed observations and outstanding acceptance concerns.
+earlier review areas, observations and acceptance concerns.
+
+## 0.4.60 current verification scope
+
+The Codex marketplace reports 0.4.60 enabled. A fresh comparison found no missing
+or different files among the 503 tracked files in release `25cab6c`. Later
+evaluation-only commits preserve that installed runtime. Current CI covers
+package structure, unit tests and standalone builds; those checks do not prove
+writing quality or automatic reloading in an existing chat.
+
+The [routing assessment](../evals/results/review-routing-0460-assessment.json)
+records the narrow retained change and discarded broader rewrite. Subsequent
+native Codex checks cover complete documents, returned reviewers reading a final
+file, source research and use of earlier reading feedback. Their results and
+limits are linked in the current audit. Opus validation of this release remains
+pending, along with author preference and the documented semantic risks.
 
 ## 0.4.40 reader cost in opening selection
 

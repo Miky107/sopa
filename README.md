@@ -175,7 +175,11 @@ Source landmarks:
 - [`evals`](evals) — synthetic scenarios, the with/without comparison harness, and recorded results.
 - [`docs`](docs) — architecture, research, compatibility, and validation records.
 
-The [consolidation review](docs/consolidation-review-2026-11-03.md) records native
+The [current design audit](docs/design-completion-audit.md#current-evidence-and-open-decisions)
+separates installed-runtime observations, open editorial problems and unverified
+host capabilities. It does not treat a passing example as general reliability.
+
+The historical [consolidation review](docs/consolidation-review-2026-11-03.md) records native
 marketplace installation in both clients, bounded Claude/Codex comparisons, and
 a real three-turn document workflow. It also records remaining semantic failures,
 export limitations and evaluation gaps. Human-reader assessment and authenticated

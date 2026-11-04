@@ -14,19 +14,52 @@ coverage do not close those failures.
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
 | Portable Claude and Codex installation | 0.4.60 enabled in Codex; all 503 files from release 25cab6c matched; CI 41841472708 passed. Separate extracted-ZIP native checks are recorded below | Revalidate after the next runtime release; installation is not a new execution of an earlier application chat |
-| Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
-| Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | 0.4.56 private diagnostic retains the supported feedback opening with two observed reviewers of the exact final text; repetition, length and author preference remain unresolved. The user-confirmed original-chat run used 0.4.34; the diagnostic is separate |
+| Actual reference exposure and reviewers | Native Claude calls and Codex desktop lifecycles; the 0.4.60 file workflow exposes the exact final draft to both returning reviewers and the full source to the auditor | Initial handoff/context isolation and exact-final-text exposure in other inline-chat runs remain unverified; CLI omissions are not evidence that reviewers did not run |
+| Reader context and worthwhile openings | The 0.4.60 private diagnostic restores a supported feedback opening and meets its diagnostic cap; a synthetic complete statement resolves supplied reading friction | The private diagnostic still leaves one reported reading obstacle unchanged; author preference is pending. Its length constraint differs from 0.4.56, and it is separate from the original chat's 0.4.34 execution |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
 | Applications, proposals, CVs, recommendations | Shared profiles, native recommendation-role checks and distinct-statement responses | External submission and confidential recommendation access are not exercised |
 | Papers, essays, creative and long-form writing | Genre guidance, fiction cases, synthesis, and a four-turn 9,352-word report review with scoped repair | Six-chapter consistency observed on one English report; compaction, other long genres and human reading benefit remain unverified |
 | Current requirements and source grounding | Offline policy cases, denied-access probe, and live Claude/Codex research runs; the 0.4.60 Codex run reads three complete references and meets all caps | First original and cycle independently checked; two requested PDFs remain inaccessible. Native web metadata does not expose complete page bodies; see public-requirements-codex-0460-assessment.json |
 | Human reading ease and voice | Reader guidance and model diagnostics | Human benefit remains unmeasured; avoid claiming it from model scores |
 | Review dispositions and final artifacts | Hash checks, native render history, stale-check tests; tracked Word result and accepted PDF observed on 0.4.57 | Ensure evidence of correctness is not represented as persuasive readiness |
-| ChatGPT web portability | Self-contained standalone archives | Distinguish uploaded instructions from native agent/tool capabilities |
+| ChatGPT web portability | Self-contained standalone archives; extracted 0.4.59 packages exercised separately in native Codex | Authenticated web importer acceptance remains unverified. Extracted native execution does not establish web agents, hooks or tool permissions |
 | Research-informed design | Source reviews and prior research records | Check outstanding source-access gaps and unsupported generalizations |
 | Clean release and privacy | Signed conventional commits; synthetic public fixtures | Keep personal trajectories external; validate final release and document limits |
 
-## Observed behavior and limits
+## Current evidence and open decisions
+
+The installed runtime remains 0.4.60; later evaluation and documentation commits
+do not change its instructions. On 4 November, a fresh marketplace inventory
+confirmed it enabled, and all 503 tracked files from release `25cab6c` matched.
+Read the following results within their recorded task and client scope:
+
+- [Private opening diagnostic](../evals/results/private-application-0460-summary.json):
+  392 words under a diagnostic 430-word cap, two completed reviewers, supported
+  opening, one unresolved reading-cost finding. Human preference is pending.
+- [File-based final review](../evals/results/file-review-codex-0460-assessment.json):
+  both returning reviewers demonstrably read the final file. The task explicitly
+  requested that workflow; automatic adoption in inline delivery is unproven.
+- [Complete feedback revision](../evals/results/complete-feedback-codex-0460-assessment.json):
+  one complete statement repairs supplied reading friction. This does not erase
+  the private diagnostic's contrary observation or establish consistent behavior.
+- [Absence-selection trial](../evals/results/absence-boundary-0460-assessment.json):
+  current guidance still yields a debatable outcome disclaimer. The proposed
+  instruction change did not help and was reverted.
+- [Live requirements research](../evals/results/public-requirements-codex-0460-assessment.json):
+  complete relevant reference reads and passing output caps, but two inaccessible
+  PDFs and incomplete native source-body visibility.
+
+Opus validation of 0.4.60 and the opt-in execution mode remains pending. Older
+causal-invention, overrequesting and cap failures remain unresolved risks where
+no corresponding current-runtime verification exists. They are neither newly
+reproduced failures nor closed issues merely because another case passed.
+No model result establishes admission success or measured human engagement.
+
+## Recorded observations by version and experiment
+
+The sections below retain historical results, including failed and reverted
+experiments. Each version, task, permission mode and evidence limit applies to
+that observation; a later entry does not silently supersede every earlier one.
 
 The [0.4.56 private application diagnostic](../evals/results/private-application-0456-summary.json)
 restores the supported response-to-feedback opening. Two completed reviewers
