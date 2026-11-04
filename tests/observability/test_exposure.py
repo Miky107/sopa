@@ -79,6 +79,23 @@ class ExposureTests(unittest.TestCase):
                   "tool": "wait", "status": "completed", "receiver_thread_ids": []}}]
         self.assertEqual(delegation([], [], events), [])
 
+    def test_async_launch_is_not_a_completed_review(self):
+        calls = [{"id": "a", "name": "Agent", "input": {"subagent_type": "reader"}}]
+        results = [{"tool_use_id": "a", "content": "Async agent launched successfully"}]
+        started = {"type": "system", "subtype": "task_started", "tool_use_id": "a"}
+        notice = {"type": "system", "subtype": "task_notification", "tool_use_id": "a",
+                  "status": "completed", "summary": "The opening postpones the useful evidence."}
+        pending = delegation(calls, results, [started])[0]
+        self.assertEqual(pending["status"], "started")
+        self.assertFalse(pending["result_observed"])
+        done = delegation(calls, results, [started, notice])[0]
+        self.assertEqual(done["status"], "completed")
+        self.assertTrue(done["result_observed"])
+        for unrelated in ({**notice, "tool_use_id": "other"}, {**notice, "type": "user"}):
+            self.assertEqual(delegation(calls, results, [started, unrelated])[0]["status"], "started")
+        self.assertEqual(delegation(calls, results, [started, {**notice, "status": "failed"}])
+                         [0]["status"], "failed")
+
     def test_raw_spawn_call_is_correlated_without_treating_quoted_tool_names_as_calls(self):
         events = [{"type": "response_item", "payload": {"type": "function_call", "call_id": "s",
                    "name": "collaboration.spawn_agent", "arguments": '{"task_name":"reader"}'}},

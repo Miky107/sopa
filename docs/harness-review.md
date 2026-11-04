@@ -56,6 +56,16 @@ provider-code audit is claimed. Documentation and installed capabilities can dri
 
 ## Observability and limits
 
+Claude can return an asynchronous launch receipt before a reviewer finishes.
+The observer now joins typed `task_started` and `task_notification` events by
+`tool_use_id`: a launch is `started`; a matching terminal notification reports
+completion/failure and whether findings were observed. Quoted notifications and
+notifications belonging to another call cannot complete that review. A bare
+`returned` tool response is not proof of asynchronous reviewer completion.
+The [0.4.37 application observation](../evals/results/application-reader-0437.json)
+retains both actual handoffs and completed findings, including the unresolved
+editorial weakness in the final letter.
+
 Read-call success, returned source coverage, reviewer invocation, completion,
 independent context and editorial benefit are separate observations. Full-file
 coverage matches actual returned text to the frozen source. Verified chunk

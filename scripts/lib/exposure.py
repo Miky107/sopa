@@ -105,6 +105,21 @@ def source_coverage(outputs, sources):
 def delegation(calls, results, events=()):
     """Observe requested/completed calls; never infer a reviewer from a role file."""
     by_id = {r.get("tool_use_id"): r for r in results if isinstance(r, dict)}
+    tasks = {}
+    for event in events:
+        if event.get("type") != "system" or not event.get("tool_use_id"):
+            continue
+        subtype = event.get("subtype")
+        if subtype == "task_started":
+            tasks.setdefault(event["tool_use_id"], {"status": "started", "result_observed": False})
+        elif subtype == "task_notification":
+            status = event.get("status")
+            if status in ("completed", "failed", "stopped"):
+                tasks[event["tool_use_id"]] = {
+                    "status": status,
+                    "result_observed": isinstance(event.get("summary"), str)
+                    and bool(event["summary"].strip()),
+                }
     observations = []
     for call in calls:
         if not isinstance(call, dict) or call.get("name") not in ("Agent", "Task", "spawn_agent"):
@@ -115,7 +130,8 @@ def delegation(calls, results, events=()):
                              "role": call.get("input", {}).get("subagent_type"),
                              "status": "unknown" if result is None else
                              "failed" if result.get("is_error") else "returned",
-                             "independence": "unverified"})
+                             "independence": "unverified",
+                             **tasks.get(call.get("id"), {})})
     latest = {}
     for event in events:
         item = event.get("item", event.get("params", {}).get("item", {}))

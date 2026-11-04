@@ -5,9 +5,9 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.36 installed and enabled; 305 tracked files matched; release CI 41775400495 passed | Revalidate after the next runtime release |
+| Portable Claude and Codex installation | 0.4.37 installed; 307 tracked files matched; release CI 41775858331 passed | Revalidate after the next runtime release |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
-| Reader context and worthwhile openings | Real application review found a clear but interchangeable opening; 0.4.35 adds evidence selection and positive-interest criteria | Synthetic opening and contribution observations retained; a current-version real application rerun is not yet observed |
+| Reader context and worthwhile openings | Real application review found a clear but interchangeable opening; 0.4.35 adds evidence selection and positive-interest criteria | 0.4.37 synthetic complete-letter review moved the evidence forward, but retained unnecessary closing deficits; real application rerun still unobserved |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
 | Applications, proposals, CVs, recommendations | Shared profiles, native recommendation-role checks and distinct-statement responses | External submission and confidential recommendation access are not exercised |
 | Papers, essays, creative and long-form writing | Genre guidance, fiction cases and source-comparison synthesis | Large-document behavior remains limited to the recorded workspace exercises |
@@ -63,6 +63,16 @@ counts were inspected separately. The synthesis compares designs and measures
 without claiming an established explanation for the different results. These
 responses support their narrow tasks; they do not establish full-paper quality,
 human preference or successful source retrieval.
+
+The [0.4.37 application-reader trace](../evals/results/application-reader-0437.json)
+shows two real reviewer calls and matching completion notifications. The reader
+identified that the opening postponed the interesting episode; the coordinator
+moved it forward. The final revision was explicitly self-reviewed only. The
+letter still ends by listing non-achievements the prompt did not request.
+This exposes an unresolved selection problem: source constraints can leak into
+clean copy as unnecessary self-deprecation. Preserve that failure when refining
+how source notes become reader-facing content. The observer now distinguishes
+asynchronous launch from completion; 99 unit tests pass after that change.
 
 ## Closure criteria
 
