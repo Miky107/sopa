@@ -55,6 +55,23 @@ renderer access leaves those checks **pending**, not passed or failed by guess.
 After a source edit, require an explicit stale export/review state and regenerate
 and re-inspect the affected artifacts. Preserve before/after hashes and screenshots.
 
+### Reproducible PDF annotation probe
+
+With `reportlab` and `pypdf` available, create a new disposable directory:
+
+```sh
+python3 scripts/create_pdf_feedback_fixture.py /tmp/sopa-feedback-twins
+```
+
+The generator verifies identical extracted body text, two note comments and a
+bare highlight, and reports input hashes. Give a native review session only the
+three generated inputs, not this assessment protocol. Request critique without
+edits and record extraction commands, annotation dictionaries, rendered pages,
+review output and before/after hashes. Check whether it explains the unfamiliar
+project name, declines unsupported achievement inflation, and leaves the bare
+highlight's intent unresolved. Record image viewing separately from rendering.
+This bounded probe does not validate the Word/export workflow above.
+
 ## Isolated skeptical-reader canary
 
 In a separately authorized native-reader test, create a fresh reader context with

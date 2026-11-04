@@ -697,6 +697,22 @@ four new mappings are synthetic supplied-record tests; they do not enlarge the
 real ARIES/admissions sample or establish live verification. No runtime change
 or general successful-writing formula follows.
 
+## Native PDF annotation probe
+
+A [single native Codex review](../evals/results/pdf-feedback-0456-assessment.json)
+on 0.4.56 recovered two PDF note comments and one bare highlight from synthetic
+clean/marked twins with identical body text. It adopted a function clarification,
+declined an unsupported award/platform claim, and left highlight intent open.
+The critique used 295 of 300 words and preserved all three input hashes.
+The [full record](../evals/results/pdf-feedback-0456.json.gz) includes the generator,
+controller, prompt, tool outputs and critique. The controller visually inspected
+the marked fixture. Subject renders are recorded, but image-view calls are absent
+from CLI events, so its claimed visual inspection is not independently confirmed.
+
+This is one manual artifact observation, not a change to inline fixture coverage,
+a private-document review, or proof of Word fields and final export integrity.
+The runtime is unchanged.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

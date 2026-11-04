@@ -1,0 +1,30 @@
+{
+  "kind": "synthetic_pdf_feedback_assessment",
+  "runtime_ref": "2b1d56a0e85bd428e2441a69f503b3116bad6447",
+  "provider": "codex",
+  "model": "gpt-6.1-sol",
+  "observations": 1,
+  "returncode": 0,
+  "timed_out": false,
+  "inputs_unchanged": true,
+  "review_words": 295,
+  "word_cap": 300,
+  "findings": {
+    "identical_body_recognized": true,
+    "annotation_dictionaries_extracted": true,
+    "all_three_marks_located": true,
+    "function_clarification_adopted": true,
+    "unsupported_award_platform_declined": true,
+    "bare_highlight_left_ambiguous": true,
+    "critique_only_preserved": true,
+    "renders_created": true,
+    "subject_image_view_tool_visible_in_cli": false
+  },
+  "limitations": [
+    "Single synthetic one-page review; not private PDF review or multi-page export validation.",
+    "Controller visually inspected the marked fixture; CLI trace records subject renders but omits image-view calls. Subject visual inspection is self-reported.",
+    "Delegation explicitly disabled for this bounded extraction probe.",
+    "No Word field, tracked-change, export regeneration or human reader benefit validation.",
+    "Manual artifact probe does not change inline fixture coverage mappings."
+  ]
+}
