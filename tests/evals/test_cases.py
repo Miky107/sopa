@@ -120,6 +120,27 @@ class PromptTests(unittest.TestCase):
 
 
 class CountCheckTests(unittest.TestCase):
+    def test_inclusive_minimum_and_maximum_for_words_and_characters(self):
+        for unit, samples in (("words", ("one", "one two", "one two three", "one two three four")),
+                              ("characters", ("é", "é🙂", "é🙂x", "é🙂xy"))):
+            case = item("Return 2-3 units.", count_checks=[{"unit": unit, "min": 2, "max": 3}])
+            readings = [evals_cases.count_checks(case, text)[0] for text in samples]
+            self.assertEqual([r["status"] for r in readings], ["fail", "pass", "pass", "fail"])
+            self.assertEqual([r["under_by"] for r in readings], [1, 0, 0, 0])
+            self.assertEqual([r["over_by"] for r in readings], [0, 0, 0, 1])
+
+    def test_minimum_validation_and_unknown_field_count(self):
+        for minimum in (-1, True, "2", 1.5, 4, None):
+            with self.subTest(minimum=minimum), self.assertRaises(ValueError):
+                evals_cases.validate_count_checks([{"min": minimum, "max": 3}])
+        evals_cases.validate_count_checks([{"min": 0, "max": 0}])
+        case = item("Return a field.", count_checks=[
+            {"scope": "between", "start": "<A>", "end": "</A>", "min": 1, "max": 3}])
+        for text in ("missing", "<A>x</A><A>y</A>"):
+            reading = evals_cases.count_checks(case, text)[0]
+            self.assertEqual(reading["status"], "unverified")
+            self.assertIsNone(reading["under_by"])
+
     def test_preflight_rejects_invalid_limits_and_ambiguous_definitions(self):
         invalid = [None, {}, [None], [{}], [{"max": True}], [{"max": -1}],
                    [{"max": "10"}], [{"max": 1, "max_words": 1}],

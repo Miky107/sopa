@@ -184,14 +184,18 @@ def summarize(out):
     )
     counts = {c: _zeros(COUNT_STATUSES) for c in CONDITIONS}
     overshoot = {c: [] for c in CONDITIONS}
+    undershoot = {c: [] for c in CONDITIONS}
     for row in rows:
         for condition, checks in row.get("count_checks", {}).items():
             for check in checks:
                 counts[condition][check["status"]] += 1
-                if check["status"] == "fail":
+                if check["status"] == "fail" and check["over_by"]:
                     overshoot[condition].append(check["over_by"])
+                if check["status"] == "fail" and check.get("under_by"):
+                    undershoot[condition].append(check["under_by"])
     for condition, values in overshoot.items():
         counts[condition]["overshoot_words_or_chars"] = sorted(values)
+        counts[condition]["undershoot_words_or_chars"] = sorted(undershoot[condition])
     return {
         "cases": coverage["valid"],
         "expected_cases": len(expected),

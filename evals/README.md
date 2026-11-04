@@ -131,6 +131,15 @@ counting rules. Most historical fixtures lack structured count metadata; a model
 judge's cap estimate is not a deterministic count. Never apply an explanation-only
 cap to an uncapped passage. Deterministic counts do not assess editorial quality.
 
+Each check requires an inclusive `max` and may declare an inclusive `min`, for
+example `{"scope": "whole", "unit": "words", "min": 180, "max": 230}`.
+The minimum must be a nonnegative integer no greater than the maximum. Omit it
+when the task specifies only a ceiling; do not invent a minimum to force longer
+writing. A declared minimum detects an empty or short field even when other
+output is present. Missing field boundaries still remain unverified. Readings
+report `under_by` for minimum-bearing checks, and summaries keep undershoots
+separate from overshoots. A count pass does not establish semantic completeness.
+
 Optional Codex invocation:
 
 ```bash

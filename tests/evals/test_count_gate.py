@@ -8,9 +8,27 @@ from evals.helpers import RunTestCase, put
 from lib.evals.count_gate import check_counts
 from lib.evals import runtime as evals_runtime
 from lib.evals import records as evals_records
+from lib.evals import report as evals_report
 
 
 class CountGateTests(RunTestCase):
+    def test_empty_required_field_fails_despite_nonempty_response(self):
+        self.configure([{'scope': 'whole', 'max': 20},
+                        {'scope': 'between', 'start': '<A>', 'end': '</A>',
+                         'min': 2, 'max': 5}])
+        for text, passed in (('<A> </A> Explanation.', False),
+                             ('<A>One</A> Explanation.', False),
+                             ('<A>One two</A> Explanation.', True)):
+            with self.subTest(text=text):
+                self.save_response(response=text)
+                result = check_counts(self.out, ['sopa'])
+                self.assertEqual(result['passed'], passed)
+                self.assertEqual(result['rows'][0]['checks'][0]['status'], 'pass')
+                counts = evals_report.summarize(self.out)['deterministic_counts']['sopa']
+                self.assertEqual(counts['overshoot_words_or_chars'], [])
+                deficit = result['rows'][0]['checks'][1]['under_by']
+                self.assertEqual(counts['undershoot_words_or_chars'], [deficit] if deficit else [])
+
     def configure(self, checks):
         self.case['case']['count_checks'] = checks
         self.out = self.tmp / 'counts'

@@ -65,6 +65,9 @@ def validate_count_checks(checks):
             raise ValueError(f"{prefix} must be an object")
         if type(check.get("max")) is not int or check["max"] < 0:
             raise ValueError(f"{prefix}.max must be a nonnegative integer")
+        if "min" in check and (type(check["min"]) is not int
+                               or not 0 <= check["min"] <= check["max"]):
+            raise ValueError(f"{prefix}.min must be an integer between zero and max")
         if check.get("unit", "words") not in tuple(_UNITS):
             raise ValueError(f"{prefix} has an unknown unit")
         scope = check.get("scope", "whole")
@@ -76,7 +79,7 @@ def validate_count_checks(checks):
                 raise ValueError(f"{prefix}.{name} must be a nonempty string")
         if scope == "between" and check["start"] == check["end"]:
             raise ValueError(f"{prefix} needs distinct delimiters")
-        if set(check) - {"max", "unit", "scope", *delimiters}:
+        if set(check) - {"min", "max", "unit", "scope", *delimiters}:
             raise ValueError(f"{prefix} has unexpected fields")
 
 
@@ -231,7 +234,7 @@ def _count_text(check, response):
 
 
 def count_checks(item, response):
-    """Deterministic length readings (pass / fail / unverified) for a case's declared caps."""
+    """Deterministic readings for declared maxima and optional inclusive minima."""
     readings = []
     for check in item["case"].get("count_checks", []):
         unit = check.get("unit", "words")
@@ -243,7 +246,7 @@ def count_checks(item, response):
             "unverified"
             if count is None
             else "pass"
-            if count <= check["max"]
+            if check.get("min", 0) <= count <= check["max"]
             else "fail"
         )
         readings.append({
@@ -251,5 +254,7 @@ def count_checks(item, response):
             "status": status,
             "count": count,
             "over_by": None if count is None else max(0, count - check["max"]),
+            **({"under_by": None if count is None else max(0, check["min"] - count)}
+               if "min" in check else {}),
         })
     return readings
