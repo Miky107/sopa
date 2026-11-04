@@ -28,6 +28,15 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [proposed-direction assessment](../evals/results/proposed-direction-assessment.json)
+retains [ten development calls](../evals/results/proposed-direction-development.json.gz).
+The 0.4.50 entrypoint distinguishes a recipient requesting a research question
+from the author endorsing an inferred one. In the second variant, Codex keeps
+the proposed question outside authorial copy and still develops a plan when
+explicitly asked. Claude continues to insert the question and exceeds both caps;
+one proposed plan also attributes new categories to the existing source. These
+failures remain open; the clarification is not uniform-compliance evidence.
+
 The [feedback adjudication assessment](../evals/results/feedback-adjudication-0449-assessment.json)
 records [four coordinator revisions](../evals/results/feedback-adjudication-0449.json.gz).
 Both clients decline the unsupported measured-outcome demand and remove false

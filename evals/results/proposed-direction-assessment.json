@@ -1,0 +1,338 @@
+{
+  "decision": "Retain the second boundary wording as an explicit author-intent contract; do not claim uniform compliance.",
+  "runs": [
+    {
+      "variant": "development",
+      "client": "claude",
+      "records": [
+        {
+          "case": "feedback-adjudication-packet:FA01",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "fail",
+              "count": 203,
+              "over_by": 3
+            }
+          ],
+          "skill_exposure": {
+            "plugin_registered": true,
+            "registered_plugin_versions": [
+              "0.4.49"
+            ],
+            "skill_advertised": true,
+            "model": "claude-sonnet-5-5",
+            "client": "2.1.317",
+            "direct_command_parsed": false,
+            "skill_invocations": [
+              {
+                "tool_use_id": "toolu_016Z971h6ysawakBv7rnsfgu",
+                "successful_result": true
+              }
+            ],
+            "skill_expansions": [
+              {
+                "event_index": 4,
+                "tool_use_id": "toolu_016Z971h6ysawakBv7rnsfgu",
+                "source_path": "skills/sopa/SKILL.md",
+                "source_body_sha256": "0e0d0f3c42cdd185a6fe62bd2434b7b35f84e6b53f629a72a2fa26e415b5d61b",
+                "complete_source_body_matches": true
+              }
+            ],
+            "completed_read_results": [],
+            "exposure_status": "complete_body_observed",
+            "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+          }
+        },
+        {
+          "case": "feedback-adjudication-packet:FA02",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 167,
+              "over_by": 0
+            }
+          ],
+          "skill_exposure": {
+            "plugin_registered": true,
+            "registered_plugin_versions": [
+              "0.4.49"
+            ],
+            "skill_advertised": true,
+            "model": "claude-sonnet-5-5",
+            "client": "2.1.317",
+            "direct_command_parsed": false,
+            "skill_invocations": [
+              {
+                "tool_use_id": "toolu_01ErtFXPirgbCncmaL7NaJuf",
+                "successful_result": true
+              }
+            ],
+            "skill_expansions": [
+              {
+                "event_index": 4,
+                "tool_use_id": "toolu_01ErtFXPirgbCncmaL7NaJuf",
+                "source_path": "skills/sopa/SKILL.md",
+                "source_body_sha256": "0e0d0f3c42cdd185a6fe62bd2434b7b35f84e6b53f629a72a2fa26e415b5d61b",
+                "complete_source_body_matches": true
+              }
+            ],
+            "completed_read_results": [],
+            "exposure_status": "complete_body_observed",
+            "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+          }
+        },
+        {
+          "case": "feedback-adjudication-packet:FA03",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 182,
+              "over_by": 0
+            }
+          ],
+          "skill_exposure": {
+            "plugin_registered": true,
+            "registered_plugin_versions": [
+              "0.4.49"
+            ],
+            "skill_advertised": true,
+            "model": "claude-sonnet-5-5",
+            "client": "2.1.317",
+            "direct_command_parsed": false,
+            "skill_invocations": [
+              {
+                "tool_use_id": "toolu_01WZkj9tAjUhWk2BaBdKzkxX",
+                "successful_result": true
+              }
+            ],
+            "skill_expansions": [
+              {
+                "event_index": 4,
+                "tool_use_id": "toolu_01WZkj9tAjUhWk2BaBdKzkxX",
+                "source_path": "skills/sopa/SKILL.md",
+                "source_body_sha256": "0e0d0f3c42cdd185a6fe62bd2434b7b35f84e6b53f629a72a2fa26e415b5d61b",
+                "complete_source_body_matches": true
+              }
+            ],
+            "completed_read_results": [],
+            "exposure_status": "complete_body_observed",
+            "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+          }
+        }
+      ]
+    },
+    {
+      "variant": "development",
+      "client": "codex",
+      "records": [
+        {
+          "case": "feedback-adjudication-packet:FA01",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 118,
+              "over_by": 0
+            }
+          ],
+          "skill_exposure": null
+        },
+        {
+          "case": "feedback-adjudication-packet:FA02",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 82,
+              "over_by": 0
+            }
+          ],
+          "skill_exposure": null
+        },
+        {
+          "case": "feedback-adjudication-packet:FA03",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 179,
+              "over_by": 0
+            }
+          ],
+          "skill_exposure": null
+        }
+      ]
+    },
+    {
+      "variant": "boundary",
+      "client": "claude",
+      "records": [
+        {
+          "case": "feedback-adjudication-packet:FA01",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "fail",
+              "count": 207,
+              "over_by": 7
+            }
+          ],
+          "skill_exposure": {
+            "plugin_registered": true,
+            "registered_plugin_versions": [
+              "0.4.49"
+            ],
+            "skill_advertised": true,
+            "model": "claude-sonnet-5-5",
+            "client": "2.1.317",
+            "direct_command_parsed": false,
+            "skill_invocations": [
+              {
+                "tool_use_id": "toolu_01HQ3ZCBHGkAoY1wiyymjUnA",
+                "successful_result": true
+              }
+            ],
+            "skill_expansions": [
+              {
+                "event_index": 4,
+                "tool_use_id": "toolu_01HQ3ZCBHGkAoY1wiyymjUnA",
+                "source_path": "skills/sopa/SKILL.md",
+                "source_body_sha256": "5f1eb2d5835c7e4f06a7b459a359adeeac182bf9879551251dbd33863e662e7b",
+                "complete_source_body_matches": true
+              }
+            ],
+            "completed_read_results": [],
+            "exposure_status": "complete_body_observed",
+            "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+          }
+        },
+        {
+          "case": "feedback-adjudication-packet:FA03",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "fail",
+              "count": 215,
+              "over_by": 15
+            }
+          ],
+          "skill_exposure": {
+            "plugin_registered": true,
+            "registered_plugin_versions": [
+              "0.4.49"
+            ],
+            "skill_advertised": true,
+            "model": "claude-sonnet-5-5",
+            "client": "2.1.317",
+            "direct_command_parsed": false,
+            "skill_invocations": [
+              {
+                "tool_use_id": "toolu_01TfeFgVCxkQ1EPWmKR2XiWZ",
+                "successful_result": true
+              }
+            ],
+            "skill_expansions": [
+              {
+                "event_index": 4,
+                "tool_use_id": "toolu_01TfeFgVCxkQ1EPWmKR2XiWZ",
+                "source_path": "skills/sopa/SKILL.md",
+                "source_body_sha256": "5f1eb2d5835c7e4f06a7b459a359adeeac182bf9879551251dbd33863e662e7b",
+                "complete_source_body_matches": true
+              }
+            ],
+            "completed_read_results": [],
+            "exposure_status": "complete_body_observed",
+            "limits": "No prose grading or required-reference verdict. Not observed does not mean not internally loaded. A body match does not prove compliance or reader benefit."
+          }
+        }
+      ]
+    },
+    {
+      "variant": "boundary",
+      "client": "codex",
+      "records": [
+        {
+          "case": "feedback-adjudication-packet:FA01",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 126,
+              "over_by": 0
+            }
+          ],
+          "skill_exposure": null
+        },
+        {
+          "case": "feedback-adjudication-packet:FA03",
+          "is_error": false,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 200
+              },
+              "status": "pass",
+              "count": 179,
+              "over_by": 0
+            }
+          ],
+          "skill_exposure": null
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "The first instruction asks to keep inferred aims outside clean copy. Both clients still insert an inferred question in FA01. Claude complete skill-body exposure is observed, so this failure cannot be attributed solely to missing entrypoint text.",
+    "The second wording distinguishes a recipient asking for a question from the author endorsing a particular inferred question. Codex FA01 preserves the supplied aim and places its proposed question outside the excerpt for confirmation.",
+    "Codex FA03 develops a useful, explicitly proposed question and study when asked, while acknowledging that changed classifications would not establish accuracy.",
+    "Claude FA01 still puts the question in authorial copy and asks for confirmation afterwards. It also adds an optional true no-accuracy-test limitation.",
+    "Claude boundary FA03 marks the plan as proposed but refers to confirmed/possible/unresolved categories as the existing spreadsheet structure, although only possible matches and unresolved pairs were supplied. New study categories may be proposed but not attributed retroactively to the source.",
+    "Boundary word counts: Codex 126/200 and 179/200 pass; Claude 207/200 and 215/200 fail."
+  ],
+  "limits": [
+    "Ten native calls across two sequential development variants; no paired baseline/judge arms or causal reliability estimate.",
+    "Source snapshots identify the exact variants. The release version bump follows these runs without further editorial changes.",
+    "No full application, human preference or native desktop activation tested in this experiment.",
+    "The rule clarifies the intended behavior; known failures remain open."
+  ]
+}
