@@ -116,6 +116,16 @@ retained as failures.
 
 ## Complete-document and delegation checks
 
+The public-requirements exercise needs live tools and must not run under the
+offline comparison preamble. Use `python3 scripts/probes.py requirements --model
+sonnet --output /absolute/path/outside-the-repo/result.json`. This explicitly
+exposes WebSearch/WebFetch in a fresh restricted Claude session with a USD 1
+budget and 240-second timeout. Exposure does not grant permission: the host may
+deny these calls. Exit zero reports provider completion, not successful retrieval.
+It preserves native failures and tool results;
+inspect retrieval, cycle and scope before treating any stated rule as verified.
+Keep the raw output outside the repository because it includes host context.
+
 `--allow-subagents` enables native delegation for an isolated subject run, adds
 Claude's Agent tool, and sets Codex's current `agents.enabled` option. It also
 replaces the default no-delegation preamble with explicit permission. The flag

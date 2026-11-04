@@ -59,9 +59,11 @@ def _claude_trace(events):
     result, plugins, calls, tool_results = None, [], [], []
     for event in events:
         kind = event.get("type")
+        message = event.get("message")
+        content = message.get("content", []) if isinstance(message, dict) else []
         blocks = [
             b
-            for b in event.get("message", {}).get("content", [])
+            for b in (content if isinstance(content, list) else [])
             if isinstance(b, dict)
         ]
         if kind == "system" and event.get("subtype") == "init":
@@ -133,7 +135,8 @@ def claude(
     events, errors = _events(process.stdout)
     result, plugins, calls, tool_results = _claude_trace(events)
     result = result or {"result": "", "subtype": "incomplete", "is_error": True}
-    failed = timed_out or process.returncode != 0 or bool(errors) or result.get("is_error", False)
+    failed = (timed_out or process.returncode != 0 or bool(errors)
+              or result.get("is_error", False) or any(e.get("type") == "error" for e in events))
     return {
         **result,
         "is_error": failed,

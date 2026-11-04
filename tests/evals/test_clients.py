@@ -22,6 +22,14 @@ def completed(*events, stderr="", returncode=0):
 
 
 class ClientTests(unittest.TestCase):
+    def test_claude_text_error_message_retains_raw_stream(self):
+        process = completed({"type": "error", "message": "request unavailable"}, returncode=1)
+        with patch.object(evals_clients.subprocess, "run", return_value=process):
+            result = evals_clients.claude("task", model="selected-model")
+        self.assertTrue(result["is_error"])
+        self.assertEqual(result["raw_stdout"], process.stdout)
+        self.assertEqual(result["events"][0]["message"], "request unavailable")
+
     def test_observer_failure_does_not_erase_provider_evidence(self):
         result = {"result": "Draft", "_seconds": 1, "_plugins": ["sopa"],
                   "_tool_calls": [], "_tool_results": [], "_returncode": 0,
@@ -142,6 +150,24 @@ class ClientTests(unittest.TestCase):
 
 
 class ProbeTests(unittest.TestCase):
+    def test_requirements_provider_failure_exits_unsuccessfully(self):
+        with patch.dict(probes.PROBES, {"requirements": lambda model: {"provider_success": False}}), \
+                patch("builtins.print"):
+            self.assertEqual(probes.main(["requirements"]), 1)
+
+    def test_requirements_probe_keeps_failed_retrieval_evidence_and_web_access(self):
+        result = {"is_error": True, "_returncode": 1, "result": "Source unavailable",
+                  "_tool_results": [{"is_error": True, "content": "403"}]}
+        with patch.object(probes, "claude", return_value=result) as provider:
+            report = probes.requirements("selected-model")
+        self.assertFalse(report["provider_success"])
+        self.assertEqual(report["native_result"], result)
+        prompt = provider.call_args.args[0]
+        self.assertIn("live web tools", prompt)
+        self.assertNotIn("do not browse", prompt)
+        self.assertIn("WebFetch", provider.call_args.kwargs["tools"])
+        self.assertEqual(provider.call_args.kwargs["model"], "selected-model")
+
     def test_probe_can_print_without_an_output_path(self):
         with patch.dict(probes.PROBES, {"isolation": lambda model: {"passed": True, "model": model}}), \
                 patch("builtins.print") as shown:

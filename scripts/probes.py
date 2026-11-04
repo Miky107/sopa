@@ -12,9 +12,9 @@ import tempfile
 import uuid
 from pathlib import Path
 
-from lib.common import dump_json, write_new
+from lib.common import ROOT, dump_json, write_new
 from lib.evals.clients import claude, reference_exposure
-from lib.evals.runtime import stage_runtime
+from lib.evals.runtime import runtime_digest, stage_runtime
 
 _READER = "sopa:sopa-skeptical-reader"
 _OPTIONS = {"tools": "Read", "budget": 0.5, "timeout": 180}
@@ -116,7 +116,28 @@ def reader(model):
     }
 
 
-PROBES = {"isolation": isolation, "reader": reader}
+def requirements(model):
+    """Live public-source retrieval; failure is evidence, never permission to guess."""
+    path = ROOT / "evals/fixtures/public-requirements-request.json"
+    task = json.loads(path.read_text())
+    writing_request = task["request"] + "\n" + json.dumps(task["sources"], ensure_ascii=False)
+    prompt = ('Invoke the Skill tool with skill="sopa:sopa" and args containing '
+              'the following public-requirements research request. Follow the loaded skill.\n'
+              + writing_request)
+    with tempfile.TemporaryDirectory(prefix="sopa-requirements-probe-") as directory:
+        runtime = stage_runtime(Path(directory) / "runtime")
+        result = claude(prompt, model=model, plugin_dir=runtime,
+                        tools="Read,Glob,Grep,Skill,WebSearch,WebFetch",
+                        budget=1.0, timeout=240)
+        digest = runtime_digest(runtime)
+    return {"task": task, "prompt": prompt, "runtime_sha256": digest,
+            "model": model, "provider_success": _success(result), "native_result": result,
+            "limits": "Public sources only; inspect actual tool returns, cycle scope and final claims. "
+                      "Successful process or search snippets do not verify requirements. "
+                      "Raw host context is retained locally; review before sharing."}
+
+
+PROBES = {"isolation": isolation, "reader": reader, "requirements": requirements}
 
 
 def main(argv=None):
@@ -134,7 +155,7 @@ def main(argv=None):
     if args.output:
         write_new(args.output, text)
     print(text, end="")
-    return 0 if result.get("passed", True) else 1
+    return 0 if result.get("passed", result.get("provider_success", True)) else 1
 
 
 if __name__ == "__main__":
