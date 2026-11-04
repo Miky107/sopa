@@ -105,6 +105,25 @@ def source_coverage(outputs, sources):
             "limits": "Returned source text only; not comprehension, compliance or causal benefit."}
 
 
+def reviewer_source_coverage(calls, results, sources):
+    """Attribute returned text to observed Claude reviewer parent-call IDs."""
+    parents = {call.get("id"): call for call in calls
+               if call.get("name") in ("Agent", "Task") and call.get("id")}
+    children = {call.get("id"): call.get("parent_tool_use_id") for call in calls
+                if call.get("id") and call.get("parent_tool_use_id") in parents}
+    outputs = {identifier: [] for identifier in parents}
+    for result in results:
+        parent = children.get(result.get("tool_use_id"))
+        if parent is not None and not result.get("is_error"):
+            outputs[parent].append(result.get("content", ""))
+    return {"reviewers": [
+        {"parent_tool_use_id": identifier,
+         "role": call.get("input", {}).get("subagent_type"),
+         "source_coverage": source_coverage(outputs[identifier], sources)}
+        for identifier, call in parents.items()],
+        "limits": "Claude Agent/Task parent links and successful child tool returns only. Excludes parent reads, inline handoffs, inherited context and Codex child sessions. Coverage may span follow-ups; it proves neither final-revision review nor comprehension."}
+
+
 def delegation(calls, results, events=()):
     """Observe requested/completed calls; never infer a reviewer from a role file."""
     by_id = {r.get("tool_use_id"): r for r in results if isinstance(r, dict)}

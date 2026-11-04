@@ -5,10 +5,40 @@ import json
 import unittest
 
 from lib.common import sha256
-from lib.exposure import agent_activity, source_coverage, delegation, codex_visible_outputs, codex_calls
+from lib.exposure import agent_activity, source_coverage, reviewer_source_coverage, delegation, codex_visible_outputs, codex_calls
 
 
 class ExposureTests(unittest.TestCase):
+    def test_parent_reads_do_not_count_as_reviewer_source_exposure(self):
+        sources = {"guide.md": "Complete evidence guidance for this task.\n"}
+        calls = [{"id": "a", "name": "Agent", "input": {"subagent_type": "auditor"}},
+                 {"id": "b", "name": "Task", "input": {"subagent_type": "reader"}},
+                 {"id": "root-read", "name": "Read", "input": {}},
+                 {"id": "a-read", "name": "Read", "input": {}, "parent_tool_use_id": "a"},
+                 {"id": "b-read", "name": "Read", "input": {}, "parent_tool_use_id": "b"}]
+        results = [{"tool_use_id": "root-read", "content": sources["guide.md"]},
+                   {"tool_use_id": "b-read", "content": sources["guide.md"], "is_error": True}]
+        report = reviewer_source_coverage(calls, results, sources)
+        self.assertEqual([r["source_coverage"]["sources"][0]["coverage"]
+                          for r in report["reviewers"]], ["not_observed", "not_observed"])
+        results.append({"tool_use_id": "a-read", "content": sources["guide.md"]})
+        report = reviewer_source_coverage(calls, results, sources)
+        self.assertEqual([r["source_coverage"]["sources"][0]["coverage"]
+                          for r in report["reviewers"]], ["full", "not_observed"])
+        self.assertEqual(report["reviewers"][0]["parent_tool_use_id"], "a")
+        self.assertEqual(report["reviewers"][0]["role"], "auditor")
+
+    def test_inline_handoff_and_unlinked_reads_do_not_imply_child_tool_returns(self):
+        source = "A complete supplied statement with its final qualification.\n"
+        calls = [{"id": "a", "name": "Agent", "input": {
+                    "subagent_type": "auditor", "prompt": source}},
+                 {"id": "unlinked", "name": "Read", "input": {},
+                  "parent_tool_use_id": "unknown-parent"}]
+        report = reviewer_source_coverage(calls, [{"tool_use_id": "unlinked", "content": source}],
+                                          {"draft": source})
+        self.assertEqual(report["reviewers"][0]["source_coverage"]["sources"][0]["coverage"],
+                         "not_observed")
+
     def test_child_activity_preserves_followups_without_inventing_fresh_reviews(self):
         start = {"type": "subAgentActivity", "id": "s", "kind": "started", "agentThreadId": "child"}
         followup = {**start, "id": "f", "kind": "interacted"}

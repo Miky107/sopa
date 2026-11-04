@@ -867,6 +867,30 @@ This is a harness integrity and observability change, not an editorial-quality
 fix. The standalone writing skills and installed 0.4.57 runtime are unchanged.
 The previously pending `2df65a4` publication completed and CI 41820011184 passed.
 
+## Named targets and reviewer-specific source exposure
+
+Four [native file-based audits](../evals/results/named-review-targets-assessment.json)
+name the critique, quoted statement and evidence separately. All four keep the
+critique as their target and return the complete three files plus evidence guide
+to the observed auditor. Both defective-critique cases catch the false claim
+that earlier documents do not exist. That fixes neither all review judgments nor
+length compliance: valid record limitations are still challenged, contiguous
+quoted fragments are called altered, and three responses exceed 150 words.
+
+A wrapper distinction between a reviewer's record assessment and an assertion
+about the author's experience works inconsistently and was reverted. The
+[full record](../evals/results/named-review-targets-development.json.gz) preserves
+both current and proposed wrapper instructions, tool returns and verdicts. Named
+files and explicit role descriptions change together, so no isolated formatting
+or instruction effect is claimed.
+
+The evaluator now attributes child tool returns to their observed parent Agent
+or Task call. This establishes reviewer-specific source exposure separately from
+parent reads and inline handoffs; summaries preserve both observations. The
+native record proves full exposure here, so these false findings cannot simply
+be explained by failure to retrieve the supplied guide or source files. Runtime
+and installed version remain 0.4.57; no writing-quality closure follows.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

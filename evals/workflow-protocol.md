@@ -262,3 +262,22 @@ are outside this check; `not_observed` is not proof that the agent had no access
 A full literal match likewise proves neither correct task selection nor review
 quality. Compare call IDs when multiple fields must reach the same reviewer.
 Inspect the actual final verdict separately.
+
+## Named review files and child source returns
+
+When testing a critique of another text, separate the critique, quoted text and
+source record into named files, and identify which is the object under review.
+Ask the coordinator to pass absolute paths with those roles and the relevant
+guide path; inspect the auditor's actual reads and verdict, not just the path
+list. This protocol supplies a clear task boundary but does not guarantee sound
+judgment. Preserve hashes for all inputs and count the requested output.
+
+`reviewer_source_coverage` attributes successful child tool returns through
+observed Claude Agent/Task parent-call IDs. It compares returned content with
+the known reference texts and explicitly declared case-source fields. Parent
+reads cannot satisfy a child's exposure check. Inline handoff text is measured
+separately by `handoff_checks`; neither mechanism substitutes for the other.
+The aggregate `source_coverage` may include multiple actors and must not be
+reported as proof that a particular reviewer saw a source. Child coverage can
+span follow-ups; it does not certify the final revision, isolation, comprehension
+or Codex child sessions. Summaries retain both observation types.

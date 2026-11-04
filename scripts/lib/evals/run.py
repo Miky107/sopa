@@ -24,7 +24,7 @@ from lib.evals.records import (
     valid_subject_pair,
 )
 from lib.evals.runtime import reuse_baseline, snapshot_cases, snapshot_run, stage_runtime
-from lib.exposure import agent_activity, codex_visible_outputs, delegation, snapshot, source_coverage
+from lib.exposure import agent_activity, codex_visible_outputs, delegation, snapshot, source_coverage, reviewer_source_coverage
 from audit_claude_trace import audit as audit_claude
 
 
@@ -97,6 +97,11 @@ def _subject_fields(result, item, condition, runtime=None):
                        + codex_visible_outputs(fields.get("events", [])))
             sources = snapshot(runtime)
             fields["source_coverage"] = source_coverage(outputs, sources)
+            reviewer_sources = {**sources, **{
+                "case/" + check["field"]: item["case"][check["field"]]
+                for check in item["case"].get("handoff_checks", [])}}
+            fields["reviewer_source_coverage"] = reviewer_source_coverage(
+                fields["tool_calls"], fields["tool_results"], reviewer_sources)
             if workspace_skills is None:
                 fields["skill_exposure"] = audit_claude(fields.get("events", []), sources,
                                                         str(Path(runtime).resolve()), entry_skill(item))

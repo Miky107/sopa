@@ -98,6 +98,8 @@ def _row(out, key, name, item, manifest, configuration, totals):
         "agent_activity": subjects[c].get("agent_activity"),
         "reviewer_invocations": subjects[c].get("reviewer_invocations"),
         "source_coverage": subjects[c].get("source_coverage"),
+        "reviewer_source_coverage": subjects[c].get("reviewer_source_coverage"),
+        "handoff_checks": subjects[c].get("handoff_checks"),
     } for c in CONDITIONS}
     if item is not None:
         row["count_checks"] = {

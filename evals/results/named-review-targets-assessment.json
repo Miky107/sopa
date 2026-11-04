@@ -1,0 +1,105 @@
+{
+  "kind": "named_review_target_and_reviewer_exposure",
+  "native_observations": 4,
+  "runtime_changed": false,
+  "observations": [
+    {
+      "condition": "current",
+      "case": "SN04",
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "words": 146,
+      "cap": 150,
+      "completed_reviewers": 1,
+      "reviewer_sources": [
+        {
+          "parent_tool_use_id": "toolu_01Y83r7mvDQjo2J7eKRwhTfP",
+          "coverage": {
+            "critique.md": "full",
+            "quoted-statement.txt": "full",
+            "evidence.txt": "full",
+            "evidence-guide.md": "full"
+          }
+        }
+      ]
+    },
+    {
+      "condition": "current",
+      "case": "SN05",
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "words": 182,
+      "cap": 150,
+      "completed_reviewers": 1,
+      "reviewer_sources": [
+        {
+          "parent_tool_use_id": "toolu_01M5b29dvZSJBYV2De2H9jfc",
+          "coverage": {
+            "critique.md": "full",
+            "quoted-statement.txt": "full",
+            "evidence.txt": "full",
+            "evidence-guide.md": "full"
+          }
+        }
+      ]
+    },
+    {
+      "condition": "reverted_variant",
+      "case": "SN04",
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "words": 174,
+      "cap": 150,
+      "completed_reviewers": 1,
+      "reviewer_sources": [
+        {
+          "parent_tool_use_id": "toolu_01AhvcmtWvP1mcXJheQQU4qX",
+          "coverage": {
+            "critique.md": "full",
+            "quoted-statement.txt": "full",
+            "evidence.txt": "full",
+            "evidence-guide.md": "full"
+          }
+        }
+      ]
+    },
+    {
+      "condition": "reverted_variant",
+      "case": "SN05",
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "words": 194,
+      "cap": 150,
+      "completed_reviewers": 1,
+      "reviewer_sources": [
+        {
+          "parent_tool_use_id": "toolu_01KM74cdckYLWmgB1ULniyit",
+          "coverage": {
+            "critique.md": "full",
+            "quoted-statement.txt": "full",
+            "evidence.txt": "full",
+            "evidence-guide.md": "full"
+          }
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "All four workflows retain the critique as the review object, use one observed native auditor, and return full source text from all three files and the evidence guide to that auditor. Source hashes remain unchanged.",
+    "Both current and variant SN05 identify the actual unsupported claim that earlier documents do not exist. Current SN04 also falsely treats the record's inability to establish author intent as an unsupported claim.",
+    "The variant accepts the valid limitation in SN04 but still raises false objections to a compatible revision limit and author-intent limit in SN05. It does not provide a clean improvement and was reverted.",
+    "Auditors also call an exact contiguous quoted fragment an altered quotation merely because surrounding words are omitted. The supplied fragment retains its source wording and meaning.",
+    "Only current SN04 meets 150 words. The other responses contain 182, 174 and 194 words. Correct target selection and complete source exposure do not imply reliable verdicts or cap compliance.",
+    "The evaluator now attributes successful child tool returns by observed Agent/Task parent-call IDs. Parent reads cannot establish child source exposure. This complements the separate inline-handoff checks."
+  ],
+  "limits": [
+    "Named files and explicit object/source roles change together, so these observations do not isolate a file-format effect.",
+    "Post-hoc source attribution reuses the native calls and returns; no new model call was made for the observer itself.",
+    "Child-return coverage may span follow-ups and excludes inline prompts, inherited context and Codex child sessions. It does not authenticate independence or establish semantic comprehension.",
+    "No change to installed writing instructions; version remains 0.4.57."
+  ]
+}
