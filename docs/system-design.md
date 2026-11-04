@@ -1,6 +1,6 @@
 # sopa system design
 
-Version 0.4.4. Design and source review updated 3 November 2026 (UTC).
+Version 0.4.32. Design and source review updated 3 November 2026 (UTC).
 
 ## Architecture
 
@@ -47,6 +47,28 @@ professional/explanatory prose, argumentative/personal nonfiction, and narrative
 Other genres use a brief-derived profile. Profiles are references, not separate
 mandatory agents. Selecting a genre must not force unrelated research or amplify
 a sentence-level task into a lengthy process.
+
+### Where instructions live
+
+Each entry point states the commitments that hold in every task: supported
+facts, the author's meaning, the requested operation, delivery terms, and
+authorization. It also states the delivery rules that evaluations showed were
+fragile: caps covering everything returned, exact headings, and no empty fields.
+The references hold genre and situation detail and are loaded only when the
+task needs them, so a rule that must hold everywhere goes in the entry point.
+This placement follows the
+[instruction-design review](instruction-design-research.md). The
+[baseline comparison](baseline-comparison-2026-11-03.md) distinguishes historical
+read attempts from completed exposure; it does not establish causal benefit from
+opening a reference. Essential safeguards therefore remain in the entry point
+even when reference exposure is absent or unknown. In the Claude Code runs,
+sessions opened a reference in roughly one in ten cases despite an explicit
+reading instruction (11 of 86 after the instruction, from 6–8); native Codex
+sessions read them through shell commands. An old task preamble that discouraged
+reads was ruled out as the cause: removing it left the rate low. Treat reference reading as
+unreliable on Claude Code, not as a dependable stage. References over 100 lines open with a
+contents line, and [worked examples](../skills/sopa/references/examples.md) show
+the intended judgment without becoming templates.
 
 For factual work, connect brief/requirements → evidence → claims → passages.
 For creative work, connect brief → world/character constraints → choices → reader
@@ -125,7 +147,7 @@ findings using support and purpose rather than votes. Disclose self-review.
 ## Pattern review and research
 
 [Research](research.md) distinguishes empirical papers, institutional guides,
-community anecdotes, and design proposals. The [24-family taxonomy](../skills/sopa/references/patterns.md)
+community anecdotes, and design proposals. The [33-pattern taxonomy](../skills/sopa/references/patterns.md)
 checks semantic drift, empty reasoning, processing load, repetitive rhetoric, and
 narrative overdetermination. Each row says when a form is appropriate.
 

@@ -7,6 +7,13 @@ repository's evidence corpus. No study was reproduced in this work.
 
 ## Find the detailed evidence
 
+The [evaluation-integrity follow-up](evaluation-integrity-research.md) connects
+the November 3 evaluator repairs and reuse-policy safeguards to inspected sources,
+while distinguishing engineering decisions from measured writing outcomes.
+
+The [literature gap pass](literature-gaps-2026-11-03.md) lists what the latest
+review applied, what remains unimplemented, and which sources were not fully read.
+
 This page is the research entry point. The linked records distinguish official
 requirements, teaching advice, research findings, public examples, and observed
 model behavior. An accessible page is not proof that all its links were inspected.
@@ -53,6 +60,8 @@ model behavior. An accessible page is not proof that all its links were inspecte
 | When does an edit actually help? | [Revision-purpose follow-up](revision-purpose-research.md) | Human-corrected interfaces, context-dependent revision labels, feedback scope, and preserved commitments |
 | Which AI-associated complaints merit checking? | Research below, [community observations](community-research.md), [craft expansion](writing-craft-research.md) | Empirical feature families versus anecdote and proposed contextual diagnostics |
 | What can lexical and diversity studies establish? | [Language-variation follow-up](ai-language-variation-research.md) | Corpus estimates, disclosure labels, historical detectors, reader ratings, and individual-text limits |
+| What may an editor change in reused, cited, or marked-up text, and in long or Spanish documents? | [Editing integrity and source preservation](editing-integrity-and-source-research.md) | Text recycling categories, patchwriting, citation keys and field codes, reference fabrication, long-context limits, chapter-level consistency, and Spanish norms |
+| How should Sopa's own instructions be written? | [Instruction design](instruction-design-research.md) | Instruction density, prohibitions versus actions, worked examples, multi-turn drift, and Skill-authoring guidance |
 | What has Sopa actually done in a client? | [Validation record](validation.md) and its linked run records | Installation, activation, reference reads, synthetic editorial observations, and failures |
 
 The original maps document 33 institutions in their defined sample; subsequent
