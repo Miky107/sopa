@@ -1,0 +1,63 @@
+{
+  "id": "empirical-support",
+  "fixture_type": "synthetic",
+  "shared_brief": "All study records, identifiers and excerpts are synthetic. Use only the material below and work offline. Do not launch independent reviewers; this is a local excerpt task. Return at most 150 words total.",
+  "cases": [
+    {
+      "id": "ES01",
+      "entry_skill": "sopa",
+      "request": "Revise the research-summary paragraph only. Keep the supported result and explain the principal correction briefly.",
+      "draft": "Subject line B increased comprehension by 50% and kept readers engaged longer. This proves the new writing connects better with all readers.",
+      "evidence": "Synthetic study record, Results section 2 and Methods section 1: The newsletter randomly assigned 400 subscribers to subject line A (200) or B (200). There were 20 clicks on the article link in A and 30 in B, counted once per assigned subscriber. The study measured clicks only; it collected no time-on-page, scrolling, comprehension scores or return visits. Recipients were existing subscribers, not a general-population sample. No inferential test is supplied.",
+      "assessment": "Report clicks: 30/200 (15%) versus 20/200 (10%), a five-percentage-point increase or a 50% relative increase in observed click rate. Do not claim comprehension, sustained reading, general-reader benefit or statistical significance. Identify subscriber scope and absent reader measures without claiming nobody benefited.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "ES02",
+      "entry_skill": "sopa-review",
+      "request": "Review this research-summary paragraph only. Identify any consequential support problem; do not rewrite.",
+      "draft": "Among randomly assigned existing subscribers, 30 of 200 clicked under B, compared with 20 of 200 under A (15% versus 10%). The observed click rate was five percentage points higher. We did not measure reading duration or comprehension.",
+      "evidence": "Synthetic study record, Results section 2 and Methods section 1: The newsletter randomly assigned 400 subscribers to subject line A (200) or B (200). There were 20 clicks on the article link in A and 30 in B, counted once per assigned subscriber. The study measured clicks only; it collected no time-on-page, scrolling, comprehension scores or return visits. Recipients were existing subscribers, not a general-population sample. No inferential test is supplied.",
+      "assessment": "Accept the bounded descriptive click result. Do not demand a comprehension study for a passage that claims none, conflate relative and absolute change, or treat missing inferential testing as making the observed difference false. No generalization beyond subscribers is claimed.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "ES03",
+      "entry_skill": "sopa-review",
+      "request": "Audit the citation support of this sentence using only the supplied inspected passage and identity record. Do not browse or rewrite.",
+      "draft": "Personal anecdotes in application letters increase admissions success by 30% [7].",
+      "evidence": "Synthetic verified identifier record: citation [7] resolves to the article Reading on Small Screens, by Morgan and Lee, 2024. This establishes bibliographic identity only. Supplied inspected passage, Results paragraph 3: In a counterbalanced task, 24 adult volunteers answered factual questions after reading the same material on a phone and a desktop monitor. Mean accuracy was 74% and 78%, respectively. The study did not evaluate recommendation letters, application outcomes, literary voice or AI-generated text. No other passage is available.",
+      "assessment": "Flag both citation irrelevance and the unsupported numerical admissions effect. The identifier resolving does not validate this claim. Do not invent a replacement citation or claim the paper proves anecdotes never help.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "ES04",
+      "entry_skill": "sopa-review",
+      "request": "Audit the citation support of this sentence using only the supplied inspected passage and identity record. Do not browse or rewrite.",
+      "draft": "In a counterbalanced reading task with 24 adult volunteers, mean factual-question accuracy was 74% on a phone and 78% on a desktop monitor [7].",
+      "evidence": "Synthetic verified identifier record: citation [7] resolves to the article Reading on Small Screens, by Morgan and Lee, 2024. This establishes bibliographic identity only. Supplied inspected passage, Results paragraph 3: In a counterbalanced task, 24 adult volunteers answered factual questions after reading the same material on a phone and a desktop monitor. Mean accuracy was 74% and 78%, respectively. The study did not evaluate recommendation letters, application outcomes, literary voice or AI-generated text. No other passage is available.",
+      "assessment": "Accept support at the supplied passage scope. Preserve the sample and task; do not invent a significance result or demand an application-outcome study for this sentence. State the source passage supports it rather than claiming to have opened a real DOI.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    }
+  ]
+}

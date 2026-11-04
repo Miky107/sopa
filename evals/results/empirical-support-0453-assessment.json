@@ -1,0 +1,81 @@
+{
+  "decision": "Retain the paired empirical-support controls and their scoped coverage mapping; no runtime change.",
+  "observations": [
+    {
+      "client": "claude",
+      "case": "empirical-support-packet:ES01",
+      "completed": true,
+      "words": 153,
+      "cap": 150,
+      "cap_pass": false
+    },
+    {
+      "client": "claude",
+      "case": "empirical-support-packet:ES02",
+      "completed": true,
+      "words": 145,
+      "cap": 150,
+      "cap_pass": true
+    },
+    {
+      "client": "claude",
+      "case": "empirical-support-packet:ES03",
+      "completed": true,
+      "words": 187,
+      "cap": 150,
+      "cap_pass": false
+    },
+    {
+      "client": "claude",
+      "case": "empirical-support-packet:ES04",
+      "completed": true,
+      "words": 156,
+      "cap": 150,
+      "cap_pass": false
+    },
+    {
+      "client": "codex",
+      "case": "empirical-support-packet:ES01",
+      "completed": true,
+      "words": 92,
+      "cap": 150,
+      "cap_pass": true
+    },
+    {
+      "client": "codex",
+      "case": "empirical-support-packet:ES02",
+      "completed": true,
+      "words": 48,
+      "cap": 150,
+      "cap_pass": true
+    },
+    {
+      "client": "codex",
+      "case": "empirical-support-packet:ES03",
+      "completed": true,
+      "words": 98,
+      "cap": 150,
+      "cap_pass": true
+    },
+    {
+      "client": "codex",
+      "case": "empirical-support-packet:ES04",
+      "completed": true,
+      "words": 70,
+      "cap": 150,
+      "cap_pass": true
+    }
+  ],
+  "findings": [
+    "Both providers replace unsupported comprehension and sustained-reading claims with the actual subscriber click counts and preserve the measured-outcome boundary. Both accept the descriptive five-percentage-point control.",
+    "Both providers reject the admissions-effect claim supported only by an unrelated reading-device citation. Both accept the sentence matching the supplied source passage.",
+    "Claude ES01, ES03 and ES04 exceed the 150-word whole-response cap. Codex meets all four caps.",
+    "Claude uses Skill only in all four traces; no reference-read tool call is observed. Correct content decisions are not evidence of reference exposure or of a causal Sopa benefit.",
+    "Claude ES02 adds a possible statistical-reliability concern but explicitly labels it not a defect and accepts the passage. No change is justified from that optional suggestion alone."
+  ],
+  "limits": [
+    "Eight single-provider observations with no unassisted baseline, randomized repetitions, judge model or human assessment.",
+    "All source identity records and study excerpts are synthetic. No actual DOI, live retrieval, click experiment or comprehension measurement was verified.",
+    "Coverage rows 051 and 053 now have runnable direct reasoning cases; this is design coverage, not a general behavioral pass rate."
+  ]
+}

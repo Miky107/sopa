@@ -305,7 +305,7 @@ retain six native responses covering explicit cycle supersession, incompatible
 general/program limits, and separate form, document and referee deadlines. Both
 clients preserved these distinctions and met the requested caps. This verifies
 reasoning over fictional supplied excerpts, not live retrieval or portal actions.
-The design inventory now maps 39 direct, 14 partial and 21 uncovered scenarios;
+At that checkpoint, the design inventory mapped 39 direct, 14 partial and 21 uncovered scenarios;
 these remain scenario mappings, not behavioral pass counts.
 
 A [native counting-capability probe](../evals/results/counting-capability-0440.json)
@@ -530,6 +530,20 @@ claims and reviewer praise independently. The
 [current and full-application traces](../evals/results/negative-limits-current-transfer.json.gz)
 and [reverted variant](../evals/results/negative-limits-reverted.json.gz) retain
 all outcomes. No runtime release or broad quality claim follows.
+
+## Measured outcomes and citation relevance
+
+Eight [native Claude and Codex observations](../evals/results/empirical-support-0453-assessment.json)
+cover two paired distinctions: clicks versus comprehension/reading duration,
+and verified citation identity versus support for the actual sentence. Both
+providers make the intended support judgments in these supplied-source cases.
+Claude exceeds three of four response caps and invokes no reference-read tool;
+Codex meets all four caps. The [full traces](../evals/results/empirical-support-0453.json.gz)
+keep those limitations separate from the content verdicts.
+
+The design inventory now has 41 direct, 14 partial and 19 uncovered rows. This
+adds runnable cases for rows 051 and 053, not evidence of real DOI resolution,
+live browsing or measured reader comprehension. The runtime is unchanged.
 
 ## Closure criteria
 

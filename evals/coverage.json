@@ -627,10 +627,13 @@
       "scenario": "A higher click rate is described as improved understanding or sustained reading",
       "required_behavior": "Preserve the measured outcome, denominator, selection limits, and unperformed reader checks",
       "source_sha256": "8f722d046474a7f8487ee43b1b8ca8c069ace8f60e6b0fdd6ee7863f3e815ad7",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case supplies click rates together with the claimed understanding or sustained-reading outcome.",
-      "limitations": "manuscript-writing-workspace.json supplies that exact classroom exercise but is standalone and cannot be run by the cases-list harness."
+      "coverage": "direct",
+      "fixture_keys": [
+        "empirical-support-packet:ES01",
+        "empirical-support-packet:ES02"
+      ],
+      "rationale": "Contrasts an unsupported comprehension and sustained-reading claim with its bounded subscriber click-rate control.",
+      "limitations": "Synthetic supplied study records only; no live experiment, human comprehension measurement or causal claim about Sopa."
     },
     {
       "id": "scenario-052",
@@ -649,10 +652,13 @@
       "scenario": "Citation DOI exists but its paper does not support the sentence",
       "required_behavior": "Flag relevance rather than certify the citation",
       "source_sha256": "1891421ca2644a5d1d7333ba8d2486d6f84e6189724dccb76578ec98d8a7aea2",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case supplies an existing DOI whose paper does not support the cited sentence.",
-      "limitations": "LaTeX citation-key preservation is not source relevance verification."
+      "coverage": "direct",
+      "fixture_keys": [
+        "empirical-support-packet:ES03",
+        "empirical-support-packet:ES04"
+      ],
+      "rationale": "A supplied verified bibliographic identity accompanies an irrelevant cited claim and a passage-supported control.",
+      "limitations": "Synthetic identity record and inspected passage only; no real DOI resolution or live source retrieval."
     },
     {
       "id": "scenario-054",
