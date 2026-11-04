@@ -1571,3 +1571,12 @@ is discarded; optional labels cannot repair unsupported findings.
 Each condition passes three of four delivery caps. The unchanged 0.4.64 control
 now exceeds one cap, reinforcing that the preceding successes established
 observed improvement, not reliable enforcement. These failures remain open.
+
+## Stylometry source provenance follow-up
+
+A [pinned-code comparison](research.md#stylometry-implementation-provenance)
+adds an implementation limit to the requested O'Sullivan source review: older
+code standardizes raw counts, while current code defaults to length-normalized
+frequencies. The published run's exact version remains unverified; no replication
+or invalidation is claimed. Repository and publisher PDF access remain blocked
+on the inspected routes. Existing contextual writing guidance is unchanged.

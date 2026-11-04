@@ -1,6 +1,6 @@
 # Research basis and limits
 
-Updated 3 November 2026 UTC. This is a focused review of writing research and tooling,
+Updated 4 November 2026 UTC. This is a focused review of writing research and tooling,
 not a systematic review, detector benchmark, or study of publication/admission
 outcomes. Public sources are recorded here; private documents are not part of the
 repository's evidence corpus. No study was reproduced in this work.
@@ -146,6 +146,27 @@ human validation of this literature.
 
 The Nature page again returned an inaccessible identity redirect. No new direct
 reading is claimed; the earlier indexed-text provenance above remains explicit.
+
+### Stylometry implementation provenance
+
+A fresh repository access attempt returned HTTP 401 for the institutional PDF
+API and a login page for its download URL; the publisher PDF still redirected
+to its identity endpoint. This does not replace the indexed-text reading above.
+
+The article links an evolving code repository. Inspected
+[older dendrogram code at f1c3081](https://github.com/jamesosullivan/stylometry/blob/f1c3081df2fde42ebe69889524e4bcc81a4c6308/burrows-delta-dendrogram.py#L34-L48)
+uses raw word counts before standardization. Inspected
+[current utilities at 49850b4](https://github.com/jamesosullivan/stylometry/blob/49850b4af5d0ed1d2e9bf224f759d4e1d230e932/stylometry_utils.py#L229-L280)
+default to frequencies per 1,000 tokens, retain an optional raw-count path, and
+change zero-variance handling. These are different analysis configurations.
+
+A methodological inference: raw-count distances can reflect document length,
+even when relative word distributions match. This check did not identify the
+exact code revision and settings used for the published figures or rerun the
+corpus, so it neither invalidates those figures nor reproduces them. A future
+reproduction must pin code, corpus, tokenization and frequency settings. The
+current repository alone cannot establish the historical analysis. Neither
+configuration measures reader engagement or supplies a good-writing template.
 
 ## Institutional guide
 
