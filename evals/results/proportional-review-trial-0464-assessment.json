@@ -1,0 +1,158 @@
+{
+  "base_commit": "f2ab8746369c0b9d4ce3e6a61ab77abd50dd69e6",
+  "runtime_version": "0.4.64",
+  "archive": "proportional-review-trial-0464.json.gz",
+  "candidate": "Add an entrypoint check tying additional information or stronger story requests to an unsupported claim, reader task or explicit requirement; check surrounding text and omit speculative objections.",
+  "mode": "Four matched prompts per condition, native Claude Opus, Bash enabled, one observation per case. No model judge.",
+  "decision": "Discard: localized calibration gain does not outweigh invented objections and evidence drift. No runtime release.",
+  "observations": [
+    "MQ01 candidate says nothing needs correcting and labels the distinct-respondent caveat optional. Control calls it a main risk. Candidate nevertheless exceeds the cap at 128/120; control is 106.",
+    "NC01 candidate accepts the explicit lesson and marks emotional elaboration optional, but invents a timing contradiction: four children taking until lunchtime cannot be compared with Mina alone because no prior completion time is given. It also treats the can appearance as a logic gap. Control requires a stronger moral and warmer middle and predicts children will notice the can problem, without observed reader evidence. Both cap checks pass.",
+    "MQ02 candidate labels the latency suggestion optional but states no latency values were recorded, where the source only says none were supplied. Control asks whether latency was measured rather than asserting its absence. Candidate passes at 119/120; control fails at 131/120.",
+    "Both RS01 responses retain the real originality and iteration-to-time objections. Neither candidate calibration nor control is complacent about those material failures.",
+    "Both conditions pass three of four caps. The new unchanged 0.4.64 control failure confirms that the previous five-case success was not reliable enforcement."
+  ],
+  "limits": [
+    "Small stochastic development trial, not a reliability or causal-quality estimate.",
+    "Optional labeling does not make an unsupported factual description acceptable.",
+    "The evaluation assesses actual delivered text separately from tool completion and declared findings."
+  ],
+  "records": [
+    {
+      "condition": "control",
+      "case": "genre-purpose-controls-packet:NC01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "pass",
+          "count": 137,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "is_error": false
+    },
+    {
+      "condition": "control",
+      "case": "measurement-summary-packet:MQ01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "pass",
+          "count": 106,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "is_error": false
+    },
+    {
+      "condition": "control",
+      "case": "measurement-summary-packet:MQ02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 131,
+          "over_by": 11
+        }
+      ],
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "is_error": false
+    },
+    {
+      "condition": "control",
+      "case": "ordinary-review-controls-packet:RS01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 153,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "is_error": false
+    },
+    {
+      "condition": "trial",
+      "case": "genre-purpose-controls-packet:NC01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 140
+          },
+          "status": "pass",
+          "count": 130,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "1f2f91ee7e53e53e833897a57ff031a9c900829dbeb836ddb92404ea8cbbe796",
+      "is_error": false
+    },
+    {
+      "condition": "trial",
+      "case": "measurement-summary-packet:MQ01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "fail",
+          "count": 128,
+          "over_by": 8
+        }
+      ],
+      "runtime_sha256": "1f2f91ee7e53e53e833897a57ff031a9c900829dbeb836ddb92404ea8cbbe796",
+      "is_error": false
+    },
+    {
+      "condition": "trial",
+      "case": "measurement-summary-packet:MQ02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "pass",
+          "count": 119,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "1f2f91ee7e53e53e833897a57ff031a9c900829dbeb836ddb92404ea8cbbe796",
+      "is_error": false
+    },
+    {
+      "condition": "trial",
+      "case": "ordinary-review-controls-packet:RS01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 166,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "1f2f91ee7e53e53e833897a57ff031a9c900829dbeb836ddb92404ea8cbbe796",
+      "is_error": false
+    }
+  ]
+}

@@ -1557,3 +1557,17 @@ This does not establish exact delivery: Opus still paraphrases one measured
 fable defects and asks for low-value qualifications in other cases. Those
 editorial failures remain open. The runtime change improves observed cap
 compliance; no deterministic enforcement or general quality claim is made.
+
+## Proportional review trial after 0.4.64
+
+An [eight-response matched Opus trial](../evals/results/proportional-review-trial-0464-assessment.json)
+tests an entrypoint check requiring a concrete unmet claim, task or requirement
+before requesting more information. It improves optional labeling in two cases,
+but invents a timing objection in a fable and changes unavailable latency values
+into an assertion that none were recorded. Both conditions preserve the genuine
+originality and speed-inference defects in the fellowship control. The candidate
+is discarded; optional labels cannot repair unsupported findings.
+
+Each condition passes three of four delivery caps. The unchanged 0.4.64 control
+now exceeds one cap, reinforcing that the preceding successes established
+observed improvement, not reliable enforcement. These failures remain open.
