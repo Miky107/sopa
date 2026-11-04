@@ -1,13 +1,25 @@
 # Validation record
 
-Current installed runtime: **0.4.61**, verified 4 November 2026. Use the
+Current installed runtime: **0.4.62**, verified 4 November 2026. Use the
 [design completion audit](design-completion-audit.md#current-evidence-and-open-decisions)
 for current observations and open decisions. The versioned records below are
 historical snapshots, not blanket claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 earlier review areas, observations and acceptance concerns.
 
-## 0.4.61 current verification scope
+## 0.4.62 current verification scope
+
+Codex reports 0.4.62 installed and enabled. All 538 tracked files from signed
+release `6c09c33` match byte-for-byte; CI `41860070768` passed. Local checks
+passed 156 tests, package and skill validation, and all three archive builds.
+The [narrative-connection assessment](../evals/results/narrative-connection-trial-0461-assessment.json)
+retains sixteen native runs. The candidate avoids added personal causal links in
+two Opus cases, preserves author-attested motivation and prospective scientific
+hypotheses, and passes four Codex controls. One Opus candidate response still
+violates passage-only delivery. These observations support the narrow correction,
+not a general fidelity guarantee or acceptance of the private letter.
+
+## 0.4.61 recorded verification scope
 
 Codex reports 0.4.61 installed and enabled. All 528 tracked release files match
 signed commit `41033ad` byte-for-byte. CI `41856788858` passed. Local checks
