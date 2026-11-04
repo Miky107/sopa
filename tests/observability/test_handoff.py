@@ -6,6 +6,8 @@ import hashlib
 import json
 import subprocess
 import sys
+import io
+from unittest import mock
 
 from support import ROOT, TempDirTestCase
 
@@ -28,6 +30,64 @@ class HelperTests(TempDirTestCase):
                                   **({"mode": "self"} if name in handoff.REVIEWER_CHECKS else {})}
                            for name in handoff.CHECKS},
                 "independent_required": [], "blockers": []}
+
+    def test_checked_output_preserves_exact_bytes_and_withholds_overlong_text(self):
+        source = self.tmp / "draft.txt"
+        payload = "é𝑥\r\nsecond word  ".encode("utf-8")
+        source.write_bytes(payload)
+        command = [sys.executable, str(ROOT / "skills/sopa/scripts/check_handoff.py"),
+                   "--text", str(source), "--emit-checked-text"]
+        accepted = subprocess.run(command + ["--max-words", "3"], capture_output=True)
+        self.assertEqual(accepted.returncode, 0)
+        self.assertEqual(accepted.stdout, payload)
+        report = json.loads(accepted.stderr)
+        self.assertEqual(report["sha256"], hashlib.sha256(accepted.stdout).hexdigest())
+        self.assertEqual(report["status"], "pass")
+        rejected = subprocess.run(command + ["--max-words", "2"], capture_output=True)
+        self.assertEqual(rejected.returncode, 1)
+        self.assertEqual(rejected.stdout, b"")
+        self.assertEqual(json.loads(rejected.stderr)["status"], "fail")
+        self.assertEqual(source.read_bytes(), payload)
+
+    def test_checked_output_emits_measured_snapshot_if_source_changes(self):
+        source = self.tmp / "draft.txt"
+        source.write_bytes(b"reviewed text")
+        measure = handoff.measure_limits
+        def mutate_after_read(limits, text):
+            source.write_bytes(b"changed after the read and over the cap")
+            return measure(limits, text)
+        output = io.TextIOWrapper(io.BytesIO(), encoding="utf-8")
+        with mock.patch.object(sys, "argv", ["check_handoff.py", "--text", str(source),
+                                            "--max-words", "2", "--emit-checked-text"]), \
+                mock.patch.object(sys, "stdout", output), \
+                mock.patch.object(sys, "stderr", io.StringIO()), \
+                mock.patch.object(handoff, "measure_limits", side_effect=mutate_after_read):
+            status = handoff.main()
+        self.assertEqual(status, 0)
+        self.assertEqual(output.buffer.getvalue(), b"reviewed text")
+        self.assertNotEqual(output.buffer.getvalue(), source.read_bytes())
+
+    def test_checked_output_withholds_unverified_fields_and_invalid_inputs(self):
+        source = self.tmp / "draft.txt"
+        source.write_text("<body>one</body><body>two</body>")
+        limits = self.tmp / "limits.json"
+        limits.write_text(json.dumps([{"unit": "words", "max": 10,
+                                      "scope": "between", "start": "<body>",
+                                      "end": "</body>"}]))
+        command = [sys.executable, str(ROOT / "skills/sopa/scripts/check_handoff.py"),
+                   "--text", str(source), "--emit-checked-text"]
+        result = subprocess.run(command + ["--limits", str(limits)], capture_output=True)
+        self.assertEqual(result.returncode, 1)
+        self.assertEqual(result.stdout, b"")
+        self.assertEqual(json.loads(result.stderr)["status"], "unverified")
+        source.write_bytes(b"\xff")
+        invalid = subprocess.run(command + ["--max-words", "5"], capture_output=True)
+        self.assertEqual(invalid.returncode, 1)
+        self.assertEqual(invalid.stdout, b"")
+        misuse = subprocess.run(command[:2] + ["handoff.json", "--emit-checked-text"],
+                                capture_output=True)
+        self.assertEqual(misuse.returncode, 2)
+        self.assertEqual(misuse.stdout, b"")
 
     def test_text_cli_counts_exact_bytes_and_never_claims_editorial_readiness(self):
         source = self.tmp / "draft.txt"

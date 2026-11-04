@@ -7,6 +7,7 @@ This checks record consistency, not prose quality, truth or actual agent identit
 import argparse
 import hashlib
 import json
+import sys
 from pathlib import Path
 
 CHECKS = ("purpose", "audience", "evidence", "meaning", "requirements")
@@ -149,11 +150,10 @@ def inspect_record(path):
     return evaluate(record, hashes, length_checks)
 
 
-def inspect_text(path, limits):
-    """Check only explicit text limits; no editorial-readiness declaration."""
+def inspect_text_bytes(contents, limits):
+    """Measure one byte snapshot; no editorial-readiness declaration."""
     if not isinstance(limits, list) or not limits:
         raise ValueError("Text checks require at least one explicit length limit")
-    contents = Path(path).read_bytes()
     readings = measure_limits(limits, contents.decode("utf-8"))
     status = ("unverified" if any(r["status"] == "unverified" for r in readings)
               else "fail" if any(r["status"] == "fail" for r in readings) else "pass")
@@ -162,16 +162,24 @@ def inspect_text(path, limits):
             "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."}
 
 
+def inspect_text(path, limits):
+    return inspect_text_bytes(Path(path).read_bytes(), limits)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("record", type=Path, nargs="?")
     parser.add_argument("--text", type=Path, help="Check a UTF-8 source file without a review record")
+    parser.add_argument("--emit-checked-text", action="store_true",
+                        help="Emit the measured bytes only on pass; report on stderr")
     limit_args = parser.add_mutually_exclusive_group()
     limit_args.add_argument("--max-words", type=int, help="Whole-source whitespace-separated word cap")
     limit_args.add_argument("--limits", type=Path, help="JSON array of explicit length limits")
     args = parser.parse_args()
     if (args.record is None) == (args.text is None):
         parser.error("Choose a record or --text, not both")
+    if args.emit_checked_text and args.text is None:
+        parser.error("--emit-checked-text requires --text")
     has_limits = args.max_words is not None or args.limits is not None
     if bool(args.text) != has_limits:
         parser.error("--text requires --max-words or --limits; record mode uses its declared limits")
@@ -180,12 +188,18 @@ def main():
             limits = ([{"unit": "words", "max": args.max_words}]
                       if args.max_words is not None else
                       json.loads(args.limits.read_text(encoding="utf-8")))
-            report = inspect_text(args.text, limits)
+            contents = args.text.read_bytes()
+            report = inspect_text_bytes(contents, limits)
         else:
             report = inspect_record(args.record)
     except (OSError, ValueError, TypeError) as exc:
         parser.exit(1, "Handoff check failed: " + str(exc) + "\n")
-    print(json.dumps(report, indent=2))
+    if args.emit_checked_text:
+        print(json.dumps(report, indent=2), file=sys.stderr)
+        if report["status"] == "pass":
+            sys.stdout.buffer.write(contents)
+    else:
+        print(json.dumps(report, indent=2))
     return 0 if report["status"] in ("ready_for_author_review", "pass") else 1
 
 

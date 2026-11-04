@@ -64,3 +64,13 @@ Stop hook alone has not demonstrated that boundary. Sopa's optional
 handoff checker measures file limits when invoked, including a text-only mode
 that needs no review record; it does not intercept all responses. These are distinct capabilities, and neither certifies writing
 quality.
+
+## Optional local checked-text output
+
+The text checker now offers `--emit-checked-text`: it returns the measured byte
+snapshot on stdout only after every declared limit passes, and sends its report
+to stderr. Failed, unverified and malformed inputs emit no source text. A local
+consumer must check the exit code and use those exact bytes. This establishes a
+bounded length-acceptance path when explicitly used; it does not intercept a
+host conversation or prove that a model chose to run it. No hook or persistent
+host setting is installed. See the [usage contract](../skills/sopa/references/handoff-record.md).

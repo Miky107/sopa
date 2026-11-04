@@ -750,6 +750,24 @@ user permission/instructions and are not a tool-only causal comparison. Future
 cap work must verify actual counter execution and the exact delivered text;
 another unverified instruction is not a demonstrated fix. Runtime is unchanged.
 
+## Checked-text delivery option
+
+Version 0.4.57 adds an explicit `--emit-checked-text` option to the existing text
+checker. It emits exactly the measured bytes only when all declared limits pass;
+otherwise it emits no source text and exits nonzero. Reports use stderr. One
+read supplies both measurement and emission, so a later source-file change
+cannot replace the checked snapshot. The caller must check exit status and
+consume those bytes without editing them; no hook or automatic chat interception
+is added. The option checks length, not factual or editorial readiness.
+
+A [deterministic replay](../evals/results/checked-text-output-0457.json) rejects
+all seven retained overlong native responses and emits three retained passing
+Codex responses byte-for-byte. Unit tests also cover CRLF/Unicode preservation,
+ambiguous fields, invalid UTF-8, invalid CLI use and a source change after reading.
+No new model run demonstrates voluntary use of this option. General chat cap
+compliance therefore remains open even though this explicit local acceptance
+path is now implemented and checked.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

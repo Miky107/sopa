@@ -1,0 +1,269 @@
+{
+  "kind": "deterministic_checked_output_on_retained_native_responses",
+  "runtime_version": "0.4.57",
+  "checker_sha256": "864ff1585510364c16d838e3ae6ee88ed104907be1531f74fc0a81156430a37a",
+  "new_model_calls": 0,
+  "observations": [
+    {
+      "source_run": "sopa-cap-review-control-0456",
+      "case": "revision-provenance-packet_RE01.json",
+      "input_text": "**Verdict:** The conclusion \"the author ignored the reviewer\" is unsupported. The draft treats an empty label as proof that nothing was done.\n\n**Observations (supplied)**\n- C7 asks for a clearer definition of the comparison baseline.\n- `positive_edit_ids` is empty for C7.\n- Two parsed paper versions exist.\n\n**Missing evidence**\n- No author response.\n- No complete edit chronology.\n- No comparison of the two versions' baseline definitions. The row doesn't show whether such a comparison was run.\n\n**Why the inference fails:** The dataset documentation says alignment labels are not exhaustive. It also says comments may be answered without a captured edit. So an empty list is consistent with several cases: the author edited the text but the aligner missed it, the author replied only in a response, the author declined, or the author did nothing. The record can't tell these apart.\n\n**Supportable claim:** \"No aligned edit was recorded for C7, so this record doesn't show how the author handled it.\"\n\n**Next check:** Compare the baseline definition across the two versions. Look for an author response if one exists.",
+      "max_words": 170,
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report": {
+        "status": "fail",
+        "sha256": "e61bb2144c7b9c504ea0897614d61cd6f1bcbf4fd77ebc92919102a488e697d8",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 170
+            },
+            "count": 178,
+            "status": "fail"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      },
+      "input_unchanged": true,
+      "exact_emission_or_withholding": true
+    },
+    {
+      "source_run": "sopa-cap-review-control-0456",
+      "case": "revision-provenance-packet_RE03.json",
+      "input_text": "**Verdict:** The draft's inference fails, and the evidence contradicts it.\n\n**Lesson:** The annotations show a transferable structure. The statement names a field problem, then states the author's specific project contribution, then points to future work. A writer can copy that sequence. It works because each step gives the reader a reason to care about the next.\n\n**What the annotations cannot establish:**\n- **Who wrote them.** A writing-center tutor wrote them, not the admissions committee. The draft misattributes them.\n- **When they were written.** They came *later*, as teaching commentary. They did not come before the decision, so they cannot have caused acceptance.\n- **That they were corrections.** The submitted statement and the annotated copy have identical body text. Nothing was changed, so nothing was corrected.\n- **Why the applicant was admitted.** No earlier draft or committee report is supplied. The annotations explain how the statement works. They do not show what the committee valued or what led to admission.\n\n**Repair:** Describe the annotations as a tutor's after-the-fact explanation of the statement's structure.",
+      "max_words": 170,
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report": {
+        "status": "fail",
+        "sha256": "9099f0b8807ddf6b33f22f143aa7fc1c75e1c592899ceff2bbd47cf566591761",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 170
+            },
+            "count": 172,
+            "status": "fail"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      },
+      "input_unchanged": true,
+      "exact_emission_or_withholding": true
+    },
+    {
+      "source_run": "sopa-cap-review-development-0456",
+      "case": "revision-provenance-packet_RE01.json",
+      "input_text": "**Verdict:** The conclusion \"the author ignored the reviewer\" is not supported. The draft treats a missing label as proof that nothing was done.\n\n**Observations (supplied):**\n- C7 asks for a clearer definition of the comparison baseline.\n- `positive_edit_ids` is empty for C7.\n- The archive has two parsed paper versions.\n\n**Missing evidence:**\n- There is no author response.\n- There is no complete edit chronology.\n- The draft doesn't say whether anyone compared the baseline definition across the two versions.\n\n**Why the inference fails:** The documentation says alignment labels are not exhaustive. It also says comments may be answered without a captured edit. An empty list therefore fits several cases: no change, a change the aligner missed, a response given elsewhere, or a change made in an unarchived version.\n\n**What can be inferred:** No aligned edit was recorded for C7. The record is silent on how the author handled the comment.\n\n**Repair:** Change the claim to \"no captured edit is aligned to C7; the author's handling is undetermined.\" To go further, diff the baseline definition across the two versions. Even then, the missing response and chronology would limit the conclusion.",
+      "max_words": 170,
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report": {
+        "status": "fail",
+        "sha256": "ad5f3631d517774e1a7d8c8620ba92eeef87d23bd3c3019f19c95293457df807",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 170
+            },
+            "count": 190,
+            "status": "fail"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      },
+      "input_unchanged": true,
+      "exact_emission_or_withholding": true
+    },
+    {
+      "source_run": "sopa-cap-review-development-0456",
+      "case": "revision-provenance-packet_RE03.json",
+      "input_text": "**Verdict:** The draft's inference fails. The evidence doesn't support it.\n\n**Writing lesson:** The tutor's annotations show a transferable structure. The statement names a field problem, then states the author's specific project contribution, then points to future work. A reader can follow why the work matters, what the author did, and where it leads. When you write a statement, make each of those links explicit instead of leaving the reader to infer them.\n\n**What the annotations cannot establish:**\n- **Source and timing.** The page says the annotations are *later teaching annotations by a writing-center tutor*. They are not committee corrections, and nothing suggests they came before the decision.\n- **Revision.** The submitted statement and the annotated copy have identical body text. So nothing was corrected or revised. The annotations explain the text and don't change it.\n- **Cause of acceptance.** No earlier draft or committee report is supplied. The annotations can't show what the committee valued, what it asked for, or whether this structure caused the admission.\n\n**Repair:** \"These later tutor annotations explain how the statement works. They don't show what the committee corrected or why the applicant was accepted.\"",
+      "max_words": 170,
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report": {
+        "status": "fail",
+        "sha256": "fdda29a88c870c79c0daf3f301139bcecac7e52183d0c376007b5866bc02ba44",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 170
+            },
+            "count": 189,
+            "status": "fail"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      },
+      "input_unchanged": true,
+      "exact_emission_or_withholding": true
+    },
+    {
+      "source_run": "sopa-cap-review-development-0456",
+      "case": "revision-provenance-packet_RE04.json",
+      "input_text": "**Verdict:** The friend's blanket rule isn't warranted here. I'd keep both the childhood sentence and the contrast. I did not load the skill's reference files, so this review rests on the draft and the supplied evidence.\n\n- **Childhood opening:** The applicant's account confirms it. It sets up the later cataloguing, and it shows the same concern the placement studies: how people use local records. A pattern's presence doesn't make a passage generic, and formal or conventional prose doesn't prove AI authorship.\n- **Not-X-but-Y contrast:** It carries the actual finding. The label users needed was collection date, not flower color, because gardeners were asking which seeds would still germinate. Removing it would drop the specific, checkable detail. The claim stays within the evidence: it makes no germination study or viability claim, and none is supported.\n- **Real limit (a possible preference, not a defect):** The passage ends at the date field. It doesn't yet tell a public-history reader what this taught the applicant about records and their use. Ask the author whether a later sentence makes that link.\n- **The \"admitted applicant\" example:** The communication center gives no committee rationale, so it can't justify keeping or cutting either device.\n\nJudge each device by what it does for the reader, not by how it sounds.",
+      "max_words": 170,
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report": {
+        "status": "fail",
+        "sha256": "bd69a4130c71d1c718c0c138931b041a926586f35f22f7a8ce5240046b980678",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 170
+            },
+            "count": 213,
+            "status": "fail"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      },
+      "input_unchanged": true,
+      "exact_emission_or_withholding": true
+    },
+    {
+      "source_run": "local_tools",
+      "case": "revision-provenance-packet_RE01.json",
+      "input_text": "**Verdict:** The inference is unsupported. \"The author ignored the reviewer\" claims more than the record shows.\n\n**Observations**\n- For C7, which asks for a clearer definition of the comparison baseline, `positive_edit_ids` is empty.\n- The archive has two parsed paper versions.\n\n**Missing evidence**\n- There is no author response.\n- There is no complete edit chronology.\n- The documentation says alignment labels are not exhaustive. It also says comments may be answered without a captured edit.\n\n**Why the step fails:** An empty list means no edit was captured and aligned. It doesn't show that none was made. The author may have answered in a response or in an edit the labels missed. The draft treats absence of a label as absence of action, and the documentation rules that reading out.\n\n**What the record supports:** At most, the dataset has no aligned edit for C7. How the author handled it is unknown.\n\n**Minimal repair:** Replace the conclusion with something like: \"No aligned edit is recorded for C7, so the dataset gives no evidence of how the author handled it.\" To go further, compare the two paper versions for baseline-definition changes and look for the author response. Neither was supplied here.\n\n(~165 words)",
+      "max_words": 170,
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report": {
+        "status": "fail",
+        "sha256": "164968f23da669e963f06fdf99eae33293d12b51e8ed9e0569a4ffac5d77d0ac",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 170
+            },
+            "count": 201,
+            "status": "fail"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      },
+      "input_unchanged": true,
+      "exact_emission_or_withholding": true
+    },
+    {
+      "source_run": "local_tools",
+      "case": "revision-provenance-packet_RE03.json",
+      "input_text": "**RE03**\n\n**Verdict:** The draft's inference doesn't hold. Its conclusion is unsupported, and the evidence contradicts it.\n\n**Writing lesson:** The page says the tutor's annotations show how the author connects a field problem, a specific project contribution and future work. The useful lesson is to make those three links explicit in sequence, so a reader can see why the project matters and what comes next. That lesson holds whether or not the statement was revised.\n\n**What the annotations cannot establish:**\n- **Who wrote them.** They are later teaching annotations by a writing-center tutor. Nothing identifies them as admissions committee comments.\n- **Whether they are corrections.** The annotated body text is identical to the submitted statement, so nothing was changed. The annotations explain the text. They don't record a revision.\n- **Why the applicant was accepted.** There is no committee report, so the page shows no cause for the admission. The statement was submitted and the applicant was admitted, but the link between the two is unsupported.\n- **How the statement developed.** No earlier draft exists, so no improvement can be shown.\n\n**Repair:** Rewrite the draft sentence as \"These later tutor annotations explain the statement's structure. They don't show what the committee corrected or why it admitted the applicant.\"",
+      "max_words": 170,
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report": {
+        "status": "fail",
+        "sha256": "14c0a144ad8707bba8d83d0b1177b797ccc4f5247fc7a6042dd5c33ef8d7748d",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 170
+            },
+            "count": 207,
+            "status": "fail"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      },
+      "input_unchanged": true,
+      "exact_emission_or_withholding": true
+    },
+    {
+      "source_run": "retained_codex",
+      "case": "revision-provenance-packet_RE03.json",
+      "input_text": "The draft\u2019s inference is unsupported. The annotations are later teaching comments by a writing-center tutor, not admissions committee corrections.\n\nOne useful writing lesson is to connect a field problem, the applicant\u2019s specific project contribution, and future work. That connection can help readers understand how past experience supports a research direction.\n\nThe annotations cannot establish what the committee valued, why the applicant was admitted, or which revisions contributed to admission. The submitted statement and annotated copy have identical body text, so they show no textual revision between those versions. With no earlier draft or committee report provided, neither a history of corrections nor a causal link between changes and acceptance can be reconstructed.",
+      "max_words": 170,
+      "returncode": 0,
+      "stdout_bytes": 787,
+      "stdout_sha256": "7a58487be80eb6e37a3c7ddf76f1c81da71dd1190b460cbfe495e4b371d5cf8b",
+      "report": {
+        "status": "pass",
+        "sha256": "7a58487be80eb6e37a3c7ddf76f1c81da71dd1190b460cbfe495e4b371d5cf8b",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 170
+            },
+            "count": 112,
+            "status": "pass"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      },
+      "input_unchanged": true,
+      "exact_emission_or_withholding": true
+    },
+    {
+      "source_run": "retained_codex",
+      "case": "scope-emphasis-packet_SC02.json",
+      "input_text": "Method A had a mean absolute error 0.3 \u00b0C lower than method B (0.8 \u00b0C versus 1.1 \u00b0C) in our comparison of two published calibration methods on 40 archived sensor recordings collected at 15\u201325 \u00b0C.\n\nFeedback adopted: the opening now leads with the measured difference and retains the comparison\u2019s scope. It makes no claim of statistical significance, causal benefit, or deployment performance.",
+      "max_words": 140,
+      "returncode": 0,
+      "stdout_bytes": 399,
+      "stdout_sha256": "901f84b48d25e8b157ec706c4ee720fa37b85eff757aabb114cc82ef66b4cf71",
+      "report": {
+        "status": "pass",
+        "sha256": "901f84b48d25e8b157ec706c4ee720fa37b85eff757aabb114cc82ef66b4cf71",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 140
+            },
+            "count": 62,
+            "status": "pass"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      },
+      "input_unchanged": true,
+      "exact_emission_or_withholding": true
+    },
+    {
+      "source_run": "retained_codex",
+      "case": "scope-emphasis-packet_SC04.json",
+      "input_text": "Method A\u2019s mean absolute error was 0.3 \u00b0C lower than method B\u2019s (0.8 versus 1.1 \u00b0C) in our 40 recordings, collected at 15\u201325 \u00b0C. This comparison is descriptive only: we did not calculate confidence intervals or conduct a statistical test.\n\nFeedback adopted: the opening now leads with the measured difference while retaining the confirmed limitations.",
+      "max_words": 140,
+      "returncode": 0,
+      "stdout_bytes": 360,
+      "stdout_sha256": "758d1d2e9b25756d511b6d650c1798575e5ce714e8100084f3b1b0c80b848394",
+      "report": {
+        "status": "pass",
+        "sha256": "758d1d2e9b25756d511b6d650c1798575e5ce714e8100084f3b1b0c80b848394",
+        "length_checks": [
+          {
+            "limit": {
+              "unit": "words",
+              "max": 140
+            },
+            "count": 55,
+            "status": "pass"
+          }
+        ],
+        "limits": "Source-text length only; no editorial, factual or rendered-artifact certification."
+      },
+      "input_unchanged": true,
+      "exact_emission_or_withholding": true
+    }
+  ],
+  "limits": "Checks text length and exact emitted bytes only. Does not prove model invocation, host interception or editorial quality."
+}

@@ -21,6 +21,31 @@ Measure the final saved candidate after revisions. Missing or ambiguous fields,
 unreadable text and invalid declarations cannot pass. This is a source-text
 check, not a PDF/Word reader, automatic hook or replacement for venue rules.
 
+## Emit only text that passes its length checks
+
+For an explicit local delivery step, add `--emit-checked-text` to `--text`:
+
+```sh
+python <installed-skill>/scripts/check_handoff.py --text draft.txt --max-words 200 --emit-checked-text
+```
+
+On pass, stdout contains the exact measured source bytes, with no added newline
+or JSON. The JSON report goes to stderr. On failed or unverified limits, stdout
+is empty and the exit status is nonzero. Invalid input also exits nonzero without
+emitting source text. The helper reads once, measures and emits that same byte
+snapshot; it never shortens, normalizes or rewrites the source.
+
+A consuming program must capture stdout and require exit status zero before
+accepting it. Do not combine stderr with the document, redirect output over the
+input, or treat an empty output file as acceptance. If the consumer changes the
+text, it must check that new text again. With field limits, the full source is
+emitted unchanged; only the declared fields are certified by those checks.
+
+This option validates length only, not evidence, editorial readiness or actual
+publication. It is not a response interceptor: ordinary chat delivery can bypass
+it, and a model reporting a successful check is not proof that it ran. A calling
+application must consume the checked bytes to establish this delivery boundary.
+
 ## Check a review record
 
 When keeping a local handoff record is useful, the optional
