@@ -15,7 +15,7 @@ coverage do not close those failures.
 | --- | --- | --- |
 | Portable Claude and Codex installation | 0.4.56 enabled in Codex; all 427 tracked release files matched; CI 41814282869 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
-| Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | 0.4.46 private complete-letter run retained supported feedback evidence and two observed reviewers assessed it; repetition, length and author preference remain unresolved; the user-confirmed application trajectory used 0.4.34; no later desktop writing run is observed |
+| Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | 0.4.56 private diagnostic retains the supported feedback opening with two observed reviewers of the exact final text; repetition, length and author preference remain unresolved. The user-confirmed original-chat run used 0.4.34; the diagnostic is separate |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
 | Applications, proposals, CVs, recommendations | Shared profiles, native recommendation-role checks and distinct-statement responses | External submission and confidential recommendation access are not exercised |
 | Papers, essays, creative and long-form writing | Genre guidance, fiction cases, synthesis, and a four-turn 9,352-word report review with scoped repair | Six-chapter consistency observed on one English report; compaction, other long genres and human reading benefit remain unverified |
@@ -27,6 +27,19 @@ coverage do not close those failures.
 | Clean release and privacy | Signed conventional commits; synthetic public fixtures | Keep personal trajectories external; validate final release and document limits |
 
 ## Observed behavior and limits
+
+The [0.4.56 private application diagnostic](../evals/results/private-application-0456-summary.json)
+restores the supported response-to-feedback opening. Two completed reviewers
+are corroborated through desktop lifecycle records; both receive the exact
+final candidate, and the auditor receives the complete evidence guide. The
+reader explicitly identifies the applicant's judgment and a reason to keep
+reading. All four source files remain unchanged. The candidate is 567 words
+including its heading, with overlapping future-interest statements; voice,
+concision and page fit remain unresolved. An earlier 0.4.46 diagnostic already
+selected a similar opening, so this is current-runtime capability evidence,
+not an isolated improvement caused by the latest release. Private records and
+candidate prose remain outside the repository. No external verification or PDF
+export occurred, and the model's response is not a human reading study.
 
 Installed release `2b1d56a0e85bd428e2441a69f503b3116bad6447` was verified
 enabled as 0.4.56 in Codex with zero mismatches across 427 tracked release files.

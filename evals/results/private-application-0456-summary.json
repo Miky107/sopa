@@ -1,0 +1,24 @@
+{
+  "kind": "private_diagnostic_summary_no_document_content",
+  "runtime_release": "2b1d56a0e85bd428e2441a69f503b3116bad6447",
+  "runtime_version": "0.4.56",
+  "words": 567,
+  "inputs_unchanged": true,
+  "completed_reviewers": 2,
+  "exact_final_text_observed_by_both": true,
+  "auditor_evidence_guide_fully_observed": true,
+  "history_fork_requested": "none",
+  "findings": [
+    "The opening restores a supported response-to-feedback episode omitted in the older application revision. A functional explanation follows the project name before the research direction.",
+    "The first-contact reader explicitly identifies applicant-specific judgment and says why the opening earns interest. The evidence auditor identifies no material issue against the supplied sources.",
+    "Both reviewers see the exact final candidate. No later letter edit is observed; the coordinator subsequently writes the review note.",
+    "The application remains long at 567 whitespace-delimited words including its heading, with overlapping statements of future interests. This result does not settle concision, natural voice or page fit."
+  ],
+  "limits": [
+    "One private offline diagnostic copy from existing author records, not a new user-authored turn in the original chat.",
+    "The same source set already produced a similar opening in an earlier 0.4.46 diagnostic. No gain is attributed causally to 0.4.56.",
+    "The CLI omits launch events; completed lifecycle is corroborated through desktop thread records. Encrypted launch messages limit exact handoff inspection.",
+    "Private source content, candidate text and traces are intentionally not included in this repository. Summary metrics cannot independently reproduce the private review.",
+    "No external requirements, assistance policy, publication status or project availability was reverified. No PDF or submission was produced. Model reader approval is not human preference."
+  ]
+}
