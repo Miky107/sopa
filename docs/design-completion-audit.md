@@ -5,39 +5,66 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.34 installed; native package tests and source comparison | Revalidate after the next runtime release |
-| Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Incorporate child activity and returning-reader distinctions in observability |
-| Reader context and worthwhile openings | Real application review found clear but interchangeable opening | Evaluate evidence selection and positive reader interest on synthetic cases |
+| Portable Claude and Codex installation | 0.4.35 installed; 301 tracked files matched the installed bundle; release CI passed | Revalidate after the next runtime release |
+| Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
+| Reader context and worthwhile openings | Real application review found a clear but interchangeable opening; 0.4.35 adds evidence selection and positive-interest criteria | Synthetic opening and contribution observations retained; a current-version real application rerun is not yet observed |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
 | Applications, proposals, CVs, recommendations | Shared profiles and source/policy guidance | Audit routing and distinct deliverables end to end |
 | Papers, essays, creative and long-form writing | Genre guidance and historical fixtures | Confirm application-specific changes do not impose autobiographical hooks elsewhere |
-| Current requirements and source grounding | Requirements reference and source-aware workflow | Exercise unavailable, conflicting and changing requirements |
+| Current requirements and source grounding | Requirements reference, offline policy cases, and a native permission-denied web probe | Unavailable-source disclosure observed; successful live extraction remains unverified in the new probe |
 | Human reading ease and voice | Reader guidance and model diagnostics | Human benefit remains unmeasured; avoid claiming it from model scores |
 | Review dispositions and final artifacts | Hash checks, native render history, stale-check tests | Ensure evidence of correctness is not represented as persuasive readiness |
 | ChatGPT web portability | Self-contained standalone archives | Distinguish uploaded instructions from native agent/tool capabilities |
 | Research-informed design | Source reviews and prior research records | Check outstanding source-access gaps and unsupported generalizations |
 | Clean release and privacy | Signed conventional commits; synthetic public fixtures | Keep personal trajectories external; validate final release and document limits |
 
-The next evaluation uses opening-selection-packet: one application with competing
-evidence and one effective question-led proposal opening. Inspect the actual
-selection, review handoff and final text. Preserve unsuccessful runs. A better
-score or absence of objections alone does not close the opening requirement.
+## Observed behavior and limits
 
-Development observations are retained in
-[the opening-selection record](../evals/results/opening-selection-development-2026-11-03.json).
-Nine native responses completed. Codex selected a bounded contribution and
-preserved an effective proposal question; six cross-genre probes preserved
-their genre and source boundaries. Claude's author-review draft selected the
-relevant event but added unnecessary self-deprecation and described unmeasured
-impact as absence of a result. Evidence guidance now distinguishes action,
-observed result and wider effect; that late edit still needs behavioral checks.
-No delegated-reader pass occurred in that draft probe. The new child-lifecycle
-parser has synthetic regression coverage; emitted lifecycle and positive
-editorial judgment remain separate. Mechanical validation: 93 tests pass.
+The [opening-selection record](../evals/results/opening-selection-development-2026-11-03.json)
+retains nine native responses. Codex selected a bounded contribution and preserved
+an effective proposal question; six cross-genre cases preserved their genre and
+source boundaries. Claude selected the relevant event but added unnecessary
+self-deprecation and described unmeasured impact as absence of a result. This
+failure informed the distinction between action, observed result and wider effect.
 
-The subsequent [0.4.35 contribution observations](../evals/results/contribution-scope-0435.json)
-add four responses on new facts and actual Claude reviewer calls. The first
-reader assesses applicant-specific preparation and a missing question link;
-the handoff discloses post-review edits. A local CV edit remains local. These
-support the design changes without establishing uniformly persuasive results.
-Observation failures now preserve provider evidence, with 94 unit tests passing.
+The [contribution observations](../evals/results/contribution-scope-0435.json)
+retain four subsequent responses and actual Claude reviewer calls. A first reader
+assessed applicant-specific preparation and a missing question link. The final
+response disclosed post-review edits. The local CV edit stayed local. These are
+bounded observations, not evidence of uniformly persuasive writing.
+
+The [profile-boundary observations](../evals/results/profile-boundaries-development.json)
+retain five development-runtime responses: anonymous proposal versus named CV,
+close-third fiction, advisory versus mandatory program guidance, and official
+reviewer restrictions versus permitted author feedback. Inspect the prompts and
+responses for their exact scope. These cases neither render artifacts nor verify
+live institutional policy. Recommendation materials still need a dedicated
+end-to-end behavior check.
+
+The [requirements probe](../evals/results/requirements-unavailable-development.json)
+invoked the native skill and attempted three fetches and three searches. All six
+were denied permission; the response left requirements and cycle status unverified.
+Provider completion did not mean successful research. An earlier attempt crashed
+while parsing a string-valued error message; its original reply was lost. The
+adapter now preserves that event and the raw stream, with regression coverage.
+Do not reconstruct or count the lost attempt as a completed source review.
+
+Mechanical validation after the adapter changes: 97 tests pass and package
+structure validation passes. The two guidance edits and new observations are
+not yet a newly installed runtime release. Research, packaging and historical
+artifact checks retain the limits recorded in their respective source records.
+
+## Closure criteria
+
+Close a requirement with evidence at its own scope: installation with the actual
+installed bundle; delegation with observed calls and results; editorial quality
+with the actual draft, reader finding and disposition; export with the final
+artifact. Source exposure alone does not establish compliance or quality.
+
+A clear opening and a reviewer reporting no errors do not establish persuasive
+strength. Preserve unsuccessful observations and inspect whether the opening
+foregrounds supported applicant-specific judgment. Do not require an anecdote or
+force an application rubric onto other genres. Human reading benefit and actual
+admission outcomes remain unmeasured; neither model scores nor repeated reviews
+can establish them. The goal is still in progress while the concrete verification
+gaps in the table remain open.
