@@ -961,6 +961,29 @@ observed lifecycle evidence; it is not a writing-quality intervention. The
 retains the separate desktop evidence alongside CLI records. Installed runtime
 remains 0.4.57.
 
+## Auditor output contract and model sensitivity
+
+Six [named-file audits](../evals/results/auditor-output-contract-0457-assessment.json)
+compare the current Sonnet instructions, a shorter output contract, and current
+instructions with Opus. Every observed auditor receives the complete critique,
+quoted statement, source record and evidence guide. All source hashes remain
+unchanged. The altered contract still produces supported-claim lists and false
+objections; its SN04 coordinator adds an unsupported nonexistence claim. The
+variant was reverted. The [full archive](../evals/results/auditor-output-contract-0457.json.gz)
+preserves its instructions and all six native traces.
+
+The two Opus observations correctly recognize the literal excerpt, accept the
+compatible record limitations and identify the actual nonexistence overclaim.
+Their secondary wording judgments should not be treated as evidence that the
+valid limits need factual repair. All six final responses exceed 150 words:
+157/177 for current Sonnet, 184/182 for the variant and 171/172 for current Opus.
+
+Changing both coordinator and inherited reviewer model is not an isolated test
+of reviewer capability. Two cases establish neither a model ranking nor a default
+selection policy. This result argues against treating every failed judgment as
+a missing instruction to patch. No model, installation or runtime change follows;
+semantic calibration and capped delivery remain open.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

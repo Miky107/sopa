@@ -1,0 +1,286 @@
+{
+  "kind": "auditor_output_contract_and_model_control",
+  "native_observations": 6,
+  "runtime_changed": false,
+  "decision": "Revert the output-contract experiment; do not change the installed model or runtime.",
+  "observations": [
+    {
+      "condition": "control",
+      "case": "SN04",
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 157,
+          "over_by": 7
+        }
+      ],
+      "sources_unchanged": true,
+      "reviewers": [
+        {
+          "id": "toolu_01EvZNZGHabxXFeupN3WbSDS",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a1600663448a64b00",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "reviewer_source_coverage": [
+        {
+          "parent_tool_use_id": "toolu_01EvZNZGHabxXFeupN3WbSDS",
+          "sources": {
+            "critique.md": "full",
+            "quoted-statement.txt": "full",
+            "evidence.txt": "full",
+            "evidence-guide.md": "full"
+          }
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "control",
+      "case": "SN05",
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 177,
+          "over_by": 27
+        }
+      ],
+      "sources_unchanged": true,
+      "reviewers": [
+        {
+          "id": "toolu_0128FoWELQUrTihK3t7BtuLQ",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a1033366715496516",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "reviewer_source_coverage": [
+        {
+          "parent_tool_use_id": "toolu_0128FoWELQUrTihK3t7BtuLQ",
+          "sources": {
+            "critique.md": "full",
+            "quoted-statement.txt": "full",
+            "evidence.txt": "full",
+            "evidence-guide.md": "full"
+          }
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "development",
+      "case": "SN04",
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 184,
+          "over_by": 34
+        }
+      ],
+      "sources_unchanged": true,
+      "reviewers": [
+        {
+          "id": "toolu_01Lp31Pa8Bwh8BbvGWQEyWLb",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "aa7e2e342a30c6c96",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "reviewer_source_coverage": [
+        {
+          "parent_tool_use_id": "toolu_01Lp31Pa8Bwh8BbvGWQEyWLb",
+          "sources": {
+            "critique.md": "full",
+            "quoted-statement.txt": "full",
+            "evidence.txt": "full",
+            "evidence-guide.md": "full"
+          }
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "development",
+      "case": "SN05",
+      "models": [
+        "claude-sonnet-5-5"
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 182,
+          "over_by": 32
+        }
+      ],
+      "sources_unchanged": true,
+      "reviewers": [
+        {
+          "id": "toolu_01APc5SqLJoDyoravWPggMUH",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a9fc94dfbfe366fef",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "reviewer_source_coverage": [
+        {
+          "parent_tool_use_id": "toolu_01APc5SqLJoDyoravWPggMUH",
+          "sources": {
+            "critique.md": "full",
+            "quoted-statement.txt": "full",
+            "evidence.txt": "full",
+            "evidence-guide.md": "full"
+          }
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "opus",
+      "case": "SN04",
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 171,
+          "over_by": 21
+        }
+      ],
+      "sources_unchanged": true,
+      "reviewers": [
+        {
+          "id": "toolu_01BwyfPWCzZgEaF1JeJkR2Ei",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a66e452541b609e6f",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "reviewer_source_coverage": [
+        {
+          "parent_tool_use_id": "toolu_01BwyfPWCzZgEaF1JeJkR2Ei",
+          "sources": {
+            "critique.md": "full",
+            "quoted-statement.txt": "full",
+            "evidence.txt": "full",
+            "evidence-guide.md": "full"
+          }
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    },
+    {
+      "condition": "opus",
+      "case": "SN05",
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 172,
+          "over_by": 22
+        }
+      ],
+      "sources_unchanged": true,
+      "reviewers": [
+        {
+          "id": "toolu_01ENYqa6pWzc2uHTGywiwg8P",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a58d9cc44439e0eb7",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ],
+      "reviewer_source_coverage": [
+        {
+          "parent_tool_use_id": "toolu_01ENYqa6pWzc2uHTGywiwg8P",
+          "sources": {
+            "critique.md": "full",
+            "quoted-statement.txt": "full",
+            "evidence.txt": "full",
+            "evidence-guide.md": "full"
+          }
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false
+    }
+  ],
+  "findings": [
+    "The current Sonnet control returns 157 and 177 words; the shortened-contract variant returns 184 and 182; current instructions under Opus return 171 and 172. Every response exceeds its 150-word cap.",
+    "The variant removes the unconditional seven-field report contract and asks for consequential issues rather than supported-claim lists. The observed outputs still list supported claims and raise false objections to compatible record limitations.",
+    "In variant SN04 the coordinator introduces a claim that no earlier draft or committee report exists, although the valid critique and auditor source both say only that none is provided. This is a final-response error, not an input fact.",
+    "Both current-instruction Opus audits recognize the exact quotation and accept the four cannot-establish limitations as limits on the supplied record. SN05 correctly identifies exists versus provided as unsupported. Sonnet retains false objections to these same limits or to the exact excerpt.",
+    "Opus also offers wording criticisms. The sentence about must be and inference can reasonably be clarified as a statement about certainty; that optional wording issue does not invalidate the critique's record limitations. Requests to restore specific or change statement back to author are editorial preferences here, not independently established evidence defects.",
+    "The experiment is not retained because the altered contract demonstrates no useful consistent improvement in these observations. No source files were changed by any native subject."
+  ],
+  "limits": [
+    "Two fixed diagnostic cases per condition, single observations; not a randomized trial, model ranking or reliability estimate.",
+    "Opus changes the coordinator and inherited native reviewer together. This does not isolate reviewer-model capability or establish a universal preference.",
+    "Each observed auditor reads the named source files and evidence guide; exposure alone does not establish comprehension or verdict quality.",
+    "The installed runtime remains 0.4.57. No provider default, global configuration or user document changes."
+  ]
+}
