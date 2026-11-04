@@ -51,6 +51,17 @@ class PromptTests(unittest.TestCase):
         sopa, baseline = (evals_cases.subject_prompt(case, c) for c in evals_records.CONDITIONS)
         self.assertEqual(sopa, "/sopa:sopa\n" + baseline)
 
+    def test_guidance_access_keeps_evidence_and_delegation_boundaries(self):
+        case = item("Review this paragraph.", draft="Some text.")
+        for delegated in (False, True):
+            sopa, baseline = (evals_cases.subject_prompt(case, condition, delegated)
+                              for condition in evals_records.CONDITIONS)
+            self.assertEqual(sopa, "/sopa:sopa-review\n" + baseline)
+            self.assertIn(evals_cases.GUIDANCE_ACCESS, baseline)
+            self.assertIn("do not seek additional evidence", baseline)
+            self.assertIn("write files", baseline)
+            self.assertEqual("Native subagents are permitted" in baseline, delegated)
+
     def test_entry_skill_routing(self):
         for request, extra, expected in (
                 ("Review the argument.", {}, "sopa-review"),

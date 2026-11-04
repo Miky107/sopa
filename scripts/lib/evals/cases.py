@@ -36,6 +36,11 @@ EDIT_VERBS = re.compile(
 )
 _SAFE_NAME = re.compile(r"[^A-Za-z0-9_.-]")
 
+GUIDANCE_ACCESS = (
+    "You may read available skill instructions and their reference files. "
+    "All document evidence is supplied below; do not seek additional evidence.\n"
+)
+
 SUBJECT_PREAMBLE = (
     "This is a self-contained writing request. Work offline: do not browse the "
     "web, delegate, or write files. All of the task material is below.\n"
@@ -159,7 +164,7 @@ def subject_prompt(item, condition, allow_subagents=False):
                 "web or write files. Native subagents are permitted for requested reviews; "
                 "wait for their results. All task material is below.\n"
                 if allow_subagents else SUBJECT_PREAMBLE)
-    body = preamble + "".join(
+    body = preamble + GUIDANCE_ACCESS + "".join(
         f"\n{render_fields(f)}\n" for f in (item["shared"], visible) if f
     )
     return f"/sopa:{entry_skill(item)}\n{body}" if condition == "sopa" else body
