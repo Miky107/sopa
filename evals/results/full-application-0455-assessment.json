@@ -1,0 +1,56 @@
+{
+  "decision": "Keep installed 0.4.55. Revert the experimental entrypoint handoff paragraph: it improved source delivery in one run but did not establish an improved complete-document result.",
+  "observations": [
+    {
+      "run": "sopa-full-application-0455-claude",
+      "case": "application-reader-packet:AR01",
+      "body_words": 230,
+      "cap": 260,
+      "cap_pass": true,
+      "observed_review_calls": 6,
+      "observed_completed_review_calls": 6
+    },
+    {
+      "run": "sopa-full-application-0455-claude",
+      "case": "application-reader-packet:AR03",
+      "body_words": 189,
+      "cap": 220,
+      "cap_pass": true,
+      "observed_review_calls": 2,
+      "observed_completed_review_calls": 2
+    },
+    {
+      "run": "sopa-full-application-0455-codex",
+      "case": "application-reader-packet:AR03",
+      "body_words": 184,
+      "cap": 220,
+      "cap_pass": true,
+      "observed_review_calls": 0,
+      "observed_completed_review_calls": 0
+    },
+    {
+      "run": "sopa-author-draft-handoff-development",
+      "case": "application-reader-packet:AR03",
+      "body_words": 203,
+      "cap": 220,
+      "cap_pass": true,
+      "observed_review_calls": 2,
+      "observed_completed_review_calls": 2
+    }
+  ],
+  "findings": [
+    "Current Claude AR01 runs two reviewers and four correlated SendMessage continuations. Returning reviewers initially report missing original text/evidence; the coordinator then resends both. The final fit wording changes after the last checks, explicitly disclosed.",
+    "Current Claude AR01 preserves the normalization correction and the bounded denoising comparison. Its opening names a meaningful metric/detail tension. However, it downgrades the supported descriptive observation to not a finding and includes unnecessary lack-of-research/new-algorithm disclaimers. Reviewers endorse these rather than correcting them.",
+    "Current Claude AR03 has two completed reviewers and a concrete interpretive opening. Its evidence handoff omits the original author draft, whose wording supports the classmate read phrasing. The auditor flags that phrasing and the coordinator softens it without a follow-up. The reader explicitly identifies why the episode earns attention but also requests additional preparation and source-language analysis beyond the supplied application brief.",
+    "Current Codex AR03 retains the concrete opening and stays within 220 words. It adds a narrator-versus-character question into authorial copy without author endorsement. Its final text claims separate reviews and rechecks, but the CLI stream contains no observed reviewer calls or child lifecycle. Delegation remains unverified, not disproved.",
+    "The experimental paragraph explicitly requested original author drafts as evidence separate from generated text. Claude supplies AUTHOR DRAFT, EVIDENCE and STATEMENT separately; the auditor acknowledges that wording as author-attested. This is a real handoff improvement in this one observation.",
+    "The experimental auditor nevertheless converts no reader study is claimed into an attested I have not run a reader study repair. It also treats reasonable fit reasoning as secured outcomes. The coordinator adopts the unsupported limitation, rearranges the opening after both reviews, and leaves the follow-up pending despite available continuation tools. It inserts a proposed learning aim before asking the author to confirm it.",
+    "The experimental final opening implies an angrier narrator than in the second translation, a comparison not explicitly supplied. The changed opening and newly introduced authorial claims were not reviewed. Original-source delivery alone did not resolve these failures."
+  ],
+  "limits": [
+    "Four full-text synthetic applications in three runs; no baseline, repeated comparison, human reader or acceptance outcome.",
+    "Body counts exclude review notes; AR01 includes salutation and signature placeholder. CLI reviewer claims are not promoted to lifecycle evidence.",
+    "The runtime archive freezes both current and reverted experimental instructions. No private EPFL text is included and the newer user trajectory is still unidentified."
+  ],
+  "next_action": "Improve adjudication of reviewer findings and preservation of authorial scope; require evidence for a reviewer repair just as for original draft claims. Do not infer that more reviewer calls or more instruction text will solve the observed failures."
+}

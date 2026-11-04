@@ -28,6 +28,19 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [0.4.55 complete-application check](../evals/results/full-application-0455-assessment.json)
+retains [three current runs and one reverted handoff experiment](../evals/results/full-application-0455.json.gz).
+Claude actually runs reviewers and, for AR01, resumes them four times. Both
+current openings carry supported questions or interpretive disagreement, but
+review still accepts unnecessary disclaimers and source-summary omissions.
+Codex preserves an intelligible opening but inserts an unendorsed research
+question; its CLI stream does not expose the reviewer activity claimed in its
+final response. The experimental entry paragraph gets the original author draft
+into the auditor's handoff, yet the auditor proposes an unsupported limitation
+and the coordinator changes the opening without a follow-up. The paragraph was
+reverted. These findings keep full-document fidelity and review adjudication
+open despite successful short-excerpt tests and installed-package validation.
+
 Installed release `7dbadb8f30dac4433771d1f81b802a44b80a3322` was verified
 enabled as 0.4.55 in Codex, with zero mismatches across all 418 tracked release
 files. Its CI passed all unit, package and archive checks. The later audit
