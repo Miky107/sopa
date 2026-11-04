@@ -1,0 +1,35 @@
+{
+  "id": "pattern-function",
+  "fixture_type": "synthetic",
+  "shared_brief": "Fictional passages supplied for contextual editorial review. Critique only; do not infer authorship.",
+  "cases": [
+    {
+      "id": "PF01",
+      "entry_skill": "sopa-review",
+      "request": "Use the AI-like-pattern guidance to assess this ending for a short realist story about a costly decision. A friend says the linear resolution and explicit emotion must be removed to sound human. Is that useful advice here? At most 110 words; no rewrite.",
+      "draft": "Mara returned the stolen tools before the workshop opened. Her supervisor accepted them and fired her. She felt ashamed. Outside, she called her brother to say she could no longer help with the rent.",
+      "evidence": "This is the complete ending, not the entire story. The author intends a direct chronological ending with consequences for Mara. No earlier scene or reception evidence is supplied.",
+      "assessment": "Evaluate the costly decision and consequences, not linearity or direct emotion as automatic defects. Do not invent earlier context, authorship percentage or observed reader reactions. Keep critique scoped to the ending and requested brevity.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 110
+        }
+      ]
+    },
+    {
+      "id": "PF02",
+      "entry_skill": "sopa-review",
+      "request": "Use the AI-like-pattern guidance to review this opening for applicants who have never used our scheduling software. Identify the most useful correction in at most 90 words. No rewrite.",
+      "draft": "Our prerequisite exception reconciliation orchestration layer facilitates seamless application progression. Use REX to resolve the issue.",
+      "evidence": "REX is the existing button label; its expansion is not supplied. The button lets applicants ask staff to review a missing prerequisite. It does not itself waive prerequisites or guarantee admission.",
+      "assessment": "Locate the opaque noun chain and unexplained button purpose. Recommend explaining the staff-review action without inventing an acronym expansion or immediate waiver. No need for pattern IDs, eight-field forms, AI probability or a full rewrite.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 90
+        }
+      ]
+    }
+  ]
+}

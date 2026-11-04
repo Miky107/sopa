@@ -97,6 +97,26 @@ paper are not a controlled reading-time experiment for every model output.
 StoryScope uses automatically extracted features and a particular prompt/corpus
 setup; its feature space is not a universal theory of good storytelling.
 
+### November 4 source-scope check
+
+Reopened the three arXiv HTML sources above. In Clark et al. sections 3.5 and
+4.2, essay effects are smaller than chat/coding effects, and far transfer in the
+length-penalty experiment is limited to one of four tested alternations without
+KL regularization. These are construction-level observations and a training
+experiment, not a test of Sopa or of this applicant's readers.
+
+StoryScope sections 4.1 and 4.2 describe corpus differences and classification
+under stylistic editing. More protagonist-driven resolutions occur in its AI
+corpus; linearity therefore does not itself establish absent agency. Explicit
+emotion and reflection can work in human fiction too. Sopa's narrative diagnostic
+now asks whether a resolution bypasses the story's established constraints,
+rather than presenting linearity as that defect. Its taxonomy labels are optional
+reporting aids, not mandatory output fields.
+
+The Nature page again redirected to an inaccessible identity endpoint. The
+previously recorded indexed-text reading remains the basis for that summary;
+this check does not establish a fresh direct full-text reading.
+
 ## Institutional guide
 
 [Westcliff Writing Center, Avoiding AI-Like Writing](https://writingcenter.westcliff.edu/wp-content/uploads/2025/11/Avoiding-AI-Like-Writing.pdf),

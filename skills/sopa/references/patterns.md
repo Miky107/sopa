@@ -28,7 +28,10 @@ evasion: none is evidence, and each misleads the author or damages the text.
 
 Research supports a feature family in its studied setting; it neither validates
 every row nor transfers automatically across models, languages, genres, or
-authors. Read only relevant rows.
+authors. Corpus frequency is not a quality judgment: linear plots, explicit
+reflection and direct emotion labels can serve a story. Processing proxies do
+not measure this reader's effort, and effects in chat or code need not hold in
+essays. Read only relevant rows.
 
 ## Meaning and reasoning
 
@@ -70,7 +73,7 @@ authors. Read only relevant rows.
 | ID | Inspect | Repair | Keep when | Basis |
 | --- | --- | --- | --- | --- |
 | P21 | Themes or emotions are explained after a scene conveys them | Let a consequential action carry the implication | Explicit reflection suits this voice and task | R4, C |
-| P22 | Tidy linear plotting and effortless resolution erase agency | Revisit motives, constraints, consequences, and the creative brief | Linearity and closure are intentional genre choices | R4; procedure D |
+| P22 | A resolution bypasses established motives, constraints, or consequences | Revisit motives, constraints, consequences, and the creative brief | Linearity and closure are intentional genre choices | R4; procedure D |
 | P23 | Sensory details, similes, or emotional signals recur without function | Keep details that locate, distinguish, or change the scene | The repetition is artistically purposeful | R4, C |
 | P24 | Surface polish hides continuity gaps, generic setting, or inconsequential choices | Check what characters know and do, and what changes | Abstraction or disorientation is deliberate and coherent | C; D |
 
@@ -93,10 +96,12 @@ dependencies and repairs.
 
 ## Apply the taxonomy
 
-For each finding, record the ID, passage, pattern, effect, evidence label,
-confidence, minimal repair, and any reason to keep it. Rate the reader problem,
-not the construction: contrasts, short paragraphs, and impeccable grammar can all
-be sound.
+Explain a consequential finding through its passage, reader effect and useful
+repair, including a reason to preserve the wording when relevant. IDs and evidence
+labels organize this reference; include them in the response only when an audit
+or the user needs them. Do not turn each row into a required finding or impose
+a multi-field report on a short critique. Rate the reader problem, not the
+construction: contrasts, short paragraphs and impeccable grammar can all be sound.
 
 In personal applications, "I" can make contribution and ownership clear; keep it
 rather than imposing an impersonal academic register. A [small study](https://xchanges.org/rhetorical-style-analysis-of-the-statement-of-purpose-16-1/)

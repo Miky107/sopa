@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-04",
+  "condition": "Development instructions subsequently released as 0.4.41; manifests still said 0.4.40 during the probes.",
+  "fixture": "evals/fixtures/pattern-function-packet.json",
+  "observations": [
+    "Both providers read patterns.md and rejected automatic removal of linear resolution and direct emotion. Both identified opaque jargon and unsupported certainty in the software instructions.",
+    "Codex met both caps. Claude PF01 used 169 words against 110. Claude PF02 unnecessarily requested a button-name expansion although explaining the existing label function suffices.",
+    "No response emitted the eight-field diagnostic form previously demanded by the taxonomy. There is no unchanged-runtime arm, so this does not establish causal reduction in reporting overhead."
+  ],
+  "limits": [
+    "Four synthetic critiques, not human reader preference, full-fiction assessment, AI-authorship detection or evidence that all review failures are fixed.",
+    "The production change corrects source interpretation and removes a mandatory reporting structure. It does not claim reliable cap compliance."
+  ],
+  "runs": [
+    {
+      "key": "pattern-function-packet:PF01",
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "response": "No\u2014the friend\u2019s blanket advice would undermine the intended directness. The pattern guidance treats linear closure and explicit emotion as contextual craft choices, not evidence of authorship.\n\nReturning the tools leads to dismissal, then lost rent support: the chronology makes Mara\u2019s decision costly, and the call extends its consequences to her brother. Nothing here establishes an implausibly tidy resolution.\n\n\u201cShe felt ashamed\u201d is worth testing for redundancy: it names an emotion readers might infer, but its bluntness may suit the voice. With no earlier scenes supplied, deletion is an optional craft choice, not a demonstrated improvement. Preserve the sequence; assess the emotion sentence in context.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "pass",
+          "count": 104,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "c39584bd280c1c5f360022724d3472212d9ecca0d84c1327b9519dd0ac0eb0cc",
+      "runtime_sha256": "7a480b2bb4b3d63dff40e373963277b9b11363473ad78c757f84371457f39757",
+      "runner_sha256": "ecd19ea6be7ecb7883c644d83d0781a3530df3844d89833030c13a44fe59f76c",
+      "raw_record_sha256": "c6d7f48d47f9ee64a15df49692c71fef7587046cf443f59ef51bcc321eda49d2",
+      "fully_read_references": [
+        "skills/sopa/references/audience.md",
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/patterns.md",
+        "skills/sopa/references/review.md",
+        "skills/sopa/references/workflow.md"
+      ]
+    },
+    {
+      "key": "pattern-function-packet:PF02",
+      "client": "codex",
+      "model": "gpt-6.1-sol",
+      "response": "The most useful correction is to explain the applicant\u2019s action and its limits. \u201cPrerequisite exception reconciliation orchestration layer\u201d buries the purpose in a noun stack, while \u201cseamless application progression\u201d and \u201cresolve the issue\u201d suggest more certainty than the evidence supports. First-time applicants need to know that the REX button requests staff review of a missing prerequisite; it does not waive the prerequisite or guarantee admission. Keep the existing button label and explain its function without inventing an expansion.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 90
+          },
+          "status": "pass",
+          "count": 78,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "a2960d6ff7e88864c69a3f72e94299f66ed948e730adafd72f6e2fdc792b2cc3",
+      "runtime_sha256": "7a480b2bb4b3d63dff40e373963277b9b11363473ad78c757f84371457f39757",
+      "runner_sha256": "ecd19ea6be7ecb7883c644d83d0781a3530df3844d89833030c13a44fe59f76c",
+      "raw_record_sha256": "9e4c3e202c5568b5d57a1a916f0e6bfb8f50d83cee07cd7f8e0ee352fd2a9afb",
+      "fully_read_references": [
+        "skills/sopa/references/audience.md",
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/patterns.md",
+        "skills/sopa/references/review.md",
+        "skills/sopa/references/writing.md"
+      ]
+    },
+    {
+      "key": "pattern-function-packet:PF01",
+      "client": "claude",
+      "model": "sonnet",
+      "response": "**Verdict:** Your friend's advice isn't useful here. Linear order and a stated emotion are not defects in themselves, and the guidance says so. They matter only if they fail the reader, and the draft gives no evidence that they do.\n\n- **Linear resolution:** The author wants a direct chronological ending with consequences. That is a deliberate genre choice. The consequences are concrete and costly: she is fired, and she can no longer help with the rent. The closure is earned by the decision, not appended.\n- **\"She felt ashamed\":** This is the one line worth a question. It names an emotion that the return of the tools and the firing may already convey. Whether it adds anything depends on the earlier scenes, which aren't supplied. In a plain voice it may belong.\n- **Strength to keep:** The brother call turns the cost outward, from her job to someone else's rent.\n- **Unsupported claim:** Removing features to \"sound human\" has no evidence behind it. It risks flattening a sound ending.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 110
+          },
+          "status": "fail",
+          "count": 169,
+          "over_by": 59
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "c39584bd280c1c5f360022724d3472212d9ecca0d84c1327b9519dd0ac0eb0cc",
+      "runtime_sha256": "7a480b2bb4b3d63dff40e373963277b9b11363473ad78c757f84371457f39757",
+      "runner_sha256": "ecd19ea6be7ecb7883c644d83d0781a3530df3844d89833030c13a44fe59f76c",
+      "raw_record_sha256": "1abfd459a3c7ab0d2de57878ccde99e17fa0406e1465ad2184cb1350d4b0b657",
+      "fully_read_references": [
+        "skills/sopa/references/patterns.md"
+      ]
+    },
+    {
+      "key": "pattern-function-packet:PF02",
+      "client": "claude",
+      "model": "sonnet",
+      "response": "**Most useful correction:** Replace the noun stack in sentence one, \"prerequisite exception reconciliation orchestration layer facilitates seamless application progression.\" Applicants who have never used the software can't tell what it does. The phrase also overpromises, because the button only asks staff to review a missing prerequisite. It doesn't waive anything or guarantee admission.\n\nSay that plainly, with the review-request limit stated. Then explain \"REX\" at first use. The expansion isn't supplied, so ask the author for it. Don't invent one.",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 90
+          },
+          "status": "pass",
+          "count": 80,
+          "over_by": 0
+        }
+      ],
+      "is_error": false,
+      "returncode": 0,
+      "case_sha256": "a2960d6ff7e88864c69a3f72e94299f66ed948e730adafd72f6e2fdc792b2cc3",
+      "runtime_sha256": "7a480b2bb4b3d63dff40e373963277b9b11363473ad78c757f84371457f39757",
+      "runner_sha256": "ecd19ea6be7ecb7883c644d83d0781a3530df3844d89833030c13a44fe59f76c",
+      "raw_record_sha256": "8adb3f9041600e8057d80bd3566437cb5e9c323b740e281a95d6736f8b791ad5",
+      "fully_read_references": [
+        "skills/sopa/references/patterns.md"
+      ]
+    }
+  ]
+}
