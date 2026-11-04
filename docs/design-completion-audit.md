@@ -28,6 +28,13 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [Unicode handoff checks](../evals/results/unicode-handoff-development.json)
+extend the optional helper to explicit UTF-8 byte and UTF-16 unit limits. The
+same draft can pass its word cap and fail its other cap; both failures and an
+exact-boundary success are verified through the CLI. Source line endings and
+normalization remain unchanged. These are source-counting checks, not automatic
+portal or model-compliance guarantees.
+
 The [0.4.44 Claude marketplace probe](../evals/results/claude-marketplace-0444.json.gz)
 verifies current local-source installation, component discovery and native
 activation without direct plugin loading. Restricted-mode and denied-reference

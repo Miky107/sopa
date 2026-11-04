@@ -11,6 +11,12 @@ from pathlib import Path
 
 CHECKS = ("purpose", "audience", "evidence", "meaning", "requirements")
 REVIEWER_CHECKS = ("audience", "evidence")
+COUNTERS = {
+    "words": lambda text: len(text.split()),
+    "characters": len,
+    "utf8_bytes": lambda text: len(text.encode("utf-8")),
+    "utf16_units": lambda text: len(text.encode("utf-16-le")) // 2,
+}
 
 
 def measure_limits(limits, text):
@@ -22,7 +28,8 @@ def measure_limits(limits, text):
         if not isinstance(limit, dict) or type(limit.get("max")) is not int or limit["max"] < 0:
             raise ValueError("Each length limit needs a nonnegative integer max")
         unit, scope = limit.get("unit"), limit.get("scope", "whole")
-        if unit not in ("words", "characters") or scope not in ("whole", "between", "after"):
+        if (not isinstance(unit, str) or unit not in COUNTERS
+                or scope not in ("whole", "between", "after")):
             raise ValueError("Unsupported length unit or scope")
         selected = text
         if scope != "whole":
@@ -40,7 +47,7 @@ def measure_limits(limits, text):
                 selected = None
             else:
                 selected = text[content_at:end_at]
-        count = None if selected is None else len(selected.split()) if unit == "words" else len(selected)
+        count = None if selected is None else COUNTERS[unit](selected)
         readings.append({"limit": limit, "count": count,
                          "status": "unverified" if count is None else
                          "pass" if count <= limit["max"] else "fail"})

@@ -112,7 +112,14 @@ boundaries stay unverified and keep the handoff pending. Adjacent delimiters
 select an empty field; characters between delimiters include whitespace.
 Whole-source counts include headings; field delimiters themselves are excluded.
 Words are whitespace-separated tokens; `unit: "characters"` counts Unicode
-code points including whitespace. Use the venue's counting rules when different;
+code points including whitespace. `unit: "utf8_bytes"` counts encoded UTF-8
+bytes, and `unit: "utf16_units"` counts UTF-16 code units without adding a byte
+order mark. Select a unit from the actual requirement, not from the label
+"characters" alone. A supplementary-plane symbol occupies one code point,
+two UTF-16 units and four UTF-8 bytes. Counts preserve source line endings,
+combining marks and whitespace; they do not normalize text. Declare simultaneous
+limits separately, since passing a word cap cannot offset a failed byte cap.
+Use the venue's counting rules when different;
 these conventions cannot certify an unknown portal counter. This reads source
 text only, not Word/PDF internals or rendered pages. Do not add checker markup to
 the clean document merely to create delimiters. Every count uses the current

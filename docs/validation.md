@@ -1662,3 +1662,23 @@ delivery. All temporary plugins and marketplaces were removed; preexisting
 plugin entries match before and after. Unrelated inventories are omitted from
 the public archive. No global Claude Sopa installation or remote-source install
 is claimed; Codex remains installed at 0.4.44.
+
+## 0.4.45 explicit Unicode limit units (4 November 2026)
+
+The handoff helper now accepts `utf8_bytes` and `utf16_units` alongside words
+and Unicode-code-point characters. Unit selection is explicit: a generic byte
+label remains invalid, and an unknown portal convention is not inferred. Counts
+preserve line endings, combining marks and whitespace in the selected source.
+Each simultaneously declared limit must pass independently.
+
+The [three real CLI checks](../evals/results/unicode-handoff-development.json)
+reuse the existing compound-limit fixtures. CL01 passes 31/60 words but fails
+213/212 UTF-16 units; CL02 passes 17/40 words but fails 114/113 UTF-8 bytes;
+CL03 passes both 17/40 words and the exact 113-byte boundary. End-to-end file
+tests also distinguish four code points, five UTF-16 units and eight UTF-8 bytes
+for an accented letter, a supplementary-plane symbol and CRLF. Combining-mark
+tests verify no normalization. The suite contains 115 passing tests.
+
+Synthetic passed-review declarations isolate mechanical counting. No actual
+portal, Word/PDF content, page inventory or author-review quality is certified,
+and the change does not force a model to invoke the optional helper.

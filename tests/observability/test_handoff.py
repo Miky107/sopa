@@ -62,9 +62,43 @@ class HelperTests(TempDirTestCase):
     def test_malformed_length_declarations_cannot_pass(self):
         for limits in ({}, [{"max": True, "unit": "words"}], [{"max": -1, "unit": "words"}],
                        [{"max": 3, "unit": "tokens"}],
+                       [{"max": 3, "unit": []}],
                        [{"max": 3, "unit": "words", "scope": "after", "start": ""}]):
             with self.subTest(limits=limits), self.assertRaises(ValueError):
                 handoff.measure_limits(limits, "text")
+
+    def test_file_handoff_distinguishes_unicode_units_and_preserves_crlf(self):
+        record = self.record()
+        source = self.tmp / "draft.md"
+        source.write_bytes("<body>é𝑥\r\n</body>".encode("utf-8"))
+        digest = hashlib.sha256(source.read_bytes()).hexdigest()
+        record["draft"]["sha256"] = digest
+        for check in record["checks"].values():
+            check["sha256"] = digest
+        record["length_limits"] = [
+            {"unit": unit, "max": maximum, "scope": "between",
+             "start": "<body>", "end": "</body>"}
+            for unit, maximum in [("words", 1), ("characters", 4),
+                                  ("utf16_units", 4), ("utf8_bytes", 7)]]
+        record_path = self.tmp / "handoff.json"
+        record_path.write_text(json.dumps(record))
+        report = handoff.inspect_record(record_path)
+        self.assertEqual(report["status"], "pending")
+        self.assertEqual([r["count"] for r in report["length_checks"]], [1, 4, 5, 8])
+        self.assertEqual([r["status"] for r in report["length_checks"]],
+                         ["pass", "pass", "fail", "fail"])
+        record["length_limits"][2]["max"] = 5
+        record["length_limits"][3]["max"] = 8
+        record_path.write_text(json.dumps(record))
+        self.assertEqual(handoff.inspect_record(record_path)["status"], "ready_for_author_review")
+
+    def test_unicode_counting_does_not_normalize_combining_marks_or_guess_bytes(self):
+        limits = [{"unit": unit, "max": 10}
+                  for unit in ("characters", "utf16_units", "utf8_bytes")]
+        self.assertEqual([r["count"] for r in handoff.measure_limits(limits, "é")], [1, 1, 2])
+        self.assertEqual([r["count"] for r in handoff.measure_limits(limits, "e\u0301")], [2, 2, 3])
+        with self.assertRaises(ValueError):
+            handoff.measure_limits([{"unit": "bytes", "max": 10}], "é")
 
     def test_ambiguous_or_overlapping_field_boundaries_keep_handoff_pending(self):
         record = self.record()

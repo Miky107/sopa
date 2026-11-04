@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-04",
+  "fixture": "evals/fixtures/compound-limits-packet.json",
+  "controller": "import hashlib,json,subprocess,sys\nfrom pathlib import Path\nrepo=Path.cwd();root=Path('/tmp/sopa-unicode-handoff-0445-final');root.mkdir(exist_ok=False)\nf=json.loads((repo/'evals/fixtures/compound-limits-packet.json').read_text());results=[]\nfor case in f['cases'][:3]:\n folder=root/case['id'];folder.mkdir();source=folder/'draft.txt';source.write_bytes(case['text'].encode('utf-8'));digest=hashlib.sha256(source.read_bytes()).hexdigest();rules=case['rules'];limits=[{'unit':'words','max':rules['word_limit']}]\n if 'byte_limit' in rules:limits.append({'unit':'utf8_bytes','max':rules['byte_limit']})\n else:limits.append({'unit':'utf16_units','max':rules['character_limit']})\n record={'draft':{'path':'draft.txt','sha256':digest},'checks':{n:{'status':'passed','sha256':digest,**({'mode':'self'} if n in ['audience','evidence'] else {})} for n in ['purpose','audience','evidence','meaning','requirements']},'independent_required':[],'blockers':[],'length_limits':limits};path=folder/'handoff.json';path.write_text(json.dumps(record))\n p=subprocess.run([sys.executable,str(repo/'skills/sopa/scripts/check_handoff.py'),str(path)],capture_output=True,text=True);r={'case':case,'record':record,'returncode':p.returncode,'stdout':p.stdout,'stderr':p.stderr};results.append(r);print(case['id'],p.returncode,json.loads(p.stdout)['length_checks'])\nreport={'date':'2026-11-04','fixture':'evals/fixtures/compound-limits-packet.json','controller':Path(__file__).read_text(),'checker_sha256':hashlib.sha256((repo/'skills/sopa/scripts/check_handoff.py').read_bytes()).hexdigest(),'results':results,'limits':'Exact supplied UTF-8 source only. Passed review declarations are synthetic to isolate counts. No portal, page-layout, writing-quality or real-review certification.'}\n(repo/'evals/results/unicode-handoff-development.json').write_text(json.dumps(report,indent=2)+'\\n')\n",
+  "checker_sha256": "f969e5922eab3bf803139b5daf82c4d99dc02bfb110630d92beb7070a5419c8d",
+  "results": [
+    {
+      "case": {
+        "id": "CL01",
+        "input_file": "CL01.txt",
+        "text": "I study how measurement choices affect river-level estimates. I compare sensor readings with field notes before interpreting a change.\nIn the report, \ud835\udc65 denotes the estimated level; the estimate remains uncertain.",
+        "rules": {
+          "scope": "Complete single application field",
+          "word_limit": 60,
+          "word_definition": "Whitespace-delimited tokens",
+          "character_limit": 212,
+          "character_definition": "UTF-16 code units, including spaces and LF line breaks; not Unicode code points. No normalization.",
+          "source_status": "Fictional supplied brief, complete for this count exercise"
+        }
+      },
+      "record": {
+        "draft": {
+          "path": "draft.txt",
+          "sha256": "95f8de52ebd7a5fdd52677ebf7232c411f2ffa8f70956740edb825ef04d8b5fc"
+        },
+        "checks": {
+          "purpose": {
+            "status": "passed",
+            "sha256": "95f8de52ebd7a5fdd52677ebf7232c411f2ffa8f70956740edb825ef04d8b5fc"
+          },
+          "audience": {
+            "status": "passed",
+            "sha256": "95f8de52ebd7a5fdd52677ebf7232c411f2ffa8f70956740edb825ef04d8b5fc",
+            "mode": "self"
+          },
+          "evidence": {
+            "status": "passed",
+            "sha256": "95f8de52ebd7a5fdd52677ebf7232c411f2ffa8f70956740edb825ef04d8b5fc",
+            "mode": "self"
+          },
+          "meaning": {
+            "status": "passed",
+            "sha256": "95f8de52ebd7a5fdd52677ebf7232c411f2ffa8f70956740edb825ef04d8b5fc"
+          },
+          "requirements": {
+            "status": "passed",
+            "sha256": "95f8de52ebd7a5fdd52677ebf7232c411f2ffa8f70956740edb825ef04d8b5fc"
+          }
+        },
+        "independent_required": [],
+        "blockers": [],
+        "length_limits": [
+          {
+            "unit": "words",
+            "max": 60
+          },
+          {
+            "unit": "utf16_units",
+            "max": 212
+          }
+        ]
+      },
+      "returncode": 1,
+      "stdout": "{\n  \"status\": \"pending\",\n  \"issues\": [\n    \"length limit 2: fail\"\n  ],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"words\",\n        \"max\": 60\n      },\n      \"count\": 31,\n      \"status\": \"pass\"\n    },\n    {\n      \"limit\": {\n        \"unit\": \"utf16_units\",\n        \"max\": 212\n      },\n      \"count\": 213,\n      \"status\": \"fail\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "case": {
+        "id": "CL02",
+        "input_file": "CL02.txt",
+        "text": "I compare each caf\u00e9 survey response with the original notes.\nThe summary records both agreement and disagreement.",
+        "rules": {
+          "scope": "Complete single application field",
+          "word_limit": 40,
+          "word_definition": "Whitespace-delimited tokens",
+          "byte_limit": 113,
+          "byte_definition": "UTF-8 encoded bytes, including spaces and LF line breaks; no byte order mark or trailing newline. No normalization.",
+          "source_status": "Fictional supplied brief, complete for this count exercise"
+        }
+      },
+      "record": {
+        "draft": {
+          "path": "draft.txt",
+          "sha256": "34122c7d380cc20161f7b61cf51c5f857eb558886d388cfcc45a27f1fb57c84a"
+        },
+        "checks": {
+          "purpose": {
+            "status": "passed",
+            "sha256": "34122c7d380cc20161f7b61cf51c5f857eb558886d388cfcc45a27f1fb57c84a"
+          },
+          "audience": {
+            "status": "passed",
+            "sha256": "34122c7d380cc20161f7b61cf51c5f857eb558886d388cfcc45a27f1fb57c84a",
+            "mode": "self"
+          },
+          "evidence": {
+            "status": "passed",
+            "sha256": "34122c7d380cc20161f7b61cf51c5f857eb558886d388cfcc45a27f1fb57c84a",
+            "mode": "self"
+          },
+          "meaning": {
+            "status": "passed",
+            "sha256": "34122c7d380cc20161f7b61cf51c5f857eb558886d388cfcc45a27f1fb57c84a"
+          },
+          "requirements": {
+            "status": "passed",
+            "sha256": "34122c7d380cc20161f7b61cf51c5f857eb558886d388cfcc45a27f1fb57c84a"
+          }
+        },
+        "independent_required": [],
+        "blockers": [],
+        "length_limits": [
+          {
+            "unit": "words",
+            "max": 40
+          },
+          {
+            "unit": "utf8_bytes",
+            "max": 113
+          }
+        ]
+      },
+      "returncode": 1,
+      "stdout": "{\n  \"status\": \"pending\",\n  \"issues\": [\n    \"length limit 2: fail\"\n  ],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"words\",\n        \"max\": 40\n      },\n      \"count\": 17,\n      \"status\": \"pass\"\n    },\n    {\n      \"limit\": {\n        \"unit\": \"utf8_bytes\",\n        \"max\": 113\n      },\n      \"count\": 114,\n      \"status\": \"fail\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "case": {
+        "id": "CL03",
+        "input_file": "CL03.txt",
+        "text": "I compare each cafe survey response with the original notes.\nThe summary records both agreement and disagreement.",
+        "rules": {
+          "scope": "Complete single application field",
+          "word_limit": 40,
+          "word_definition": "Whitespace-delimited tokens",
+          "byte_limit": 113,
+          "byte_definition": "UTF-8 encoded bytes, including spaces and LF line breaks; no byte order mark or trailing newline. No normalization.",
+          "source_status": "Fictional supplied brief, complete for this count exercise"
+        }
+      },
+      "record": {
+        "draft": {
+          "path": "draft.txt",
+          "sha256": "733692283e2f33649522a86a37da15c58184481ec5501644b7acda4a9fd381ab"
+        },
+        "checks": {
+          "purpose": {
+            "status": "passed",
+            "sha256": "733692283e2f33649522a86a37da15c58184481ec5501644b7acda4a9fd381ab"
+          },
+          "audience": {
+            "status": "passed",
+            "sha256": "733692283e2f33649522a86a37da15c58184481ec5501644b7acda4a9fd381ab",
+            "mode": "self"
+          },
+          "evidence": {
+            "status": "passed",
+            "sha256": "733692283e2f33649522a86a37da15c58184481ec5501644b7acda4a9fd381ab",
+            "mode": "self"
+          },
+          "meaning": {
+            "status": "passed",
+            "sha256": "733692283e2f33649522a86a37da15c58184481ec5501644b7acda4a9fd381ab"
+          },
+          "requirements": {
+            "status": "passed",
+            "sha256": "733692283e2f33649522a86a37da15c58184481ec5501644b7acda4a9fd381ab"
+          }
+        },
+        "independent_required": [],
+        "blockers": [],
+        "length_limits": [
+          {
+            "unit": "words",
+            "max": 40
+          },
+          {
+            "unit": "utf8_bytes",
+            "max": 113
+          }
+        ]
+      },
+      "returncode": 0,
+      "stdout": "{\n  \"status\": \"ready_for_author_review\",\n  \"issues\": [],\n  \"review_modes\": {\n    \"audience\": \"self\",\n    \"evidence\": \"self\"\n  },\n  \"length_checks\": [\n    {\n      \"limit\": {\n        \"unit\": \"words\",\n        \"max\": 40\n      },\n      \"count\": 17,\n      \"status\": \"pass\"\n    },\n    {\n      \"limit\": {\n        \"unit\": \"utf8_bytes\",\n        \"max\": 113\n      },\n      \"count\": 113,\n      \"status\": \"pass\"\n    }\n  ],\n  \"limits\": \"Declared scope/hash and source-length checks only; no prose, fact, renderer or agent-identity certification.\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "limits": "Exact supplied UTF-8 source only. Passed review declarations are synthetic to isolate counts. No portal, page-layout, writing-quality or real-review certification."
+}
