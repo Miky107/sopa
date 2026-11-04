@@ -50,7 +50,12 @@ A role label or definition on disk is not an execution record.
   project/method/person whose function is needed.
   For applications, identify the applicant-specific judgment or contribution
   worth considering and the passage supporting it; distinguish clear direction
-  from a reason to consider this person. Answer supplied reader questions
+  from a reason to consider this person. Do not treat technical density as
+  specificity: a supported response to
+  feedback may demonstrate judgment without a measured outcome. If a technical
+  decision carries the opening, explain what the draft makes understandable
+  about that decision instead of treating a component list as its explanation.
+  Answer supplied reader questions
   with excerpts and supported/partial/unanswered status. Return located obstacles
   or no material issue, without outside research or a rewrite.
 

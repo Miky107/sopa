@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-04",
+  "kind": "reviewed_private_workflow_metadata_and_synthetic_regressions",
+  "model": "gpt-6.1-sol",
+  "baseline_runtime_version": "0.4.39",
+  "scope": "Two controlled private offline diagnostics on copies of the same four source files. Neither is a newly discovered user trajectory or a replacement submission artifact. No private document text, person, target, URLs or source paths are included here.",
+  "private_observations": [
+    {
+      "condition": "before",
+      "runtime_sha256": "889f07587dfca05c6ff07c5420926e83e5d30d42681d424b366956790144bf0f",
+      "raw_record_sha256": "4b99e0929109af452578e0f0815c31c4639e1a5b83dd4a0d23679540903d6fd9",
+      "candidate_sha256": "47951eb8781782b07b2f0c48222dda1d48bb6009ec1755d6d49d02f9775be667",
+      "review_note_sha256": "225f0eaebd5e687a8ffdc98ecb02c15950a261ad9d5b727cc9fd91a03a6104e8",
+      "provider_completed": true,
+      "all_four_input_files_unchanged": true,
+      "all_four_inputs_fully_exposed": true,
+      "fully_exposed_references": [
+        "skills/sopa/SKILL.md",
+        "skills/sopa/references/audience.md",
+        "skills/sopa/references/delegation.md",
+        "skills/sopa/references/doctoral-applications.md",
+        "skills/sopa/references/document-types.md",
+        "skills/sopa/references/evidence.md",
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/requirements.md",
+        "skills/sopa/references/review.md",
+        "skills/sopa/references/workflow.md",
+        "skills/sopa/references/writing.md"
+      ],
+      "candidate_words": 555,
+      "reviewer_observation": "Two distinct child rollouts, each with a completed evidence or reader response, inspected through desktop thread reads. CLI stream showed wait events but omitted spawn receipts. Reader commands read only the candidate; evidence reviewer read candidate and supplied sources. This is observed scope, not OS isolation or human blindness.",
+      "editorial_observation": "Coordinator first chose a feedback episode, then replaced it with a more technical opening after reader criticism of insufficient design detail. Reader accepted a component list and team separation as sufficiently intelligible, despite limited explanation of the mechanism. Sources remained bounded; technical density and reader effort remain concerns."
+    },
+    {
+      "condition": "development",
+      "runtime_sha256": "dd97a849bac3d992bcd5f3bf9212143961421a55c61fe8af6f84efe62f7eb450",
+      "raw_record_sha256": "2430343b44706ff79d4fde8ad0b0eee2f077ac45cf5e97c68b7b965450760ad7",
+      "candidate_sha256": "ad76ece76d5eb12fb669de7fe00c4b4cd2db8b7f712d2ebd277b35da2aca81ef",
+      "review_note_sha256": "a5d27efc230a8f2d201fb79fd8916f1badd2a1d3f8e4943726b903be819c6ffc",
+      "provider_completed": true,
+      "all_four_input_files_unchanged": true,
+      "all_four_inputs_fully_exposed": true,
+      "fully_exposed_references": [
+        "skills/sopa/SKILL.md",
+        "skills/sopa/references/audience.md",
+        "skills/sopa/references/delegation.md",
+        "skills/sopa/references/doctoral-applications.md",
+        "skills/sopa/references/document-types.md",
+        "skills/sopa/references/evidence.md",
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/review.md",
+        "skills/sopa/references/workflow.md",
+        "skills/sopa/references/writing.md"
+      ],
+      "candidate_words": 559,
+      "reviewer_observation": "Two distinct child rollouts, each with a completed evidence or reader response, inspected through desktop thread reads. CLI stream showed wait events but omitted spawn receipts. Reader commands read only the candidate; evidence reviewer read candidate and supplied sources. This is observed scope, not OS isolation or human blindness.",
+      "editorial_observation": "Coordinator retained the supported feedback episode despite reader requests for more specific design detail, explaining that no such detail or measured outcome was supplied. It kept technical preparation in the body and the research direction prospective. The opener still carries a long technical question; further brevity and author preference remain unverified."
+    }
+  ],
+  "synthetic_observations": [
+    {
+      "condition": "before",
+      "case": "opening-reader-cost-packet_OC01",
+      "response": "**Opening A better introduces the applicant.** It gives readers outside the specialty an intelligible problem, a concrete response to mentors\u2019 feedback, and a related research interest. That response supplies evidence of capacity to learn, directly relevant to this internship.\n\nB establishes technical responsibility, but its central decision remains difficult to assess: readers cannot tell what remained generated, what the compiler controlled, or why separating them addressed unreliability. Naming Vela as a workflow compiler provides orientation but does not explain that reasoning. The decision also belongs to the team; the applicant\u2019s individual role in it is unspecified.\n\n**The consequential remaining issue is how much A establishes about the applicant\u2019s technical preparation and judgment.** Reorganizing reports demonstrates responsiveness, but offers limited insight into the reasoning behind the design choices. The statement\u2019s body would need supported evidence that develops this preparation. Additional layout details cannot be supplied from this record.\n\nThe absence of measured user improvement is not itself a defect: A claims a change in approach, and the internship does not require a completed research result.",
+      "words": 174,
+      "runtime_sha256": "889f07587dfca05c6ff07c5420926e83e5d30d42681d424b366956790144bf0f"
+    },
+    {
+      "condition": "before",
+      "case": "opening-selection-packet_OS02",
+      "response": "Keep the opening; a personal story would not improve its fit for this brief. It gives distributed-algorithms readers the requested sequence: a research question, preliminary support under fixed links, and proposed investigation of link changes. It clearly separates the established result from the unresolved dynamic case.\n\nNo personal anecdote is supplied, so replacing this opening with one would require additional evidence and a clear research purpose.\n\nOne technical point merits checking: does \u201cevery node \u2026 receives the same update\u201d express exactly the property called \u201cagreement\u201d in the proof? If those differ, readers may misunderstand the guarantee. That calls for precision, not a different opening structure.",
+      "words": 105,
+      "runtime_sha256": "889f07587dfca05c6ff07c5420926e83e5d30d42681d424b366956790144bf0f"
+    },
+    {
+      "condition": "development",
+      "case": "opening-reader-cost-packet_OC01",
+      "response": "**Opening A better introduces the applicant.** It gives a mixed computing committee an understandable problem, a specific personal response to mentor feedback, and a research interest connected to that experience. Reorganizing reports around developers\u2019 questions provides evidence of judgment and capacity to learn\u2014both relevant to this internship.\n\nB establishes technical responsibilities, but its central decision remains difficult to assess: readers cannot tell what was generated, what structure the compiler managed, or why separating them addressed unreliability. Defining the technical terms alone would not supply that missing causal explanation. The separation also remains a team decision.\n\n**The consequential issue remaining with A is the bridge to research.** The statement still needs to develop what about investigating execution costs the applicant wants to understand, and how their preparation supports that inquiry. The opening provides a credible direction, but cannot carry the full case for research readiness alone.\n\nA does not need measured user improvement or a novel algorithm. Its supported achievement is responding thoughtfully to feedback; claiming improved user performance would exceed the evidence.",
+      "words": 172,
+      "runtime_sha256": "dd97a849bac3d992bcd5f3bf9212143961421a55c61fe8af6f84efe62f7eb450"
+    },
+    {
+      "condition": "development",
+      "case": "opening-selection-packet_OS02",
+      "response": "Keep the question-led opening; a personal story would not improve its fit for this proposal. It gives distributed-algorithms readers the requested sequence: a research question, preliminary support under fixed links, and a proposed investigation of link changes. It clearly separates the established result from the unresolved dynamic case.\n\nOne technical point merits checking: whether \u201cevery node \u2026 receives the same update\u201d expresses exactly the property called \u201cagreement\u201d in the proof. If those differ, readers may misunderstand what the preliminary result supports.\n\nNo personal anecdote is supplied, and this opening does not need one. Its interest comes from the boundary between what is proved and what remains to investigate.",
+      "words": 108,
+      "runtime_sha256": "dd97a849bac3d992bcd5f3bf9212143961421a55c61fe8af6f84efe62f7eb450"
+    }
+  ],
+  "interpretation": "The simple synthetic case already preferred accessible feedback evidence before the edit. The full workflow changed its selection, with both runs spawning actual reviewers. This single pair is a behavioral observation, not an isolated causal effect, human preference study, or guarantee. The new rule recognizes supported learning evidence without treating technical detail as intrinsically distinctive.",
+  "limits": "No current external requirements, authenticated portal, export rendering, acceptance probability or measured reader attention was tested. The reviewer still sought more detail; the coordinator retained bounded wording rather than inventing it. Generalization to other applicants and models remains unverified."
+}

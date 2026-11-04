@@ -1,9 +1,36 @@
 # Validation record
 
-Latest review: **0.4.39**, 4 November 2026. Earlier sections are historical
+Latest review: **0.4.40**, 4 November 2026. Earlier sections are historical
 snapshots, not claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 review areas, completed observations and outstanding acceptance concerns.
+
+## 0.4.40 reader cost in opening selection
+
+The application guide, portable reader handoff and both native reader wrappers
+now distinguish specificity from technical density. A supported response to
+feedback can show judgment without a measured improvement; a component list
+does not by itself explain the decision carrying an opening.
+
+Two controlled private offline diagnostics used the same four source files,
+each with two completed native Codex reviewers. The 0.4.39 run replaced an
+accessible feedback episode with a denser technical opening after reader
+criticism. The development run retained the feedback episode and declined to
+invent missing design detail or outcomes. Its reader still requested more
+detail, and the final opening still ends in a long technical question. This is
+a bounded selection observation, not proof of better human attention or a
+newly discovered user trajectory. Neither diagnostic replaced the user's PDF.
+
+The [reviewed record](../evals/results/opening-reader-cost-development.json)
+contains only metadata and assessments for the private runs, plus complete
+synthetic responses. No private prose or identities are published. The simpler
+synthetic comparison already chose accessible evidence before the change, so
+it does not demonstrate an improvement. A separate mathematical-proposal
+control retained its effective question-led opening in both conditions.
+Inputs stayed unchanged and all four were fully exposed to the coordinator.
+The CLI omitted spawn events; actual child rollouts and completed responses
+were inspected separately. Local tests: 105 passing; package and archive checks
+remain distinct from native behavioral evidence and installation verification.
 
 ## 0.4.39 measured source limits in handoffs
 

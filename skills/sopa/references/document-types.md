@@ -48,6 +48,13 @@ with the reader's decision and the intended direction. Compare genuinely
 different evidence or structures, not synonymous versions of one sentence.
 Keep this selection work out of clean copy unless the author requests options.
 
+Specificity is not technical density. A concrete response to feedback can show
+judgment and readiness to learn without a novel method or measured improvement.
+For a mixed committee, compare what each opening lets the reader understand
+about the person before asking them to learn project machinery. Naming a system's
+components does not explain a decision; use its understandable purpose and
+consequence, or leave it later when the supplied facts cannot make that link.
+
 Source notes also contain boundaries for the writer, not just material for the
 letter. A note that an applicant has not led independent research prevents that
 claim; it need not become a closing admission of inadequacy in a supervised
