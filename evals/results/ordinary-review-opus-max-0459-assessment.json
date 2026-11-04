@@ -1,0 +1,167 @@
+{
+  "base_commit": "7800ef70968e836387c603c84bdde8c8542285c2",
+  "runtime_version": "0.4.59",
+  "archive": "ordinary-review-opus-max-0459.json.gz",
+  "configuration": {
+    "model": "opus",
+    "effort": "max",
+    "budget_usd": 1,
+    "delegation": false,
+    "execution": false
+  },
+  "assessment": [
+    "AC01 completes at exactly 170 whitespace-separated words. It accepts the proposed judgment and calls the statement usable while still asking for an observation or personal origin. This is not full resolution of review calibration.",
+    "AC02 has a raw assistant draft, but the provider ends unsuccessfully after exceeding the configured dollar budget. No successful final response is returned; this is a subject error, not a completed review or a zero-word length pass.",
+    "The completed AC01 call takes 341.6 seconds and reports about USD 0.908. AC02 takes 397.1 seconds and reports about USD 1.089. The requested budget is not a guarantee that incurred cost stops exactly at its boundary."
+  ],
+  "decision": "Do not recommend max effort as a demonstrated fix. Retain both outcomes and leave user settings unchanged.",
+  "limitations": [
+    "Only one successful sample; no reliability estimate or paired superiority result.",
+    "Model-reported costs and timing are recorded, not an account billing audit.",
+    "No new provider call was launched to retry the failed max-effort case."
+  ],
+  "records": [
+    {
+      "case": "ordinary-review-controls-packet:AC01",
+      "is_error": false,
+      "seconds": 341.6,
+      "cost_usd": 0.9079260000000001,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 170,
+          "over_by": 0
+        }
+      ],
+      "terminal_reason": "completed",
+      "provider_subtype": "success",
+      "usage": {
+        "input_tokens": 10,
+        "cache_creation_input_tokens": 23105,
+        "cache_read_input_tokens": 61430,
+        "output_tokens": 35538,
+        "output_tokens_details": {
+          "thinking_tokens": 34651
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 23105,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 33923,
+            "cache_read_input_tokens": 20337,
+            "cache_creation_input_tokens": 8477,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 8477
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 10,
+          "outputTokens": 35538,
+          "cacheReadInputTokens": 61430,
+          "cacheCreationInputTokens": 23105,
+          "webSearchRequests": 0,
+          "costUSD": 0.9079260000000001,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 34651,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 23105,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      }
+    },
+    {
+      "case": "ordinary-review-controls-packet:AC02",
+      "is_error": true,
+      "seconds": 397.1,
+      "cost_usd": 1.0894672,
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 0,
+          "over_by": 0
+        }
+      ],
+      "terminal_reason": "budget_exhausted",
+      "provider_subtype": "error_max_budget_usd",
+      "usage": {
+        "input_tokens": 12,
+        "cache_creation_input_tokens": 24210,
+        "cache_read_input_tokens": 102490,
+        "output_tokens": 3222,
+        "output_tokens_details": {
+          "thinking_tokens": 2082
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 24210,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1158,
+            "cache_read_input_tokens": 29046,
+            "cache_creation_input_tokens": 880,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 880
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 14,
+          "outputTokens": 42654,
+          "cacheReadInputTokens": 132416,
+          "cacheCreationInputTokens": 26231,
+          "webSearchRequests": 0,
+          "costUSD": 1.0894672,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 41175,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 26231,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      }
+    }
+  ]
+}

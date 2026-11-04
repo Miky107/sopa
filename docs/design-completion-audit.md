@@ -1176,3 +1176,15 @@ was rejected in both arms by the account's five-hour usage limit before tool
 execution. Its [archive](../evals/results/execution-mode-opus-0459.json.gz) preserves
 the failures. Local command-construction and provenance tests pass; native
 permission handling and exact-final-text counting remain unverified for this mode.
+
+## Maximum-effort Opus check
+
+Two [max-effort calls](../evals/results/ordinary-review-opus-max-0459-assessment.json)
+use unchanged 0.4.59 instructions and a configured USD 1 budget per call. AC01
+completes in 341.6 seconds at exactly 170 words, with a qualified request for more
+personal background still present. AC02 exits unsuccessfully after reporting
+USD 1.089 incurred cost; raw assistant prose is not a successful final response.
+The [archive](../evals/results/ordinary-review-opus-max-0459.json.gz) preserves both
+outcomes. One completed case cannot establish a reliable effort-setting fix,
+and the configured budget did not bound incurred cost exactly. No user model
+settings were changed and the failed call was not retried.
