@@ -1,0 +1,110 @@
+"""Client adapters (provider calls mocked), tool-exposure reading, and probe CLI behavior."""
+
+import support  # noqa: F401  (puts scripts/ on sys.path before script imports)
+
+import contextlib
+import io
+import json
+import unittest
+from types import SimpleNamespace
+from unittest.mock import patch
+
+from lib.evals import clients as evals_clients
+from lib.evals import run as evals_run
+from evals.helpers import item
+from support import ROOT
+import probes
+
+
+def completed(*events, stderr="", returncode=0):
+    return SimpleNamespace(stdout="\n".join(map(json.dumps, events)), stderr=stderr, returncode=returncode)
+
+
+class ClientTests(unittest.TestCase):
+    def test_claude_records_failed_reads_and_restriction_flags(self):
+        process = completed(
+            {"type": "system", "subtype": "init", "plugins": [{"name": "sopa"}]},
+            {"type": "assistant", "message": {"content": [
+                {"type": "tool_use", "id": "read1", "name": "Read", "input": {"file_path": "/denied"}}]}},
+            {"type": "user", "message": {"content": [
+                {"type": "tool_result", "tool_use_id": "read1", "is_error": True, "content": "denied"}]}},
+            {"type": "result", "subtype": "success", "result": "Answer", "is_error": False})
+        with patch.object(evals_clients.subprocess, "run", return_value=process) as run:
+            result = evals_clients.claude("task", model="sonnet", plugin_dir="/runtime", tools="Read")
+        for flag in ("--restricted", "--strict-mcp-config", "--no-session-persistence"):
+            self.assertIn(flag, run.call_args.args[0])
+        self.assertEqual(result["_plugins"], ["sopa"])
+        exposure = evals_clients.reference_exposure(
+            {"tool_calls": result["_tool_calls"], "tool_results": result["_tool_results"]})
+        self.assertEqual(exposure[0]["status"], "failed")
+
+    def test_codex_provider_error_does_not_become_success_or_fallback(self):
+        process = completed({"type": "error", "message": "model_not_found"}, stderr="unavailable", returncode=1)
+        with patch.object(evals_clients.subprocess, "run", return_value=process) as run:
+            result = evals_clients.codex("task", model="unavailable-model", binary="/codex")
+        self.assertTrue(result["is_error"])
+        self.assertEqual(run.call_count, 1)
+        for expected in ("unavailable-model", "read-only"):
+            self.assertIn(expected, run.call_args.args[0])
+
+    def test_exposure_requires_correlated_completed_result(self):
+        call = {"id": "one", "name": "Read", "target": "file"}
+        for results, status in (([{"tool_use_id": "one", "is_error": True}], "failed"),
+                                ([{"tool_use_id": "one", "is_error": False}], "completed"),
+                                ([], "unknown")):
+            exposure = evals_clients.reference_exposure({"tool_calls": [call], "tool_results": results})
+            self.assertEqual(exposure[0]["status"], status)
+
+    def test_workspace_skills_are_not_reported_as_observed_plugins(self):
+        process = completed(
+            {"type": "item.completed", "item": {"type": "agent_message", "text": "Answer"}},
+            {"type": "turn.completed"})
+        with patch.object(evals_clients.subprocess, "run", return_value=process):
+            result = evals_clients.codex("/sopa:sopa\nTask", model="test", plugin_dir=ROOT)
+        self.assertEqual(result["_plugins"], [])
+        self.assertIn("sopa", result["_workspace_skills"])
+        fields = evals_run._subject_fields(result, item("Edit."), "sopa")
+        self.assertNotIn("error", fields)
+        self.assertFalse(fields["plugin_inventory_observed"])
+        self.assertEqual(fields["exposure"], [])
+        missing = evals_run._subject_fields(
+            {**result, "_workspace_skills": []}, item("Edit."), "sopa")
+        self.assertIn("error", missing)
+
+    def test_codex_keeps_host_environment_and_does_not_copy_authentication(self):
+        process = completed({"type": "turn.completed", "usage": {"output_tokens": 3}})
+        with patch.object(evals_clients.subprocess, "run", return_value=process) as run:
+            result = evals_clients.codex("Task", model="test-model")
+        self.assertNotIn("env", run.call_args.kwargs)
+        self.assertIn("--ignore-user-config", run.call_args.args[0])
+        self.assertEqual(result["usage"], {"output_tokens": 3})
+
+    def test_codex_judge_receives_schema_and_preserves_provider_failure(self):
+        process = completed({"type": "error", "message": "unavailable"}, returncode=1)
+        def inspect(command, **kwargs):
+            from pathlib import Path
+            schema = Path(command[command.index("--output-schema") + 1])
+            self.assertEqual(json.loads(schema.read_text()), {"type": "object"})
+            self.assertIn("test-model", command)
+            return process
+        with patch.object(evals_clients.subprocess, "run", side_effect=inspect) as run:
+            result = evals_clients.codex("Judge", model="test-model", schema={"type": "object"})
+        self.assertEqual(run.call_count, 1)
+        self.assertTrue(result["is_error"])
+
+
+class ProbeTests(unittest.TestCase):
+    def test_probe_can_print_without_an_output_path(self):
+        with patch.dict(probes.PROBES, {"isolation": lambda model: {"passed": True, "model": model}}), \
+                patch("builtins.print") as shown:
+            self.assertEqual(probes.main(["isolation"]), 0)
+        self.assertIn('"model": "sonnet"', shown.call_args.args[0])
+
+    def test_probe_refuses_to_overwrite_an_existing_output(self):
+        with patch.dict(probes.PROBES, {"reader": lambda model: self.fail("probe ran")}), \
+                self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+            probes.main(["reader", "--output", __file__])
+
+
+if __name__ == "__main__":
+    unittest.main()
