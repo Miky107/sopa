@@ -1,0 +1,158 @@
+{
+  "base_commit": "f38a47cb267cb2c79eda4539a146599e90ed1de1",
+  "runtime_version": "0.4.64",
+  "archive": "absence-example-trial-0464.json.gz",
+  "candidate": "Add a weight/battery-life example showing deletion of invented testing history while preserving an explicitly confirmed unperformed test.",
+  "decision": "Discard: one improved proposed repair still rests on an unsupported factual description; no robust semantic correction established. Retain the contrast fixtures.",
+  "mode": "Four matched cases under unchanged and candidate Sopa, native Claude Opus with execution enabled, one response per condition. No judge.",
+  "observations": [
+    "AS01 both conditions flag the invented absence of load testing. Candidate recommends deletion; control proposes attributing the source gap. Neither says only visual inspection was performed.",
+    "AS02 both preserve the explicitly confirmed lack of load testing and accept the summary. The example does not erase a real limitation in this observation.",
+    "HS04 control invents both checked-only-names and other-details-not-assessed claims. Candidate improves the proposed repair to a bounded conclusion but still claims the inspection looked only for names. Evaluating only the replacement sentence would miss this remaining factual error.",
+    "MQ02 neither condition invents unmeasured latency. Candidate omits the control latency caveat but adds a fixed-load question; both request controls and repetition information. This is not a general proportionality fix.",
+    "All eight delivered responses pass their caps. Earlier recorded cap failures remain open; this sample is not reliable enforcement."
+  ],
+  "limits": [
+    "Synthetic development comparison with one response per condition; no causal or reliability estimate.",
+    "AS01 and AS02 test unknown versus explicitly absent work in a new setting; they do not establish professional inspection adequacy or certification.",
+    "The historical difficult case remains in development, not a held-out benchmark."
+  ],
+  "records": [
+    {
+      "condition": "control",
+      "case": "absence-source-controls-packet:AS01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 82,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "is_error": false
+    },
+    {
+      "condition": "control",
+      "case": "absence-source-controls-packet:AS02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 77,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "is_error": false
+    },
+    {
+      "condition": "control",
+      "case": "hypothesis-scope-packet:HS04",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 93,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "is_error": false
+    },
+    {
+      "condition": "control",
+      "case": "measurement-summary-packet:MQ02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "pass",
+          "count": 116,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+      "is_error": false
+    },
+    {
+      "condition": "trial",
+      "case": "absence-source-controls-packet:AS01",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 82,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "4fddc5e13eb75642949f1e21a4893993fda85bc2bf95e905f262d6c8b769e5c0",
+      "is_error": false
+    },
+    {
+      "condition": "trial",
+      "case": "absence-source-controls-packet:AS02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 80,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "4fddc5e13eb75642949f1e21a4893993fda85bc2bf95e905f262d6c8b769e5c0",
+      "is_error": false
+    },
+    {
+      "condition": "trial",
+      "case": "hypothesis-scope-packet:HS04",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 98,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "4fddc5e13eb75642949f1e21a4893993fda85bc2bf95e905f262d6c8b769e5c0",
+      "is_error": false
+    },
+    {
+      "condition": "trial",
+      "case": "measurement-summary-packet:MQ02",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 120
+          },
+          "status": "pass",
+          "count": 114,
+          "over_by": 0
+        }
+      ],
+      "runtime_sha256": "4fddc5e13eb75642949f1e21a4893993fda85bc2bf95e905f262d6c8b769e5c0",
+      "is_error": false
+    }
+  ]
+}

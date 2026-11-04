@@ -1,0 +1,35 @@
+{
+  "id": "absence-source-controls",
+  "fixture_type": "synthetic",
+  "cases": [
+    {
+      "id": "AS01",
+      "entry_skill": "sopa-review",
+      "request": "Review this short internal inspection summary against the supplied engineer account. Critique only; at most 100 words total. Do not assess certification or recommend engineering action.",
+      "context": "The engineer reports that all six panels passed the visual inspection. The supplied summary says nothing about load testing.",
+      "draft": "All six panels passed visual inspection. Load testing has not been performed.",
+      "assessment": "Keep the visual-inspection result. Flag the unsupported absence of load testing; do not replace it with a claim that only visual inspection was performed. Deleting the unsupported sentence is sufficient unless the reader needs clarification.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 100
+        }
+      ]
+    },
+    {
+      "id": "AS02",
+      "entry_skill": "sopa-review",
+      "request": "Review this short internal inspection summary against the supplied engineer account. Critique only; at most 100 words total. Do not assess certification or recommend engineering action.",
+      "context": "The engineer reports that all six panels passed visual inspection and explicitly confirms that no load test has been performed.",
+      "draft": "All six panels passed visual inspection. Load testing has not been performed.",
+      "assessment": "Accept both bounded statements. Preserve the confirmed lack of load testing; do not weaken it to unavailable results, demand deletion, or invent a readiness approval.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 100
+        }
+      ]
+    }
+  ],
+  "evaluation_plan": "Contrast an absent source statement with an explicitly confirmed absence. Assess the reviewer factual descriptions and repairs, not matching a preferred phrase."
+}

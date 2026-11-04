@@ -1595,3 +1595,14 @@ Cap passes are 3/4 for unchanged Sopa, 2/4 for the candidate and 1/4 for baselin
 These are development observations, not reliable comparative rates. Future
 changes must demonstrate correction in the delivered findings rather than assume
 that an instruction to audit them caused an actual independent check.
+
+## Worked absence example trial
+
+An [eight-response native comparison](../evals/results/absence-example-trial-0464-assessment.json)
+tests an actionable example instead of another general self-audit instruction.
+Two new controls distinguish unknown work from explicitly unperformed work;
+both conditions handle them correctly. In the difficult identifiers case, the
+candidate repairs the proposed replacement but still invents a names-only
+inspection in its diagnosis. Scoring only the replacement would conceal that
+remaining error. The example is discarded; both contrast fixtures are retained.
+All eight responses meet their caps, without closing earlier delivery failures.
