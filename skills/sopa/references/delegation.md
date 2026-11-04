@@ -84,6 +84,16 @@ tool availability, and expected result. Do not assume loaded skills or chat
 history are inherited. Keep the first reader free of author rationale and previous
 scores where possible; disclose when this is not achieved.
 
+For a follow-up, distinguish the role name from the actual agent or session ID.
+Use the host's continuation operation on that ID when supported. Otherwise
+start a replacement with the current text, relevant prior finding, and evidence
+needed to verify the repair and detect regressions. A summary of the objection
+is not a substitute for the sources supporting the changed passage. If the
+reviewer reports missing evidence, check the source record and restore the
+relevant material before asking the author to confirm an already supplied fact.
+A successful resume does not establish that the reviewer can use its history. Supplying
+prior findings makes this an informed recheck, not a fresh first reading.
+
 For the skeptical reader, distinguish domain/subdomain knowledge from local
 project/person knowledge using [audience.md](audience.md). Put the reader-facing
 text in the handoff itself, or name only the draft file: the Claude wrapper can

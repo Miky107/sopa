@@ -125,8 +125,12 @@ Check purpose and opening, reader context, evidence, meaning, current requiremen
 and the final artifact. Resolve material findings before claiming completion;
 do not merely summarize them after exporting. After materially changing a reviewed claim,
 opening or argument, give the current text to the relevant reviewer and wait for
-the follow-up before final delivery. Reuse the reviewer when possible and call
-this a returning-reader check. If that check cannot run, identify the actual gap;
+the follow-up before final delivery. Resume the actual reviewer using the host's
+continuation mechanism when available. A new invocation of the same role does
+not retain its earlier evidence: give a replacement reviewer a self-contained
+handoff, including sources for every claim it must recheck. Label a resumed
+review as a returning-reader check and a replacement as a new review. If that
+check cannot run, identify the actual gap;
 disclosing an omitted check does not replace performing one that is available.
 Regenerate or recheck any export affected by the edit.
 The optional [handoff checker](references/handoff-record.md) verifies recorded scope,

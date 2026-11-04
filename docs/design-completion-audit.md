@@ -499,6 +499,23 @@ resuming a reviewer or creating its replacement. These
 [traces](../evals/results/complete-evidence-0452.json.gz) establish neither human
 preference nor reliable final-review binding. Installed runtime stays 0.4.52.
 
+## Continuation availability and context recovery
+
+Version 0.4.53 distinguishes resuming an actual reviewer ID from invoking the
+same role again. Replacement handoffs carry the current text and relevant
+source support. A reviewer reporting missing evidence triggers source recovery
+before the author is asked to reconfirm a supplied fact.
+
+The [continuity assessment](../evals/results/reviewer-continuity-assessment.json)
+and [native archive](../evals/results/reviewer-continuity-development.json.gz)
+also correct an evaluator limitation: `--allow-subagents` exposed `Agent` but
+not Claude's documented `SendMessage` continuation tool. The corrected evaluator
+observes completed follow-ups on the same reviewer IDs. Two resumed auditors
+nevertheless report missing original evidence; resending source material or
+using a self-contained replacement allows the check to finish. The traces do
+not isolate a model versus host cause. Final-text edits, guide exposure and
+editorial calibration still need review; transport success does not close them.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual
