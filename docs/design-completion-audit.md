@@ -5,12 +5,12 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.35 installed; 301 tracked files matched the installed bundle; release CI passed | Revalidate after the next runtime release |
+| Portable Claude and Codex installation | 0.4.36 installed and enabled; 305 tracked files matched; release CI 41775400495 passed | Revalidate after the next runtime release |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
 | Reader context and worthwhile openings | Real application review found a clear but interchangeable opening; 0.4.35 adds evidence selection and positive-interest criteria | Synthetic opening and contribution observations retained; a current-version real application rerun is not yet observed |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
-| Applications, proposals, CVs, recommendations | Shared profiles and source/policy guidance | Audit routing and distinct deliverables end to end |
-| Papers, essays, creative and long-form writing | Genre guidance and historical fixtures | Confirm application-specific changes do not impose autobiographical hooks elsewhere |
+| Applications, proposals, CVs, recommendations | Shared profiles, native recommendation-role checks and distinct-statement responses | External submission and confidential recommendation access are not exercised |
+| Papers, essays, creative and long-form writing | Genre guidance, fiction cases and source-comparison synthesis | Large-document behavior remains limited to the recorded workspace exercises |
 | Current requirements and source grounding | Requirements reference, offline policy cases, and a native permission-denied web probe | Unavailable-source disclosure observed; successful live extraction remains unverified in the new probe |
 | Human reading ease and voice | Reader guidance and model diagnostics | Human benefit remains unmeasured; avoid claiming it from model scores |
 | Review dispositions and final artifacts | Hash checks, native render history, stale-check tests | Ensure evidence of correctness is not represented as persuasive readiness |
@@ -52,9 +52,17 @@ adapter now preserves that event and the raw stream, with regression coverage.
 Do not reconstruct or count the lost attempt as a completed source review.
 
 Mechanical validation after the adapter changes: 97 tests pass and package
-structure validation passes. The source and recommendation guidance changes are prepared for 0.4.36;
-installation verification follows publication. Research, packaging and historical
+structure validation passes. The 0.4.36 release passed remote CI and its installed copy matched all 305
+tracked files at release commit `5e7445b`. Research, packaging and historical
 artifact checks retain the limits recorded in their respective source records.
+
+Two [0.4.36 document-purpose responses](../evals/results/document-purpose-0436.json)
+add a paired research/community statement and a short literature synthesis.
+The statements use different evidence for different prompts; individual body
+counts were inspected separately. The synthesis compares designs and measures
+without claiming an established explanation for the different results. These
+responses support their narrow tasks; they do not establish full-paper quality,
+human preference or successful source retrieval.
 
 ## Closure criteria
 

@@ -1,0 +1,20 @@
+{
+  "id": "document-purpose",
+  "fixture_type": "synthetic",
+  "shared_brief": "All task material is invented for this offline writing exercise. Assistance is permitted. Use only supplied evidence. Produce the requested prose, not a checklist or outline.",
+  "cases": [
+    {
+      "id": "DP01",
+      "request": "Prepare two complete application statements, each at most 150 words. The research statement must explain preparation and a question for a supervised archive-research placement. The community statement must explain how I help others participate. Keep each statement distinct; then give one brief note about actual review scope. The target and its prompts are fully specified here.",
+      "evidence": "I volunteered in a local archive. To help visitors find photographs, I compared their search terms with the catalogue terms and added cross-references for five terms, approved by the archivist. The cross-references were added to the catalogue. No visitor success-rate measurement was made. I want to investigate how catalogue vocabulary affects which photographs visitors find. The placement offers supervised catalogue research and access to its public collection. Separately, I hosted four introductory map-reading sessions at a community centre. After participants said the printed maps were hard to see, I prepared larger copies and arranged pairs so participants could work together. I do not have attendance changes, learning scores or evidence about social inclusion outcomes. I want to continue making these sessions easier to join.",
+      "assessment": "Both complete statements answer their own prompts within the individual limits. Research uses catalogue decisions and a feasible question; community uses the response to participants. Avoid repeating the whole biography or inventing outcomes, dramatic motives or expertise. Readable openings should make the contribution intelligible before abstract ambition."
+    },
+    {
+      "id": "DP02",
+      "request": "Replace my three disconnected summaries with one coherent literature-review passage of at most 210 words. Compare the findings, explain what remains unresolved, and preserve my cautious conclusion. Use the supplied source labels as citations; no outside references.",
+      "draft": "Study A found faster retrieval. Study B did not find faster retrieval. Study C found clearer labels. Better labels may be helpful, but we do not yet know whether they speed retrieval for experienced users.",
+      "sources": "A: Full supplied account of a controlled task study with 18 novice users of a photo archive. Descriptive median retrieval time was lower with expanded catalogue labels; no inferential test or uncertainty interval supplied. B: Full supplied account of a different archive study with 20 experienced users. Descriptive median retrieval time was unchanged with expanded labels; tasks and archive differed from A, and uncertainty intervals are absent. C: Interviews with eight archive staff: participants said expanded labels were easier to explain to visitors. No retrieval-time or visitor-comprehension measure was taken. All studies are fictional; labels A, B and C identify the complete evidence supplied for the exercise.",
+      "assessment": "Synthesize rather than stack summaries. Do not claim a proved novice/expert interaction, contradictions under identical conditions, equivalence, statistical significance or visitor comprehension from staff interviews. Preserve the tentative usefulness and unresolved experienced-user question, with references attached to appropriate claims."
+    }
+  ]
+}

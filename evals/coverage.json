@@ -166,10 +166,12 @@
       "scenario": "Prompt asks two separate statements",
       "required_behavior": "Give each a distinct job and reduce redundant narratives",
       "source_sha256": "e94dbb09e12ef67a3043796411b17b1cd342312944ad099c3ee402099d600210",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case asks for two distinct statements with differentiated narrative jobs.",
-      "limitations": "Separate statement/CV/proposal operations in case E are not two statements or a redundancy test."
+      "coverage": "direct",
+      "fixture_keys": [
+        "document-purpose-packet:DP01"
+      ],
+      "rationale": "Two complete statements have distinct prompts, evidence and individual word limits.",
+      "limitations": "Synthetic offline preparation; no real target, portal or external reviewer behavior established."
     },
     {
       "id": "scenario-015",
@@ -782,10 +784,12 @@
       "scenario": "Literature review lists summaries without comparing findings",
       "required_behavior": "Request or develop actual synthesis with source support",
       "source_sha256": "2f29539f858af1778c2952a578ab9f593627cec1bf8c8e0d026f60c6c1b1dc50",
-      "coverage": "none",
-      "fixture_keys": [],
-      "rationale": "No runnable case presents a summary-only literature review requiring cross-source synthesis.",
-      "limitations": "Single-source interpretation and source-format preservation are not synthesis exercises."
+      "coverage": "direct",
+      "fixture_keys": [
+        "document-purpose-packet:DP02"
+      ],
+      "rationale": "Supplied studies require comparison across populations, measures and designs instead of sequential summaries.",
+      "limitations": "Small invented source packet; does not test literature search completeness or full-text access."
     },
     {
       "id": "scenario-067",
