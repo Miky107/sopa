@@ -145,6 +145,18 @@ delivery failures: one candidate Opus response adds 117 words of unrequested
 commentary, and some otherwise factual openings retain unnecessary disclaimers.
 There is no private-letter acceptance or measured human engagement result.
 
+## Research attribution check
+
+The [instruction-design review](instruction-design-research.md#november-4-check-against-current-local-evidence)
+now narrows its instruction-density claim to the keyword benchmark actually
+studied and records its retry policy. The
+[writing-source review](research.md#additional-method-check-feature-detection-versus-reader-benefit)
+distinguishes feature-assignment agreement from measured reader benefit and
+flags unsupported factual additions in institutional editing examples. The
+Nature access failure remains explicit. This is a documentation correction;
+existing runtime cautions already make the relevant distinctions. No new
+style ban, detector claim or runtime release follows it.
+
 ## Recorded observations by version and experiment
 
 The sections below retain historical results, including failed and reverted

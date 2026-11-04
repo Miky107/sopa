@@ -35,11 +35,13 @@ challenge and is not used as evidence.
 
 ## What the sources establish
 
-**More simultaneous instructions lower compliance.** IFScale shows steady loss
-as instruction count rises, with omission rather than misapplication the main
-failure. The pattern differs by model, and earlier instructions are favoured.
-Laban et al. add that requirements spread over several turns are followed less
-reliably than the same requirements given at once.
+**Keyword compliance declines under IFScale's tested instruction load.** The
+benchmark adds exact-word inclusion constraints to business reports; omission
+predominates at high density, with different degradation curves by model. This
+does not establish that shortening any editorial skill improves its decisions.
+Laban et al.'s abstract reports lower performance in its simulated multi-turn
+tasks, where requirements are progressively supplied. Neither result establishes
+the cause of a particular Sopa failure.
 
 **Examples steer form.** Min et al. show demonstrations shape output through
 format and distribution even when their labels are wrong. Anthropic calls
@@ -120,3 +122,21 @@ paired with the replacement action and the reason.
 9. **Test each rewrite against scenarios.** Keep a small fixed set, run it with
    and without the changed reference and on more than one model, and record the
    result alongside the existing [validation records](validation.md).
+
+## November 4 check against current local evidence
+
+Reopened [IFScale v1](https://arxiv.org/html/2507.11538v1), sections 3.2,
+4.1–4.2 and 4.9. Its five-seed runs include retries for keyword lists, short
+refusals and reports rejected by a model coherence check. Keyword compliance and
+coherence are different outcomes; the paper reports no clear coherence decline
+for most tested models. Its numbers cannot be used as first-attempt reliability
+estimates for Sopa's unretried sessions or as a target skill length.
+
+Sopa's [compact-guide trial](../evals/results/compact-review-trial-0461-assessment.json)
+did not improve aggregate cap compliance and was discarded. Some subjects still
+skipped the shorter file. The [delivery-order trial](../evals/results/delivery-scope-trial-0461-assessment.json)
+also established no incremental benefit. The narrower
+[narrative-source change](../evals/results/narrative-connection-trial-0461-assessment.json)
+was retained for observed fidelity differences, with its delivery failure kept
+visible. These small development comparisons do not establish an optimal prompt
+length or general superiority of more or fewer instructions.

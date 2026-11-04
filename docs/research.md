@@ -121,6 +121,32 @@ The Nature page again redirected to an inaccessible identity endpoint. The
 previously recorded indexed-text reading remains the basis for that summary;
 this check does not establish a fresh direct full-text reading.
 
+### Additional method check: feature detection versus reader benefit
+
+On 4 November, reopened [Clark et al. v1](https://arxiv.org/html/2610.29162v1),
+sections 3.2–3.4 and 7. Human comparison corpora are approximately genre-matched:
+subtitles for chat, StackExchange for coding and student essays for essays.
+Sentence-level round-trip translation supplies a paraphrase comparison, not a
+reader test of the generated passages. The authors name English-only analysis,
+few conversation seeds and proxy post-training experiments as limits. Sopa uses
+these feature families to locate a possible obstacle, not to diagnose difficulty
+or AI authorship from the presence of one construction.
+
+Reopened [StoryScope v6](https://arxiv.org/html/2604.03136v6), sections 2.2 and
+appendices C–D. Features are assigned by a model. The reported human validation
+covers two annotators, 12 stories and 240 story-feature items per annotator;
+agreement concerns encoded feature assignment, not enjoyment, comprehension or
+writing quality. Evaluation splits are organized by prompt, and binary reporting
+uses macro-F1 and AUPRC because the source classes are imbalanced. These are
+classification results within the study design, not a probability that any given
+application letter was AI-written. The fable control in
+[the genre evaluation](../evals/results/genre-purpose-controls-0461-assessment.json)
+checks preservation of an explicit moral requested by the brief; it is not a
+human validation of this literature.
+
+The Nature page again returned an inaccessible identity redirect. No new direct
+reading is claimed; the earlier indexed-text provenance above remains explicit.
+
 ## Institutional guide
 
 [Westcliff Writing Center, Avoiding AI-Like Writing](https://writingcenter.westcliff.edu/wp-content/uploads/2025/11/Avoiding-AI-Like-Writing.pdf),
@@ -134,6 +160,12 @@ editorial checks. Do not treat flawless grammar, short paragraphs, a standard
 transition, or absence of errors as suspicious. Do not manufacture errors. Some
 of the handout's suggested rewrites can themselves sound generic; evaluate the
 actual reader effect instead of copying its substitutions as templates.
+
+The November 4 recheck of both pages found no methods or detector-performance
+validation in the handout. Several proposed substitutions introduce new factual
+content, such as changing an unspecified effective tool into a scalable database
+analysis tool. Those added properties need their own source support. Its examples
+illustrate advice; they do not authorize filling an author's evidence gaps.
 
 ## Earlier empirical sources retained
 
