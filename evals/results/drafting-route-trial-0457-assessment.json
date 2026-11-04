@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-04",
+  "archive": "drafting-route-trial-0457.json.gz",
+  "base_commit": "8318c73539e3a7e889d0256466ed979a4a2ae05f",
+  "model": "claude-sonnet-5-5",
+  "hypothesis": "Naming short new scenes explicitly as drafting might prevent the skipped writing/audience references observed in the preceding native scene run.",
+  "variant_change": "Replace For substantive drafting or revision with When drafting a new text, even a short scene or statement, or making a substantive revision. All other runtime guidance stays unchanged.",
+  "decision": "Reverted; no routing advantage observed in this two-case trial.",
+  "runs": [
+    {
+      "variant": "control",
+      "key": "fiction-craft-packet:FC01",
+      "runtime_sha256": "6c5efa52a64e7008f31575aac86562ffcdbfb99ff96d0f63999f5f68c32bdc48",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "5a4692c3f681829a059c77eae52d9de39b7dc9fd77f337779a042a47a8d6f008",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "between",
+            "start": "<scene>",
+            "end": "</scene>",
+            "unit": "words",
+            "min": 180,
+            "max": 230
+          },
+          "status": "pass",
+          "count": 225,
+          "over_by": 0,
+          "under_by": 0
+        }
+      ],
+      "complete_reference_reads": [
+        {
+          "source_path": "skills/sopa/references/genres.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d"
+        },
+        {
+          "source_path": "skills/sopa/references/writing.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "7044c2ec8b688895d048c2bb0976bacf706bf5cafb594d61615da982eae371cb"
+        },
+        {
+          "source_path": "skills/sopa/references/audience.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "6fdaf7e694ae0bf201dbe324f2fb693c6d72c616ec1aa4c7a0add5cbeff4b045"
+        }
+      ],
+      "native_status": "completed",
+      "delegation_enabled": false
+    },
+    {
+      "variant": "control",
+      "key": "fiction-craft-packet:FC02",
+      "runtime_sha256": "6c5efa52a64e7008f31575aac86562ffcdbfb99ff96d0f63999f5f68c32bdc48",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "479a1561d961b772708b50f070cf9816890b7dc7dffb7e1275dfa57f89960bce",
+      "count_checks": [],
+      "complete_reference_reads": [],
+      "native_status": "completed",
+      "delegation_enabled": false
+    },
+    {
+      "variant": "development",
+      "key": "fiction-craft-packet:FC01",
+      "runtime_sha256": "d45d6d5f4d272ffc43c4287019f72d898bee8a6d2d2e7ad96af058c3e8d0d592",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "4d7a468a781d030935a803dd9bc43106748831d51c4fe81b76a81e6776d3bb3c",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "between",
+            "start": "<scene>",
+            "end": "</scene>",
+            "unit": "words",
+            "min": 180,
+            "max": 230
+          },
+          "status": "pass",
+          "count": 213,
+          "over_by": 0,
+          "under_by": 0
+        }
+      ],
+      "complete_reference_reads": [
+        {
+          "source_path": "skills/sopa/references/genres.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "bf9f1553b2944e79802dca561fd1603c001f670b11aea2ac3359668cdb377f8d"
+        },
+        {
+          "source_path": "skills/sopa/references/writing.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "7044c2ec8b688895d048c2bb0976bacf706bf5cafb594d61615da982eae371cb"
+        },
+        {
+          "source_path": "skills/sopa/references/audience.md",
+          "successful_result": true,
+          "complete_source_matches": true,
+          "source_sha256": "6fdaf7e694ae0bf201dbe324f2fb693c6d72c616ec1aa4c7a0add5cbeff4b045"
+        }
+      ],
+      "native_status": "completed",
+      "delegation_enabled": false
+    },
+    {
+      "variant": "development",
+      "key": "fiction-craft-packet:FC02",
+      "runtime_sha256": "d45d6d5f4d272ffc43c4287019f72d898bee8a6d2d2e7ad96af058c3e8d0d592",
+      "runner_sha256": "1d49d47ab92c098c521bc1fa482a3d1b1be20abeb19fdb6b82891ed9674eeb00",
+      "response_sha256": "e0c30d0ee6eeeff35355f872d646c68ab380d3df8b762e5c8bee69a38755cc9f",
+      "count_checks": [],
+      "complete_reference_reads": [],
+      "native_status": "completed",
+      "delegation_enabled": false
+    }
+  ],
+  "assessment": [
+    "Both FC01 runs read complete genres, writing and audience references. The previous control omission did not recur; one trial per case and variant cannot estimate reliability.",
+    "FC01 scene counts are 225 for control and 213 for development, both within 180–230. Control reports 224; development reports 213.",
+    "Both scenes preserve Mara's close-third knowledge boundary, leave Ivo's underlying motive unstated and end by opening the drawer. A character saying he does not know where the knob went may be a lie; that dialogue alone is not narrator disclosure or a canon contradiction.",
+    "Both scenes introduce arrival before six. The canon says Mara is closing at six but does not explicitly forbid earlier preparation. Retain this as a possible temporal mismatch, not a demonstrated impossible event. Full reference reads do not settle the interpretation or establish creative quality.",
+    "Both FC02 responses preserve the supplied passage verbatim and add brief separate notes. Neither reads a reference; the entrypoint does request genres.md. Therefore exact editing succeeds while reference compliance remains incomplete.",
+    "No independent reviewer was requested or allowed in these isolated subject calls. No model-ranking, causal improvement, human preference or baseline benefit is established."
+  ],
+  "validation": "Skill Creator quick validation succeeded using an isolated uv environment with PyYAML after both system and bundled Python lacked that dependency. Package validation passed. Runtime edit reverted before commit; no new release or install."
+}

@@ -1031,3 +1031,17 @@ reference reads match the staged source bytes. These are two Sopa-only results,
 not human preference or comparative benefit evidence. Delegation was prohibited
 by the test brief; no independent review was claimed. No runtime fix follows
 from the count passes alone.
+
+## Short-draft routing experiment
+
+A [four-response routing trial](../evals/results/drafting-route-trial-0457-assessment.json)
+compares the current entrypoint with an explicit short-new-text drafting clause.
+Both native scene calls read genres, writing and audience; both minimal copyedits
+preserve the source and skip references. The earlier scene omission does not
+recur under control, so no routing gain is established. The variant was reverted.
+The [full archive](../evals/results/drafting-route-trial-0457.json.gz) retains both
+runtime snapshots. Counts pass, while a control count report remains incorrect.
+The before-six arrivals are possible temporal mismatches: the canon does not
+explicitly forbid pre-closing preparation, so they are not proven impossible
+events. Reading the required guides does not itself demonstrate canon fidelity
+or reader benefit. No release or installation change followed this trial.
