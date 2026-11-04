@@ -1,0 +1,18 @@
+{
+  "runtime_version": "0.4.63",
+  "release": "a4c9a56fc88ee8943c48e76a9c7e5649d217d47d",
+  "archive": "source-handoff-native-0463.json.gz",
+  "mode": "One native Codex gpt-6.1-sol call with exact installed skill copies in an isolated workspace; read-only, ephemeral, web and delegation disabled, user config ignored. The prompt explicitly requests the optional checker.",
+  "observations": [
+    "All three input files appear exactly in successful command returns. The main review skill, review guide, workflow guide, genre guide and handoff guide are read; exact complete return matches are archived individually.",
+    "The checker is actually invoked and returns pending with exit 1, naming the changed source and five stale declared reviews. The nonzero status is the expected freshness result, not a provider failure.",
+    "The reviewer independently identifies 12 versus 14 visits and retains the distinction from unique people. It says that correcting hashes alone would not repair the factual defect.",
+    "The final response is 117 whitespace-separated words against a 130-word cap. All input files remain unchanged; no rewrite, external action or independent reviewer is claimed."
+  ],
+  "limits": [
+    "One explicit-use scenario, not automatic discovery/adoption or a reliability estimate.",
+    "Workspace skill activation is not a fresh marketplace-registration test. Installed bytes were independently compared to the release.",
+    "Source correction predates this fresh session; this is not a multi-turn memory or compaction experiment.",
+    "The handoff declarations are synthetic, not historical proof that five reviews actually ran. The helper checks their consistency; the native reviewer reports self-review."
+  ]
+}
