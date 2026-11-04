@@ -24,7 +24,7 @@ from lib.evals.records import (
     valid_subject_pair,
 )
 from lib.evals.runtime import reuse_baseline, snapshot_cases, snapshot_run, stage_runtime
-from lib.exposure import codex_visible_outputs, delegation, snapshot, source_coverage
+from lib.exposure import agent_activity, codex_visible_outputs, delegation, snapshot, source_coverage
 from audit_claude_trace import audit as audit_claude
 
 
@@ -86,17 +86,23 @@ def _subject_fields(result, item, condition, runtime=None):
             fields["error"] = "wrong supplied workspace skill set"
     elif (condition == "sopa") != ("sopa" in result["_plugins"]):
         fields["error"] = f"wrong plugin set {result['_plugins']}"
-    fields["exposure"] = reference_exposure(fields)
-    fields["reviewer_invocations"] = delegation(fields["tool_calls"], fields["tool_results"],
-                                                 fields.get("events", []))
-    if runtime is not None and condition == "sopa":
-        outputs = ([r.get("content", "") for r in fields["tool_results"] if not r.get("is_error")]
-                   + codex_visible_outputs(fields.get("events", [])))
-        sources = snapshot(runtime)
-        fields["source_coverage"] = source_coverage(outputs, sources)
-        if workspace_skills is None:
-            fields["skill_exposure"] = audit_claude(fields.get("events", []), sources,
-                                                    str(Path(runtime).resolve()), entry_skill(item))
+    try:
+        fields["exposure"] = reference_exposure(fields)
+        fields["reviewer_invocations"] = delegation(fields["tool_calls"], fields["tool_results"],
+                                                     fields.get("events", []))
+        fields["agent_activity"] = agent_activity(fields.get("events", []))
+        if runtime is not None and condition == "sopa":
+            outputs = ([r.get("content", "") for r in fields["tool_results"] if not r.get("is_error")]
+                       + codex_visible_outputs(fields.get("events", [])))
+            sources = snapshot(runtime)
+            fields["source_coverage"] = source_coverage(outputs, sources)
+            if workspace_skills is None:
+                fields["skill_exposure"] = audit_claude(fields.get("events", []), sources,
+                                                        str(Path(runtime).resolve()), entry_skill(item))
+    except (ValueError, TypeError, KeyError, AttributeError, OSError) as exc:
+        fields["observation_error"] = {"type": type(exc).__name__,
+                                       "status": "unverified",
+                                       "detail": "Trace audit failed; raw provider evidence retained."}
     if isinstance(fields["response"], str):
         fields["count_checks"] = count_checks(item, fields["response"])
     return fields

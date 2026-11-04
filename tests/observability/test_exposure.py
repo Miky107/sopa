@@ -5,10 +5,21 @@ import json
 import unittest
 
 from lib.common import sha256
-from lib.exposure import source_coverage, delegation, codex_visible_outputs, codex_calls
+from lib.exposure import agent_activity, source_coverage, delegation, codex_visible_outputs, codex_calls
 
 
 class ExposureTests(unittest.TestCase):
+    def test_child_activity_preserves_followups_without_inventing_fresh_reviews(self):
+        start = {"type": "subAgentActivity", "id": "s", "kind": "started", "agentThreadId": "child"}
+        followup = {**start, "id": "f", "kind": "interacted"}
+        end = {**start, "id": "e", "kind": "completed"}
+        events = [start, {"method": "item/completed", "params": {"item": start}},
+                  followup, end, {"type": "agentMessage", "text": str(start)}]
+        result = agent_activity(events)
+        self.assertEqual([r["activity"] for r in result], ["started", "interacted", "completed"])
+        self.assertTrue(all(r["context_freshness"] == "unverified" for r in result))
+        self.assertTrue(all(r["review_verdict"] == "not_inferred" for r in result))
+
     path = "skills/sopa/references/writing.md"
     source = "# Writing\nA concrete reader.\nPreserve uncertainty.\n"
 

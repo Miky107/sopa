@@ -111,6 +111,7 @@ def delegation(calls, results, events=()):
             continue
         result = by_id.get(call.get("id"))
         observations.append({"id": call.get("id"), "tool": call["name"],
+                             "phase": "launch" if call["name"] == "spawn_agent" else "review_call",
                              "role": call.get("input", {}).get("subagent_type"),
                              "status": "unknown" if result is None else
                              "failed" if result.get("is_error") else "returned",
@@ -127,6 +128,31 @@ def delegation(calls, results, events=()):
                                  "receiver_thread_ids": item.get("receiver_thread_ids", item.get("receiverThreadIds", [])),
                                  "independence": "unverified"}
     return observations + list(latest.values())
+
+
+def agent_activity(events):
+    """Observed desktop/app-server child lifecycle, separate from review verdicts.
+
+    Accept exported item objects as well as item notification wrappers. Do not
+    search arbitrary message bodies for activity or treat reuse as fresh context.
+    """
+    observations, seen = [], set()
+    for event in events:
+        item = event.get("item", event.get("params", {}).get("item", event))
+        if not isinstance(item, dict) or item.get("type") != "subAgentActivity":
+            continue
+        child, kind = item.get("agentThreadId"), item.get("kind")
+        if not isinstance(child, str) or kind not in ("started", "interacted", "completed"):
+            continue
+        identity = (item.get("id"), child, kind)
+        if identity[0] is not None and identity in seen:
+            continue
+        seen.add(identity)
+        observations.append({"id": item.get("id"), "agent_thread_id": child,
+                             "agent_path": item.get("agentPath"), "activity": kind,
+                             "context_freshness": "unverified",
+                             "review_verdict": "not_inferred"})
+    return observations
 
 
 def codex_calls(events):

@@ -22,6 +22,17 @@ def completed(*events, stderr="", returncode=0):
 
 
 class ClientTests(unittest.TestCase):
+    def test_observer_failure_does_not_erase_provider_evidence(self):
+        result = {"result": "Draft", "_seconds": 1, "_plugins": ["sopa"],
+                  "_tool_calls": [], "_tool_results": [], "_returncode": 0,
+                  "_stderr": "", "raw_stdout": "original stream", "events": [],
+                  "is_error": False, "subtype": "success"}
+        with patch.object(evals_run, "audit_claude", side_effect=ValueError("unsupported schema")):
+            fields = evals_run._subject_fields(result, item("Edit."), "sopa", ROOT)
+        self.assertEqual(fields["response"], "Draft")
+        self.assertEqual(fields["raw_stdout"], "original stream")
+        self.assertEqual(fields["observation_error"]["status"], "unverified")
+
     def test_partial_trace_survives_timeout_without_retry(self):
         partial = json.dumps({"type": "item.completed", "item": {
             "type": "command_execution", "command": "cat file", "aggregated_output": "partial"}})

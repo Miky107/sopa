@@ -88,6 +88,8 @@ def _row(out, key, name, item, manifest, configuration, totals):
     }
     row = {"key": key, "sopa_failures": [], "baseline_failures": [], "subjects": states}
     row["observability"] = {c: {
+        "observation_error": subjects[c].get("observation_error"),
+        "agent_activity": subjects[c].get("agent_activity"),
         "reviewer_invocations": subjects[c].get("reviewer_invocations"),
         "source_coverage": subjects[c].get("source_coverage"),
     } for c in CONDITIONS}

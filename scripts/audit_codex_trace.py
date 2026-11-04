@@ -8,13 +8,14 @@ from pathlib import Path
 
 from audit_claude_trace import load_events, load_snapshot
 from lib.common import ROOT, dump_json
-from lib.exposure import codex_calls, codex_visible_outputs, delegation, source_coverage
+from lib.exposure import agent_activity, codex_calls, codex_visible_outputs, delegation, source_coverage
 
 
 def audit(events, sources):
     calls, results = codex_calls(events)
     return {"source_coverage": source_coverage(codex_visible_outputs(events), sources),
             "reviewer_invocations": delegation(calls, results, events),
+            "agent_activity": agent_activity(events),
             "limits": "Missing events do not establish absence of internal activity. Some exec "
                       "versions omit spawn events; wait or final prose is not proof of a review. "
                       "No prose bodies, reader-benefit judgment or privacy certification."}

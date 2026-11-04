@@ -101,3 +101,11 @@ or complete coverage across chunks. Neither observation proves comprehension.
 The auditor prints hashes and ranges, not document bodies; it is not a privacy
 scanner. Codex exec may omit native spawn events even when a wait is emitted;
 an empty reviewer list from that source alone does not establish no delegation.
+
+Exported desktop `subAgentActivity` items can provide separate started,
+interacted and completed lifecycle evidence. The auditor accepts those explicit
+item records and item-notification wrappers; it does not scrape prose for them.
+Repeated notification IDs are deduplicated. An interaction with the same child
+remains a follow-up, and completion alone supplies neither a positive editorial
+verdict nor proof of fresh context. A successful raw spawn result establishes a
+launch response, not completion of the requested review.
