@@ -1,0 +1,157 @@
+{
+  "decision": "reverted",
+  "runtime_version": "0.4.48",
+  "runs": [
+    {
+      "variant": "current",
+      "records": [
+        {
+          "case": "reader-calibration-packet:RC01",
+          "provider_error": false,
+          "words": 201,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 150
+              },
+              "status": "fail",
+              "count": 201,
+              "over_by": 51
+            }
+          ]
+        },
+        {
+          "case": "reader-calibration-packet:RC02",
+          "provider_error": false,
+          "words": 174,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 150
+              },
+              "status": "fail",
+              "count": 174,
+              "over_by": 24
+            }
+          ]
+        },
+        {
+          "case": "reader-calibration-packet:RC03",
+          "provider_error": false,
+          "words": 178,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 150
+              },
+              "status": "fail",
+              "count": 178,
+              "over_by": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "development",
+      "records": [
+        {
+          "case": "opening-reader-cost-packet:OC02",
+          "provider_error": false,
+          "words": 239,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 180
+              },
+              "status": "fail",
+              "count": 239,
+              "over_by": 59
+            }
+          ]
+        },
+        {
+          "case": "opening-selection-packet:OS02",
+          "provider_error": false,
+          "words": 170,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 120
+              },
+              "status": "fail",
+              "count": 170,
+              "over_by": 50
+            }
+          ]
+        },
+        {
+          "case": "reader-calibration-packet:RC01",
+          "provider_error": false,
+          "words": 181,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 150
+              },
+              "status": "fail",
+              "count": 181,
+              "over_by": 31
+            }
+          ]
+        },
+        {
+          "case": "reader-calibration-packet:RC02",
+          "provider_error": false,
+          "words": 200,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 150
+              },
+              "status": "fail",
+              "count": 200,
+              "over_by": 50
+            }
+          ]
+        },
+        {
+          "case": "reader-calibration-packet:RC03",
+          "provider_error": false,
+          "words": 186,
+          "count_checks": [
+            {
+              "check": {
+                "scope": "whole",
+                "max": 150
+              },
+              "status": "fail",
+              "count": 186,
+              "over_by": 36
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "The development instruction made the reader-decision threshold explicit at the review entrypoint. Full proposed text is retained in the runtime snapshot.",
+    "RC01 development accepts the bounded application experience; current runtime instead requests explicit reflection as necessary. This single observation is not a causal estimate.",
+    "Both variants detect the missing reproduction details in RC02 and the unsupported universal conclusion in RC03.",
+    "Development OC02 incorrectly treats the prospective I want to combine as stronger than the evidence permits and requests reduced certainty. It also converts no debugging-speed measurement into the broader claim that no measurement was made.",
+    "Development still lists optional enrichment and conditional technical checks. All eight responses exceed their respective caps.",
+    "The changed instruction was reverted because the observed tradeoff does not justify shipping it."
+  ],
+  "limits": [
+    "Three current-runtime and five development calls; prior current-runtime opening responses are retained separately in opening-review-route-0448.json.gz.",
+    "No baseline or judge arm and no human-reader measurement.",
+    "Model variation prevents attributing an individual regression exclusively to the instruction change. The regression nevertheless fails the acceptance check."
+  ]
+}

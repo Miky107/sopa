@@ -28,6 +28,16 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [finding-selection trial](../evals/results/finding-selection-assessment.json)
+made the reader-decision threshold explicit in the review entrypoint. In
+[eight native calls](../evals/results/finding-selection-reverted.json.gz), the
+variant accepted a bounded preparation paragraph while retaining objections to
+a deficient replication account and unsupported generalization. However, it
+also treated a prospective learning goal as an unsupported experience claim,
+and expanded an unmeasured specific outcome into no measurement at all. All
+eight responses exceeded their caps. The instruction change was reverted;
+these observations do not establish causal improvement or a new release.
+
 The [opening review routing assessment](../evals/results/opening-review-route-0448-assessment.json)
 records [six native critique calls](../evals/results/opening-review-route-0448.json.gz)
 after making OS02 and OC01 explicitly select sopa-review and count their caps.
