@@ -1540,3 +1540,25 @@ child-agent events occurred. This verifies one persistent reviewer response
 sequence, not native agent discovery or human engagement. It extends the earlier
 OC02 supplied-history probe without claiming independent scenario coverage or
 reliable behavior across providers. Production instructions remain unchanged.
+
+## Coordinator opening and review lifecycle (4 November 2026)
+
+The [three native coordinator records](../evals/results/coordinator-opening-0442.json.gz)
+cover AR01 on Claude and Codex, plus a separate persistent Codex run to inspect
+desktop child lifecycle events omitted by the ephemeral CLI. The supplementary
+run shows two launches, initial completions, follow-ups and second completions.
+The reader starts without inherited turns; the auditor inherits context. The
+reader flags an unnecessary disclaimer, and the delivered letter removes it.
+Local handoff messages are encrypted, so the record does not certify exact
+reviewed-text identity. The ephemeral run's review claims remain unverified.
+
+Claude completes both registered reviewers and repairs detection agency, but
+both reviewers miss an unsupported negative capability claim: the absence of
+two studies does not establish that the author cannot explain an observation.
+The reader also invokes novelty when requesting technical detail from a
+supervised-placement applicant. The coordinator discloses that final edits were
+self-reviewed. These are retained failures, not a passing end-to-end result.
+All delivered letters are within 260 words; Claude's approximate count is
+inaccurate. Actual text, selection boundaries, counts, returned findings and
+lifecycle evidence are retained separately. No runtime change is made from
+these observations alone, and no human attention benefit is claimed.

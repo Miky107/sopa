@@ -20,6 +20,18 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+The [0.4.42 coordinator observations](../evals/results/coordinator-opening-0442.json.gz)
+extend the direct reader test to complete letter preparation. Both providers
+foreground supported applicant action. Claude completes both reviewers but
+retains an unsupported inability to explain an observation and passes along
+review suggestions partly framed around novelty rather than placement criteria.
+Its final changes receive self-review only, as disclosed. A separate persistent
+Codex run has observed launches, results and follow-ups for both reviewers, and
+removes an unnecessary disclaimer. Exact handoff text is encrypted in local
+records, so final-revision identity is not verified merely from completion
+receipts. These mixed outcomes leave reviewer calibration and negative-claim
+support open; runtime instructions remain unchanged pending targeted diagnosis.
+
 A [three-turn returning-reader session](../evals/results/returning-reader-0442.json.gz)
 now tests persistent reassessment with the 0.4.42 reader instructions. The same
 native Codex session accepts a terminology repair while retaining the opening
