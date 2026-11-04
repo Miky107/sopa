@@ -152,6 +152,29 @@ class ClientTests(unittest.TestCase):
         for arg in ("--ignore-user-config", "--ignore-rules", "read-only"):
             self.assertIn(arg, retained)
 
+    def test_claude_persistence_changes_only_the_retention_flag(self):
+        process = completed({"type": "result", "subtype": "success", "result": "Done"})
+        commands = []
+        for enabled in (False, True):
+            with patch.object(evals_clients.subprocess, "run", return_value=process) as run:
+                evals_clients.claude("task", model="test", tools="Agent,SendMessage",
+                                    persist_session=enabled)
+            commands.append(run.call_args.args[0])
+        self.assertIn("--no-session-persistence", commands[0])
+        self.assertEqual([arg for arg in commands[0] if arg != "--no-session-persistence"],
+                         commands[1])
+        for arg in ("--restricted", "--strict-mcp-config", "--max-budget-usd"):
+            self.assertIn(arg, commands[1])
+
+    def test_claude_persistence_is_symmetric_across_subject_arms(self):
+        for enabled in (False, True):
+            for runtime in (None, ROOT):
+                args = SimpleNamespace(model="test", budget=1, effort=None,
+                                       allow_subagents=True, persist_claude_session=enabled)
+                with patch.object(evals_clients, "claude", return_value={}) as provider:
+                    evals_clients._claude_subject("/sopa:sopa\nTask", args, runtime)
+                self.assertEqual(provider.call_args.kwargs["persist_session"], enabled)
+
     def test_codex_uses_current_explicit_agent_toggle(self):
         for enabled in (False, True):
             command = evals_clients._codex_command("codex", "test", allow_subagents=enabled)

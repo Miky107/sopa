@@ -96,6 +96,8 @@ def response_matches(record, item, condition, manifest):
         return False
     if record.get("codex_session_persistence", False) != manifest.get("codex_session_persistence", False):
         return False
+    if record.get("claude_session_persistence", False) != manifest.get("claude_session_persistence", False):
+        return False
     if "delegation_enabled" in manifest:
         expected["delegation_enabled"] = manifest["delegation_enabled"]
     return not subject_error(record) and all(

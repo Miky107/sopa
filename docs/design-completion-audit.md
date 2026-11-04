@@ -54,8 +54,10 @@ Read the following results within their recorded task and client scope:
 An [Opus execution diagnostic](../evals/results/execution-and-feedback-opus-0460-assessment.json)
 now verifies actual counts of final text and completed native reviewers. It also
 exposes a missing-transcript resume error, incomplete auditor handoffs and a
-disproportionate review note. A persistence comparison and Opus review-routing
-validation remain pending. Older
+disproportionate review note. A matched native persistence comparison now
+reproduces and resolves the missing-transcript failure in the harness; the
+evaluator exposes explicit opt-in persistence. Opus review-routing validation
+remains pending. Older
 causal-invention, overrequesting and cap failures remain unresolved risks where
 no corresponding current-runtime verification exists. They are neither newly
 reproduced failures nor closed issues merely because another case passed.
@@ -1360,3 +1362,25 @@ returned agent ID. Since the harness disables session persistence, a matched
 probe is needed before assigning that failure to Sopa's guidance. The
 [archive](../evals/results/execution-and-feedback-opus-0460.json.gz) retains
 prompts, permissions, exact runtime and complete native records.
+
+## Claude reviewer continuation and session persistence
+
+A [matched native probe](../evals/results/claude-resume-persistence-0460-assessment.json)
+returns the same missing-transcript error with ephemeral sessions and resumes
+the real returned agent ID when persistence is enabled. The resumed task returns
+its earlier token without receiving it again. The evaluator now exposes
+`--persist-claude-session`, records it in provenance, rejects cross-mode cached
+reuse, and retains all other tool, restriction and budget settings. Retention is
+explicit and local; it is not a global Claude setting or an automatic archive of
+native transcripts. The [minimal archive](../evals/results/claude-resume-persistence-0460.json.gz)
+preserves both native records and the controller.
+
+A [complete Opus statement](../evals/results/complete-feedback-opus-persistent-0460-assessment.json)
+then completes three reviewer follow-ups through the new runner option. The
+reader receives the exact final text, and actual execution verifies its 112-word
+count. This closes the reproduced continuation failure for the observed mode.
+The 284-word review note, omitted auditor inputs and false uncertainty about the
+explicitly complete supplied call remain editorial failures. The
+[full archive](../evals/results/complete-feedback-opus-persistent-0460.json.gz)
+keeps those failures alongside successful continuation; extra review calls are
+not proof of a better opening or faithful interpretation of every source.

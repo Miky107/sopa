@@ -85,6 +85,7 @@ def _manifest(items, args, plugin_dir):
         "delegation_enabled": getattr(args, "allow_subagents", False),
         **({"execution_enabled": True} if getattr(args, "allow_execution", False) else {}),
         **({"codex_session_persistence": True} if getattr(args, "persist_codex_session", False) else {}),
+        **({"claude_session_persistence": True} if getattr(args, "persist_claude_session", False) else {}),
         **({"subject_effort": args.effort} if args.effort else {}),
         "cases": [item["key"] for item in items],
         "cases_sha256": digest_json(items),

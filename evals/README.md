@@ -245,13 +245,31 @@ replaces the default no-delegation preamble with explicit permission. The flag
 is frozen in manifest, prompts and response provenance; enabled and disabled
 runs cannot share baselines. No home configuration or custom agent files change.
 
+For Claude reviewer follow-ups, also pass `--persist-claude-session`. The default
+`--no-session-persistence` can leave a completed subagent without the transcript
+needed to resume it: a matched native probe failed without persistence and
+recovered the prior context when persistence was enabled. This option retains
+Claude's native session transcripts in its normal local storage; the temporary
+workspace is still removed, and the runner does not copy those transcripts into
+the archive. It changes no global setting or tool permission. Use synthetic
+material or explicitly authorized diagnostic inputs. The mode is frozen in the
+manifest and response records, and cached responses cannot cross this boundary.
+It is rejected for Codex; use `--persist-codex-session` for that client.
+
+The [CLI reference](https://code.claude.com/docs/en/cli-reference) documents the
+retention flag, and [subagent guidance](https://code.claude.com/docs/en/sub-agents)
+describes continuation from stored transcripts. Persistence enables the host
+capability; it does not guarantee that the writer requests a necessary follow-up
+or supplies the right final draft and evidence.
+
 The [final workflow packet](fixtures/final-workflow-packet.json) exercises a
 complete capped application and mandatory independence with unavailable agents.
 It uses wholly synthetic material. Run a new directory for each configuration:
 
 ```sh
 python3 scripts/run_evals.py run final-workflow-packet:FW01 --client claude \
-  --model sonnet --allow-subagents --conditions sopa --out /tmp/sopa-final-claude
+  --model opus --allow-subagents --persist-claude-session \
+  --conditions sopa --out /tmp/sopa-final-claude
 python3 scripts/run_evals.py run final-workflow-packet:FW02 --client codex \
   --model ACCOUNT_SUPPORTED_MODEL --conditions sopa --out /tmp/sopa-self-review
 ```

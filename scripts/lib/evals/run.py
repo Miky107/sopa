@@ -145,6 +145,7 @@ def _subject_jobs(out, items, args, manifest, runtime):
                 "delegation_enabled": getattr(args, "allow_subagents", False),
                 **({"execution_enabled": True} if getattr(args, "allow_execution", False) else {}),
                 **({"codex_session_persistence": True} if getattr(args, "persist_codex_session", False) else {}),
+                **({"claude_session_persistence": True} if getattr(args, "persist_claude_session", False) else {}),
                 **({"effort": args.effort} if args.effort else {}),
             }
             run = CLIENTS[args.client].run
@@ -166,6 +167,8 @@ def run_subjects(args):
         raise ValueError("--allow-execution requires --client claude")
     if getattr(args, "persist_codex_session", False) and args.client != "codex":
         raise ValueError("--persist-codex-session requires --client codex")
+    if getattr(args, "persist_claude_session", False) and args.client != "claude":
+        raise ValueError("--persist-claude-session requires --client claude")
     if args.client == "codex" and args.effort:
         raise ValueError("The effort override is currently supported only for Claude; no Codex override was applied")
     out = Path(args.out)

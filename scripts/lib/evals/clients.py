@@ -90,8 +90,9 @@ def claude(
     timeout=900,
     agent=None,
     effort=None,
+    persist_session=False,
 ):
-    """One fresh, restricted, non-persistent session in an empty directory.
+    """One fresh, restricted session in an empty directory; persistence is opt-in.
 
     Returns the result event plus the plugins that loaded and every tool call, so a run can
     show whether Sopa was active and which references it read.
@@ -107,7 +108,6 @@ def claude(
         "stream-json",
         "--replay-user-messages",
         "--verbose",
-        "--no-session-persistence",
         "--restricted",
         "--strict-mcp-config",
         "--mcp-config",
@@ -119,6 +119,8 @@ def claude(
         "--tools",
         tools,
     ]
+    if not persist_session:
+        command.append("--no-session-persistence")
     optional = (
         ("--allowedTools", allowed_tools),
         ("--effort", effort),
@@ -268,6 +270,7 @@ def _claude_subject(prompt, args, runtime):
         budget=args.budget,
         plugin_dir=runtime,
         effort=args.effort,
+        persist_session=getattr(args, "persist_claude_session", False),
         **({"allowed_tools": "Bash"} if execution else {}),
     )
     return {**result, "wire_prompt": wire_prompt}

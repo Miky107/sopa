@@ -75,6 +75,9 @@ def _parser():
     run.add_argument("--persist-codex-session", action="store_true",
                      help="Codex subjects only: retain session files for trace inspection; "
                           "default is ephemeral. Does not copy logs into the run archive.")
+    run.add_argument("--persist-claude-session", action="store_true",
+                     help="Claude subjects only: retain native session transcripts for reviewer "
+                          "continuation; default is ephemeral. Does not copy logs into the archive.")
     run.add_argument(
         "--effort",
         choices=_EFFORTS,

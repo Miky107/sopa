@@ -1,0 +1,23 @@
+{
+  "archive": "claude-resume-persistence-0460.json.gz",
+  "model": "claude-opus-5-5",
+  "design": "Two fresh native sessions with the same synthetic prompt and tools. The persistent arm removes only --no-session-persistence from the adapter command. One general-purpose subagent per arm, followed by SendMessage to its actual returned ID; no replacement or file reads.",
+  "ephemeral": {
+    "first_response": "ACK",
+    "continuation": "Failed: no transcript found for the actual returned agent ID.",
+    "provider_success": true
+  },
+  "persistent": {
+    "first_response": "ACK",
+    "continuation": "SendMessage reports successful resumption. A completed task_notification for the same agent ID returns cedar-17 without the token being repeated in the follow-up prompt.",
+    "provider_success": true
+  },
+  "finding": "The default ephemeral adapter can prevent native reviewer continuation even when the writer uses the correct returned ID. Persistence resolves this reproduced failure in the observed environment.",
+  "change": "Add explicit --persist-claude-session for subject runs. Keep the default ephemeral behavior, file/tool restrictions, budgets and other command flags. Freeze the mode in manifests and responses, reject cross-mode cached reuse and reject the flag for Codex before launch.",
+  "storage": "Opt-in runs retain native session transcripts in Claude's normal local storage. Temporary workspaces still disappear; the runner does not automatically copy native transcripts into the result archive. No global settings change.",
+  "limits": "One pair is not a general continuation reliability estimate. This probe tests native host capability without Sopa role instructions, not editorial quality or automatic follow-up decisions. Provider completion is distinct from successful resumption.",
+  "official_sources": [
+    "https://code.claude.com/docs/en/cli-reference",
+    "https://code.claude.com/docs/en/sub-agents"
+  ]
+}

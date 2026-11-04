@@ -74,6 +74,25 @@ class SnapshotTests(RunTestCase):
                 evals_run.run_subjects(self.args)
             launch.assert_not_called()
 
+    def test_claude_persistence_is_frozen_and_cannot_reuse_other_mode(self):
+        record = self.subject("baseline")
+        retained_record = {**record, "claude_session_persistence": True}
+        retained_manifest = {**self.manifest, "claude_session_persistence": True}
+        self.assertFalse(evals_records.response_matches(record, self.case, "baseline", retained_manifest))
+        self.assertFalse(evals_records.response_matches(retained_record, self.case, "baseline", self.manifest))
+        self.assertTrue(evals_records.response_matches(retained_record, self.case, "baseline", retained_manifest))
+        self.args.persist_claude_session = True
+        with self.assertRaisesRegex(ValueError, "configuration changed"):
+            evals_runtime.snapshot_run(self.out, [self.case], self.args, self.staged)
+
+    def test_claude_persistence_rejects_codex_before_launch(self):
+        self.args.persist_claude_session = True
+        self.args.client = "codex"
+        with patch.object(evals_run, "_run_jobs") as launch:
+            with self.assertRaisesRegex(ValueError, "requires --client claude"):
+                evals_run.run_subjects(self.args)
+            launch.assert_not_called()
+
     def test_snapshot_is_immutable_and_includes_runtime(self):
         self.assertEqual(evals_runtime.snapshot_cases(self.out), [self.case])
         self.assertEqual(evals_runtime.runtime_digest(self.out / "runtime"), self.manifest["runtime_sha256"])
