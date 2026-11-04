@@ -1,13 +1,28 @@
 # Validation record
 
-Current installed runtime: **0.4.63**, verified 4 November 2026. Use the
+Current installed runtime: **0.4.64**, verified 4 November 2026. Use the
 [design completion audit](design-completion-audit.md#current-evidence-and-open-decisions)
 for current observations and open decisions. The versioned records below are
 historical snapshots, not blanket claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 earlier review areas, observations and acceptance concerns.
 
-## 0.4.63 current verification scope
+## 0.4.64 current verification scope
+
+Codex reports 0.4.64 installed and enabled. All 547 tracked files match signed
+release `57361c2` byte-for-byte. The candidate passed 160 local unit tests;
+release package validation and all three archive builds passed. CI `41865029185`
+is queued, not passed.
+
+[Nine native candidate checks](../evals/results/count-delivery-trial-0463-assessment.json)
+pass their response caps: seven Opus and two Codex. The five-case Opus diagnostic
+improves from one pass in the reused unchanged control to five passes. This is
+small-sample guidance evidence, not deterministic enforcement. One Opus review
+still paraphrases its counted draft while staying under its cap, and substantive
+review defects remain. These runs used the candidate snapshot before the version
+bump; installed-file equality establishes distribution, not a fresh native run.
+
+## 0.4.63 historical verification scope
 
 Codex reports 0.4.63 installed and enabled. All 538 tracked release files match
 signed commit `a4c9a56` byte-for-byte. Local validation passed 160 tests, package

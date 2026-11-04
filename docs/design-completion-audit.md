@@ -13,7 +13,7 @@ coverage do not close those failures.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.63 enabled in Codex; all 538 files from release a4c9a56 matched; CI 41861742300 has successful steps but is not yet terminal. Separate extracted-ZIP native checks are recorded below | Revalidate after the next runtime release; installation is not a new execution of an earlier application chat |
+| Portable Claude and Codex installation | 0.4.64 enabled in Codex; all 547 files from release 57361c2 matched; CI 41865029185 is queued. Separate extracted-ZIP native checks are recorded below | Revalidate after the next runtime release; installation is not a new execution of an earlier application chat |
 | Actual reference exposure and reviewers | Native Claude calls and Codex desktop lifecycles; the 0.4.60 file workflow exposes the exact final draft to both returning reviewers and the full source to the auditor | Initial handoff/context isolation and exact-final-text exposure in other inline-chat runs remain unverified; CLI omissions are not evidence that reviewers did not run |
 | Reader context and worthwhile openings | The 0.4.60 private diagnostic restores a feedback episode from supplied drafts and meets its diagnostic cap; a synthetic complete statement resolves supplied reading friction | The private diagnostic leaves one reading obstacle unchanged. The author rejects both candidate openings and requests a situation-first narrative; a replacement remains pending. This diagnostic is separate from the original chat's 0.4.34 execution |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
@@ -28,11 +28,12 @@ coverage do not close those failures.
 
 ## Current evidence and open decisions
 
-The installed runtime is 0.4.63. On 4 November, a fresh marketplace inventory
-confirmed it enabled, and all 538 tracked files from signed release `a4c9a56`
-matched byte-for-byte. CI `41861742300` has successful steps but is not yet
-terminal. Local validation passed 160 unit tests, package structure and all three
-archive builds.
+The installed runtime is 0.4.64. On 4 November, marketplace inventory confirmed
+it enabled, and all 547 tracked files from signed release `57361c2` matched
+byte-for-byte. CI `41865029185` is queued. Local validation passed 160 unit
+tests, package structure and all three archive builds. Nine native candidate
+checks are recorded in the counted-delivery section below, with substantive
+review failures and remaining final-text divergence explicitly retained.
 Installation does not establish a new execution in an existing chat.
 Read the following results within their recorded task and client scope:
 
