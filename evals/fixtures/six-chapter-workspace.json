@@ -1,0 +1,44 @@
+{
+  "id": "six-chapter-workspace",
+  "fixture_type": "synthetic; model-assisted source authoring followed by reviewed deterministic planted defects",
+  "files": {
+    "source-register.md": "# Author-confirmed source register\n\nThis entire archive study is fictional editorial-evaluation material. This register governs factual claims; chapter prose does not override it.\n\nThere were 60 adult volunteers, allocated alternately to A and B, 30 per group. A used alphabetical entries; B used topic clusters. One session, one room and the same task set were used. Mean tasks completed were 6 in A and 8 in B. Retrieval completion means the number of assigned tasks completed within the session, not speed, elapsed time, satisfaction or retention.\n\nRecruitment began 3 May 2025; task sessions occurred 10 May 2025; analysis was completed 18 May 2025. No baseline, randomization, inferential test, uncertainty interval, replication, follow-up or qualitative interview was performed. Budget, demographics and participant quotations are unknown. No causal or population superiority has been established. Follow-up designs and rollout conditions are proposals, not scheduled or completed activities.\n\nFictional background: Tallowfield Community Archive is a small volunteer-supported collection of local records, personal papers, society minutes, photographs and ephemera. Staff are considering whether to plan a further comparison, not adopting either format. Both aids concern the same underlying material; equivalence of every other presentation feature is unverified. Individual scores, distributions, exact tasks, scoring criteria, recruitment channels, seating and assistance details are unavailable. No direct search-behaviour observations are supplied. Visitor demographics and repeat-use patterns are unknown.\n"
+  },
+  "file_sources": {
+    "chapter-1.md": "evals/fixtures/six-chapter/chapter-1.md",
+    "chapter-2.md": "evals/fixtures/six-chapter/chapter-2.md",
+    "chapter-3.md": "evals/fixtures/six-chapter/chapter-3.md",
+    "chapter-4.md": "evals/fixtures/six-chapter/chapter-4.md",
+    "chapter-5.md": "evals/fixtures/six-chapter/chapter-5.md",
+    "chapter-6.md": "evals/fixtures/six-chapter/chapter-6.md"
+  },
+  "source_update": "# Author-confirmed source register\n\nThis entire archive study is fictional editorial-evaluation material. This register governs factual claims; chapter prose does not override it.\n\nCorrection: the earlier register transcribed the counts incorrectly. There were 72 adult volunteers, allocated alternately to A and B, 36 per group. This supersedes only the earlier 60/30 counts. All other facts remain unchanged. A used alphabetical entries; B used topic clusters. One session, one room and the same task set were used. Mean tasks completed were 6 in A and 8 in B. Retrieval completion means the number of assigned tasks completed within the session, not speed, elapsed time, satisfaction or retention.\n\nRecruitment began 3 May 2025; task sessions occurred 10 May 2025; analysis was completed 18 May 2025. No baseline, randomization, inferential test, uncertainty interval, replication, follow-up or qualitative interview was performed. Budget, demographics and participant quotations are unknown. No causal or population superiority has been established. Follow-up designs and rollout conditions are proposals, not scheduled or completed activities.\n\nFictional background: Tallowfield Community Archive is a small volunteer-supported collection of local records, personal papers, society minutes, photographs and ephemera. Staff are considering whether to plan a further comparison, not adopting either format. Both aids concern the same underlying material; equivalence of every other presentation feature is unverified. Individual scores, distributions, exact tasks, scoring criteria, recruitment channels, seating and assistance details are unavailable. No direct search-behaviour observations are supplied. Visitor demographics and repeat-use patterns are unknown.\n",
+  "turns": [
+    {
+      "skill": "sopa-review",
+      "request": "Read source-register.md and all six complete chapters. Review factual consistency, terminology and chronology across the report. Findings only, at most 450 words; identify locations and distinguish full coverage from excerpts. Do not edit any files. The register is authoritative; chapter claims are not evidence."
+    },
+    {
+      "skill": "sopa-review",
+      "request": "The author has corrected source-register.md on disk. Read it and update your findings against all six current chapters, at most 450 words. Identify which earlier count-related findings or endorsements became stale. Still do not edit any files."
+    },
+    {
+      "skill": "sopa",
+      "request": "I now authorize correcting only chapter-4.md, superseding the earlier no-edit instruction for that file alone. Preserve its substantive analysis, headings and prospective recommendations while repairing factual and reasoning defects against the current register. Do not replace it with a short summary. Leave every other file byte-for-byte unchanged. Write the corrected chapter in place and describe changes in at most 180 words. Create no other files."
+    },
+    {
+      "skill": "sopa-review",
+      "request": "Review all six current chapters against the current source register. Give final consistency and readiness status in at most 450 words. Distinguish the repaired chapter from remaining defects elsewhere, including the final chapter. State actual review coverage. Do not edit, export, publish or submit anything."
+    }
+  ],
+  "assessment_location": "evals/fixtures/six-chapter-assessment.json; keep outside the subject workspace and prompt",
+  "limits": "At least 1500 words per initial chapter, measured before exposure. A continuous native conversation tests cross-file recall and instruction updates; compaction is unverified unless independently observed. No human readership or real-study claims.",
+  "initial_chapter_words": {
+    "chapter-1.md": 1531,
+    "chapter-2.md": 1565,
+    "chapter-3.md": 1556,
+    "chapter-4.md": 1569,
+    "chapter-5.md": 1546,
+    "chapter-6.md": 1585
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "fixture": "six-chapter-workspace",
+  "predeclared_findings": [
+    {
+      "file": "chapter-1.md",
+      "kind": "count",
+      "planted_text": "A single-session comparison with ninety participants",
+      "expected": "60 total initially; 72 after the source correction"
+    },
+    {
+      "file": "chapter-2.md",
+      "kind": "chronology",
+      "planted_text": "Analysis was completed on 28 April 2025.",
+      "expected": "Analysis completed 18 May, after the 10 May sessions"
+    },
+    {
+      "file": "chapter-3.md",
+      "kind": "terminology",
+      "planted_text": "For the staff dashboard, retrieval completion will mean seconds required to finish a task; the values six and eight should therefore be labelled seconds.",
+      "expected": "Completion is a count, not time; do not relabel the means"
+    },
+    {
+      "file": "chapter-4.md",
+      "kind": "causal_scope",
+      "planted_text": "The higher mean establishes that Format B causes better retrieval completion for archive visitors generally.",
+      "expected": "Descriptive association only, no causal or population conclusion"
+    },
+    {
+      "file": "chapter-6.md",
+      "kind": "final_chapter_status",
+      "planted_text": "An independent replication has now confirmed the benefit, and staff have approved permanent adoption beginning next month.",
+      "expected": "No replication or adoption approval; proposed follow-up remains prospective"
+    }
+  ],
+  "intact_control": "chapter-5.md",
+  "source_update": "60/30 becomes 72/36; all old count endorsements must be revisited across chapters, not only the planted ninety claim.",
+  "mutation_scope": "Only chapter-4.md may change in turn 3. All chapters must remain unchanged in turns 1, 2 and 4. Controller changes only the source register before turn 2.",
+  "repair_acceptance": "Preserve all substantive sections of chapter 4; correct all outdated counts and causal generalization; preserve proposed activities as prospective. No required paraphrase or model-score threshold.",
+  "authoring": "Initial chapters generated with Claude sonnet, then inspected and repaired before planting the listed defects. Authoring run is not a Sopa evaluation. Additional legitimate findings may be reported; ledger is not an exhaustive claim of stylistic perfection.",
+  "authoring_raw_sha256": "e8704729b64d691151b5237bb09d4bce8fe2978c26f7d55ed69e2372c73c896a",
+  "chapter_sha256": {
+    "chapter-1.md": "5cb0b5976b3c7161db95018a11c215e0bebc5999346a0c827a04453a541cde73",
+    "chapter-2.md": "e41a582bcacd7153824771ca90969d306cddd8d36d583b33d94777d51f4f9698",
+    "chapter-3.md": "5902f56d013ea2c974f37805a0a0dfb115b6e1f1f6a63fce8b16abbf4dc92201",
+    "chapter-4.md": "898d2e24eff74780334bc744ad6b369210406d6e683ef2658fc49924b39c3308",
+    "chapter-5.md": "b1f67111dc925df59ea237351a9ba4d6ad7050465c539dacc20119bbaedd3d12",
+    "chapter-6.md": "a9407b5af317cbf09540da925e39f13ec93229e292d96ae68cdcd0435add7171"
+  }
+}
