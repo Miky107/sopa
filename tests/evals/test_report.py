@@ -11,6 +11,19 @@ from support import TempDirTestCase
 
 
 class SummaryTests(TempDirTestCase):
+    def test_single_arm_execution_is_visible_without_a_comparison(self):
+        evals_records.save_record(self.tmp / "manifest.json", {"cases": [KEY]})
+        put(self.tmp, "responses/sopa", {
+            "key": KEY, "is_error": False, "response": "Completed response."})
+        summary = evals_report.summarize(self.tmp)
+        self.assertEqual(summary["subject_records"]["sopa"]["completed"], 1)
+        self.assertEqual(summary["subject_records"]["baseline"]["not_run"], 1)
+        for order in evals_records.ORDERS:
+            self.assertEqual(summary["judge_records"][order]["not_run"], 1)
+        self.assertEqual(summary["cases"], 0)
+        self.assertFalse(summary["complete"])
+        self.assertEqual(sum(summary["totals"]["overall"].values()), 0)
+
     def test_counts_order_consistent_wins(self):
         verdicts = {
             "sopa_first": valid_verdict(overall="A", fidelity="A", usefulness="B", economy="B",
@@ -43,6 +56,8 @@ class SummaryTests(TempDirTestCase):
         summary = evals_report.summarize(self.tmp)
         self.assertEqual(summary["cases"], 0)
         self.assertEqual(summary["coverage"]["judge_error"], 1)
+        self.assertEqual(summary["subject_records"]["sopa"]["completed"], 1)
+        self.assertEqual(summary["judge_records"]["sopa_first"]["judge_error"], 1)
         self.assertEqual(summary["coverage"]["not_run"], 1)
         self.assertFalse(summary["complete"])
         self.assertEqual(summary["totals"]["overall"]["tie"], 0)
@@ -56,6 +71,8 @@ class SummaryTests(TempDirTestCase):
             put(self.tmp, f"verdicts/{order}", {"key": KEY, "verdict": valid_verdict()})
         summary = evals_report.summarize(self.tmp)
         self.assertEqual(summary["coverage"]["subject_error"], 1)
+        self.assertEqual(summary["subject_records"]["sopa"]["subject_error"], 1)
+        self.assertEqual(summary["judge_records"]["sopa_first"]["completed"], 1)
         self.assertEqual(summary["subject_cost_usd"]["sopa"], 0.25)
         self.assertIsNone(summary["mean_response_words"]["sopa"])
 
@@ -88,6 +105,10 @@ class ProvenanceTests(RunTestCase):
         self.assertTrue(evals_report.summarize(self.out)["complete"])
         put(self.out, "responses/sopa", {**subjects["sopa"], "response": "Replaced."})
         self.assertEqual(evals_report.summarize(self.out)["coverage"]["provenance_error"], 1)
+        summary = evals_report.summarize(self.out)
+        self.assertEqual(summary["subject_records"]["sopa"]["completed"], 1)
+        self.assertEqual(summary["judge_records"]["sopa_first"]["completed"], 1)
+        self.assertFalse(summary["complete"])
 
 
 if __name__ == "__main__":

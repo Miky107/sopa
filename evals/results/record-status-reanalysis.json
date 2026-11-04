@@ -1,0 +1,123 @@
+{
+  "kind": "offline_summary_reanalysis",
+  "source": "Existing native runs; no new model calls or rewritten source records.",
+  "summaries": [
+    {
+      "run": "sopa-hypothesis-review-development",
+      "expected_cases": 2,
+      "subject_records": {
+        "sopa": {
+          "completed": 2,
+          "subject_error": 0,
+          "not_run": 0
+        },
+        "baseline": {
+          "completed": 0,
+          "subject_error": 0,
+          "not_run": 2
+        }
+      },
+      "judge_records": {
+        "sopa_first": {
+          "completed": 0,
+          "judge_error": 0,
+          "not_run": 2
+        },
+        "baseline_first": {
+          "completed": 0,
+          "judge_error": 0,
+          "not_run": 2
+        }
+      },
+      "cases": 0,
+      "coverage": {
+        "valid": 0,
+        "not_run": 2,
+        "subject_error": 0,
+        "judge_error": 0,
+        "missing_judgment": 0,
+        "provenance_error": 0
+      },
+      "complete": false,
+      "status_note": "Record completion is separate from comparison validity and writing quality. not_run means no record for that arm/order; it may not have been requested. complete and coverage describe paired comparisons, including provenance checks."
+    },
+    {
+      "run": "sopa-hypothesis-scope-development-codex",
+      "expected_cases": 4,
+      "subject_records": {
+        "sopa": {
+          "completed": 4,
+          "subject_error": 0,
+          "not_run": 0
+        },
+        "baseline": {
+          "completed": 0,
+          "subject_error": 0,
+          "not_run": 4
+        }
+      },
+      "judge_records": {
+        "sopa_first": {
+          "completed": 0,
+          "judge_error": 0,
+          "not_run": 4
+        },
+        "baseline_first": {
+          "completed": 0,
+          "judge_error": 0,
+          "not_run": 4
+        }
+      },
+      "cases": 0,
+      "coverage": {
+        "valid": 0,
+        "not_run": 4,
+        "subject_error": 0,
+        "judge_error": 0,
+        "missing_judgment": 0,
+        "provenance_error": 0
+      },
+      "complete": false,
+      "status_note": "Record completion is separate from comparison validity and writing quality. not_run means no record for that arm/order; it may not have been requested. complete and coverage describe paired comparisons, including provenance checks."
+    },
+    {
+      "run": "sopa-hypothesis-scope-development-claude",
+      "expected_cases": 4,
+      "subject_records": {
+        "sopa": {
+          "completed": 4,
+          "subject_error": 0,
+          "not_run": 0
+        },
+        "baseline": {
+          "completed": 0,
+          "subject_error": 0,
+          "not_run": 4
+        }
+      },
+      "judge_records": {
+        "sopa_first": {
+          "completed": 0,
+          "judge_error": 0,
+          "not_run": 4
+        },
+        "baseline_first": {
+          "completed": 0,
+          "judge_error": 0,
+          "not_run": 4
+        }
+      },
+      "cases": 0,
+      "coverage": {
+        "valid": 0,
+        "not_run": 4,
+        "subject_error": 0,
+        "judge_error": 0,
+        "missing_judgment": 0,
+        "provenance_error": 0
+      },
+      "complete": false,
+      "status_note": "Record completion is separate from comparison validity and writing quality. not_run means no record for that arm/order; it may not have been requested. complete and coverage describe paired comparisons, including provenance checks."
+    }
+  ]
+}

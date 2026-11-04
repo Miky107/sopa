@@ -70,6 +70,9 @@ def archive(args):
     for record in records:
         audit = record["audit"]
         print(
-            f"{record['run']}: valid {audit['cases']}/{audit['expected_cases']}; {audit['coverage']}"
+            f"{record['run']}: valid pairs {audit['cases']}/{audit['expected_cases']}; "
+            f"subject records {audit['subject_records']}; judge records {audit['judge_records']}; "
+            f"comparison coverage {audit['coverage']}"
         )
+        print(audit["status_note"])
     return True

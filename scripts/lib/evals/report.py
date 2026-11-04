@@ -87,6 +87,12 @@ def _row(out, key, name, item, manifest, configuration, totals):
         for c in CONDITIONS
     }
     row = {"key": key, "sopa_failures": [], "baseline_failures": [], "subjects": states}
+    row["judges"] = {
+        order: "not_run"
+        if not (out / "verdicts" / order / name).exists()
+        else "judge_error" if judge_error(judges[order]) else "completed"
+        for order in ORDERS
+    }
     row["observability"] = {c: {
         "observation_error": subjects[c].get("observation_error"),
         "agent_activity": subjects[c].get("agent_activity"),
@@ -161,8 +167,16 @@ def summarize(out):
         for key in expected
     ]
     coverage = _zeros(COVERAGE)
+    subject_records = {c: _zeros(("completed", "subject_error", "not_run"))
+                       for c in CONDITIONS}
+    judge_records = {order: _zeros(("completed", "judge_error", "not_run"))
+                     for order in ORDERS}
     for row in rows:
         coverage[row["status"]] += 1
+        for condition, status in row["subjects"].items():
+            subject_records[condition][status] += 1
+        for order, status in row["judges"].items():
+            judge_records[order][status] += 1
     cost, incurred, lengths = _subject_statistics(
         out, {row["key"] for row in rows if row["status"] == "valid"}
     )
@@ -180,6 +194,13 @@ def summarize(out):
         "cases": coverage["valid"],
         "expected_cases": len(expected),
         "coverage": coverage,
+        "subject_records": subject_records,
+        "judge_records": judge_records,
+        "status_note": (
+            "Record completion is separate from comparison validity and writing quality. "
+            "not_run means no record for that arm/order; it may not have been requested. "
+            "complete and coverage describe paired comparisons, including provenance checks."
+        ),
         "complete": bool(expected) and coverage["valid"] == len(expected),
         "provenance": "frozen" if modern else "legacy_unverified_snapshot",
         "totals": totals,
@@ -218,7 +239,10 @@ def _print_report(summary):
         f"Valid pairs: {summary['cases']}/{summary['expected_cases']}; "
         f"provenance: {summary['provenance']}"
     )
-    print(f"Coverage: {summary['coverage']}")
+    print(f"Subject records: {summary['subject_records']}")
+    print(f"Judge records: {summary['judge_records']}")
+    print(f"Comparison coverage: {summary['coverage']}")
+    print(summary["status_note"])
     for dimension, t in summary["totals"].items():
         print(
             f"  {dimension:<11} sopa {t['sopa']:>3}  baseline {t['baseline']:>3}  "
@@ -232,7 +256,7 @@ def _print_report(summary):
                 f"95% Wilson {interval[0]}-{interval[1]} (descriptive; one judge run per order)"
             )
     print(f"Deterministic counts: {summary['deterministic_counts']}")
-    print(f"Mean response words: {summary['mean_response_words']}")
+    print(f"Mean response words (valid pairs): {summary['mean_response_words']}")
     print(f"Subject cost USD: {summary['subject_cost_usd']}")
     for row in summary["rows"]:
         flags = "".join(

@@ -34,6 +34,15 @@ valid-pair denominator; a diagnostic report is not a release pass. If judging
 starts before generation finishes, run `judge` again after generation completes.
 Do not run concurrent judges against the same output directory.
 
+Reports and archives separately count `subject_records` by arm and
+`judge_records` by presentation order. `completed` describes an available
+successful record, not prose quality or validated comparison provenance.
+`not_run` means no record exists; that arm or order may not have been requested.
+The existing `coverage`, `cases` and `complete` fields still describe paired,
+provenance-checked comparisons. A Sopa-only run can therefore have every subject
+completed and zero valid pairs. Mean response lengths retain the valid-pair
+scope; deterministic count checks also cover available unpaired responses.
+
 Schema-v2 runs freeze cases, prompts' hashes, runtime files and hashes, model,
 client, and configured budget. Configuration drift requires a new output
 directory. Judge configuration and input hashes prevent stale verdict reuse.

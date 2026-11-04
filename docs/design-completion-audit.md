@@ -28,6 +28,13 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [record-status reanalysis](../evals/results/record-status-reanalysis.json)
+separates completed subject records, judge records and valid paired comparisons.
+The ten existing hypothesis-review calls now remain visible as completed despite
+absent baseline/judge arms. No new model calls were made. Original pair-comparison
+semantics and failure/provenance gates remain unchanged; these counters do not
+turn provider completion into a writing-quality pass.
+
 The [hypothesis review assessment](../evals/results/hypothesis-review-assessment.json)
 records a more operational reasoning check and [ten native calls](../evals/results/hypothesis-review-development.json.gz).
 Claude now distinguishes truth and unchanged scope from its preference for a
