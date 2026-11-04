@@ -15,7 +15,7 @@ coverage do not close those failures.
 | --- | --- | --- |
 | Portable Claude and Codex installation | 0.4.55 enabled in Codex; all 418 tracked release files matched; CI 41811743970 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
-| Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | 0.4.46 private complete-letter run retained supported feedback evidence and two observed reviewers assessed it; repetition, length and author preference remain unresolved; the user's reported newer trajectory is still unidentified |
+| Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | 0.4.46 private complete-letter run retained supported feedback evidence and two observed reviewers assessed it; repetition, length and author preference remain unresolved; the user-confirmed application trajectory used 0.4.34; no later desktop writing run is observed |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
 | Applications, proposals, CVs, recommendations | Shared profiles, native recommendation-role checks and distinct-statement responses | External submission and confidential recommendation access are not exercised |
 | Papers, essays, creative and long-form writing | Genre guidance, fiction cases, synthesis, and a four-turn 9,352-word report review with scoped repair | Six-chapter consistency observed on one English report; compaction, other long genres and human reading benefit remain unverified |
@@ -27,6 +27,25 @@ coverage do not close those failures.
 | Clean release and privacy | Signed conventional commits; synthetic public fixtures | Keep personal trajectories external; validate final release and document limits |
 
 ## Observed behavior and limits
+
+The [auditor-action trial](../evals/results/auditor-actions-assessment.json)
+retains [seven native workflows](../evals/results/auditor-actions-development.json.gz).
+Version 0.4.56 distinguishes unsupported relationships from contradictions and
+changes the evidence auditor's output to corrective actions or existing source
+quotations, leaving prose revision to the coordinator. In the final variant's
+two trials, the auditor respects that boundary; the complete statement retains
+the source-supported episode without inventing a reason for applying. This is
+a scoped contract change, not proof that the workflow is reliable: source
+handoff omissions, unjustified sole-cause readings, word-cap failures and edits
+after review remain observed. The Codex wrapper has matching instructions but
+has not received a live native-wrapper test in this pass.
+
+The user identified the previously inspected application chat as the reported
+rerun. Its latest observed writing turn loads 0.4.34 and has two actual reviewers
+with follow-ups; it is not a current-release execution. Its opening prioritizes
+research direction while omitting supported evidence of judgment, and reader
+follow-ups resolve focus/comprehension rather than establishing persuasive
+interest. Private documents and traces remain outside this repository.
 
 The [focused causal-auditor controls](../evals/results/causal-auditor-0455-assessment.json)
 retain [seven native single-auditor workflows](../evals/results/causal-auditor-0455.json.gz).

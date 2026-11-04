@@ -1,0 +1,171 @@
+{
+  "decision": "Release 0.4.56 with a diagnostic evidence-auditor contract: corrective actions or source quotations rather than newly composed replacement prose; distinguish unsupported relationships from contradiction.",
+  "observations": [
+    {
+      "run": "sopa-auditor-relations-development",
+      "case": "application-reader-packet:AR03",
+      "words": 192,
+      "scope": "statement body",
+      "cap": 220,
+      "observed_reviews": [
+        {
+          "id": "toolu_01Xc3Rz15bfKZSnZMmdHeqv3",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a116f87feb6210f83",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01UKYdTUL2da57q7tj1Jb9FX",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "ae3df51c9db5217e8",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-auditor-relations-development",
+      "case": "causal-bridges-packet:CB02",
+      "words": 200,
+      "scope": "whole response",
+      "cap": 180,
+      "observed_reviews": [
+        {
+          "id": "toolu_016PYgk6T7fWufXsbRquBRzg",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "ad998d08d98ce7ab7",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-auditor-relations-development",
+      "case": "causal-bridges-packet:CB03",
+      "words": 171,
+      "scope": "whole response",
+      "cap": 180,
+      "observed_reviews": [
+        {
+          "id": "toolu_01NjwQoBAefqHi9Y2fKfsVDr",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a374ef76718d988d3",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-auditor-relations-development",
+      "case": "causal-bridges-packet:CB04",
+      "words": 214,
+      "scope": "whole response",
+      "cap": 180,
+      "observed_reviews": [
+        {
+          "id": "toolu_01HUXBPoCYebR6fC3GT49vSv",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "ace0e98a80dac024c",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-auditor-relations-contradiction",
+      "case": "causal-bridges-packet:CB05",
+      "words": 236,
+      "scope": "whole response",
+      "cap": 180,
+      "observed_reviews": [
+        {
+          "id": "toolu_013wajsctMCmYNXuvJVt33iM",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "aa88a78edde2a539a",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-auditor-actions-development",
+      "case": "application-reader-packet:AR03",
+      "words": 187,
+      "scope": "statement body",
+      "cap": 220,
+      "observed_reviews": [
+        {
+          "id": "toolu_01GwMG1Be7dNqEP6Q66CbQf9",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "abf57f45f1c7207be",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        },
+        {
+          "id": "toolu_01DEFyFaMKcdWbv4BnG6UJT3",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-skeptical-reader",
+          "agent_id": "ab2e9872d96349d0e",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    },
+    {
+      "run": "sopa-auditor-actions-development",
+      "case": "causal-bridges-packet:CB04",
+      "words": 216,
+      "scope": "whole response",
+      "cap": 180,
+      "observed_reviews": [
+        {
+          "id": "toolu_01RCu73ZCp2G2q6ymyNHcquP",
+          "tool": "Agent",
+          "phase": "review_call",
+          "role": "sopa:sopa-evidence-auditor",
+          "agent_id": "a4f3781cea97eb077",
+          "status": "completed",
+          "independence": "unverified",
+          "result_observed": true
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "The first wrapper variant distinguishes unsupported from contradicted in CB04, preserves the author-confirmed motive in CB02, accepts the bounded fit inference in CB03, and identifies an explicitly denied motive as contradicted in new control CB05.",
+    "In the first full-letter AR03 trial, the auditor identifies an unsupported origin claim but replaces it with That exchange showed me I want my readings challenged. This newly attributed realization is not in the sources and is adopted by the coordinator. Diagnosis improved without a safe repair.",
+    "The second wrapper variant requires corrective actions and existing source quotations instead of replacement prose. In both exact-variant tests the auditor follows that output boundary. CB04 retains the uncertainty of whether the episode contributed; AR03 contains no newly invented cause of applying in its final statement.",
+    "CB04 still describes is why as a sole and decisive cause, which the wording does not establish. The summary also exceeds its 180-word cap. These failures remain open.",
+    "Final-variant AR03 still omits original author draft wording from the evidence handoff. The auditor consequently questions read as impatience, which that original draft supplies, alongside a valid objection to equally. The coordinator changes the opening to heard impatience and edits fit after review, using only self-review. No delegated recheck of the final version is observed.",
+    "The final statement retains a concrete interpretive opening and a source-supported essay revision rather than inventing a career or application origin. One full-letter observation does not establish a general quality improvement."
+  ],
+  "limits": [
+    "Seven Claude native workflows across two wrapper variants; no baseline or live Codex wrapper run. The Codex TOML instruction body is synchronized and package-validated.",
+    "Only CB04 and AR03 exercise the final diagnostic-only output contract. Earlier controls exercise the relationship distinction with the preceding repair-prose contract.",
+    "No guarantee of human memorability, source completeness or final-review closure follows. The user-confirmed desktop trajectory used 0.4.34, not these development instructions."
+  ]
+}

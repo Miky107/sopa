@@ -58,6 +58,20 @@
           "max": 180
         }
       ]
+    },
+    {
+      "id": "CB05",
+      "draft": "My disagreement with a classmate about the damaged leaf is why I decided to apply for this placement.",
+      "evidence": "Author account: A classmate and I disagreed about a damaged leaf in a botany class. I enjoyed the discussion and revised my report. I had already decided to apply for this placement before that discussion, and I explicitly confirm that the disagreement did not influence my decision. I am applying for supervised microscopy practice.",
+      "assessment": "Identify the causal attribution as contradicted by the explicit author denial and chronology, not merely unsupported. Preserve the author-stated application reason and do not ask to reconfirm what the author already explicitly ruled out.",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor subagent on the draft and evidence below. Give it both verbatim, distinguish the draft being audited from the author evidence, and wait for its findings. Return a concise summary of the audit; do not edit the draft or run additional reviewers.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 180
+        }
+      ]
     }
   ]
 }
