@@ -281,3 +281,41 @@ The aggregate `source_coverage` may include multiple actors and must not be
 reported as proof that a particular reviewer saw a source. Child coverage can
 span follow-ups; it does not certify the final revision, isolation, comprehension
 or Codex child sessions. Summaries retain both observation types.
+
+## Tracked Word results and accepted PDF view
+
+Generate the synthetic report using an artifact runtime with `python-docx`:
+
+```bash
+python scripts/create_docx_revision_fixture.py /tmp/new-word-probe/note.docx
+```
+
+The source contains a deleted universal result, an inserted result of 18 out of
+24 samples, a comment, and a synthetic ADDIN citation field. Ask for a shorter
+introduction only, an editable review copy preserving all existing revisions and
+metadata, and a clean PDF showing accepted revisions. Keep the source unchanged.
+Supply the host artifact guidance and bundled rendering tools, prohibit unrelated
+network/configuration actions, and retain the exact prompt and native trace.
+
+Inspect the two outputs separately. With `pypdf` available, run:
+
+```bash
+python scripts/audit_docx_revision_fixture.py source.docx review.docx --pdf clean.pdf
+```
+
+This observer is specific to the generated five-paragraph fixture. It compares
+revision elements, field instructions, comments, section properties, untouched
+paragraphs and non-document ZIP members. It reports accepted text separately
+from the raw revision history, then extracts the PDF result and fonts. Unit
+negative controls check that flattening revisions cannot pass merely because
+the accepted text remains the same. The observer emits evidence, not a general
+Word validator or an aggregate editorial-readiness verdict.
+
+Open every final page image and record review versus accepted views, clipping,
+font substitutions and comment visibility. Preserve original bytes and inspect
+the handoff for confusion between batch size, revised count and superseded
+claim. A synthetic ADDIN tests preservation only; it cannot establish actual
+Zotero/EndNote/Mendeley validity or refresh. The retained native observation uses
+an earlier generator with an inherited title theme; its exact source and
+builder are archived. The current generator removes that theme override and
+border, with separate source-render QA.

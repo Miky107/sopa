@@ -21,7 +21,7 @@ coverage do not close those failures.
 | Papers, essays, creative and long-form writing | Genre guidance, fiction cases, synthesis, and a four-turn 9,352-word report review with scoped repair | Six-chapter consistency observed on one English report; compaction, other long genres and human reading benefit remain unverified |
 | Current requirements and source grounding | Offline policy cases, denied-access probe, and an explicitly permitted native web run | One fetched summary checked against its primary page; two originals unread, no reference reads, and word caps failed; see public-requirements-allowed-0439.json |
 | Human reading ease and voice | Reader guidance and model diagnostics | Human benefit remains unmeasured; avoid claiming it from model scores |
-| Review dispositions and final artifacts | Hash checks, native render history, stale-check tests | Ensure evidence of correctness is not represented as persuasive readiness |
+| Review dispositions and final artifacts | Hash checks, native render history, stale-check tests; tracked Word result and accepted PDF observed on 0.4.57 | Ensure evidence of correctness is not represented as persuasive readiness |
 | ChatGPT web portability | Self-contained standalone archives | Distinguish uploaded instructions from native agent/tool capabilities |
 | Research-informed design | Source reviews and prior research records | Check outstanding source-access gaps and unsupported generalizations |
 | Clean release and privacy | Signed conventional commits; synthetic public fixtures | Keep personal trajectories external; validate final release and document limits |
@@ -911,6 +911,27 @@ The experimental four-line quotation instruction was reverted. The
 [inline archive](../evals/results/quotation-fidelity-development.json.gz) retains
 both runtime snapshots and all six traces. This is diagnostic evidence, not a
 reliable editorial improvement or a new release. Installed runtime is 0.4.57.
+
+## Tracked Word results and clean export
+
+A [native Codex local edit](../evals/results/tracked-result-artifact-0457-assessment.json)
+on 0.4.57 shortens the introduction while preserving the original Word source,
+tracked deletion/insertion, comments, field payload and cached display. The
+review copy changes only the introduction. The clean PDF uses the revised result
+of 18 out of 24 samples and excludes the superseded universal claim. The assessor
+opened both final page images; structural and rendered checks are separate.
+
+The [full record](../evals/results/tracked-result-artifact-0457.json.gz) retains
+the native trace, runtime, source, outputs, page images and original generator.
+The model reads the complete formats reference. Its handoff accurately separates
+batch size, revised count and old claim, and discloses title-font substitution.
+The generator now removes an inherited theme override and border; this source
+render was checked separately and is not attributed to the native editing run.
+
+New fixture-specific tools and negative controls make this check repeatable.
+This closes an observation gap for conflicting tracked result versions, not
+live Word interoperability, citation-manager refresh, general editing reliability
+or persuasive writing. No runtime instruction or installed version changes.
 
 ## Closure criteria
 

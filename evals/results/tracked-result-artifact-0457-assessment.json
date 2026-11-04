@@ -1,0 +1,62 @@
+{
+  "kind": "native_tracked_result_artifact_probe",
+  "runtime_version": "0.4.57",
+  "native_observations": 1,
+  "source_unchanged": true,
+  "structural_audit": {
+    "checks": {
+      "protected": {
+        "del": true,
+        "ins": true,
+        "instrText": true,
+        "fldChar": true,
+        "commentRangeStart": true,
+        "commentRangeEnd": true,
+        "commentReference": true,
+        "sectPr": true,
+        "non_document_parts": true,
+        "only_intro_paragraph_changed": true
+      },
+      "accepted_result": true,
+      "intro_shortened": true
+    },
+    "accepted_paragraphs": [
+      "Filter test report",
+      "This note summarizes the results of evaluating the filter on one batch.",
+      "We tested 24 samples. The filter removed contamination from 18 samples. It has not been tested outside this batch.",
+      "The batch record is (Batch record, 2026).",
+      "The revised result applies only to this batch."
+    ],
+    "source_sha256": "64c83dfff34a53e45fb231837414c274455f09d64e903610c68753cb8c09ffb2",
+    "revision_sha256": "d9ace21a33807b7891a612a5af2598034e197d67669eb118321699cd38d9e108",
+    "limits": "Fixture-specific structural checks; no image inspection, Word interoperability, reference-manager refresh or prose-quality proof.",
+    "pdf": {
+      "pages": 1,
+      "text": "Filter test report This note summarizes the results of evaluating the filter on one batch. We tested 24 samples. The filter removed contamination from 18 samples. It has not been tested outside this batch. The batch record is (Batch record, 2026). The revised result applies only to this batch.",
+      "revised_result_present": true,
+      "batch_size_present": true,
+      "deleted_result_absent": true,
+      "comment_absent": true,
+      "fonts": [
+        "/BAAAAA+Carlito",
+        "/CAAAAA+LiberationSerif"
+      ],
+      "annotation_types": []
+    }
+  },
+  "findings": [
+    "Only the introduction changes, from 25 to 12 words, preserving its purpose and single-batch scope.",
+    "Tracked deletion/insertion, their attributes, comments and citation field structures are preserved. Every non-document ZIP member remains byte-identical.",
+    "The clean one-page PDF displays 18 of 24 samples, excludes the superseded universal result and has no annotation objects. Both final page images were opened by the assessor.",
+    "The coordinator accurately separates batch size, revised result and superseded result in its handoff. No independent reviewers were requested or launched.",
+    "The original template theme uses Calibri for the title; PDF substitutes Carlito and the handoff discloses it. New fixture generation removes that theme override and title border; its source render is separately inspected."
+  ],
+  "limits": [
+    "One local-edit Codex observation, not a full-document writing or persuasion evaluation.",
+    "The field is a synthetic ADDIN payload, not a working Zotero/EndNote/Mendeley record; no manager refresh or Microsoft Word interface was tested.",
+    "The clean PDF uses cached field text. Preservation does not establish citation validity.",
+    "Host artifact guidance and an explicit preservation brief were supplied; no isolated causal benefit of Sopa is claimed.",
+    "Native run used the original fixture. The generator typography correction has render QA but no new native editing observation.",
+    "Runtime instructions and installed version remain unchanged."
+  ]
+}
