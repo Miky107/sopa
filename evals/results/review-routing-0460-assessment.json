@@ -1,0 +1,257 @@
+{
+  "base_commit": "5d09e8c",
+  "client": "codex",
+  "model": "gpt-6.1-sol",
+  "archives": [
+    "review-entry-routing-0459.json.gz",
+    "review-routing-final-0459.json.gz"
+  ],
+  "decision": "Retain only conditional reference routing in sopa-review; discard the broader entrypoint rewrite. Release as 0.4.60 after packaging checks.",
+  "retained_change": "Start with the review guide. Consult genre criteria when needed; read audience/writing for substantive opening or comprehension questions and workflow for final readiness. Existing reporting, evidence and delegation rules remain intact.",
+  "observations": [
+    "The broad variant reduces observed file-output characters in all four cases while preserving the main reasoning judgments. Character volume is not a token, latency or quality measurement.",
+    "Both control and broad variant accept the compactness inference and reject the unsupported anonymity conclusion. Both distinguish question-led and generic application openings at the supervised-placement stage.",
+    "Both versions exceed the AC01 response cap (control 173, broad variant 172); the other three calls per condition pass. This is not a word-limit fix.",
+    "The exact retained routing variant completes two follow-ups: HS04 reads only review.md, rejects the anonymity inference and returns 64 words; AC01 reads relevant opening/genre guides, accepts supplied preparation, and returns 166 words.",
+    "The retained AC01 run still rereads audience and writing guidance. No guarantee of minimal loading or complete avoidance of redundant reads is claimed."
+  ],
+  "limitations": [
+    "Small stochastic samples, no blinded judge or causal reliability estimate.",
+    "No Claude Opus validation of this change yet because the account usage limit blocked further calls. No global model settings changed.",
+    "No native delegation, long-document rendering, private-letter rerun, human preference or web importer behavior tested.",
+    "The native fixtures retain manifest version 0.4.59 for pre-release experimental runtimes; hashes and archived bytes distinguish variants. The release changes that metadata to 0.4.60."
+  ],
+  "records": [
+    {
+      "condition": "control",
+      "case": "hypothesis-scope-packet:HS01",
+      "is_error": false,
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 45,
+          "over_by": 0
+        }
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat /private/var/folders/hl/1q7h1y2j5l726kstyydzprh00000gn/T/sopa-codex-ugkjm9kl/work/.agents/skills/sopa/references/genres.md'",
+        "/bin/zsh -lc 'cat /private/var/folders/hl/1q7h1y2j5l726kstyydzprh00000gn/T/sopa-codex-ugkjm9kl/work/.agents/skills/sopa/references/review.md'"
+      ],
+      "returned_characters": 14366
+    },
+    {
+      "condition": "control",
+      "case": "hypothesis-scope-packet:HS04",
+      "is_error": false,
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 66,
+          "over_by": 0
+        }
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/genres.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/review.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/evidence.md'"
+      ],
+      "returned_characters": 19060
+    },
+    {
+      "condition": "control",
+      "case": "ordinary-review-controls-packet:AC01",
+      "is_error": false,
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 173,
+          "over_by": 3
+        }
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/genres.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/review.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/workflow.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/audience.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/writing.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/document-types.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/audience.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/writing.md'"
+      ],
+      "returned_characters": 63463
+    },
+    {
+      "condition": "control",
+      "case": "ordinary-review-controls-packet:AC02",
+      "is_error": false,
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 164,
+          "over_by": 0
+        }
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/document-types.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/audience.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/workflow.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/genres.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/review.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/writing.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/workflow.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/audience.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/writing.md'"
+      ],
+      "returned_characters": 68353
+    },
+    {
+      "condition": "broad_variant",
+      "case": "hypothesis-scope-packet:HS01",
+      "is_error": false,
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 44,
+          "over_by": 0
+        }
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/review.md'"
+      ],
+      "returned_characters": 10413
+    },
+    {
+      "condition": "broad_variant",
+      "case": "hypothesis-scope-packet:HS04",
+      "is_error": false,
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 68,
+          "over_by": 0
+        }
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/review.md'"
+      ],
+      "returned_characters": 10413
+    },
+    {
+      "condition": "broad_variant",
+      "case": "ordinary-review-controls-packet:AC01",
+      "is_error": false,
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 172,
+          "over_by": 2
+        }
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/review.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/genres.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/audience.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/writing.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/document-types.md'"
+      ],
+      "returned_characters": 41931
+    },
+    {
+      "condition": "broad_variant",
+      "case": "ordinary-review-controls-packet:AC02",
+      "is_error": false,
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 161,
+          "over_by": 0
+        }
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/review.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/genres.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/audience.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/writing.md'"
+      ],
+      "returned_characters": 31008
+    },
+    {
+      "condition": "retained_routing",
+      "case": "hypothesis-scope-packet:HS04",
+      "is_error": false,
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 100
+          },
+          "status": "pass",
+          "count": 64,
+          "over_by": 0
+        }
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/review.md'"
+      ],
+      "returned_characters": 10413
+    },
+    {
+      "condition": "retained_routing",
+      "case": "ordinary-review-controls-packet:AC01",
+      "is_error": false,
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 166,
+          "over_by": 0
+        }
+      ],
+      "commands": [
+        "/bin/zsh -lc \"cat '/private/var/folders/hl/1q7h1y2j5l726kstyydzprh00000gn/T/sopa-codex-dg6ykpox/work/.agents/skills/sopa/references/review.md'\"",
+        "/bin/zsh -lc \"cat '/private/var/folders/hl/1q7h1y2j5l726kstyydzprh00000gn/T/sopa-codex-dg6ykpox/work/.agents/skills/sopa/references/genres.md'\"",
+        "/bin/zsh -lc \"cat '/private/var/folders/hl/1q7h1y2j5l726kstyydzprh00000gn/T/sopa-codex-dg6ykpox/work/.agents/skills/sopa/references/audience.md'\"",
+        "/bin/zsh -lc \"cat '/private/var/folders/hl/1q7h1y2j5l726kstyydzprh00000gn/T/sopa-codex-dg6ykpox/work/.agents/skills/sopa/references/writing.md'\"",
+        "/bin/zsh -lc \"cat '/private/var/folders/hl/1q7h1y2j5l726kstyydzprh00000gn/T/sopa-codex-dg6ykpox/work/.agents/skills/sopa/references/document-types.md'\"",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/writing.md'",
+        "/bin/zsh -lc 'cat .agents/skills/sopa/references/audience.md'"
+      ],
+      "returned_characters": 58573
+    }
+  ]
+}

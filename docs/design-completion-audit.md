@@ -1199,3 +1199,16 @@ Both meet their requested response limits. The
 [archive](../evals/results/portable-codex-0459.json.gz) includes original ZIP bytes,
 controller, source hashes and raw traces. These are workspace-skill observations,
 not authenticated web-import acceptance or a general writing-quality pass.
+
+## Review guidance follows the requested task
+
+Version 0.4.60 narrows the review entrypoint's reference-loading contract: use
+the review guide first, genre criteria as needed, audience/writing for opening
+and comprehension questions, and workflow for final-document readiness. It
+preserves the existing evidence, reporting and delegation boundaries. A broader
+rewrite was discarded. The [ten-call Codex assessment](../evals/results/review-routing-0460-assessment.json)
+retains current, broad-variant and exact-final-routing traces. The final two
+calls preserve the main judgments and meet their caps; earlier AC01 overruns
+remain failures. Repeated reads still occur. This is a scoped loading change,
+not proof of better openings, universal compliance or Opus reliability; Claude
+validation remains pending after the account usage limit.

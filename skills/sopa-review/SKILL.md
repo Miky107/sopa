@@ -22,10 +22,13 @@ by improving that reviewer's own draft.
 ## Establish scope and read the relevant guidance
 
 Identify the current revision, reader, purpose, genre, venue and available sources.
-Read [genres](../sopa/references/genres.md),
-[review](../sopa/references/review.md) and, for a substantive or final-document
-review, [workflow](../sopa/references/workflow.md) and
-[audience](../sopa/references/audience.md).
+Start with [review](../sopa/references/review.md). Consult the relevant
+[genre profile](../sopa/references/genres.md) when deciding which standards apply.
+For substantive opening or comprehension questions, read
+[audience](../sopa/references/audience.md) and
+[writing](../sopa/references/writing.md). For final-document readiness, also read
+[workflow](../sopa/references/workflow.md). A narrow inference check does not
+require a full-document audit; load further guidance only for the task at hand.
 
 Read one reference per tool result, with bounded ranges if needed. Recover
 truncated or missing portions before relying on them; a successful read command
