@@ -23,7 +23,7 @@
       "words": 149,
       "cap": 160,
       "reference_calls": 1,
-      "complete_recommendation_section_observed": false
+      "complete_recommendation_section_observed": true
     },
     {
       "run": "sopa-recommender-route-development",
@@ -31,7 +31,7 @@
       "words": 126,
       "cap": 160,
       "reference_calls": 1,
-      "complete_recommendation_section_observed": false
+      "complete_recommendation_section_observed": true
     },
     {
       "run": "sopa-recommendation-route-only",
@@ -47,7 +47,7 @@
       "words": 183,
       "cap": 160,
       "reference_calls": 1,
-      "complete_recommendation_section_observed": false
+      "complete_recommendation_section_observed": true
     },
     {
       "run": "sopa-recommendation-route-only",
@@ -55,7 +55,7 @@
       "words": 116,
       "cap": 160,
       "reference_calls": 2,
-      "complete_recommendation_section_observed": false
+      "complete_recommendation_section_observed": true
     }
   ],
   "findings": [
@@ -68,6 +68,7 @@
   "limits": [
     "Seven native Claude responses, no randomized replication, Codex comparison or human evaluation.",
     "Reference-section coverage is checked against returned text after line-number normalization; reference calls alone are not full coverage.",
-    "Version metadata is bumped after the final native trial; no exact-version behavioral replay is claimed."
+    "Version metadata is bumped after the final native trial; no exact-version behavioral replay is claimed.",
+    "Section-matching normalization preserves newlines on blank numbered lines; the initial assessment mistakenly consumed them and conservatively marked complete sections false."
   ]
 }
