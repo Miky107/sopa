@@ -13,7 +13,7 @@ snippet supports at most the sentence it was used for.
 | Change | Basis | Reading depth |
 | --- | --- | --- |
 | Edit-level statement; meaning-drift signature (stance polarity, first-person commitments, added adjectives) | Abdulhai 2026 on LLM-edited text shifting meaning | Abstract |
-| Given-new check when reordering sentences | Haviland & Clark | Secondary description |
+| Given-new check when reordering sentences | Haviland & Clark | Initially secondary; primary methods/results inspected 4 November, below |
 | Finding specificity: name the location and the effect | Ferris 1997 on which teacher comments students use | Abstract |
 | Structural moves (delete, add, reorder) before sentence-level fixes | Sommers 1980 | Initially secondary; primary scan follow-up below |
 | Query practice for editors (ask the author, do not silently decide) | Editors Canada standards | Standards page |
@@ -50,7 +50,7 @@ The following evaluation extensions remain unimplemented or unverified:
 
 ## Not opened or not verifiable
 
-COPE guidance; Moskovitz; the APA plagiarism page; the OpenReview "Curse of
+Other COPE materials; Moskovitz; the APA plagiarism page; the OpenReview "Curse of
 Instructions" page; the RAE DPD; Kamler & Thomson; the full Dunleavy text; EndNote
 documentation; the Van Buren scan; a Biber PDF; the Mur-Dueñas and
 Moreno ScienceDirect pages (403); Montolío (reviews only); and several 2026 arXiv
@@ -70,11 +70,24 @@ does not include page 388, so complete bibliography coverage is not claimed.
 Retrieved PDF SHA-256:
 `a575174ba47e133acad35f3f60f9ab90057159f50663eb266bbf88bef70ceb32`.
 
-The [Stanford author publication list](https://web.stanford.edu/~clark/pubs.html)
-identifies Haviland and Clark's 1974 paper. Search-indexed abstract and introductory
-material were inspected; the PDF retrieval timed out in the web tool and failed
-certificate verification locally. No verification was disabled. Full results
-remain unread, so this does not supply a universal sentence-order formula.
+On 4 November the previously inaccessible [Haviland and Clark primary PDF](https://web.stanford.edu/~clark/1970s/Haviland%2C%20S.E.%20_%20Clark%2C%20H.H.%20_What%27s%20new_%20Acquiring%20new%20information%20as%20a%20process%20in%20comprehension_%201974.pdf)
+was retrieved normally. Methods, results and discussion were inspected in the
+extracted text, pages 514–520. Three sentence-pair experiments used 16, 10 and
+27 Stanford students. Direct antecedents shortened self-reported comprehension
+times; later experiments tested a lexical-repetition explanation. The authors
+caution that the subjective endpoint limits interpretation of absolute timing
+differences. This supports diagnosing missing contextual links. Applying it to
+whole-document editing is an editorial inference, not a tested universal
+sentence-order rule or evidence of admissions engagement.
+
+The [COPE-hosted text-recycling guidelines](https://members.publicationethics.org/sites/default/files/Web_A29298_COPE_Text_Recycling.pdf)
+were also read through the extracted text on 4 November. They were developed by
+BioMed Central in consultation with COPE, for editors. Assessment depends on
+amount, location, attribution and article context; methods reuse differs from
+duplicate results, and citation alone does not justify reuse. Current target
+policies still govern individual cases. This confirms Sopa's existing distinction
+between wording reuse and presenting old findings as new; it does not authorize
+reuse for every venue or establish a universal similarity threshold.
 
 [Ferris's publisher page](https://onlinelibrary.wiley.com/doi/10.2307/3588049)
 was read at abstract level: teacher comments and subsequent revisions in an

@@ -28,6 +28,11 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [primary-source follow-up](literature-gaps-2026-11-03.md#primary-source-follow-up)
+now includes the previously inaccessible comprehension study and the COPE-hosted
+text-recycling guidance. This strengthens source provenance; no new runtime rule
+or claim of measured editorial improvement follows from the literature check.
+
 The [native disclosure check](../evals/results/progressive-disclosure-0447.json.gz)
 exercises both 0.4.47 routes. A synthetic complete application produces a
 110-word statement under its 150-word cap, runs two observed reviewers and does
