@@ -12,7 +12,7 @@ For a UTF-8 text file with a whole-source cap, run:
 python <installed-skill>/scripts/check_handoff.py --text draft.txt --max-words 200
 ```
 
-For multiple limits or separately capped fields, use `--limits limits.json`
+For a length range, multiple limits or separately capped fields, use `--limits limits.json`
 instead of `--max-words`. The file contains a nonempty JSON array of the length
 limit objects described below. This mode needs no review declarations. It
 returns the source SHA256, measured counts and pass, fail or unverified status;
@@ -84,6 +84,15 @@ use the measured counts, not the model's estimate. For a whole 200-word draft:
 ```json
 {"length_limits": [{"unit": "words", "max": 200}]}
 ```
+
+For an inclusive range, add `min`, for example
+`{"unit": "words", "min": 180, "max": 230}`. Both endpoints are accepted.
+The minimum must be a nonnegative integer no greater than `max`; omit it when
+the requirement specifies only a ceiling. A field shorter than its declared
+minimum fails even if other fields contain text. This checks length, not whether
+the content answers the prompt. The same objects work in a `--limits` array.
+Unknown keys are rejected rather than silently ignored: use `min`, not `minimum`.
+Only `unit`, `scope`, `min`, `max` and the delimiters used by that scope are valid.
 
 For separate fields in the same source, add `scope: "between"`, `start` and
 `end` containing exact, unique existing delimiters. `scope: "after"` counts

@@ -24,6 +24,43 @@ handoff = load("check_handoff")
 
 
 class HelperTests(TempDirTestCase):
+    def test_checked_output_withholds_short_field_and_accepts_inclusive_range(self):
+        source = self.tmp / "draft.txt"
+        limits = self.tmp / "limits.json"
+        limits.write_text(json.dumps([{"unit": "words", "min": 2, "max": 3,
+                                      "scope": "between", "start": "<body>", "end": "</body>"}]))
+        command = [sys.executable, str(ROOT / "skills/sopa/scripts/check_handoff.py"),
+                   "--text", str(source), "--limits", str(limits), "--emit-checked-text"]
+        for body, passes in (("", False), ("one", False), ("one two", True),
+                             ("one two three", True), ("one two three four", False)):
+            payload = ("<body>" + body + "</body>\r\nSeparate note.").encode()
+            source.write_bytes(payload)
+            result = subprocess.run(command, capture_output=True)
+            with self.subTest(body=body):
+                self.assertEqual(result.returncode, 0 if passes else 1)
+                self.assertEqual(result.stdout, payload if passes else b"")
+                self.assertEqual(json.loads(result.stderr)["status"], "pass" if passes else "fail")
+                self.assertEqual(source.read_bytes(), payload)
+
+    def test_declared_minimum_uses_selected_unicode_counting_unit(self):
+        text = "é𝑥\r\n"
+        for unit, count in (("words", 1), ("characters", 4), ("utf8_bytes", 8), ("utf16_units", 5)):
+            with self.subTest(unit=unit):
+                exact = {"unit": unit, "min": count, "max": count}
+                self.assertEqual(handoff.measure_limits([exact], text)[0]["status"], "pass")
+                too_short = {"unit": unit, "min": count + 1, "max": count + 2}
+                self.assertEqual(handoff.measure_limits([too_short], text)[0]["status"], "fail")
+
+    def test_invalid_minima_and_ignored_fields_cannot_pass(self):
+        for minimum in (-1, True, "2", 1.5, 4, None):
+            with self.subTest(minimum=minimum), self.assertRaises(ValueError):
+                handoff.measure_limits([{"unit": "words", "min": minimum, "max": 3}], "one")
+        for extra in ({"minimum": 3}, {"start": "ignored"}, {"max_words": 2}):
+            with self.subTest(extra=extra), self.assertRaises(ValueError):
+                handoff.measure_limits([{"unit": "words", "max": 5, **extra}], "one")
+        self.assertEqual(handoff.measure_limits([{"unit": "words", "min": 0, "max": 0}], "")[0]
+                         ["status"], "pass")
+
     def record(self):
         return {"draft": {"path": "draft.md", "sha256": "current"},
                 "checks": {name: {"status": "passed", "sha256": "current",
@@ -129,7 +166,7 @@ class HelperTests(TempDirTestCase):
         record_path = self.tmp / "handoff.json"
         record = self.record()
         record["length_limits"] = [
-            {"unit": "words", "max": 2, "scope": "between", "start": "<body>", "end": "</body>"},
+            {"unit": "words", "min": 1, "max": 2, "scope": "between", "start": "<body>", "end": "</body>"},
             {"unit": "characters", "max": 2, "scope": "after", "start": "<note>"}]
         def write(text):
             source.write_text(text, encoding="utf-8")
@@ -140,6 +177,7 @@ class HelperTests(TempDirTestCase):
             record_path.write_text(json.dumps(record))
             return handoff.inspect_record(record_path)
         self.assertEqual(write("<body>one two</body><note>sí")["status"], "ready_for_author_review")
+        self.assertEqual(write("<body></body><note>sí")["status"], "pending")
         report = write("<body>one two three</body><note>sí ")
         self.assertEqual(report["status"], "pending")
         self.assertEqual([c["count"] for c in report["length_checks"]], [3, 3])

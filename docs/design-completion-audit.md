@@ -1112,3 +1112,14 @@ is still unobserved. The instruction was reverted; the
 raw traces and runtime contents. The successful counter was wc despite a Python
 allow rule: that rule is not an exclusive sandbox. The assessment also records
 pre-provider disk failures and removal of only archive-identical temporary copies.
+
+## Minimum lengths in the shipped checker
+
+Version 0.4.59 fixes a deterministic false pass in the optional handoff helper:
+`min: 3, max: 5` previously accepted a one-word source, and unknown keys such as
+`minimum` were silently ignored. The helper now validates inclusive minimums
+and rejects unknown or inapplicable fields. Max-only declarations keep their
+behavior. Regression checks cover empty/short fields amid other output, both
+range boundaries, all four counting units, invalid declarations, byte-preserving
+checked output, and a record whose current reviews cannot override a failed
+minimum. This does not intercept chat replies or establish semantic completeness.

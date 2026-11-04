@@ -28,10 +28,16 @@ def measure_limits(limits, text):
     for limit in limits:
         if not isinstance(limit, dict) or type(limit.get("max")) is not int or limit["max"] < 0:
             raise ValueError("Each length limit needs a nonnegative integer max")
+        if "min" in limit and (type(limit["min"]) is not int
+                               or not 0 <= limit["min"] <= limit["max"]):
+            raise ValueError("Length min must be an integer between zero and max")
         unit, scope = limit.get("unit"), limit.get("scope", "whole")
         if (not isinstance(unit, str) or unit not in COUNTERS
                 or scope not in ("whole", "between", "after")):
             raise ValueError("Unsupported length unit or scope")
+        delimiters = ("start", "end") if scope == "between" else ("start",) if scope == "after" else ()
+        if set(limit) - {"unit", "scope", "min", "max", *delimiters}:
+            raise ValueError("Unexpected length-limit fields")
         selected = text
         if scope != "whole":
             start, end = limit.get("start"), limit.get("end")
@@ -51,7 +57,7 @@ def measure_limits(limits, text):
         count = None if selected is None else COUNTERS[unit](selected)
         readings.append({"limit": limit, "count": count,
                          "status": "unverified" if count is None else
-                         "pass" if count <= limit["max"] else "fail"})
+                         "pass" if limit.get("min", 0) <= count <= limit["max"] else "fail"})
     return readings
 
 
