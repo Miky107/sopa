@@ -13,7 +13,7 @@ coverage do not close those failures.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.60 enabled in Codex; all 503 files from release 25cab6c matched; CI 41841472708 passed. Separate extracted-ZIP native checks are recorded below | Revalidate after the next runtime release; installation is not a new execution of an earlier application chat |
+| Portable Claude and Codex installation | 0.4.61 enabled in Codex; all 528 files from release 41033ad matched; CI 41856788858 passed. Separate extracted-ZIP native checks are recorded below | Revalidate after the next runtime release; installation is not a new execution of an earlier application chat |
 | Actual reference exposure and reviewers | Native Claude calls and Codex desktop lifecycles; the 0.4.60 file workflow exposes the exact final draft to both returning reviewers and the full source to the auditor | Initial handoff/context isolation and exact-final-text exposure in other inline-chat runs remain unverified; CLI omissions are not evidence that reviewers did not run |
 | Reader context and worthwhile openings | The 0.4.60 private diagnostic restores a feedback episode from supplied drafts and meets its diagnostic cap; a synthetic complete statement resolves supplied reading friction | The private diagnostic leaves one reading obstacle unchanged. The author rejects both candidate openings and requests a situation-first narrative; a replacement remains pending. This diagnostic is separate from the original chat's 0.4.34 execution |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
@@ -28,9 +28,11 @@ coverage do not close those failures.
 
 ## Current evidence and open decisions
 
-The installed runtime remains 0.4.60; later evaluation and documentation commits
-do not change its instructions. On 4 November, a fresh marketplace inventory
-confirmed it enabled, and all 503 tracked files from release `25cab6c` matched.
+The installed runtime is 0.4.61. On 4 November, a fresh marketplace inventory
+confirmed it enabled, and all 528 tracked files from signed release `41033ad`
+matched byte-for-byte. CI `41856788858` passed; local validation passed 156 unit
+tests, package structure, skill validation and all three archive builds.
+Installation does not establish a new execution in an existing chat.
 Read the following results within their recorded task and client scope:
 
 - [Private opening diagnostic](../evals/results/private-application-0460-summary.json):

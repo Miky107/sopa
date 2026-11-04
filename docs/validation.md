@@ -1,29 +1,32 @@
 # Validation record
 
-Current installed runtime: **0.4.60**, verified 4 November 2026. Use the
+Current installed runtime: **0.4.61**, verified 4 November 2026. Use the
 [design completion audit](design-completion-audit.md#current-evidence-and-open-decisions)
 for current observations and open decisions. The versioned records below are
 historical snapshots, not blanket claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 earlier review areas, observations and acceptance concerns.
 
-## 0.4.60 current verification scope
+## 0.4.61 current verification scope
 
-The Codex marketplace reports 0.4.60 enabled. A fresh comparison found no missing
-or different files among the 503 tracked files in release `25cab6c`. Later
-evaluation-only commits preserve that installed runtime. Current CI covers
-package structure, unit tests and standalone builds; those checks do not prove
-writing quality or automatic reloading in an existing chat.
+Codex reports 0.4.61 installed and enabled. All 528 tracked release files match
+signed commit `41033ad` byte-for-byte. CI `41856788858` passed. Local checks
+passed 156 unit tests, package validation, skill validation and three archive
+builds. These checks do not prove writing quality or reload existing chats.
 
-The [routing assessment](../evals/results/review-routing-0460-assessment.json)
-records the narrow retained change and discarded broader rewrite. Subsequent
-native Codex checks cover complete documents, returned reviewers reading a final
-file, source research and use of earlier reading feedback. Their results and
-limits are linked in the current audit. An Opus follow-up verifies final-text
-counting and reviewer calls but exposes a resume failure and editorial limits;
-review-routing validation remains pending. The author rejected both private
-opening candidates and supplied a narrative preference; no replacement has yet
-been accepted. The documented semantic risks remain open.
+The [auditor handoff trial](../evals/results/auditor-handoff-trial-0460-assessment.json)
+records the narrow retained correction: both native Opus auditors receive the
+actual brief and distinguish generated drafts from evidence. Incomplete source
+handoffs, long notes, unnecessary questions and missing final reader follow-ups
+remain observed. These trials used the candidate before its version bump.
+
+The [Opus review controls](../evals/results/review-routing-opus-0460-assessment.json)
+activate sopa-review, but both exceed their 170-word caps. One substitutes
+faster execution for fewer iterations without timing evidence. Session
+persistence repairs the independently reproduced native resume capability; it
+does not repair these editorial failures. The author has not accepted the new
+source-grounded private opening. Current observations and evidence limits are
+linked in the design audit.
 
 ## 0.4.40 reader cost in opening selection
 
