@@ -1099,3 +1099,16 @@ The standard Claude adapter exposes reading and requested delegation, without
 Bash or a counter. These failures establish response noncompliance in that
 environment; they do not establish whether a tool-capable workflow invokes and
 uses deterministic counts. That capability needs a separately recorded probe.
+
+## Counter availability and final-text verification
+
+Four [tool-capable native Opus calls](../evals/results/counter-capability-opus-0458-assessment.json)
+expose Bash without changing the task text. Control exceeds both caps and never
+calls the tool. An explicit execution/recount instruction produces two in-range
+responses, but one uses no counter and the other counts a 175-word candidate,
+then returns 169 words without recounting. Thus final-text execution verification
+is still unobserved. The instruction was reverted; the
+[archive](../evals/results/counter-capability-opus-0458.json.gz) retains controllers,
+raw traces and runtime contents. The successful counter was wc despite a Python
+allow rule: that rule is not an exclusive sandbox. The assessment also records
+pre-provider disk failures and removal of only archive-identical temporary copies.

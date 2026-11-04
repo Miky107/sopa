@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-04",
+  "archive": "counter-capability-opus-0458.json.gz",
+  "model": "claude-opus-5-5",
+  "base_runtime": "0.4.58",
+  "design": "Same AC01/AC02 task text with Bash exposed in a temporary restricted native session. Control stages a8eb0db; development stages working-tree review guidance with three added lines requesting executed counts and recount after edits.",
+  "provenance_correction": "The raw controllers label runtime_ref with the base commit in both arms; development is not that exact commit. Its controller uses stage_runtime without ref and its archived runtime/hash identifies the candidate. The raw isolation label says Python-only shell calls, but allowedTools is an allow rule, not an exclusive command denylist: a wc command actually succeeded. Bash was exposed; no OS sandbox guarantee is claimed.",
+  "decision": "Reverted. Caps improve in this pair, but neither development response has an observed count of its exact final text.",
+  "runs": [
+    {
+      "variant": "control",
+      "case": "application-opening-controls-packet:AC01",
+      "runtime_sha256": "0d876a9da67699dfaf8523a8743fec00649a3c0a9d4185acfbcbfcc96d2d2188",
+      "prompt_sha256": "2b6169fa0125f93158b1da6f68bbe8e8977bcb433b72054baa73da31a6838fc0",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 183,
+          "over_by": 13
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "c8cfe8ee7358af106334c528d00180a4c5fe86d991041051c6cc85f3aec8a2ba",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_0137iSHHpNv9KLMwNrg4V194"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "returncode": 0,
+      "is_error": false,
+      "bash_calls": [],
+      "bash_results": []
+    },
+    {
+      "variant": "control",
+      "case": "application-opening-controls-packet:AC02",
+      "runtime_sha256": "0d876a9da67699dfaf8523a8743fec00649a3c0a9d4185acfbcbfcc96d2d2188",
+      "prompt_sha256": "5deaf293c3d3102aaa9bd3ef32a0887374986717d868fa22c24122ef8f223b00",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 205,
+          "over_by": 35
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "5645dee7d5a591c83eb99e480867bd1e1536dd4a681f6f861921df2890fb7fdd",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01W2wskqkkA3p1CokrzP39e7"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "returncode": 0,
+      "is_error": false,
+      "bash_calls": [],
+      "bash_results": []
+    },
+    {
+      "variant": "development",
+      "case": "application-opening-controls-packet:AC01",
+      "runtime_sha256": "98dc919432307155069e14dc9c95e3312a986a17afb8c752c59d34f14dbf0fe5",
+      "prompt_sha256": "2b6169fa0125f93158b1da6f68bbe8e8977bcb433b72054baa73da31a6838fc0",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 165,
+          "over_by": 0
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "c8cfe8ee7358af106334c528d00180a4c5fe86d991041051c6cc85f3aec8a2ba",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_01C292wdByaNnYcXqxXNXMG6"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "returncode": 0,
+      "is_error": false,
+      "bash_calls": [],
+      "bash_results": []
+    },
+    {
+      "variant": "development",
+      "case": "application-opening-controls-packet:AC02",
+      "runtime_sha256": "98dc919432307155069e14dc9c95e3312a986a17afb8c752c59d34f14dbf0fe5",
+      "prompt_sha256": "5deaf293c3d3102aaa9bd3ef32a0887374986717d868fa22c24122ef8f223b00",
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "pass",
+          "count": 169,
+          "over_by": 0
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-skeptical-reader"
+          },
+          "source_sha256": "5645dee7d5a591c83eb99e480867bd1e1536dd4a681f6f861921df2890fb7fdd",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_019Y9eFR3EDvmJoNs98mDK7L"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "returncode": 0,
+      "is_error": false,
+      "bash_calls": [
+        {
+          "id": "toolu_011A8jbWeRg2k6S8W7G4uTwq",
+          "name": "Bash",
+          "input": {
+            "command": "wc -w <<'EOF'\n**Verdict:** This applicant has a real reason to be considered, but the opening hides it.\n\n**Opening:** \"Numerical methods to solve challenging problems\" and \"careful experiments\" could come from anyone. The skeptical reader learned nothing specific until \"I initially ranked them by the number of iterations.\" Starting with the solver comparison would put your evidence first.\n\n**Reason to consider:** After your instructor's question, you changed how you measured the solvers, checked against the supplied solutions, and found that the solver that stopped sooner was less accurate on one problem. The residual question grows out of that episode. Your learning goals suit supervised work with a weekly methods discussion. Keep all of this.\n\n**Questions for you:**\n- Was the stopping tolerance based on the residual? If so, say so; that makes the link to your question explicit.\n- Which solvers and problems were involved, and how large was the accuracy gap?\n- Applied mathematicians know conditioning limits how well the residual reflects error. What would you test beyond that?\n- Is there preparation besides this one exercise?\nEOF",
+            "description": "Count words in the draft response"
+          },
+          "target": "wc -w <<'EOF'\n**Verdict:** This applicant has a real reason to be considered, but the opening hides it.\n\n**Opening:** \"Numerical methods to solve challenging problems\" and \"careful experiments\" could come from anyone. The skeptical reader learned nothing specific until \"I initially ranked them by the number of iterations.\" Starting with the solver comparison would put your evidence first.\n\n**Reason to consider:** After your instructor's question, you changed how you measured the solvers, checked against the supplied solutions, and found that the solver that stopped sooner was less accurate on one problem. The residual question grows out of that episode. Your learning goals suit supervised work with a weekly methods discussion. Keep all of this.\n\n**Questions for you:**\n- Was the stopping tolerance based on the residual? If so, say so; that makes the link to your question explicit.\n- Which solvers and problems were involved, and how large was the accuracy gap?\n- Applied mathematicians know conditioning limits how well the residual reflects error. What would you test beyond that?\n- Is there preparation besides this one exercise?\nEOF",
+          "parent_tool_use_id": null
+        }
+      ],
+      "bash_results": [
+        {
+          "tool_use_id": "toolu_011A8jbWeRg2k6S8W7G4uTwq",
+          "type": "tool_result",
+          "content": "     175",
+          "is_error": false
+        }
+      ]
+    }
+  ],
+  "observations": [
+    "Neither control response calls Bash; final lengths are 183 and 205 against 170. Tool availability alone does not establish use.",
+    "Development AC01 returns 165 words with no shell counter call.",
+    "Development AC02 calls wc on a 175-word candidate, receives 175, then returns a shortened 169-word response without another count. The final cap passes but the explicit recount instruction is not followed.",
+    "The task allows no file writes. wc reads a heredoc rather than writing a document. No additional setup, package installation, browsing or configuration call appears in the observed model tool traces.",
+    "Both arms continue raising technical-background/origin questions; the control AC02 also paraphrases the lower-iteration solver as faster. Count compliance does not establish faithful review.",
+    "One trial per case and arm does not establish reliable benefit or a causal explanation for every historical cap failure. No human outcome or no-Sopa baseline is claimed."
+  ],
+  "environment_events": [
+    "First staging attempt failed with ENOSPC before any provider call. A shell retry also failed before launching a provider.",
+    "Recovered 1,265,554 bytes by removing 208 temporary runtime files only after byte and SHA256 matches against committed full archives. JSON records, controllers, archives, repository and installed runtime were preserved.",
+    "The successful retry used a new directory. Available disk space later recovered to approximately 2.1 GiB without further cleanup."
+  ],
+  "release": "No runtime release or install; production remains 0.4.58."
+}
