@@ -20,6 +20,16 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+A [reader-calibration experiment](../evals/results/reader-calibration-reverted.json.gz)
+compares the same excerpt under preparation and replication criteria. The
+unchanged reader treats metrics as optional for the first and necessary for the
+second, while rejecting an unsupported universal claim in an application. Two
+instruction variants did not improve the broader observations enough to retain:
+all nine calibration critiques exceed their caps, and the shorter role still
+suggests an unprovided personal reflection. Explicit subset controls expose
+additional critique noise. Both edits were reverted; 0.4.43 remains unchanged.
+This narrows the diagnosis without closing the previous full-flow failures.
+
 The [limiting-claim diagnostic](../evals/results/limiting-claims-development.json.gz)
 shows that supplying the existing evidence reference alone did not fix the
 unsupported inability in the preceding run. The 0.4.43 auditor now distinguishes

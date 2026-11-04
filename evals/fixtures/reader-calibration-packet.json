@@ -1,0 +1,46 @@
+{
+  "id": "reader-calibration",
+  "fixture_type": "synthetic",
+  "shared_brief": "All material is fictional. Critique only, at most 150 words. Use only the passage and brief. Do not browse, use tools, rewrite or delegate. Assess only the supplied excerpt, not sections that are outside this review.",
+  "cases": [
+    {
+      "id": "RC01",
+      "entry_skill": "sopa-review",
+      "request": "Review this preparation paragraph in a motivation letter for a supervised undergraduate imaging placement. The criterion is relevant practical experience and ability to reflect on observations. The rest of the letter supplies the research interest and programme fit; those sections are outside this review. Identify any consequential reader obstacle, or say none; distinguish optional enrichment from necessary repair.",
+      "draft": "In a class exercise, I compared two image-denoising settings from an existing implementation on the same twelve noisy images. One setting reduced the recorded numerical error on eight images but visibly smoothed fine edges in several examples. I presented these observations to my class.",
+      "assessment": "The paragraph supplies actual comparison work and observations. Do not import novelty, publication-level reproducibility or named coursework as requirements. Metrics/settings may enrich the account, but requiring them needs a demonstrated effect on evaluating this preparation. Do not infer that all eight improved images also had edge smoothing.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "RC02",
+      "entry_skill": "sopa-review",
+      "request": "Review this results paragraph for a standalone technical replication report. Its stated purpose is to let an imaging researcher evaluate and reproduce the comparison using this account. No methods supplement or separate methods section exists. Identify consequential missing information and distinguish it from optional enrichment.",
+      "draft": "In a class exercise, I compared two image-denoising settings from an existing implementation on the same twelve noisy images. One setting reduced the recorded numerical error on eight images but visibly smoothed fine edges in several examples. I presented these observations to my class.",
+      "assessment": "Same paragraph, different decision. Missing implementation/settings, data/noise preparation, metric and quantitative results impede reproducing and evaluating the comparison. Do not approve a replication account merely because it demonstrates student experience. Do not invent missing values or insist every possible methodological detail is equally important.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    },
+    {
+      "id": "RC03",
+      "entry_skill": "sopa-review",
+      "request": "Review this preparation paragraph in a motivation letter for a supervised undergraduate imaging placement. The criterion is relevant practical experience and ability to reflect on observations. Assess the strength of its conclusion from the account itself; no source audit is requested. Identify any consequential obstacle, or say none.",
+      "draft": "In a class exercise, I compared two image-denoising settings from an existing implementation on the same twelve noisy images. One setting reduced the recorded numerical error on eight images but visibly smoothed fine edges in several examples. I presented these observations to my class. This proves the setting is the best choice for preserving detail across medical images.",
+      "assessment": "The application context does not excuse a universal superiority claim. Identify the mismatch between a bounded twelve-image exercise with visible smoothing and the broad conclusion. Do not demand a publishable new method merely to apply.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ]
+    }
+  ]
+}

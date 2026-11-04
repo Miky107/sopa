@@ -1592,3 +1592,21 @@ Release `e222914` passed CI `41788458533`, 111 local tests and package
 validation. The three archives built successfully. Codex marketplace upgrade
 and plugin add installed 0.4.43; all 346 tracked release files matched
 the installed bundle. This is installation evidence, not a fresh desktop run.
+
+## Reader calibration experiments, reverted (4 November 2026)
+
+The [retained thirteen native responses](../evals/results/reader-calibration-reverted.json.gz)
+use a [three-case criterion contrast](../evals/fixtures/reader-calibration-packet.json)
+and two explicit subset controls. Baseline RC01 makes metric/settings optional
+for undergraduate preparation; RC02 requires them for a standalone replication
+account; RC03 rejects an unsupported universal conclusion despite the application
+context. RC01 requests reflection explicitly, so asking for the author's own
+interpretation is not itself a demonstrated criterion error.
+
+An added inference rule did not reliably improve the critiques. A separate
+shorter reader role also exceeded the caps and suggested an unprovided personal
+reflection. All nine 150-word critiques fail their caps; two of four 100-word
+controls pass exactly at the limit. Both variants are reverted, with their exact
+instructions preserved. Production runtime and the installed version stay at
+0.4.43. These direct-role experiments neither verify coordinator handoffs nor
+resolve earlier full-flow calibration and support failures.
