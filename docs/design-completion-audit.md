@@ -28,6 +28,12 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [Stop-hook feasibility review](hook-feasibility.md) retains two native
+Claude correction runs: 164 to 120 words meets a 120-word cap, while 224 to 187
+still exceeds a 180-word cap. Both initial responses remain in the stream.
+No default hook was added; explicit scope, bounded failure handling and actual
+delivery validation remain necessary before offering enforced limits.
+
 The [finding-selection trial](../evals/results/finding-selection-assessment.json)
 made the reader-decision threshold explicit in the review entrypoint. In
 [eight native calls](../evals/results/finding-selection-reverted.json.gz), the

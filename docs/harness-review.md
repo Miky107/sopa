@@ -133,3 +133,10 @@ These checks do not measure human attention, acceptance probability, naturalness
 source authorship, a population of committee readers or general editorial
 superiority. A model reviewer is diagnostic feedback; an artifact still needs
 the author's review and any actual venue or rendering checks.
+
+## Lifecycle check follow-up
+
+The [hook feasibility review](hook-feasibility.md) checks current official
+contracts and two native Stop correction runs. One response remains over its
+cap after the bounded retry. No automatic hook is installed, and no pre-display
+enforcement or native Codex hook result is claimed.
