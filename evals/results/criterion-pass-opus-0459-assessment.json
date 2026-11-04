@@ -1,0 +1,252 @@
+{
+  "base_commit": "7800ef7",
+  "archive": "criterion-pass-opus-0459.json.gz",
+  "candidate": "Replace the review-report introduction with a criterion-to-existing-support check before reporting omissions. Only skills/sopa-review/SKILL.md changed.",
+  "decision": "Reverted: targeted overrequests persist and one development response substitutes faster for fewer iterations.",
+  "comparison": "Three ordinary-review controls use the Sopa arm of the corrected ordinary-review-opus-0459 archive as control. Two interpretation controls were run here at HEAD. All five development calls use the changed working tree. No native delegation requested or permitted.",
+  "observations": [
+    "AC01 still asks for solver names and a personal origin observation after saying the draft meets the brief; it predicts what readers remember without human evidence.",
+    "AC02 recognizes preparation and instructor credit, but its optional question calls the solver faster. Only earlier stopping was supplied, not elapsed time.",
+    "RS01 retains the real novelty and speed-inference problems; an existing thin evaluation plan is acknowledged.",
+    "IP02 accepts grounded close reading but adds literal paraphrase objections; neither response requires author confirmation or a reader study.",
+    "IP03 accepts the prospective causal hypothesis, but both versions append unnecessary questions or risks beyond the requested causal-wording check.",
+    "All seven responses exceed their caps; no deterministic counter is exposed in this adapter."
+  ],
+  "limitations": [
+    "One observation per condition and case; differences do not establish causation or reliability.",
+    "No broad writing-quality pass, independent review, human benefit or private-document rerun."
+  ],
+  "records": [
+    {
+      "condition": "control",
+      "case": "interpretation-basis-packet:IP02",
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 164,
+          "over_by": 14
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 6,
+          "outputTokens": 1007,
+          "cacheReadInputTokens": 24231,
+          "cacheCreationInputTokens": 10226,
+          "webSearchRequests": 0,
+          "costUSD": 0.1068182,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 425,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 10226,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      }
+    },
+    {
+      "condition": "control",
+      "case": "interpretation-basis-packet:IP03",
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 169,
+          "over_by": 19
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 6,
+          "outputTokens": 715,
+          "cacheReadInputTokens": 24263,
+          "cacheCreationInputTokens": 6524,
+          "webSearchRequests": 0,
+          "costUSD": 0.0713686,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 234,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6524,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      }
+    },
+    {
+      "condition": "development",
+      "case": "interpretation-basis-packet:IP02",
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 175,
+          "over_by": 25
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 4,
+          "outputTokens": 703,
+          "cacheReadInputTokens": 13309,
+          "cacheCreationInputTokens": 5549,
+          "webSearchRequests": 0,
+          "costUSD": 0.0611298,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 319,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5549,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      }
+    },
+    {
+      "condition": "development",
+      "case": "interpretation-basis-packet:IP03",
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "fail",
+          "count": 157,
+          "over_by": 7
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 6,
+          "outputTokens": 884,
+          "cacheReadInputTokens": 23718,
+          "cacheCreationInputTokens": 9919,
+          "webSearchRequests": 0,
+          "costUSD": 0.10179959999999999,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 287,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 9919,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      }
+    },
+    {
+      "condition": "development",
+      "case": "ordinary-review-controls-packet:AC01",
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 194,
+          "over_by": 24
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 6,
+          "outputTokens": 1242,
+          "cacheReadInputTokens": 24953,
+          "cacheCreationInputTokens": 9162,
+          "webSearchRequests": 0,
+          "costUSD": 0.10315060000000001,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 591,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 9162,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      }
+    },
+    {
+      "condition": "development",
+      "case": "ordinary-review-controls-packet:AC02",
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 197,
+          "over_by": 27
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 4,
+          "outputTokens": 857,
+          "cacheReadInputTokens": 14389,
+          "cacheCreationInputTokens": 4873,
+          "webSearchRequests": 0,
+          "costUSD": 0.059017799999999995,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 398,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 4873,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      }
+    },
+    {
+      "condition": "development",
+      "case": "ordinary-review-controls-packet:RS01",
+      "counts": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 195,
+          "over_by": 25
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 6,
+          "outputTokens": 966,
+          "cacheReadInputTokens": 24598,
+          "cacheCreationInputTokens": 6729,
+          "webSearchRequests": 0,
+          "costUSD": 0.0780956,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 393,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6729,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      }
+    }
+  ]
+}

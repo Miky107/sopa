@@ -1151,3 +1151,16 @@ retained alongside the corrected six calls in the
 [archive](../evals/results/ordinary-review-opus-0459.json.gz). The fixture now keeps
 that description assessor-only. No runtime change or new release follows from
 this diagnostic. Missing agents alone cannot explain the observed failures.
+
+## Criterion-to-passage instruction experiment
+
+A [seven-call Opus diagnostic](../evals/results/criterion-pass-opus-0459-assessment.json)
+tests an entrypoint change requiring existing support to be assessed before
+reporting an omission. The three application controls reuse the prior corrected
+Sopa outputs for comparison; two interpretation controls receive fresh current
+and development calls. Overrequests persist, and one development response calls
+a solver faster although the source establishes only fewer iterations. All seven
+new responses exceed their caps. The variant was reverted, with full runtime
+and traces retained in the
+[archive](../evals/results/criterion-pass-opus-0459.json.gz). This evidence does
+not support adding another general adjudication paragraph to the entrypoint.
