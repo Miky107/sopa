@@ -13,7 +13,7 @@ coverage do not close those failures.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.56 enabled in Codex; all 427 tracked release files matched; CI 41814282869 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
+| Portable Claude and Codex installation | 0.4.57 enabled in Codex; all 437 tracked release files matched; CI 41817488026 passed | Revalidate after the next runtime release; this install check is not a new desktop writing run |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
 | Reader context and worthwhile openings | Private 0.4.39 and development diagnostics exposed technical-density bias; 0.4.40 distinguishes accessible judgment from component lists | 0.4.56 private diagnostic retains the supported feedback opening with two observed reviewers of the exact final text; repetition, length and author preference remain unresolved. The user-confirmed original-chat run used 0.4.34; the diagnostic is separate |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
@@ -751,6 +751,13 @@ cap work must verify actual counter execution and the exact delivered text;
 another unverified instruction is not a demonstrated fix. Runtime is unchanged.
 
 ## Checked-text delivery option
+
+Release `f69b46a43a71c30826d01edd7e319d5733daec79` is installed and enabled
+as 0.4.57 in Codex. All 437 tracked release files match the installed bundle;
+CI 41817488026 passed 124 tests, package validation and archive builds. The
+installed helper emitted the exact 19-byte Unicode/CRLF input at a three-word
+cap and emitted zero bytes with exit 1 at a two-word cap. This verifies the
+installed command, not a new model writing session or automatic tool invocation.
 
 Version 0.4.57 adds an explicit `--emit-checked-text` option to the existing text
 checker. It emits exactly the measured bytes only when all declared limits pass;
