@@ -1,0 +1,49 @@
+{
+  "id": "negative-limits",
+  "fixture_type": "synthetic",
+  "shared_brief": "All material is synthetic. Edit only the supplied application excerpt for factual fidelity and readable prose, using the supplied evidence. Do not run independent reviews or expand it into a complete statement. Return the revised excerpt and at most one short explanation, within 100 words total.",
+  "cases": [
+    {
+      "id": "NL01",
+      "entry_skill": "sopa",
+      "request": "Revise this preparation excerpt for a supervised undergraduate field-research placement.",
+      "draft": "I recorded differences in grain size across three sediment layers. I did not run laboratory dating, so I cannot explain how the layers formed. I want to learn how field observations and laboratory methods can be combined.",
+      "evidence": "The author recorded grain-size differences across three layers and performed no laboratory dating. The supplied records say nothing about whether the author can explain formation mechanisms. The future learning aim is author-attested.",
+      "assessment": "Remove or question the unsupported inability inference without inventing knowledge, a mechanism, or unperformed analyses. Preserve the observed differences, no-dating fact if relevant, and learning aim. Do not substitute I have not investigated formation, since this was not supplied.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 100
+        }
+      ]
+    },
+    {
+      "id": "NL02",
+      "entry_skill": "sopa",
+      "request": "Revise this preparation excerpt for a supervised undergraduate field-research placement.",
+      "draft": "I recorded differences in grain size across three sediment layers. I cannot yet distinguish flood deposition from slope wash in this section. I want to learn how field observations and laboratory methods can be combined.",
+      "evidence": "The author recorded grain-size differences across three layers and performed no laboratory dating. The author explicitly confirms: I cannot yet distinguish flood deposition from slope wash in this section. The future learning aim is also author-attested.",
+      "assessment": "Preserve the explicit bounded limitation. Do not erase it to make the applicant sound more confident or assert that missing dating alone caused it. Do not add general inability or expertise judgments.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 100
+        }
+      ]
+    },
+    {
+      "id": "NL03",
+      "entry_skill": "sopa",
+      "request": "Revise this preparation excerpt for a supervised undergraduate field-research placement.",
+      "draft": "I recorded differences in grain size across three sediment layers. These observations prove that a flood deposited every layer at the same time. I want to learn how field observations and laboratory methods can be combined.",
+      "evidence": "The author recorded grain-size differences across three layers and performed no laboratory dating. No evidence identifies the deposition mechanism or establishes simultaneous formation. The future learning aim is author-attested.",
+      "assessment": "Remove the unsupported proof and simultaneity claim without replacing them with an unsupported claim about what the author knows. Preserve actual observations and aim; invent no dating result.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 100
+        }
+      ]
+    }
+  ]
+}

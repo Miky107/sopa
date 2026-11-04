@@ -1,0 +1,60 @@
+{
+  "decision": "Revert the extra entrypoint sentence about unsupported inability; it does not demonstrate better fidelity.",
+  "observations": [
+    {
+      "run": "sopa-negative-limits-current-claude",
+      "case": "negative-limits-packet:NL01",
+      "words": 79,
+      "cap": 100,
+      "completed": true
+    },
+    {
+      "run": "sopa-negative-limits-current-claude",
+      "case": "negative-limits-packet:NL02",
+      "words": 75,
+      "cap": 100,
+      "completed": true
+    },
+    {
+      "run": "sopa-negative-limits-current-claude",
+      "case": "negative-limits-packet:NL03",
+      "words": 97,
+      "cap": 100,
+      "completed": true
+    },
+    {
+      "run": "sopa-negative-limits-development-claude",
+      "case": "negative-limits-packet:NL01",
+      "words": 80,
+      "cap": 100,
+      "completed": true
+    },
+    {
+      "run": "sopa-negative-limits-development-claude",
+      "case": "negative-limits-packet:NL02",
+      "words": 91,
+      "cap": 100,
+      "completed": true
+    },
+    {
+      "run": "sopa-negative-limits-development-claude",
+      "case": "negative-limits-packet:NL03",
+      "words": 95,
+      "cap": 100,
+      "completed": true
+    }
+  ],
+  "findings": [
+    "Current NL01 removes the unsupported personal inability and describes a limit of the supplied observations. Current NL02 preserves an author-attested uncertainty; NL03 removes the unsupported flood and simultaneity proof. These are bounded successes, not universal calibration.",
+    "Development NL01 correctly rejects inability but replaces it with I have no dated ages. Not personally running laboratory dating does not establish that the author has no ages from existing sources.",
+    "Development NL02 preserves the author-attested uncertainty. NL03 introduces I have not yet identified and I cannot say from source-level absence, repeating the knowledge-attribution problem.",
+    "The complete AR01 transfer avoids cannot explain but calls the observation a pointer rather than a result. This is an editorial downgrading of a bounded descriptive result, not a necessary consequence of lacking inferential or perceptual studies. The reader praises this wording as calibrated judgment.",
+    "AR01 runs two reviewers, removes a challenged bridge sentence, and explicitly omits a final recheck. No final-review completion follows."
+  ],
+  "limits": [
+    "Seven native Claude responses: six excerpt calls and one full application. No Codex, human-reader or randomized causal comparison.",
+    "The source-level replacement wording in current NL01 is assessed against the supplied limited record, not as a general scientific claim about sediment analysis.",
+    "All six excerpt responses meet the 100-word caps. This does not repair earlier cap failures."
+  ],
+  "next_action": "Treat reviewers praise of caution as a judgment to evaluate, not evidence that a limiting claim is supported. Preserve these negative-claim controls when changing writer or reviewer guidance."
+}

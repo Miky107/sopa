@@ -516,6 +516,21 @@ using a self-contained replacement allows the check to finish. The traces do
 not isolate a model versus host cause. Final-text edits, guide exposure and
 editorial calibration still need review; transport success does not close them.
 
+## Negative-claim calibration
+
+An extra entrypoint sentence about study limits and personal inability was
+reverted after [seven native observations](../evals/results/negative-limits-assessment.json).
+The current runtime correctly handles the three new excerpt controls, but the
+variant replaces one unsupported claim with another: no personal laboratory
+dating becomes no dated ages, and source-level absence becomes an author claim
+of not having identified a mechanism. The full application avoids explicit
+inability but downgrades a descriptive result to a pointer, which the reader
+praises as caution. Keep author-attested limits while auditing new limiting
+claims and reviewer praise independently. The
+[current and full-application traces](../evals/results/negative-limits-current-transfer.json.gz)
+and [reverted variant](../evals/results/negative-limits-reverted.json.gz) retain
+all outcomes. No runtime release or broad quality claim follows.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual
