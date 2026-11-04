@@ -48,6 +48,24 @@ class ExposureTests(unittest.TestCase):
         report = source_coverage([output], {self.path: source})
         self.assertEqual(report["sources"][0]["coverage"], "full")
 
+    def test_exact_source_with_literal_number_prefixes_is_not_destroyed(self):
+        source = '# Example\n```text\n1\tfirst item\n2→ second item\n```\n'
+        for output in (source, json.dumps({"output": source})):
+            with self.subTest(output=output):
+                report = source_coverage([output], {self.path: source})
+                self.assertEqual(report["sources"][0]["coverage"], "full")
+
+    def test_numbered_blank_lines_and_literal_prefixes_survive_one_layer(self):
+        source = '# Example\n\n```text\n1\tfirst item\n  indented\n```\n'
+        for separator in ('\t', '→ '):
+            output = '\n'.join(f'{i}{separator}{line}'
+                               for i, line in enumerate(source.splitlines(), 1))
+            report = source_coverage([output], {self.path: source})
+            self.assertEqual(report["sources"][0]["coverage"], "full")
+            missing = output.replace(f'2{separator}\n', '')
+            report = source_coverage([missing], {self.path: source})
+            self.assertEqual(report["sources"][0]["coverage"], "not_observed")
+
     def test_complete_json_wrapper_is_decoded_but_partial_json_is_not_repaired(self):
         self.assertEqual(self.coverage([json.dumps({"output": self.source})]), "full")
         self.assertEqual(self.coverage([json.dumps({"output": self.source})[:-4]]), "not_observed")

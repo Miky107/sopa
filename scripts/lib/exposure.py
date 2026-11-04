@@ -76,9 +76,12 @@ def source_coverage(outputs, sources):
                              "output_sha256": sha256(text)})
         decoded = list(returned_text(text))
         for visible in decoded:
-            visible = LINE_NUMBER.sub("", visible)
+            # Numbered tool displays are one representation, not a reason to
+            # discard literal numbered/tabbed lines in an exact source return.
+            unnumbered = LINE_NUMBER.sub("", visible)
             for path, expected in sources.items():
-                if expected.strip() and expected.strip() in visible:
+                if expected.strip() and any(expected.strip() in candidate
+                                            for candidate in (visible, unnumbered)):
                     ranges[path].append((0, len(expected)))
         for receipt in (r for visible in decoded for r in _payloads(visible)):
             for path, expected in sources.items():

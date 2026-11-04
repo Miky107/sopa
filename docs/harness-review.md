@@ -88,7 +88,10 @@ independent context and editorial benefit are separate observations. Full-file
 coverage matches actual returned text to the frozen source. Verified chunk
 receipts can establish coverage across ranges; a gap or changed source hash
 cannot. Complete JSON wrappers are decoded without repairing truncated JSON.
-Line-number normalization preserves source indentation.
+Exact returned text is checked before line-number normalization, so literal
+numbered examples are not mistaken for display prefixes. Normalization removes
+one display layer and preserves source indentation and blank lines. Search hits
+alone do not establish full-file exposure.
 
 The [Codex trace auditor](../scripts/audit_codex_trace.py) accepts an explicit
 rollout path and pinned source ref. It ignores request arguments as exposure,
