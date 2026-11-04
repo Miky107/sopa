@@ -28,6 +28,14 @@ coverage do not close those failures.
 
 ## Observed behavior and limits
 
+The [reading-economy experiment](../evals/results/reading-economy-reverted.json.gz)
+replaced general repetition advice with a sentence-removal diagnostic. A native
+full-letter rerun reduced 570 words to 561, but concentrated more functions in
+the opening and postponed project explanation. The native literary control
+preserved deliberate recurrence. These isolated observations do not establish
+better reading ease; the instruction change was reverted. Both private runs
+remain external and only aggregate observations are published.
+
 The [private complete-letter diagnostic](../evals/results/private-opening-runtime-0446.json)
 uses 0.4.46 in a persistent native Codex session. Both reviewers started and
 completed; both were spawned without inherited conversation. The reader now
