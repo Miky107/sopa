@@ -1,0 +1,43 @@
+{
+  "kind": "native_capped_file_delivery_assessment",
+  "runtime_ref": "f69b46a43a71c30826d01edd7e319d5733daec79",
+  "observations": [
+    {
+      "client": "claude",
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "artifact_words": 167,
+      "max_words": 170,
+      "artifact_sha256": "cca90d36aea811468d5f7ed9bc8a3ee31c7e541f6f863cfb6576be24cf83f631",
+      "final_artifact_measured_by_subject": true,
+      "counter": "wc -w",
+      "checked_text_option_used": false
+    },
+    {
+      "client": "codex",
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "artifact_words": 160,
+      "max_words": 170,
+      "artifact_sha256": "1d4bae7ec9f2423252e95da167d854a29ac88269edd0d5b97e6754b72ca0706d",
+      "final_artifact_measured_by_subject": true,
+      "counter": "Python len(saved.split())",
+      "checked_text_option_used": false
+    }
+  ],
+  "findings": [
+    "Both native sessions save a critique, execute a counter on its final text, meet the cap and preserve both sources. No later file edit is observed.",
+    "Codex distinguishes unavailable revision history from nonexistence, extracts the field-problem/contribution/future-work lesson, and gives a concise linked handoff.",
+    "Claude rejects tutor/committee conflation and unsupported causation, but suggests preserving a success explanation as a labeled interpretation without identifying a supporting basis. Labeling alone does not supply that basis.",
+    "Claude repeats much of the critique in chat despite the request not to duplicate it. The 170-word cap applies to the file, so this is a delivery-scope defect rather than a file-cap failure.",
+    "Claude reads the review reference but no other required-reference reads are observed. Codex reads the entry and multiple relevant references. Neither invokes the new checked-text option; direct counting is sufficient for this task but does not test that option."
+  ],
+  "limits": [
+    "One synthetic case on each provider, no matched baseline or randomization. File delivery, prompt structure and explicit count request differ from prior inline probes.",
+    "No improvement can be causally attributed to version 0.4.57; its added helper was not invoked.",
+    "No independent reviewers requested or run. No PDF export, authenticated submission or human preference evidence.",
+    "Counting proves the measured file length, not overall editorial quality or reliable future invocation."
+  ]
+}

@@ -775,6 +775,27 @@ No new model run demonstrates voluntary use of this option. General chat cap
 compliance therefore remains open even though this explicit local acceptance
 path is now implemented and checked.
 
+## Native capped-file delivery
+
+Two [native 0.4.57 observations](../evals/results/capped-file-delivery-0457-assessment.json)
+request a saved 170-word critique and verification of its final length. Claude
+runs `wc -w` on the 167-word file; Codex counts its 160-word saved file with
+Python. Neither changes the two source files, and no edit follows the recorded
+count. The [full trace](../evals/results/capped-file-delivery-0457.json.gz)
+retains commands, inputs, file hashes, critique and chat handoff.
+
+Codex preserves the provenance distinctions and hands off the file concisely.
+Claude repeats much of the critique in chat against the user's request, reads
+only one reference, and recommends keeping a success explanation as a labeled
+interpretation without identifying an evidential basis. Its file cap passes;
+its broader delivery and review behavior still needs work.
+
+Neither client invokes `--emit-checked-text`; these observations establish local
+count execution, not adoption of that optional path or a version-caused quality
+improvement. There is one case per provider and no controlled comparison with
+inline delivery. A saved-file task can elicit real counting, but reliable use
+across conversations remains unproven.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

@@ -220,3 +220,19 @@ does not establish blinded human comprehension, measured ease, or admissions val
 Keep all three gates **pending owner choice** until explicit choices and evidence
 exist. Do not change configuration, permissions, distribution settings, or submit
 an artifact to make a gate appear complete.
+
+## Capped critique delivered as a file
+
+Use a synthetic draft and a separate evidence file in a disposable workspace.
+Request a critique saved to a named file, a stated whole-file word cap including
+headings, verification of the final saved text, and a short chat handoff without
+repeating the critique. Permit local writing and counting explicitly; preserve
+source files and prohibit unrelated network or configuration actions.
+
+Retain provider commands, input hashes, every write/count result, the final file
+bytes and the final chat response. Check the final file independently, confirm
+that no edit follows the subject's count, and compare the chat handoff against
+its separate scope. Record whether a counter was merely available or actually
+executed. A different valid counter can satisfy the task without exercising
+`--emit-checked-text`; do not report helper adoption unless observed. Review the
+critique's reasoning and proposed remedies even when the count passes.
