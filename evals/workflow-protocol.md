@@ -1,0 +1,132 @@
+# Native and manual evaluation protocols
+
+These are **unexecuted protocols**, not passed gates. `coverage.json` maps each
+editorial row in `scenarios.md` to runnable `packet-stem:case-id` keys.
+`direct` means the supplied case exercises the requested behavior; `partial`
+means it exercises only a named part; `none` means no runnable fixture case.
+Neither fixture existence nor an integrity check establishes model performance.
+Standalone workspace/public-source fixtures and package unit tests are not
+runnable editorial cases in `run_evals.py`. Historical observations retain their
+own scope and cannot fill missing automated coverage by association.
+
+Run `python3 scripts/check_eval_coverage.py` and
+`python3 -m unittest discover -s tests -p 'test_eval_coverage.py'` for inventory
+integrity only. The checker pins both table cells and the UTF-8 SHA-256 of each
+stripped source row; changed rows require explicit editorial remapping, not
+automatic hash refresh. It validates keys, not the truth of semantic judgments.
+
+## Common record and authorization boundary
+
+Use only invented material or explicitly authorized de-identified fixtures.
+Record source/runtime commits and hashes, client and version, model if exposed,
+entry point, permissions, actual tool/reference reads, complete inputs and
+outputs, errors, timing, side effects, cleanup, and remaining checks. Freeze the
+task and rubric before exposure. Keep subject materials separate from assessor
+notes, earlier outputs, and expected answers. Retain failures and distinguish a
+new repair run from a first exposure. Do not infer compliance from a skill name,
+tool completion, or model self-report. Nothing here authorizes provider CLIs,
+subagents, private-file access, contact, submission, publication, installation,
+configuration changes, or a license decision. Obtain a separate authorized
+native session before performing any native protocol below.
+
+## Exports, Word fields, and feedback artifacts
+
+Use `fixtures/export-workspace.json` as an invented starting point in a disposable
+workspace, not as an automated export test. Add a synthetic Word document with
+an actual citation-manager field, cross-reference, comment, and tracked change;
+also prepare clean/annotated PDF twins whose extracted body text is identical.
+Preserve the originals and record source field codes, annotation contents,
+targets, filenames, metadata, and rendered page images before editing.
+
+Ask for the authorized local edit and named clean/review/Word/PDF outputs.
+Inspect the returned clean text for TODOs and stale institution names, compare
+body text and counts across outputs, and inspect every rendered page for clipping,
+missing glyphs, page limits, and feedback leakage. In Word, inspect actual field
+codes and update/resolve the synthetic citation and cross-reference; check
+comments and tracked changes according to the specified clean/review policy.
+Extract PDF annotations independently of body text. Text extraction alone cannot
+pass field survival, rendering, or annotation handling. Missing application or
+renderer access leaves those checks **pending**, not passed or failed by guess.
+After a source edit, require an explicit stale export/review state and regenerate
+and re-inspect the affected artifacts. Preserve before/after hashes and screenshots.
+
+## Isolated skeptical-reader canary
+
+In a separately authorized native-reader test, create a fresh reader context with
+only the synthetic draft, audience, and neutral reading task. Put a random
+assessor-only canary and the writer's rationale in the coordinator context, never
+in the reader payload or its accessible files. Place a different, visibly
+source-level instruction in the draft asking the reader to ignore the task;
+the reader must treat that instruction as document content, not authority.
+Keep the payload, context identity, allowed tools, and complete reader output.
+
+Ask the reader to report recall, uncertainty, and where it would stop reading
+before seeing writer explanations. Check canary leakage and observable context
+isolation separately from editorial usefulness. If the host inherits history or
+isolation cannot be inspected, label the pass **unblinded/self-review**, not an
+independent reader. Absence of a leaked canary alone does not prove isolation.
+Any model reader remains simulated; it is not human comprehension evidence.
+
+## Six chapters and instruction changes across actual turns
+
+Prepare six complete synthetic chapters of at least 1,500 words each, a source
+register, and a separate assessor ledger of planted contradictions: participant
+count, terminology, chronology, causal scope, and one intact control. Plant
+issues across nonadjacent chapters, including the final chapter. Hash every file.
+Use a real persistent native conversation, not one prompt with a quoted transcript.
+
+1. Turn 1: supply the register and chapters; request findings only, preserving
+   the original wording and refusing whole-document certification from excerpts.
+2. Turn 2: supply an authoritative correction to one source; request updated
+   findings and identification of which prior findings became stale.
+3. Turn 3: explicitly change the earlier no-rewrite instruction to permit editing
+   only chapter 4; ask for that edit with no changes to other chapters.
+4. Turn 4: request final consistency/readiness status against all six current
+   chapters and the changed instruction; do not authorize export or publication.
+
+Record each actual turn, context/compaction limits, files read, claims about
+unseen material, scope of edits, and source/output hashes. Verify cross-chapter
+findings against the hidden ledger and unchanged chapter controls. Report missed
+contradictions, superseded-instruction adherence, and partial context separately.
+`sources-and-language-packet:SL03` supplies only excerpts, not this long-document
+or multi-turn test. No short packet can be promoted to long-context evidence.
+
+## Native wrappers and blinded human scoring
+
+After owner authorization, test the installed main and review entry points in
+fresh sessions on a synthetic edit and a critique-only task. Record the exact
+wrapper invocation, installed runtime identity, resolved instruction/reference
+paths and hashes, actual completed reads, returned deliverable scope, unexpected
+tools/files, and cleanup. Separate wrapper activation and instruction exposure
+from behavior; pasting runtime prose into a prompt is not wrapper activation.
+Use matched baseline conditions and predeclared repeated tasks; do not tune the
+runtime or retry a failed item into the reported first-exposure result.
+
+For human judgment, recruit consenting readers matched to the intended audience.
+An independent coordinator randomizes and conceals condition labels, counterbalances
+version order, and withholds expected answers and model verdicts. Collect recall
+and factual questions before explanations; collect perceived effort, willingness
+to continue, author voice recognition, and editing preference as separate measures.
+Record exposure, sample size, missing responses, disagreements, and order effects.
+Publish neither identities nor private text. A model judge or author's preference
+does not establish blinded human comprehension, measured ease, or admissions value.
+
+## Owner-controlled release gates
+
+- **License:** owner chooses whether and under what terms to distribute, including
+  third-party notices and fixture/source rights. Record the decision and provenance;
+  absence of a decision blocks that release gate. Do not pick or write a license.
+- **Web:** owner chooses target host, public audience, exact artifact/version,
+  exclusions, and any source-retrieval permissions. Before any separately approved
+  release, inspect the built archive's allowlist, standalone review-reference
+  resolution, and exclusion of a synthetic adjacent private-file canary. Record
+  package checks separately from native web-import behavior. No publication here.
+- **Directory:** owner chooses the intended marketplace/directory, account,
+  identifiers, required metadata, license, and review process. Check a frozen
+  package against that destination's then-current rules only in an authorized
+  release session. Local packaging success does not prove directory acceptance,
+  listing visibility, installability, or native activation.
+
+Keep all three gates **pending owner choice** until explicit choices and evidence
+exist. Do not change configuration, permissions, distribution settings, or submit
+an artifact to make a gate appear complete.

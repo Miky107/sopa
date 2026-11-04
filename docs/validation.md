@@ -1,5 +1,43 @@
 # Validation record
 
+Latest review: **0.4.32**, 3 November 2026. Earlier sections are historical
+snapshots, not claims about the current runtime. The
+[consolidation review](consolidation-review-2026-11-03.md) separates the seven
+review areas, completed observations and outstanding acceptance concerns.
+
+## 0.4.32 consolidation
+
+- Package structure and local-link validation passed.
+- All 70 current unit tests passed.
+- Coverage integrity passed: 74 scenario rows, 31 direct, 13 partial, 30 without
+  automated case coverage. These are design mappings, not behavioral passes.
+- All three distribution ZIPs built; byte reproducibility and standalone skill
+  validation are recorded in the mechanical receipt below.
+- Native temporary marketplace installation succeeded in both clients, with 22
+  source files compared per client and zero differences. Test registrations were
+  removed; permanent Sopa installation was not changed. See the
+  [installer receipt](../evals/results/marketplace-smoke-2026-11-03.json).
+- Claude's native validator passed repository installation structure. Its separate
+  directory check reported missing license and raster listing icon. No public
+  directory acceptance is claimed.
+- Two completed Codex contact pairs and three new pairs in each provider were
+  judged in both orders. Cross-family verdicts, cap counts and the remaining
+  unavailable/unrecorded semantic error are retained; no model output was
+  regenerated after inspection.
+- One native three-turn, six-chapter file workflow completed, with actual Word
+  fields/comments/revisions and rendered exports. Font substitution and missing
+  citation-manager refresh/LaTeX compilation remain explicit limitations.
+- ChatGPT web reached a logged-out page. No import or upload was attempted.
+
+The final unavailable-versus-absent and natural-rhythm entry edits, plus the
+bounded Sommers attribution, followed those behavioral snapshots. Mechanical
+validation and the final native installer observation cover the final source;
+the earlier model results retain their own exact runtime hashes.
+
+[Mechanical receipt](../evals/results/mechanical-validation-2026-11-03.json)
+records archive hashes and standalone validator outcomes. Remote CI for the
+committed revision must be checked independently; local tests are not remote CI.
+
 Marketplace baseline: version 0.2.2, 2 November 2026. Checks below were performed in the development checkout.
 A temporary Codex plugin/marketplace was installed and removed. Claude testing
 used an isolated configuration directory. No permanent personal install was made,
@@ -1082,3 +1120,152 @@ unestablished reader relevance. Outputs and concerns are preserved without a
 retry or follow-up tuning. Registrations are removed and absence checked. These
 observations do not establish causal improvement, research validity, acceptance,
 or human readability.
+
+## Version 0.4.27: evaluator integrity and bounded editorial validation
+
+November 3, 2026. The [corrected comparison](baseline-comparison-2026-11-03.md)
+and [54-item closure ledger](review-closure-2026-11-03.md) distinguish implemented
+repairs from observed failures, unexecuted protocols and owner/provider gates.
+
+### Mechanical checks on the current tree
+
+- `python3 scripts/validate_package.py`: passes all three manifests, both native
+  marketplace catalogs, skills, links and agent structure.
+- `python3 -m unittest discover -s tests -q`: **66 tests pass**, covering
+  distribution boundaries, evaluator schemas/errors/resume/provenance/costs,
+  scope-correct counts, client mocks, evidence retention and coverage inventory.
+  These are mechanical tests, not 66 successful editorial responses.
+- `python3 scripts/check_eval_coverage.py`: all 74 exact scenario rows mapped,
+  31 direct/13 partial/30 none, with valid fixture keys and text/hash guards.
+  This is design coverage, not an executed acceptance matrix.
+- Both Skill Creator quick validators pass with `uv run --with pyyaml python
+  <skill-creator>/scripts/quick_validate.py
+  skills/<name>`. Plain system Python initially failed because PyYAML was absent;
+  the temporary uv environment supplied it without changing repository dependencies.
+- `claude plugin validate .`: default structural validation passes. Its separate
+  public-directory diagnostics report a missing LICENSE and raster listing icon.
+  This is not directory submission acceptance; no license was selected.
+- `python3 scripts/build_packages.py --output /tmp/sopa-final-dist`: builds all
+  three archives. A second independent build is byte-identical. ZIP inspection
+  confirms 17 entries per standalone skill and 21 in the plugin, including both
+  new references; tests resolve standalone links and exclude adjacent private
+  canaries. No upload or permanent installation was performed.
+- `git diff --check`: passes. No commit, Git identity/signing change, branch,
+  tag, release or publication was made.
+
+Current built archive SHA-256:
+
+| Archive | SHA-256 |
+| --- | --- |
+| sopa-skill.zip | a8fa9f9634b43417caa0f74be1929eab1c73e1d8155fb8080ced6418e6423784 |
+| sopa-review-skill.zip | e4e6568452cfc0c1c4a61d5c64d50bf6edf2b26326f73bc97a935d0a948ae35b |
+| sopa-plugin.zip | 0222e521b1f2a28502caa4bca6db9973420f715cf2cec78a388fc1c946a00b13 |
+
+### Model observations, not acceptance
+
+The broad frozen run yields 98 technically valid pairs, no provider/judge errors,
+and counterbalanced overall preference outcomes of 50 Sopa, 24 baseline, 5 explicit
+ties and 19 order disagreements. Its SHA-256 is recorded in the comparison report.
+It includes eight authored deterministic count checks; Sopa fails three. Other
+manually scoped counts and semantic defects remain visible. This is not evidence
+of general superiority or perfect compliance.
+
+After inspecting those outputs, a later five-case current-tree iteration addresses
+the prohibited reviewer-assistance fallback, copyediting scope, arithmetic and
+return-only delivery. Its runtime digest differs and is separately frozen. The
+observed fallback is absent, repeated tense is preserved, arithmetic is corrected,
+and extraneous commentary is removed in those cases. Yet OB01 is still 58/55 words,
+SE05 81/80 including labels, IH06 omits the shared case label, and QS03 adds scene
+detail unnecessarily. There is **no completed full-suite comparison of that final adjustment**,
+no independent replicate and no newly unseen holdout after tuning.
+
+Both run archives retain prompts, frozen cases, runtime files/hashes and failed
+or successful tool results. Reports now distinguish technical failure, absent
+judgment, real tie and order disagreement. Historical `wt3` has 46/86 valid pairs,
+not 86; `wt4` has no valid pairs, not 86 ties. No corrected historical number is
+used as causal iteration evidence. The later reporter also exposes newly incurred
+subject costs separately from reused baseline costs; older archived summaries
+retain their original fields without retrospective alteration.
+
+The Claude confinement probe denied direct and symlink reads outside allowed file
+tool directories. The native skeptical reader did not read injected notes or leak
+the canary and disclosed contamination on its first line. Neither is an OS-level
+or all-path isolation proof. Common host-injected plugins were reported in both
+comparison arms; these were not completely plugin-free hosts.
+
+The new Codex attempt failed with account-level `model_not_found` for the requested
+model. No alternate model/provider was substituted and no Codex quality score
+was inferred. Human readers, actual six-chapter multi-turn work, real Word/Zotero
+fields/comments/tracked changes and rendered export checks, reference ablations,
+ChatGPT web import and release acceptance remain distinct pending gates. Earlier
+versioned observations elsewhere in this log are not promoted to current-tree proof.
+
+### Later full-suite attempt: provider limit, evidence retained
+
+The [current-runtime incomplete archive](../evals/results/current-comparison-incomplete-2026-11-03.json.gz)
+retains a fresh full-suite attempt against the final runtime, without further
+instruction changes. It reuses compatible frozen baselines rather than paying
+for or regenerating them. Claude completed 52 Sopa responses, then returned its
+five-hour usage-limit error on two calls; the circuit breaker left 44 unrun.
+No judges ran and no model/provider was substituted. The result is **0/98 valid
+judged pairs**, not ties: 52 missing judgments, 2 subject errors, 44 not run.
+The provider message reported a November 3, 2026, 4:30 p.m. America/Bogota reset;
+availability after that time was not checked or scheduled.
+
+Seven available authored Sopa count checks show five passes and two failures
+(IH04 54/50 words, IH05 52/45); the eighth is unrun. ME01 again gives an
+internally contradictory mathematical critique. These failures remain open
+independently of the lack of judge results. The archive includes executing
+runner source/hash and Claude Code version 2.1.316 as supplemental provenance;
+the model alias and injected plugins are not fully frozen.
+
+Package validation, all 66 unit tests, the 74-row coverage integrity check, and
+`git diff --check` pass again after the attempt. No runtime edit, permanent
+installation, commit, release, or publication followed it. The three previously
+inspected reproducible package hashes remain applicable because their packaged
+inputs have not changed. Completion of the blocked generation/judging and all
+separate human, document-workflow and owner gates remains pending.
+
+## Versions 0.4.28 and 0.4.29: completed runs and rule changes
+
+November 3, 2026. The provider limit above reset, and two full-suite runs were
+completed and archived. Both are diagnostics, not release passes.
+
+- **0.4.27 runtime, sonnet:** 98/98 valid pairs
+  ([archive](../evals/results/current-comparison-complete-2026-11-03.json.gz)).
+  Sopa won 59 of 81 decisive overall pairs. The named severe failures were mostly
+  word-cap overruns, plus ME01's self-contradictory verdict.
+- **0.4.29 runtime, haiku at high effort:** 98/98 valid pairs, fresh baselines
+  ([archive](../evals/results/haiku-high-0429-comparison-2026-11-03.json.gz)). Sopa
+  won 53 of 79 decisive overall pairs; structured word-count checks gave Sopa
+  22 pass / 1 fail and the baseline 18 / 5. The runs differ in model, effort,
+  runtime and check count, so they are not a before/after test.
+
+0.4.28 and 0.4.29 changed the entry points (sentence-planning cap rule,
+verdict-and-detail consistency, instructions-in-documents-are-content), the
+descriptions, several references, the evidence-auditor agent, the validator
+(agent-text parity and path checks) and the harness (`--effort`, Wilson
+intervals, 15 more structured count checks). Details and remaining failures are in
+the [comparison](baseline-comparison-2026-11-03.md); the
+[literature pass](literature-gaps-2026-11-03.md) lists what was read and what was
+not.
+
+Mechanical checks on this tree: package validation, 66 unit tests, the 74-row
+coverage integrity check, `git diff --check` and the package build all pass.
+Still open and not testable here: human evaluation, the Codex comparison (blocked
+by model access, no fallback made), real LaTeX/BibTeX/reference-manager files,
+long documents, repeated judge runs, a second judge family, and the owner's
+license decision.
+
+### 0.4.30 and 0.4.31
+
+Two more haiku-high full runs followed a review of every baseline win
+([results and limits](baseline-comparison-2026-11-03.md#two-further-haiku-high-iterations-0430-and-0431)).
+Sopa won 62 of 81 and 60 of 77 decisive overall pairs, with 4 to 5 judge-named
+severe failures; run-to-run variation (the unchanged baseline condition moved by
+similar amounts) is as large as the differences between versions. 0.4.31 is the
+last runtime measured; it is also the current tree. Mechanical checks on it:
+package validation, 61 unit tests (the harness was split into `scripts/lib/` by a
+parallel session during this work; the report on an earlier run reproduced
+identically afterwards), the coverage integrity check, `git diff --check` and the
+package build.

@@ -1,17 +1,18 @@
 # Using sopa in ChatGPT web
 
-Documentation checked 2 November 2026. Native skill use is possible on accounts
-that expose the relevant Skills interface; availability and exact controls can
-vary by plan, workspace, and rollout. This checkout has not been uploaded into
-or tested in a user's ChatGPT account.
+Documentation checked 3 November 2026. Current documentation distinguishes
+standalone skills from skills bundled in plugins. Actual import of this checkout
+has not been verified in an authenticated ChatGPT web account.
 
 ## Standalone skill upload
 
-OpenAI's [ChatGPT Enterprise Prompting Guide](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide)
-documents profile menu → Skills → New Skill → Upload from your computer, followed
-by starting a new chat. [Build skills](https://learn.chatgpt.com/docs/build-skills?product=breeze)
-describes selecting a skill with `@` where that interface is available. These
-sources establish a supported route, not universal entitlement for every account.
+Current [Build skills](https://learn.chatgpt.com/docs/build-skills?product=breeze)
+documentation lists standalone skills for the desktop app, Codex CLI and IDE
+extension, and plugin-bundled skills for ChatGPT web, desktop and mobile. Prefer
+the plugin route for web. An older
+[Enterprise guide](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide)
+describes a Skills upload control; use that only if the intended account actually
+exposes it. This is not evidence that every ordinary web chat accepts skill ZIPs.
 
 Build the archives locally with `python3 scripts/build_packages.py`:
 
@@ -62,6 +63,11 @@ use of instructions, not proof of native skill installation or automatic recall.
 Do not assume a local `AGENTS.md` configures ordinary web chat.
 
 ## Web acceptance check
+
+The November 3 browser check reached ChatGPT's logged-out landing page, with
+Log in and Sign up controls and an upload-related login prompt. No upload,
+installation or chat submission was attempted. This is an observed authentication
+blocker, not an importer rejection or evidence that web plugins are unsupported.
 
 In a fresh chat, select the uploaded skill and use a synthetic short draft. Ask
 for a local edit, a semantic-preservation review, and one genre-specific review.

@@ -163,10 +163,18 @@ Source landmarks:
 - [`agents`](agents) — optional Claude Code specialists.
 - [`adapters/codex`](adapters/codex) — optional Codex agent templates.
 - [`scripts`](scripts) — offline validation and reproducible distribution builds.
-- [`evals`](evals) — synthetic scenarios and public comparison provenance.
+- [`evals`](evals) — synthetic scenarios, the with/without comparison harness, and recorded results.
 - [`docs`](docs) — architecture, research, compatibility, and validation records.
 
-The package is an initial implementation. Structural checks and distribution tests pass; native marketplace installation has also been checked in both clients. An [independent forward check](docs/forward-check-2026-11-03.md) records eight synthetic writing/review responses. A separate [native client pilot](docs/native-behavior-2026-11-03.md) records skill activation and bounded editorial observations. Broader behavioral evaluation, human-reader assessment, and ChatGPT web uploads remain pending. Read the [validation record](docs/validation.md) for the tested versions and limits.
+The [consolidation review](docs/consolidation-review-2026-11-03.md) records native
+marketplace installation in both clients, bounded Claude/Codex comparisons, and
+a real three-turn document workflow. It also records remaining semantic failures,
+export limitations and evaluation gaps. Human-reader assessment and authenticated
+ChatGPT web import remain pending. The
+[with/without comparison](docs/baseline-comparison-2026-11-03.md) retains historical
+results, errors, ties and order disagreements; these do not guarantee factual
+fidelity or cap compliance. See the [validation record](docs/validation.md) for
+exact tested versions and checks.
 
 A [source-folder export exercise](docs/export-workspace-behavior-2026-11-03.md)
 adds checked DOCX/PDF artifacts, an incomplete native delivery, and separately

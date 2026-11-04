@@ -1,0 +1,125 @@
+# Evaluations
+
+- [scenarios.md](scenarios.md): editorial acceptance matrix, not a passed suite.
+- [coverage.json](coverage.json): exact scenario-to-fixture design mapping;
+  [check_eval_coverage.py](../scripts/check_eval_coverage.py) checks its integrity.
+- [workflow-protocol.md](workflow-protocol.md): acceptance procedures; see the
+  [consolidation review](../docs/consolidation-review-2026-11-03.md) for the
+  bounded native, export and long-session observations actually completed.
+- [fixtures/](fixtures): synthetic packets; only packets with a `cases` list
+  run through the comparison harness.
+- [results/](results): retained evidence, including failed and incomplete runs.
+
+## With/without comparison
+
+[run_evals.py](../scripts/run_evals.py) gives each case to two fresh sessions
+using the same model and request. The Sopa arm activates the main or review skill;
+the baseline has no Sopa runtime. A model judge sees the anonymous responses in
+both orders. A side wins a dimension only when both judgments agree. An explicit
+tie, an order disagreement, a failed subject, a failed judge, a missing judgment,
+a provenance mismatch, and an unrun case remain separate categories.
+
+```bash
+python3 scripts/run_evals.py list
+python3 scripts/run_evals.py run --out /tmp/sopa-evals/new-run --jobs 3
+python3 scripts/run_evals.py judge --out /tmp/sopa-evals/new-run --jobs 3
+python3 scripts/run_evals.py report --out /tmp/sopa-evals/new-run
+python3 scripts/run_evals.py run --ref v0.4.26 --out /tmp/sopa-evals/new-old-runtime
+python3 scripts/run_evals.py archive /tmp/sopa-evals/new-run --full --output /tmp/new-evidence.json
+```
+
+`run` and `judge` return nonzero on incomplete/invalid work. Resume skips only
+compatible successful records and retains replaced attempts. Reports show the
+valid-pair denominator; a diagnostic report is not a release pass. If judging
+starts before generation finishes, run `judge` again after generation completes.
+Do not run concurrent judges against the same output directory.
+
+Schema-v2 runs freeze cases, prompts' hashes, runtime files and hashes, model,
+client, and configured budget. Configuration drift requires a new output
+directory. Judge configuration and input hashes prevent stale verdict reuse.
+Legacy runs without frozen cases are audit-only, not silently rejudged with
+today's fixtures. New runs also freeze logical prompts, executing Python sources
+and runner digest, and record the available client version. Historical archives
+without those fields do not inherit this provenance retroactively.
+
+Use `--baseline-from /path/to/prior-run` to reuse a verified frozen baseline.
+Compatibility checks include case, prompt, model, client and budget, not just
+filename. Do not copy response directories manually. Reused generation cost and
+newly incurred cost are reported separately from judgment and archived-attempt
+costs. Unknown provider charges remain null, rather than zero. No cost field is
+an independent billing reconciliation. Use an output ending in `.json.gz` for a
+losslessly compressed full archive; original internal records remain intact.
+
+## Exposure and isolation
+
+Claude sessions request an empty temporary working directory, no persistent
+session, no settings sources, no configured MCP servers, and `--restricted` file
+tools. Actual traces still report three common host-injected plugins in both
+arms; this is not a completely plugin-free host experiment.
+The staged runtime contains only the Claude manifest, skills and agents; docs and
+evaluation material are not staged. Tools are Read/Glob/Grep and, for the Sopa
+arm, Skill. This is file-tool directory confinement, **not an OS read sandbox**.
+The preserved isolation probe denied an outside-file read and a symlink escape;
+it is not an all-path security audit. Earlier runs did not necessarily use these
+same flags and must not inherit this isolation claim retroactively.
+
+Assessor-only fields (`evaluation_plan`, `status`, `expected`, `assessment`,
+`entry_skill`, `count_checks`) are excluded from subject prompts. Case IDs remain
+visible as source metadata, even when not requested as output headings. Explicit entry metadata overrides the
+English routing heuristic; mixed review-and-rewrite tasks use the main skill.
+
+Tool calls and results retain IDs for correlation. A requested read can be
+completed, failed, or unknown; provider completion alone does not prove reference
+exposure. A successful Grep shows only returned matches, not a full-file read;
+Glob shows discovery, not contents. Neither demonstrates causal benefit from a
+reference. Native-reader probes record contamination disclosure and canary
+behavior separately from the general confinement probe
+(`python3 scripts/probes.py isolation|reader`).
+
+## Counts and client limits
+
+Authored `count_checks` can bound the whole output or one uniquely delimited
+field. Word counts use whitespace-separated tokens; character counts use Unicode
+code points, including whitespace. Whole-output counts include headings. Missing,
+reversed, or duplicated delimiters yield **unverified**, not pass. Delimiters are
+excluded from a between-field count. These conventions may differ from a venue's
+counting rules. Most historical fixtures lack structured count metadata; a model
+judge's cap estimate is not a deterministic count. Never apply an explanation-only
+cap to an uncapped passage. Deterministic counts do not assess editorial quality.
+
+Optional Codex invocation:
+
+```bash
+python3 scripts/run_evals.py run integrity-holdout-packet:IH01 --client codex \
+  --binary /path/to/codex --model ACCOUNT_SUPPORTED_MODEL --out /tmp/sopa-codex/new
+```
+
+The Codex adapter uses an ephemeral read-only workspace, ignored user config and
+rules, disabled web search and multi-agent feature, and native workspace skills.
+It does not alter the authentication environment or link credential files.
+Supplied workspace skills are recorded separately from observed plugin inventory;
+inherited host skills remain unverified. It does **not** test
+marketplace installation or native reader-agent registration. Reads are not
+directory-confined as with Claude's restricted file tools. Raw Codex events are
+retained; reference exposure is not yet normalized. `--budget` is metadata for
+Codex, not an enforced dollar cap; `--effort` is rejected for this adapter rather
+than silently ignored. Historical November 3 attempts failed on unavailable
+models. A later explicit `gpt-6.1-sol` selection completed; these are different
+attempts, not a silent fallback. The optional judge also supports `--client codex`
+with a native output schema. Malformed judge responses and their charges remain
+retained as failures.
+
+## Interpretation
+
+These are diagnostic synthetic model responses, not human comprehension,
+naturalness, admission success, export integrity, or general superiority evidence.
+Review severe failures and baseline wins against the exact request. Repeated
+frozen comparisons, held-out cases, ablations, and blinded human evaluation have
+different purposes and must not substitute for one another. See the
+[comparison report](../docs/baseline-comparison-2026-11-03.md) for recorded outcomes
+and the [closure ledger](../docs/review-closure-2026-11-03.md) for remaining gates.
+
+The packet named `integrity-holdout-packet` includes an exact instructional
+example in IH02. Treat it as developmental controls, not a fully independent
+unseen holdout. Do not relabel its frozen historical evidence or count its
+example overlap as generalization evidence.
