@@ -7,6 +7,10 @@ repository's evidence corpus. No study was reproduced in this work.
 
 ## Find the detailed evidence
 
+- [Peer writing skills](peer-writing-skills-review.md): source-level comparison
+  of ten public skill entries from Anthropic, OpenAI and community projects,
+  with pinned revisions, selected installed-skill sections and bounded decisions.
+
 The [evaluation-integrity follow-up](evaluation-integrity-research.md) connects
 the November 3 evaluator repairs and reuse-policy safeguards to inspected sources,
 while distinguishing engineering decisions from measured writing outcomes.

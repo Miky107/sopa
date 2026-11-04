@@ -1,9 +1,41 @@
 # Validation record
 
-Latest review: **0.4.32**, 3 November 2026. Earlier sections are historical
+Latest review: **0.4.33**, 3 November 2026. Earlier sections are historical
 snapshots, not claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 review areas, completed observations and outstanding acceptance concerns.
+
+## 0.4.33 peer writing skills
+
+The [source comparison](peer-writing-skills-review.md) inspects ten public skill
+entries, three supporting files and selected sections of two installed skills.
+It records fixed public revisions and hashes, what Sopa already covers, two
+bounded adaptations, and practices deliberately not imported.
+
+The [native probe archive](../evals/results/peer-skill-probes-2026-11-03.json.gz)
+retains four fresh developmental calls: two native Claude reader probes, one
+Codex main-skill style probe, and one Claude repair follow-up. All completed
+without a provider error. The style update kept current facts in 22/65 words and
+did not import old sample commitments. Reader answers identified supplied,
+partial and unavailable information with source excerpts.
+
+These are not four editorial passes. PS01 proposed an unsupported concrete year,
+despite qualifying it, and PR01 changed ID to photo ID in a suggested repair.
+Speculative review additions also persist. The added grounding instruction did
+not eliminate that defect. Preserve both outputs; reader-question performance
+does not establish trustworthy repairs or human comprehension. Host plugins and
+current-date context remain present. The final optional-report-lenses wording
+has mechanical verification only. The matching Codex agent template was not
+invoked. Historical 0.4.32 evidence retains its own exact runtime identity.
+
+Mechanical checks for the final 0.4.33 source: all 70 unit tests, package/link and
+coverage validation passed; all three archives built reproducibly. Both source
+skills and extracted standalone skill folders passed the Skill Creator validator.
+No third-party implementation was bundled, no new connector was installed, and
+no private document or external human participant was used.
+
+The [mechanical receipt](../evals/results/peer-skill-mechanical-validation-2026-11-03.json)
+records the 0.4.33 archive hashes and source/standalone validator results.
 
 ## 0.4.32 consolidation
 

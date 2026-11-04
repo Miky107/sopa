@@ -176,6 +176,10 @@ results, errors, ties and order disagreements; these do not guarantee factual
 fidelity or cap compliance. See the [validation record](docs/validation.md) for
 exact tested versions and checks.
 
+A [peer-skill review](docs/peer-writing-skills-review.md) compares public writing
+workflows from Anthropic, OpenAI and community projects, with bounded adaptations
+and retained native-probe failures.
+
 A [source-folder export exercise](docs/export-workspace-behavior-2026-11-03.md)
 adds checked DOCX/PDF artifacts, an incomplete native delivery, and separately
 recorded coordinator completion.

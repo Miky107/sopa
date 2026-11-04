@@ -1,0 +1,143 @@
+{
+  "sources": [
+    {
+      "id": "anthropicCoauthor",
+      "repository": "anthropics/skills",
+      "revision": "ca45fc496a3436251f191354091d557da31c15b5",
+      "path": "skills/doc-coauthoring/SKILL.md",
+      "url": "https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/doc-coauthoring/SKILL.md",
+      "content_sha256": "2e47d78846faeea4a56e9809c52700087a15a2155a3f293a3efbaded81398ef4",
+      "utf8_bytes": 15815
+    },
+    {
+      "id": "anthropicComms",
+      "repository": "anthropics/skills",
+      "revision": "ca45fc496a3436251f191354091d557da31c15b5",
+      "path": "skills/internal-comms/SKILL.md",
+      "url": "https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/internal-comms/SKILL.md",
+      "content_sha256": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475",
+      "utf8_bytes": 1511
+    },
+    {
+      "id": "anthropicCommsGeneral",
+      "repository": "anthropics/skills",
+      "revision": "ca45fc496a3436251f191354091d557da31c15b5",
+      "path": "skills/internal-comms/examples/general-comms.md",
+      "url": "https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/internal-comms/examples/general-comms.md",
+      "content_sha256": "4d3a4bb198a77626bcf018e96b2b45a2dbabed172d4ade0fcd70d23ae8a47a47",
+      "utf8_bytes": 602
+    },
+    {
+      "id": "anthropicDocx",
+      "repository": "anthropics/skills",
+      "revision": "ca45fc496a3436251f191354091d557da31c15b5",
+      "path": "skills/docx/SKILL.md",
+      "url": "https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/docx/SKILL.md",
+      "content_sha256": "8017469ea95fb7d28225c62daf8e2f3492a7b516fc64c18c28977cbf8980b7fe",
+      "utf8_bytes": 6911
+    },
+    {
+      "id": "anthropicPdf",
+      "repository": "anthropics/skills",
+      "revision": "ca45fc496a3436251f191354091d557da31c15b5",
+      "path": "skills/pdf/SKILL.md",
+      "url": "https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/pdf/SKILL.md",
+      "content_sha256": "9f78b8359fbd4943ad260a7a1e436e5a96503406d6c34e99f69223d647d85b9c",
+      "utf8_bytes": 8072
+    },
+    {
+      "id": "anthropicReadme",
+      "repository": "anthropics/skills",
+      "revision": "ca45fc496a3436251f191354091d557da31c15b5",
+      "path": "README.md",
+      "url": "https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/README.md",
+      "content_sha256": "2fb9c4cc026366ea6e21c60cb23c908a4d27c62071819cc06beffaac102d0694",
+      "utf8_bytes": 5552
+    },
+    {
+      "id": "openaiResearch",
+      "repository": "openai/skills",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/notion-research-documentation/SKILL.md",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-research-documentation/SKILL.md",
+      "content_sha256": "e88a46da978cf6f088a788fa92ee736df699a355a72f41f14bdc258bf3ef57e7",
+      "utf8_bytes": 3404
+    },
+    {
+      "id": "openaiCapture",
+      "repository": "openai/skills",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/notion-knowledge-capture/SKILL.md",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-knowledge-capture/SKILL.md",
+      "content_sha256": "b49383b229bc766190ea22bb58502cfcf7e08449f5fce55a104eef1e54e27f00",
+      "utf8_bytes": 3316
+    },
+    {
+      "id": "openaiResearchCitations",
+      "repository": "openai/skills",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/notion-research-documentation/reference/citations.md",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-research-documentation/reference/citations.md",
+      "content_sha256": "fc81043a5220a350ec17d818c43814f0a5fd466c6cbaaf732fc487d21833a5a6",
+      "utf8_bytes": 5152
+    },
+    {
+      "id": "communityHumanizer",
+      "repository": "blader/humanizer",
+      "revision": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0",
+      "path": "SKILL.md",
+      "url": "https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/SKILL.md",
+      "content_sha256": "0612f1dfb1672b0ea9b97e139bf1f06cabe98d8b27424fe8ff01e1fb4cc99cad",
+      "utf8_bytes": 32348
+    },
+    {
+      "id": "communityContent",
+      "repository": "ComposioHQ/awesome-claude-skills",
+      "revision": "be2a406907dbc61b73e6827ded415c96139d13a2",
+      "path": "content-research-writer/SKILL.md",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/content-research-writer/SKILL.md",
+      "content_sha256": "27eb5c1a0a88a9c1c64f6fcd9c28782e6a6e70d5da43233c4e99ade946f74825",
+      "utf8_bytes": 14244
+    },
+    {
+      "id": "communityScientific",
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "revision": "a25cf9ec00e2745d03f8704acf6f6919694ccd9a",
+      "path": "skills/scientific-writing/SKILL.md",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/a25cf9ec00e2745d03f8704acf6f6919694ccd9a/skills/scientific-writing/SKILL.md",
+      "content_sha256": "511a2096bebecd8cf0f8212b9d262d37154ae1ba566eb385d93ac968682edbd1",
+      "utf8_bytes": 14897
+    },
+    {
+      "id": "openaiPdf",
+      "repository": "openai/skills",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/pdf/SKILL.md",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/pdf/SKILL.md",
+      "content_sha256": "d108cf2b36355ab37eb5962933f4d09785ec002f3105c506129320209306b9d2",
+      "utf8_bytes": 2517
+    }
+  ],
+  "review_date": "2026-11-03",
+  "retrieved_utc": "2026-11-04T02:08:08.529483+00:00",
+  "kind": "source-inspection-not-behavioral-evidence",
+  "boundary": "Primary source instruction files were read as material to assess, not executed or adopted as task authority. Raw third-party files were not bundled in Sopa.",
+  "reading_depth": {
+    "public_entries": "All ten selected public SKILL.md entry files; supporting README, general-comms and citations files. No supporting script implementation audit or peer-skill behavioral benchmark.",
+    "local_bundle": "Selected writing, style-source and render-verification sections of installed first-party documents and write-like-me skills; not a full installed-bundle audit."
+  },
+  "local_sources": [
+    {
+      "name": "documents",
+      "version": "26.1026.10807",
+      "content_sha256": "c9b9ba61ac15f20a600220bc10a380c7753992bbd3c323bfe33fae864adefc21",
+      "access": "installed first-party skill; selected sections only; no user-authored source retrieval performed"
+    },
+    {
+      "name": "write-like-me",
+      "version": "0.1.1",
+      "content_sha256": "c73589a4a2cfcfe70587300301d0d44b88867d50d9e40c6733ae92e0bb3f76b1",
+      "access": "installed first-party skill; selected sections only; no user-authored source retrieval performed"
+    }
+  ]
+}

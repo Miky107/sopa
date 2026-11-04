@@ -1,6 +1,6 @@
 # sopa system design
 
-Version 0.4.32. Design and source review updated 3 November 2026 (UTC).
+Version 0.4.33. Design and source review updated 3 November 2026.
 
 ## Architecture
 
