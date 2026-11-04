@@ -1522,3 +1522,21 @@ Release `0c999c2` passed CI `41786370895`, 111 local tests, package validation
 and all three archive builds. Codex marketplace upgrade and plugin add
 installed 0.4.42; all 342 tracked release files matched its cache byte-for-byte.
 This verifies installation, not a new desktop writing trajectory.
+
+## Persistent returning-reader check (4 November 2026)
+
+The [native three-turn record](../evals/results/returning-reader-0442.json.gz)
+uses the current Codex reader-role instructions in a single persistent session,
+with the synthetic [revision fixture](../evals/fixtures/returning-reader-workspace.json).
+The first draft contains local jargon and a broad opening; the next explains
+the tool but retains that opening; the final draft leads with the supported
+response to feedback. The same reader identifies both initial issues, closes
+only the terminology issue on turn two, and recognizes the structural repair
+on turn three. It names the returning-reader scope on both follow-ups. Counts
+are 179, 173 and 177 words against a 180-word cap.
+
+The role was supplied directly, not dispatched by a coordinator. No tool or
+child-agent events occurred. This verifies one persistent reviewer response
+sequence, not native agent discovery or human engagement. It extends the earlier
+OC02 supplied-history probe without claiming independent scenario coverage or
+reliable behavior across providers. Production instructions remain unchanged.

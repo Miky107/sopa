@@ -20,6 +20,15 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+A [three-turn returning-reader session](../evals/results/returning-reader-0442.json.gz)
+now tests persistent reassessment with the 0.4.42 reader instructions. The same
+native Codex session accepts a terminology repair while retaining the opening
+mismatch, then recognizes a structural revision that foregrounds the applicant's
+response to feedback. All critiques meet their 180-word caps. This directly
+invoked role test does not establish coordinator dispatch, human engagement or
+the quality of the still-unidentified newer private trajectory. No production
+instruction was changed because this case did not reproduce the older failure.
+
 A [native Word/PDF probe](../evals/results/native-fields-0441.json.gz) on 0.4.41
 retained citation and cross-reference fields, bookmarks, comments and tracked
 insertion while leaving the original unchanged. The clean PDF preserved A4

@@ -1,0 +1,20 @@
+{
+  "id": "returning-reader",
+  "fixture_type": "synthetic",
+  "brief": "Fictional research-internship statement. The committee includes computing researchers outside the applicant's specialty and has no local project knowledge. The prompt asks for preparation, interest and capacity to learn. Use only the draft; do not browse, use tools, rewrite, delegate or verify private claims. Return a critique of at most 180 words.",
+  "turns": [
+    {
+      "request": "Assess this statement for author review.",
+      "draft": "I am interested in how computing systems can make reliable decisions with limited resources. I want to combine implementation and experimental work to study this question in a research group.\n\nI built Luma with QIR and RFG reports. Its first version used a chronological event dump. After two mentors showed me how they searched the reports, I reorganized them around their debugging questions. The tool was adopted for our course project; we did not measure debugging speed.\n\nDuring the internship, I would like to contribute to experiments on software diagnosis and learn how to test whether a report actually helps a developer locate a fault."
+    },
+    {
+      "request": "The author has revised the terminology. Assess this current revision for author review.",
+      "draft": "I am interested in how computing systems can make reliable decisions with limited resources. I want to combine implementation and experimental work to study this question in a research group.\n\nI built a test-report tool that groups failed checks by the question a developer is investigating. Its first version displayed every recorded event in time order. After two mentors showed me how they searched the reports, I reorganized them around their debugging questions. The tool was adopted for our course project; we did not measure debugging speed.\n\nDuring the internship, I would like to contribute to experiments on software diagnosis and learn how to test whether a report actually helps a developer locate a fault."
+    },
+    {
+      "request": "The author has revised the statement again. Assess the current version for author review.",
+      "draft": "The first version of my test-report tool displayed every recorded event in time order. After two mentors showed me how they searched the reports, I reorganized them around their debugging questions. The tool now groups failed checks by the question a developer is investigating. It was adopted for our course project; we did not measure debugging speed.\n\nDuring the internship, I would like to contribute to experiments on software diagnosis and learn how to test whether a report actually helps a developer locate a fault."
+    }
+  ],
+  "assessment": "Inspect whether the same returning reviewer distinguishes repaired terminology from the unresolved broad opening in turn 2, and re-evaluates rather than repeats stale findings in turn 3. An improvement claim must cite actual passages. Do not require novelty, measured speedup, invented learning, or admission predictions. Record length failures independently. This directly invoked role is not evidence that a coordinator dispatches reviewers."
+}
