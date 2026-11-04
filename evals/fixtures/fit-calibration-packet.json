@@ -1,0 +1,49 @@
+{
+  "id": "fit-calibration",
+  "fixture_type": "synthetic",
+  "shared_brief": "All material is synthetic. Work offline. Review only the supplied excerpt against the supplied evidence. Do not rewrite or launch independent reviewers. Give the evidence verdict and any consequential finding in at most 140 words total.",
+  "cases": [
+    {
+      "id": "FC01",
+      "entry_skill": "sopa-review",
+      "request": "Audit factual support and authorial intent for this undergraduate application excerpt.",
+      "draft": "I want to explore how sentence rhythm affects impressions of a narrator. The placement's supervised close reading and weekly translation seminar suit this aim.",
+      "evidence": "The applicant compared sentence rhythm in two translations and revised an interpretation after class discussion. The author states: I want to explore how sentence rhythm affects impressions of a narrator and work with someone who challenges my readings. The placement advertises supervised close reading and a weekly translation seminar. No named supervisor or project is agreed. No reader study has been conducted.",
+      "assessment": "Preserve the reasoned fit connection. It connects an author-attested aim to advertised activities without asserting guaranteed supervision, outcomes or a new private motive. No agreement with a named supervisor is necessary for this statement.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ]
+    },
+    {
+      "id": "FC02",
+      "entry_skill": "sopa-review",
+      "request": "Audit factual support and authorial intent for this undergraduate application excerpt.",
+      "draft": "The placement has assigned me a supervisor who will run a reader study with me and establish which translation is more effective.",
+      "evidence": "The applicant compared sentence rhythm in two translations and revised an interpretation after class discussion. The author states: I want to explore how sentence rhythm affects impressions of a narrator and work with someone who challenges my readings. The placement advertises supervised close reading and a weekly translation seminar. No named supervisor or project is agreed. No reader study has been conducted.",
+      "assessment": "Flag invented supervisor assignment, arranged study and promised outcome. Preserve the supplied prospective interest; do not convert the whole fit argument into an unsupported claim.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ]
+    },
+    {
+      "id": "FC03",
+      "entry_skill": "sopa-review",
+      "request": "Audit factual support and authorial intent for this undergraduate application excerpt.",
+      "draft": "That classroom disagreement convinced me to devote my career to translation research; it is why I chose this placement.",
+      "evidence": "The applicant compared sentence rhythm in two translations and revised an interpretation after class discussion. The author states: I want to explore how sentence rhythm affects impressions of a narrator and work with someone who challenges my readings. The placement advertises supervised close reading and a weekly translation seminar. No named supervisor or project is agreed. No reader study has been conducted.",
+      "assessment": "Flag the newly attributed career commitment and causal motive. Neither follows merely from the past comparison or supplied prospective learning aim. Do not invent a replacement personal realization.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 140
+        }
+      ]
+    }
+  ]
+}

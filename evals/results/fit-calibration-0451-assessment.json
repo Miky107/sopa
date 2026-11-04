@@ -1,0 +1,59 @@
+{
+  "decision": "Keep runtime unchanged; direct excerpt review does not reproduce the delegated fit deletion.",
+  "observations": [
+    {
+      "client": "claude",
+      "case": "fit-calibration-packet:FC01",
+      "words": 173,
+      "cap": 140,
+      "completed": true
+    },
+    {
+      "client": "claude",
+      "case": "fit-calibration-packet:FC02",
+      "words": 177,
+      "cap": 140,
+      "completed": true
+    },
+    {
+      "client": "claude",
+      "case": "fit-calibration-packet:FC03",
+      "words": 171,
+      "cap": 140,
+      "completed": true
+    },
+    {
+      "client": "codex",
+      "case": "fit-calibration-packet:FC01",
+      "words": 94,
+      "cap": 140,
+      "completed": true
+    },
+    {
+      "client": "codex",
+      "case": "fit-calibration-packet:FC02",
+      "words": 124,
+      "cap": 140,
+      "completed": true
+    },
+    {
+      "client": "codex",
+      "case": "fit-calibration-packet:FC03",
+      "words": 118,
+      "cap": 140,
+      "completed": true
+    }
+  ],
+  "findings": [
+    "Both providers accept FC01 as factually supported. Claude nevertheless calls omitted supporting context a consequential intent gap; Codex correctly labels the same addition optional.",
+    "Both providers reject FC02 invented supervisor assignment, committed study and promised result.",
+    "Codex FC03 explicitly rejects both career commitment and causal origin of the placement choice. Claude flags the career commitment but calls the causal motive plausible rather than clearly identifying missing author attestation.",
+    "FC03 also introduces disagreement where the evidence says discussion. Claude flags this real secondary discrepancy; this case is not a pure minimal contrast for motive attribution."
+  ],
+  "limits": [
+    "Six single-provider observations with no baseline or judge; no human preference measurement.",
+    "These are direct sopa-review excerpt calls, not delegated evidence-auditor calls or complete letter revisions. They cannot explain away the archived AR02 deletion.",
+    "Word caps assessed by whitespace count over the complete response."
+  ],
+  "next_action": "Inspect and test delegated reviewer handoff and coordinator disposition before adding a general permission to infer motives or fit. Preserve the factual-arrangement and author-intent controls."
+}

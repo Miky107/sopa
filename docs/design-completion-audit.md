@@ -447,6 +447,23 @@ issues kept readiness pending. Source/file hashes and a 65-word abstract verify
 those observations. This closes the short continuation gap; long-context and
 compaction behavior remain unverified by this run.
 
+## Fit-review calibration follow-up
+
+Six native 0.4.51 excerpt reviews distinguish a supported fit inference from
+invented arrangements and newly attributed motivation. The
+[assessment](../evals/results/fit-calibration-0451-assessment.json) and
+[full traces](../evals/results/fit-calibration-0451.json.gz) retain all responses.
+Both providers accept the supported fit sentence and reject invented promises.
+Claude adds an unnecessary consequential intent-gap finding to the valid
+excerpt; Codex treats that elaboration as optional. Claude also fails all three
+140-word response caps; Codex meets all three. The motive control contains a
+secondary discussion/disagreement discrepancy, so it is not a minimal contrast.
+
+These direct reviews do not reproduce the earlier delegated auditor's deletion
+of a reasonable fit link. Keep the runtime unchanged until the handoff and
+coordinator disposition are tested at that scope. A successful excerpt review
+cannot establish that a complete revision preserves its strongest material.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual
