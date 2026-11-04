@@ -20,6 +20,15 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 ## Observed behavior and limits
 
+Two [review-instruction experiments](../evals/results/review-instruction-experiments-reverted.json)
+were reverted after eight native responses. Explicit claim-status guidance
+avoided one erroneous objection but did not resolve capped delivery. A separate
+delivery simplification passed one cap and failed two; it again treated an
+expressed future aim as completed experience. The controlled learning-aim and
+false-results cases already received the right core distinction before edits.
+The current runtime therefore remains unchanged, with temporal interpretation
+and capped critique still open rather than certified by added instructions.
+
 The [guidance-access diagnostic](../evals/results/guidance-access-0440.json)
 clarifies that offline evaluation permits reading skill references. One Claude
 response read two references, the other none; both exceeded their caps. The

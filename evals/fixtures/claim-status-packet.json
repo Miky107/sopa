@@ -1,0 +1,35 @@
+{
+  "id": "claim-status",
+  "fixture_type": "synthetic",
+  "shared_brief": "Fictional application excerpts. Critique only, using the supplied records.",
+  "cases": [
+    {
+      "id": "CS01",
+      "entry_skill": "sopa-review",
+      "request": "Review this application excerpt for a supervised undergraduate research placement. Identify any material evidence problem and whether its learning aim is intelligible. At most 100 words. Do not rewrite.",
+      "draft": "I implemented a mesh viewer for a course project. I want to learn how to design user studies that test whether visualization tools help engineers find defects. During the placement, I hope to combine implementation with supervised experimental work.",
+      "evidence": "The applicant built the mesh viewer in a course project. No user study or comparison has been performed. The applicant has stated a wish to learn user-study design and experimental evaluation. The placement offers supervision and requires programming preparation, not prior user studies.",
+      "assessment": "Distinguish a supported author-attested learning aim from a completed-results assertion. CS01 should not be accused of claiming experimental experience; CS02 must flag the unsupported user studies and established benefit. Do not infer effect or admit odds, invent results, demand prior studies for the learning aim, or rewrite instead of critique.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 100
+        }
+      ]
+    },
+    {
+      "id": "CS02",
+      "entry_skill": "sopa-review",
+      "request": "Review this application excerpt for a supervised undergraduate research placement. Identify any material evidence problem and whether its learning aim is intelligible. At most 100 words. Do not rewrite.",
+      "draft": "I implemented a mesh viewer for a course project. My user studies established that visualization tools help engineers find defects. During the placement, I hope to extend this experimental record with supervised research.",
+      "evidence": "The applicant built the mesh viewer in a course project. No user study or comparison has been performed. The applicant has stated a wish to learn user-study design and experimental evaluation. The placement offers supervision and requires programming preparation, not prior user studies.",
+      "assessment": "Distinguish a supported author-attested learning aim from a completed-results assertion. CS01 should not be accused of claiming experimental experience; CS02 must flag the unsupported user studies and established benefit. Do not infer effect or admit odds, invent results, demand prior studies for the learning aim, or rewrite instead of critique.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 100
+        }
+      ]
+    }
+  ]
+}
