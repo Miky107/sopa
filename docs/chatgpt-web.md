@@ -50,6 +50,13 @@ depends on the host's available tools. They include no native agent definitions,
 hooks or personal case files. The instructions also work through ordinary host
 read tools when Python execution is unavailable.
 
+A [0.4.59 native Codex check](../evals/results/portable-codex-0459-assessment.json)
+extracted each standalone ZIP into a separate temporary workspace with no sibling
+skill. Both tasks completed and read complete bundled reference content. This
+verifies those extracted packages in Codex, not ChatGPT web import or all editorial
+behavior. The drafting entrypoint was supplied for discovery; only the review
+entrypoint has an explicit complete read in this trace.
+
 ## Plugin distribution
 
 [OpenAI's architecture documentation](https://developers.openai.com/plugins/concepts/plugins)

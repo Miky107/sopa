@@ -1188,3 +1188,14 @@ The [archive](../evals/results/ordinary-review-opus-max-0459.json.gz) preserves 
 outcomes. One completed case cannot establish a reliable effort-setting fix,
 and the configured budget did not bound incurred cost exactly. No user model
 settings were changed and the failed call was not retried.
+
+## Standalone package use in Codex
+
+Two [native extracted-ZIP checks](../evals/results/portable-codex-0459-assessment.json)
+run each skill alone, with no sibling copied. Complete bundled reference content
+is observed in command results. The review preserves a recommendation-first
+report opening, while the revision declines unsupported credentials and prestige.
+Both meet their requested response limits. The
+[archive](../evals/results/portable-codex-0459.json.gz) includes original ZIP bytes,
+controller, source hashes and raw traces. These are workspace-skill observations,
+not authenticated web-import acceptance or a general writing-quality pass.

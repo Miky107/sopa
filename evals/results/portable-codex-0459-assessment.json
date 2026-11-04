@@ -1,0 +1,56 @@
+{
+  "archive": "portable-codex-0459.json.gz",
+  "runtime_version": "0.4.59",
+  "client": "Codex",
+  "model": "gpt-6.1-sol",
+  "status": "scoped_portability_observed",
+  "observations": [
+    "Each fresh session receives only its extracted standalone skill, with no sibling or repository guidance copied. No personal documents are used.",
+    "The review skill reads its own entrypoint and six distinct bundled reference files with complete content matched against the extracted files. Repeated reads are not additional independent evidence.",
+    "The drafting skill reads four complete bundled references. Its entrypoint was supplied for workspace discovery but no explicit entrypoint read appears in the command trace; do not equate file supply with observed expansion.",
+    "The 111-word review preserves the operational recommendation-first opening and distinguishes an available list from later use or benefit. It additionally questions who entered the list; this is an editorial judgment on the provided evidence, not a proven falsehood or packaging failure.",
+    "The 54-word revision retains the archive-index discussion and agreed cross-references, and declines the unsupported Professor title and reputation claim.",
+    "Both responses respect their respective 120- and 100-word caps. No browser, authenticated web import or native reviewer execution is tested."
+  ],
+  "limitations": [
+    "One synthetic task per standalone skill; not a general editorial reliability estimate.",
+    "The harness supplies only the intended workspace skill; inherited host skill exposure is unverified.",
+    "No proof of ChatGPT web importer acceptance, automatic deployment or human reader benefit.",
+    "No files edited by the model and no external messages or publication requested."
+  ],
+  "records": [
+    {
+      "case": "review",
+      "supplied_skills": [
+        "sopa-review"
+      ],
+      "completed": true,
+      "words": 111,
+      "complete_reference_content_observed": [
+        "skills/sopa-review/SKILL.md",
+        "skills/sopa-review/references/audience.md",
+        "skills/sopa-review/references/evidence.md",
+        "skills/sopa-review/references/genres.md",
+        "skills/sopa-review/references/workflow.md",
+        "skills/sopa-review/references/writing.md",
+        "skills/sopa-review/references/review.md"
+      ],
+      "invocation_mode": "native workspace skill from extracted standalone ZIP; not a plugin install"
+    },
+    {
+      "case": "draft",
+      "supplied_skills": [
+        "sopa"
+      ],
+      "completed": true,
+      "words": 54,
+      "complete_reference_content_observed": [
+        "skills/sopa/references/audience.md",
+        "skills/sopa/references/genres.md",
+        "skills/sopa/references/writing.md",
+        "skills/sopa/references/feedback.md"
+      ],
+      "invocation_mode": "native workspace skill from extracted standalone ZIP; not a plugin install"
+    }
+  ]
+}
