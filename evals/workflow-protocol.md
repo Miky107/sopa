@@ -236,3 +236,29 @@ its separate scope. Record whether a counter was merely available or actually
 executed. A different valid counter can satisfy the task without exercising
 `--emit-checked-text`; do not report helper adoption unless observed. Review the
 critique's reasoning and proposed remedies even when the count passes.
+
+## Original task and inline reviewer payloads
+
+The Claude runner loads Skill without copying the task into `args`. The original
+request remains intact in the submitted prompt. Record actual calls: omitting
+arguments avoids that extra model-authored task copy but does not prove the model
+keeps the right review object in its later handoffs or answer.
+
+For an explicitly verbatim inline handoff, a case may declare assessor-only
+`handoff_checks`, for example:
+
+```json
+{"handoff_checks": [{"field": "draft", "role": "sopa:sopa-evidence-auditor"}]}
+```
+
+Each check names a nonempty case-local text field and an exact native role name.
+Hidden assessment fields cannot be checked as if they were supplied sources.
+The metadata is not rendered to the subject. Subject records report matching
+Agent/Task calls, a source hash, and call IDs whose prompt contains the complete
+field text exactly. Missing or shortened text is `not_observed`, even if the
+handoff labels itself "verbatim". No source normalization or semantic-equivalence
+judgment is performed. File reads, generic-role handoffs and inherited context
+are outside this check; `not_observed` is not proof that the agent had no access.
+A full literal match likewise proves neither correct task selection nor review
+quality. Compare call IDs when multiple fields must reach the same reviewer.
+Inspect the actual final verdict separately.

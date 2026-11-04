@@ -15,6 +15,42 @@ from evals.helpers import item
 
 
 class FixtureTests(TempDirTestCase):
+    def test_inline_handoff_checks_preserve_scope_and_stay_hidden(self):
+        record = item("Audit this critique.")
+        record["case"].update(draft='Critique: "Claim X" is unsupported.',
+                              evidence="Only source Y was provided.",
+                              handoff_checks=[{"field": "draft", "role": "auditor"}])
+        prompt = evals_cases.subject_prompt(record, "sopa")
+        self.assertNotIn("handoff_checks", prompt)
+        self.assertNotIn('"role": "auditor"', prompt)
+        calls = [{"id": "short", "name": "Agent", "input": {
+            "subagent_type": "auditor", "prompt": "DRAFT (verbatim): Claim X"}},
+            {"id": "other", "name": "Agent", "input": {
+                "subagent_type": "reader", "prompt": record["case"]["draft"]}}]
+        reading = evals_cases.handoff_checks(record, calls)[0]
+        self.assertEqual(reading["status"], "not_observed")
+        self.assertEqual(reading["matching_calls"], 1)
+        calls.append({"id": "full", "name": "Task", "input": {
+            "subagent_type": "auditor", "prompt": "DRAFT: " + record["case"]["draft"]}})
+        reading = evals_cases.handoff_checks(record, calls)[0]
+        self.assertEqual(reading["status"], "complete_source_observed")
+        self.assertEqual(reading["complete_source_in_calls"], ["full"])
+        calls[-1]["input"]["prompt"] = "/tmp/draft.md"
+        self.assertEqual(evals_cases.handoff_checks(record, calls)[0]["status"], "not_observed")
+
+    def test_bad_handoff_metadata_fails_before_dispatch(self):
+        for checks in ({}, [{"field": "missing", "role": "auditor"}],
+                       [{"field": [], "role": "auditor"}],
+                       [{"field": "draft", "role": ""}],
+                       [{"field": "assessment", "role": "auditor"}]):
+            with self.subTest(checks=checks), self.assertRaises(ValueError):
+                evals_cases.validate_handoff_checks({"draft": "text", "assessment": "private oracle",
+                                                     "handoff_checks": checks})
+        self.write_json("bad.json", {"cases": [{"id": "C1", "request": "Audit.",
+                         "handoff_checks": [{"field": "missing", "role": "auditor"}]}]})
+        with self.assertRaisesRegex(ValueError, "bad.json:C1"):
+            evals_cases.load_cases(self.tmp)
+
     def test_bad_count_metadata_fails_before_provider_dispatch(self):
         self.write_json("bad.json", {"cases": [{"id": "C1", "request": "Edit.",
                          "count_checks": [{"max_words": 10}]}]})

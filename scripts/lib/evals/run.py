@@ -6,7 +6,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from lib.evals.cases import FIXTURES, count_checks, entry_skill, load_cases, select, subject_prompt
+from lib.evals.cases import FIXTURES, count_checks, handoff_checks, entry_skill, load_cases, select, subject_prompt
 from lib.evals.clients import CLIENTS, claude, codex, reference_exposure
 from lib.evals.judge import JUDGE_PREAMBLE, JUDGE_SCHEMA, judge_error, judge_prompt
 from lib.evals.records import (
@@ -87,6 +87,7 @@ def _subject_fields(result, item, condition, runtime=None):
     elif (condition == "sopa") != ("sopa" in result["_plugins"]):
         fields["error"] = f"wrong plugin set {result['_plugins']}"
     try:
+        fields["handoff_checks"] = handoff_checks(item, fields["tool_calls"])
         fields["exposure"] = reference_exposure(fields)
         fields["reviewer_invocations"] = delegation(fields["tool_calls"], fields["tool_results"],
                                                      fields.get("events", []))

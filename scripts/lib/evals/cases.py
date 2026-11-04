@@ -1,6 +1,7 @@
 """Fixture packets become cases; the subject prompt is identical across conditions."""
 
 import json
+import hashlib
 import re
 from pathlib import Path
 
@@ -16,6 +17,7 @@ HIDDEN_FROM_SUBJECT = {
     "assessment",
     "entry_skill",
     "count_checks",
+    "handoff_checks",
 }
 # Packet bookkeeping: shared with cases only when absent from this set.
 PACKET_ONLY = {
@@ -78,6 +80,43 @@ def validate_count_checks(checks):
             raise ValueError(f"{prefix} has unexpected fields")
 
 
+def validate_handoff_checks(case):
+    checks = case.get("handoff_checks", [])
+    if not isinstance(checks, list):
+        raise ValueError("handoff_checks must be a list")
+    for check in checks:
+        if (not isinstance(check, dict) or set(check) != {"field", "role"}
+                or not isinstance(check["field"], str)
+                or check["field"] in HIDDEN_FROM_SUBJECT
+                or not isinstance(check["role"], str) or not check["role"]
+                or not isinstance(case.get(check["field"]), str)
+                or not case[check["field"]]):
+            raise ValueError("A handoff check needs an existing text field and a role")
+
+
+def handoff_checks(item, calls):
+    """Observe exact inline source exposure; no claim about files or inherited context."""
+    case = item["case"]
+    validate_handoff_checks(case)
+    readings = []
+    for check in case.get("handoff_checks", []):
+        source = case[check["field"]]
+        matching = [call for call in calls
+                    if call.get("name") in ("Agent", "Task")
+                    and isinstance(call.get("input"), dict)
+                    and call["input"].get("subagent_type") == check["role"]]
+        complete = [call.get("id") for call in matching
+                    if isinstance(call["input"].get("prompt"), str)
+                    and source in call["input"]["prompt"]]
+        readings.append({"check": check,
+                         "source_sha256": hashlib.sha256(source.encode("utf-8")).hexdigest(),
+                         "matching_calls": len(matching),
+                         "complete_source_in_calls": complete,
+                         "status": "complete_source_observed" if complete else "not_observed",
+                         "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."})
+    return readings
+
+
 def _packet_items(path, data):
     shared = {
         k: v for k, v in data.items() if k not in HIDDEN_FROM_SUBJECT | PACKET_ONLY
@@ -87,6 +126,7 @@ def _packet_items(path, data):
             raise ValueError(f"Invalid fixture case in {path.name}")
         try:
             validate_count_checks(case.get("count_checks", []))
+            validate_handoff_checks(case)
         except ValueError as exc:
             raise ValueError(f"{path.name}:{case['id']}: {exc}") from exc
         yield {

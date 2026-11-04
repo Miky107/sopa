@@ -844,6 +844,29 @@ Future fixes must preserve the object being audited and distinguish a valid,
 non-exhaustive statement from an actual evidence defect. Full guide exposure and
 context isolation are not established by these handoffs. Runtime remains 0.4.57.
 
+## Preserve the task and observe reviewer payloads
+
+Seven [native observations](../evals/results/review-target-payload-assessment.json)
+follow an actual task-copying failure: the old Claude activation prompt requested
+Skill arguments containing the task, and one call replaced the supplied critique
+with the claim it quoted. The runner now requests no Skill arguments and keeps
+the original task intact. All seven new calls omit arguments. This removes that
+copying stage, but subsequent reviewer handoffs still select the quoted claim.
+The [development archive](../evals/results/review-target-harness-development.json.gz)
+also retains a failed two-line review-target instruction, which was reverted.
+
+The evaluator now accepts hidden, explicit `handoff_checks` for literal case
+fields in named Agent/Task prompts. A [live trace](../evals/results/reviewer-payload-observation-live.json.gz)
+records a completed auditor call while reporting no complete literal match for
+the requested critique or evidence field. The final verdict still concerns the
+quoted original claim. Exact source exposure and actual review quality remain
+distinct; the observer checks neither file reads nor inherited context and does
+not treat a missing inline match as proof of total inaccessibility.
+
+This is a harness integrity and observability change, not an editorial-quality
+fix. The standalone writing skills and installed 0.4.57 runtime are unchanged.
+The previously pending `2df65a4` publication completed and CI 41820011184 passed.
+
 ## Closure criteria
 
 Close a requirement with evidence at its own scope: installation with the actual

@@ -52,6 +52,24 @@ class ClientTests(unittest.TestCase):
             if allowance:
                 self.assertEqual(command[command.index("--allowedTools") + 1], rules)
 
+    def test_claude_activation_preserves_the_whole_review_request(self):
+        task = ('Review the critique, not its quotation. Keep the 80-word cap.\n'
+                '## Critique\nLa frase «no existe» no está respaldada.\n'
+                '## Evidence\nNo earlier draft was provided.\n')
+        args = SimpleNamespace(model="test", budget=1, effort=None,
+                               allow_subagents=False)
+        with patch.object(evals_clients, "claude", return_value={}) as provider:
+            result = evals_clients._claude_subject("/sopa:sopa-review\n" + task, args, ROOT)
+        wire = provider.call_args.args[0]
+        self.assertEqual(wire.split("\n", 1)[1], task)
+        self.assertEqual(wire.count(task), 1)
+        self.assertIn('skill="sopa:sopa-review"', wire.split("\n", 1)[0])
+        self.assertIn("omit args", wire.split("\n", 1)[0])
+        self.assertEqual(result["wire_prompt"], wire)
+        with patch.object(evals_clients, "claude", return_value={}) as provider:
+            evals_clients._claude_subject(task, args, None)
+        self.assertEqual(provider.call_args.args[0], task)
+
     def test_claude_delegation_exposes_launch_and_continuation_together(self):
         for enabled in (False, True):
             for runtime in (None, ROOT):

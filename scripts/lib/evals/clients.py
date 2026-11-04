@@ -252,8 +252,11 @@ def _claude_subject(prompt, args, runtime):
     wire_prompt = prompt
     if runtime:
         first, task = prompt.split("\n", 1)
-        wire_prompt = (f"Invoke the Skill tool with skill={json.dumps(first[1:])} and args "
-                       "containing the writing request below. Follow the loaded skill for this task.\n" + task)
+        # Passing a model-rewritten task through Skill.args can replace the
+        # requested review object with a quoted claim or omit constraints.
+        wire_prompt = (f"Invoke the Skill tool with skill={json.dumps(first[1:])} and omit args. "
+                       "Apply the loaded skill to the complete user request below; "
+                       "do not replace it with a summary.\n" + task)
     result = claude(
         wire_prompt,
         model=args.model,

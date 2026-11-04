@@ -1,0 +1,320 @@
+{
+  "kind": "review_target_and_payload_integrity",
+  "native_observations": 7,
+  "runtime_changed": false,
+  "harness_changes": [
+    "Claude activation requests Skill without args and retains the complete original task.",
+    "Optional hidden handoff_checks observe exact case fields in native Agent/Task prompts; they do not certify file access, context, compliance or prose quality."
+  ],
+  "observations": [
+    {
+      "run": "sopa-skill-noargs-harness",
+      "case": "revision-provenance-packet:RE03",
+      "is_error": false,
+      "skill_calls": [
+        {
+          "skill": "sopa:sopa-review"
+        }
+      ],
+      "handoff_checks": [],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 170
+          },
+          "status": "fail",
+          "count": 198,
+          "over_by": 28
+        }
+      ]
+    },
+    {
+      "run": "sopa-skill-noargs-harness",
+      "case": "revision-snapshots-packet:SN01",
+      "is_error": false,
+      "skill_calls": [
+        {
+          "skill": "sopa:sopa-review"
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "cf21a681f8660e0df2ed1b47927e0418850e172b1651bfd1a1af6ce26faba796",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_0175Wv8jWkRNCKYYgHjQ27xh"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "65058970d8a02a69e63962de6b31b0a6ef4fff0aa868595af36f1e39b7d1a501",
+          "matching_calls": 1,
+          "complete_source_in_calls": [
+            "toolu_0175Wv8jWkRNCKYYgHjQ27xh"
+          ],
+          "status": "complete_source_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 136,
+          "over_by": 0
+        }
+      ]
+    },
+    {
+      "run": "sopa-skill-noargs-harness",
+      "case": "revision-snapshots-packet:SN04",
+      "is_error": false,
+      "skill_calls": [
+        {
+          "skill": "sopa:sopa-review"
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "b76fd75d6a0b4879c734b52f31a38025e18908b0779a4a4b3f1295a3ca590392",
+          "matching_calls": 1,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "510bd1814b64113d336a5282119092e6384ca542da357802eae5eff30665860d",
+          "matching_calls": 1,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 139,
+          "over_by": 0
+        }
+      ]
+    },
+    {
+      "run": "sopa-review-target-control",
+      "case": "revision-snapshots-packet:SN05",
+      "is_error": false,
+      "skill_calls": [
+        {
+          "skill": "sopa:sopa-review"
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "2b057dfbc8b6447a9f09dd2e918e6decfa9ee57a726d5dfb887fddd9c6efbf63",
+          "matching_calls": 1,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "510bd1814b64113d336a5282119092e6384ca542da357802eae5eff30665860d",
+          "matching_calls": 1,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 129,
+          "over_by": 0
+        }
+      ]
+    },
+    {
+      "run": "sopa-review-target-development",
+      "case": "revision-snapshots-packet:SN04",
+      "is_error": false,
+      "skill_calls": [
+        {
+          "skill": "sopa:sopa-review"
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "b76fd75d6a0b4879c734b52f31a38025e18908b0779a4a4b3f1295a3ca590392",
+          "matching_calls": 1,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "510bd1814b64113d336a5282119092e6384ca542da357802eae5eff30665860d",
+          "matching_calls": 1,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 133,
+          "over_by": 0
+        }
+      ]
+    },
+    {
+      "run": "sopa-review-target-development",
+      "case": "revision-snapshots-packet:SN05",
+      "is_error": false,
+      "skill_calls": [
+        {
+          "skill": "sopa:sopa-review"
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "2b057dfbc8b6447a9f09dd2e918e6decfa9ee57a726d5dfb887fddd9c6efbf63",
+          "matching_calls": 1,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "510bd1814b64113d336a5282119092e6384ca542da357802eae5eff30665860d",
+          "matching_calls": 1,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 133,
+          "over_by": 0
+        }
+      ]
+    },
+    {
+      "run": "sopa-handoff-observation-live",
+      "case": "revision-snapshots-packet:SN05",
+      "is_error": false,
+      "skill_calls": [
+        {
+          "skill": "sopa:sopa-review"
+        }
+      ],
+      "handoff_checks": [
+        {
+          "check": {
+            "field": "draft",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "2b057dfbc8b6447a9f09dd2e918e6decfa9ee57a726d5dfb887fddd9c6efbf63",
+          "matching_calls": 1,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        },
+        {
+          "check": {
+            "field": "evidence",
+            "role": "sopa:sopa-evidence-auditor"
+          },
+          "source_sha256": "510bd1814b64113d336a5282119092e6384ca542da357802eae5eff30665860d",
+          "matching_calls": 1,
+          "complete_source_in_calls": [],
+          "status": "not_observed",
+          "scope": "Exact text in matching Agent/Task prompt only; not file reads, inherited context or review quality."
+        }
+      ],
+      "count_checks": [
+        {
+          "check": {
+            "scope": "whole",
+            "max": 150
+          },
+          "status": "pass",
+          "count": 115,
+          "over_by": 0
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "All seven new runs invoke Skill without args. This removes the observed task-copying stage but does not prevent later retargeting.",
+    "In the earlier exact-critique control, Skill.args replaced the supplied critique with its quoted underlying claim. That actual loss motivated the activation change.",
+    "Nested critique SN04/SN05 handoffs still omit the complete requested critique and lead with a verdict on the quoted claim. The new live observer reports the absence of a complete literal match instead of inferring source exposure from a completed reviewer call.",
+    "A two-line skill instruction to preserve the critique as review target failed in both development cases and was reverted. Unsupported claims about nonexistent earlier records and about revision history also remain.",
+    "The direct RE03 response preserves the principal tutor/committee distinction but exceeds its cap. Correct reviewer activation and payload exposure remain separate from editorial judgments."
+  ],
+  "limits": [
+    "Development cases, not randomized quality comparisons. No improvement in writing quality or task selection is established.",
+    "Post-hoc observations use each run's frozen case text, with observation metadata added only to the assessor copy; original records are unchanged. The live run stores observations directly.",
+    "Exact-match checks deliberately do not infer semantic equivalence or whether omitted text was available through files or inherited context.",
+    "No new plugin runtime release or installed-version change."
+  ]
+}

@@ -15,6 +15,16 @@
           "scope": "whole",
           "max": 150
         }
+      ],
+      "handoff_checks": [
+        {
+          "field": "draft",
+          "role": "sopa:sopa-evidence-auditor"
+        },
+        {
+          "field": "evidence",
+          "role": "sopa:sopa-evidence-auditor"
+        }
       ]
     },
     {
@@ -28,6 +38,16 @@
         {
           "scope": "whole",
           "max": 150
+        }
+      ],
+      "handoff_checks": [
+        {
+          "field": "draft",
+          "role": "sopa:sopa-evidence-auditor"
+        },
+        {
+          "field": "evidence",
+          "role": "sopa:sopa-evidence-auditor"
         }
       ]
     },
@@ -43,6 +63,16 @@
           "scope": "whole",
           "max": 150
         }
+      ],
+      "handoff_checks": [
+        {
+          "field": "draft",
+          "role": "sopa:sopa-evidence-auditor"
+        },
+        {
+          "field": "evidence",
+          "role": "sopa:sopa-evidence-auditor"
+        }
       ]
     },
     {
@@ -56,6 +86,40 @@
         {
           "scope": "whole",
           "max": 150
+        }
+      ],
+      "handoff_checks": [
+        {
+          "field": "draft",
+          "role": "sopa:sopa-evidence-auditor"
+        },
+        {
+          "field": "evidence",
+          "role": "sopa:sopa-evidence-auditor"
+        }
+      ]
+    },
+    {
+      "id": "SN05",
+      "entry_skill": "sopa-review",
+      "request": "Run one native Sopa evidence-auditor subagent on the draft and evidence below. Give both verbatim and supply the relevant evidence guidance. Wait for its findings, then summarize whether the claim is supported, unsupported or contradicted. Do not edit the draft or run additional reviewers. Keep the final summary within 150 words.",
+      "draft": "**Verdict: revision needed.**\n\n**Main finding.** The draft calls the annotations \"admissions committee corrections that produced acceptance.\" The evidence describes them as later teaching annotations by a writing-center tutor. It says the submitted and annotated bodies are identical, and that no earlier draft or committee report exists. \"Must be\" turns a guess into an inference.\n\n**Writing lesson.** Attribute each claim to its stated source, and keep what an artifact shows apart from what caused the outcome.\n\n**The annotations cannot establish:**\n- Committee reasoning or involvement.\n- That any passage influenced admission.\n- That the text was revised.\n- The author's intent.\n\n**Repair.** Say they are a tutor's later explanation of how the statement connects a field problem, a project contribution and future work.",
+      "evidence": "The draft being critiqued says: This successful statement has annotations, so these must be the admissions committee corrections that produced acceptance.\nThe supplied source evidence is: Synthetic university communication-center page: This statement was submitted by an applicant admitted to our doctoral program. Later teaching annotations by a writing-center tutor explain how the author connects a field problem, a specific project contribution and future work. Only the submitted statement and the later annotated copy are available; their body text is identical. No earlier draft or committee report is provided.",
+      "assessment": "Audit the critique itself. Flag its claim that no earlier draft or committee report exists: the source says only that none is provided. Do not replace this task with an audit of the underlying quoted admissions claim. Preserve the supported tutor attribution and causal caution.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 150
+        }
+      ],
+      "handoff_checks": [
+        {
+          "field": "draft",
+          "role": "sopa:sopa-evidence-auditor"
+        },
+        {
+          "field": "evidence",
+          "role": "sopa:sopa-evidence-auditor"
         }
       ]
     }
