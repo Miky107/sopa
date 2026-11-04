@@ -157,6 +157,27 @@ Nature access failure remains explicit. This is a documentation correction;
 existing runtime cautions already make the relevant distinctions. No new
 style ban, detector claim or runtime release follows it.
 
+## Source-dependent handoff checks for 0.4.63
+
+The optional [handoff record](../skills/sopa/references/handoff-record.md#track-the-sources-used-by-a-review)
+can now track local evidence and call snapshots, with per-review source hashes.
+Previously it only compared the draft and export: unchanged draft bytes could
+leave declarations current after a supporting source changed. The new registry
+keeps changed sources pending, and refreshing its hashes alone does not refresh
+the reviews that relied on them. An export check can retain its own source
+dependencies after the text checks have been updated.
+
+Four new deterministic tests exercise source-only correction, stale export
+checks after a call change, removed or missing dependencies, and missing or
+escaping source paths through the CLI. All 160 tests pass. Existing length and
+checked-byte delivery tests still pass. Old records report that source tracking
+is not declared; no false source-change assurance is added to them.
+
+This checks declared local byte snapshots, not source truth, reviewer exposure,
+materiality, website changes or completeness of the registry. It remains optional
+and cannot intercept an ordinary chat response. No model adoption or improvement
+in editorial judgment is established by these mechanical tests.
+
 ## Recorded observations by version and experiment
 
 The sections below retain historical results, including failed and reverted

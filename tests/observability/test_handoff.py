@@ -161,6 +161,107 @@ class HelperTests(TempDirTestCase):
         self.assertEqual(result["status"], "pending")
         self.assertTrue(any("current draft" in issue for issue in result["issues"]))
 
+    def tracked_source_record(self):
+        record = self.record()
+        draft = self.tmp / "draft.md"
+        draft.write_text("A supported statement.")
+        digest = hashlib.sha256(draft.read_bytes()).hexdigest()
+        record["draft"]["sha256"] = digest
+        for check in record["checks"].values():
+            check.update(sha256=digest, source_sha256={})
+        record["sources"] = {}
+        for name, text in (("brief", b"Limit: 200 words."),
+                           ("account", b"Original evidence.\xff")):
+            path = self.tmp / (name + ".txt")
+            path.write_bytes(text)
+            record["sources"][name] = {
+                "path": path.name, "sha256": hashlib.sha256(text).hexdigest()}
+        record["checks"]["evidence"]["source_sha256"] = {
+            "account": record["sources"]["account"]["sha256"]}
+        record["checks"]["requirements"]["source_sha256"] = {
+            "brief": record["sources"]["brief"]["sha256"]}
+        return record
+
+    def test_source_only_change_and_registry_refresh_leave_reviews_stale(self):
+        record = self.tracked_source_record()
+        path = self.tmp / "handoff.json"
+        def inspect():
+            path.write_text(json.dumps(record))
+            return handoff.inspect_record(path)
+        self.assertEqual(inspect()["status"], "ready_for_author_review")
+        (self.tmp / "account.txt").write_bytes(b"Corrected evidence.")
+        report = inspect()
+        self.assertEqual(report["status"], "pending")
+        self.assertIn("source account: missing or stale file hash", report["issues"])
+        digest = report["source_hashes"]["account"]
+        record["sources"]["account"]["sha256"] = digest
+        report = inspect()
+        self.assertEqual(report["issues"],
+                         ["evidence: review does not cover current source account"])
+        record["checks"]["evidence"]["source_sha256"]["account"] = digest
+        self.assertEqual(inspect()["status"], "ready_for_author_review")
+        self.assertEqual(inspect()["source_tracking"], "declared")
+
+    def test_changed_call_keeps_export_check_stale_after_text_reviews_refresh(self):
+        record = self.tracked_source_record()
+        artifact = self.tmp / "export.pdf"
+        artifact.write_bytes(b"Synthetic export bytes")
+        digest = hashlib.sha256(artifact.read_bytes()).hexdigest()
+        record["artifact"] = {"path": artifact.name, "sha256": digest,
+                              "draft_sha256": record["draft"]["sha256"]}
+        record["checks"]["artifact"] = {
+            "status": "passed", "sha256": digest,
+            "source_sha256": dict(record["checks"]["requirements"]["source_sha256"])}
+        path = self.tmp / "handoff.json"
+        path.write_text(json.dumps(record))
+        self.assertEqual(handoff.inspect_record(path)["status"], "ready_for_author_review")
+        (self.tmp / "brief.txt").write_bytes(b"Revised layout requirement.")
+        digest = hashlib.sha256((self.tmp / "brief.txt").read_bytes()).hexdigest()
+        record["sources"]["brief"]["sha256"] = digest
+        record["checks"]["requirements"]["source_sha256"]["brief"] = digest
+        path.write_text(json.dumps(record))
+        self.assertEqual(handoff.inspect_record(path)["issues"],
+                         ["artifact: review does not cover current source brief"])
+        record["checks"]["artifact"]["source_sha256"]["brief"] = digest
+        path.write_text(json.dumps(record))
+        self.assertEqual(handoff.inspect_record(path)["status"], "ready_for_author_review")
+
+    def test_source_declarations_cannot_silently_drop_review_dependencies(self):
+        record = self.tracked_source_record()
+        current = {"draft": record["draft"]["sha256"], "sources": {
+            name: item["sha256"] for name, item in record["sources"].items()}}
+        del record["sources"]["account"]
+        self.assertEqual(handoff.evaluate(record, current)["status"], "pending")
+        for bad in (None, [], "account"):
+            record = self.tracked_source_record()
+            record["checks"]["evidence"]["source_sha256"] = bad
+            with self.subTest(bad=bad):
+                self.assertIn("evidence: source dependencies are not recorded",
+                              handoff.evaluate(record, current)["issues"])
+        del record["checks"]["evidence"]["source_sha256"]
+        self.assertEqual(handoff.evaluate(record, current)["status"], "pending")
+        self.assertEqual(handoff.evaluate(self.record(), {"draft": "current"})
+                         ["source_tracking"], "not_declared")
+
+    def test_source_paths_and_missing_files_fail_closed_through_cli(self):
+        folder = self.tmp / "case"
+        folder.mkdir()
+        (folder / "draft.md").write_text("draft")
+        outside = self.tmp / "outside.txt"
+        outside.write_text("outside")
+        (folder / "link.txt").symlink_to(outside)
+        path = folder / "handoff.json"
+        command = [sys.executable, str(ROOT / "skills/sopa/scripts/check_handoff.py"), str(path)]
+        for target in ("../outside.txt", "link.txt", str(outside), "missing.txt"):
+            record = self.record()
+            record["sources"] = {"account": {"path": target, "sha256": "old"}}
+            path.write_text(json.dumps(record))
+            result = subprocess.run(command, capture_output=True, text=True)
+            with self.subTest(target=target):
+                self.assertNotEqual(result.returncode, 0)
+                self.assertEqual(result.stdout, "")
+                self.assertIn("Handoff check failed", result.stderr)
+
     def test_file_handoff_checks_each_cap_even_after_reviews_are_refreshed(self):
         source = self.tmp / "draft.md"
         record_path = self.tmp / "handoff.json"

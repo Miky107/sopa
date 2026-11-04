@@ -78,6 +78,48 @@ the changed source before updating this link. Older records without the source
 link remain pending until checked. Run
 `python <installed-skill>/scripts/check_handoff.py <case>/handoff.json`.
 
+### Track the sources used by a review
+
+A draft can stay unchanged while its evidence or target requirements change.
+To detect that case, add an optional `sources` object to the record. Each key is
+a local source identifier; each value declares a relative path and its hash:
+
+```json
+{
+  "sources": {
+    "call": {"path": "call.txt", "sha256": "ACTUAL_CALL_SHA256"},
+    "account": {"path": "account.txt", "sha256": "ACTUAL_ACCOUNT_SHA256"}
+  }
+}
+```
+
+With sources declared, every check, including an export's artifact check, must
+record `source_sha256`: a map of the source identifiers and hashes it actually
+used. For example, the evidence check can include
+`"source_sha256": {"account": "ACTUAL_ACCOUNT_SHA256"}` and the requirements
+check `"source_sha256": {"call": "ACTUAL_CALL_SHA256"}`. Use an explicit empty
+object only when that check depended on no registered source. These fragments
+extend the record above; they are not complete review records by themselves.
+
+The helper hashes the local source bytes without parsing their content. A
+changed or missing source prevents acceptance. Refreshing only its registry hash
+does not refresh reviews that still name the old hash. Recheck the affected
+claims, requirements and export before updating their dependencies. Removing a
+source from the registry also leaves any review referring to it pending.
+
+This is conservative byte-change detection, not a judgment of materiality.
+Declared source paths use the same case-folder boundary as the draft; parent,
+absolute and escaping symlink paths are rejected. Sources may be binary files.
+Web pages and conversation evidence need authorized local snapshots to be tracked;
+this helper does not fetch them or monitor later changes at their origin.
+
+Older records without `sources` remain valid for their original draft/export
+scope. The report labels them `source_tracking: "not_declared"`; they provide no
+source-change assurance. With a registry it reports `"declared"` and the measured
+`source_hashes`. Neither label proves source completeness, actual reviewer access,
+truth, or honest dependency declarations. Changes after checking require a new
+check; the report is not a lock on the files.
+
 When using this record for a capped UTF-8 text draft, add `length_limits` and
 use the measured counts, not the model's estimate. For a whole 200-word draft:
 
