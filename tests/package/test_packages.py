@@ -1,6 +1,8 @@
 """Test distribution boundaries and independent skill portability, not prose quality."""
 
 import json
+import posixpath
+import subprocess
 import shutil
 import unittest
 import zipfile
@@ -34,7 +36,20 @@ class DistributionTests(TempDirTestCase):
                     self.assertFalse(name.startswith("/"))
                     if name.endswith(".md"):
                         for target in local_links(data.decode()):
-                            self.assertIn(str(PurePosixPath(name).parent / target), files, (name, target))
+                            resolved = posixpath.normpath(str(PurePosixPath(name).parent / target))
+                            self.assertTrue(resolved in files, (name, target))
+
+    def test_standalone_readers_run_without_sibling_skill(self):
+        for archive in self.skills:
+            destination = self.tmp / archive.stem
+            with zipfile.ZipFile(archive) as bundle:
+                bundle.extractall(destination)
+            script = next(destination.glob("*/scripts/read_reference.py"))
+            result = subprocess.run(["python3", str(script), "workflow.md", "--limit", "80"],
+                                    check=True, capture_output=True, text=True)
+            record = json.loads(result.stdout)
+            self.assertEqual(record["offset"], 0)
+            self.assertEqual(record["next_offset"], 80)
 
     def test_plugin_ships_the_shared_core_and_every_reference(self):
         files = contents(self.plugin)

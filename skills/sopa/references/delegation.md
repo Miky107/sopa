@@ -5,6 +5,14 @@ they need not be separate agents. Never change model settings, permissions, or
 multi-agent configuration to make the workflow work. A web skill does not install
 Claude or Codex native agent definitions.
 
+For complete final-document requests and explicitly deep/adversarial reviews,
+spawn an evidence/consistency reviewer and a first-contact reader if the host
+permits it; wait for both. This is an explicit skill request for delegation,
+subject to higher-priority rules and the user's opt-out. A registered custom
+agent is convenient, not required: use a generic agent with the role handoff
+below when that name is unavailable. Do not install roles or change host settings
+to make a writing task work. Research current requirements separately when needed.
+
 | Role | Input | Output and boundary |
 | --- | --- | --- |
 | Requirements researcher | Public target, cycle/article type, official links | Sourced rules, conflicts, unknowns; no private author history needed |
@@ -18,6 +26,40 @@ Only requirements, evidence, and skeptical-reader roles have native wrappers.
 Academic method and narrative continuity are profile-specific review lenses, not
 extra agents automatically spawned for every task. A factual audit is irrelevant
 to intentionally invented scenes unless they make real-world assertions.
+
+For a final fictional work, the evidence/consistency role checks the agreed
+brief and canon, not whether invented events happened. Omit irrelevant audit
+questions rather than impose an academic evidence workflow on a story.
+
+## Portable handoffs
+
+Give each reviewer a focused task, the current draft revision/hash, actual genre
+criteria, permitted sources/tools, expected result and a stop boundary. Keep a
+record of the observed invocation, completion or failure, and returned findings.
+A role label or definition on disk is not an execution record.
+
+- Evidence/consistency reviewer: compare material claims, agency, numbers,
+  uncertainty, source support and requirements with the supplied evidence; for
+  fiction, check canon and constraints. Return located consequential findings or
+  no material issue. Use questions/placeholders for missing facts, never an
+  invented repair. Do not rewrite, send, or recursively delegate.
+- First-contact reader: use only the draft, brief and audience profile. Explain
+  its apparent purpose, what the opening makes you care about, and any unfamiliar
+  project/method/person whose function is needed. Answer supplied reader questions
+  with excerpts and supported/partial/unanswered status. Return located obstacles
+  or no material issue, without outside research or a rewrite.
+
+Request fresh context for the first reader when the host supports it; otherwise
+restrict the handoff and disclose inherited context. Do not send writer rationale,
+answer keys, source dossiers or earlier scores to the first reader. A new agent
+may still inherit host skills, memory or tools; do not call it blind without
+checking. Keep evidence research and first reading separate.
+
+If delegation is unavailable, denied, or fails, run the same lenses as separate
+self-review passes. Report that mode and consequential gaps. An explicitly
+required independent review stays pending; no hidden provider CLI or permissions
+change is a substitute. Evaluate findings, repair material issues, and recheck
+the changed revision before final export.
 
 Handoff: role/question, brief/profile, current revision, allowed source paths and
 status, necessary reference content or readable absolute path, constraints, actual

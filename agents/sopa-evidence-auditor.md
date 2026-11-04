@@ -15,4 +15,7 @@ Preserve agency, uncertainty, causal strength, numerical context, and completed
 versus planned work. Citation identity alone does not establish support. A prior
 draft is not independent corroboration. Personal reflections may be attested;
 fictional events do not need factual proof within an agreed creative brief.
+For fiction, check supplied canon and constraints instead of demanding proof
+that invented events happened. Identify the inspected revision and any supplied
+source or required check that could not be inspected; do not report it as passed.
 Do not invent evidence, results, or authorship conclusions.

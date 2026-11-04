@@ -1,0 +1,93 @@
+"""Exercise optional helpers against stale revisions and constrained paths."""
+
+import support  # noqa: F401
+import importlib.util
+import json
+
+from support import ROOT, TempDirTestCase
+
+
+def load(name):
+    spec = importlib.util.spec_from_file_location(name, ROOT / "skills/sopa/scripts" / (name + ".py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+reader = load("read_reference")
+handoff = load("check_handoff")
+
+
+class HelperTests(TempDirTestCase):
+    def record(self):
+        return {"draft": {"path": "draft.md", "sha256": "current"},
+                "checks": {name: {"status": "passed", "sha256": "current",
+                                  **({"mode": "self"} if name in handoff.REVIEWER_CHECKS else {})}
+                           for name in handoff.CHECKS},
+                "independent_required": [], "blockers": []}
+
+    def test_changed_draft_invalidates_prior_reviews(self):
+        record = self.record()
+        self.assertEqual(handoff.evaluate(record, {"draft": "current"})["status"], "ready_for_author_review")
+        result = handoff.evaluate(record, {"draft": "changed"})
+        self.assertEqual(result["status"], "pending")
+        self.assertTrue(any("current draft" in issue for issue in result["issues"]))
+
+    def test_mandatory_independence_requires_delegated_mode_and_identifier(self):
+        record = self.record()
+        record["independent_required"] = ["audience"]
+        self.assertEqual(handoff.evaluate(record, {"draft": "current"})["status"], "pending")
+        record["checks"]["audience"]["mode"] = "delegated"
+        self.assertEqual(handoff.evaluate(record, {"draft": "current"})["status"], "pending")
+        record["checks"]["audience"]["reviewer_id"] = "observed-call-1"
+        self.assertEqual(handoff.evaluate(record, {"draft": "current"})["status"], "ready_for_author_review")
+
+    def test_stale_export_unresolved_blockers_and_unexplained_skips_stay_pending(self):
+        for change in ("export", "blocker", "skip", "malformed"):
+            record = self.record()
+            if change == "export":
+                record["artifact"] = {"path": "out.pdf", "sha256": "old"}
+                record["checks"]["artifact"] = {"status": "passed", "sha256": "old"}
+            elif change == "blocker":
+                record["blockers"] = ["Unsupported result"]
+            elif change == "skip":
+                record["checks"]["requirements"]["status"] = "not_applicable"
+            else:
+                record["draft"] = 3
+            with self.subTest(change=change):
+                result = handoff.evaluate(record, {"draft": "current", "artifact": "new"})
+                self.assertEqual(result["status"], "pending")
+
+    def test_handoff_cannot_hash_a_parent_or_symlink_escape(self):
+        folder = self.tmp / "case"
+        folder.mkdir()
+        outside = self.tmp / "private.txt"
+        outside.write_text("private")
+        (folder / "link.md").symlink_to(outside)
+        for target in ("../private.txt", "link.md", str(outside)):
+            record = self.record()
+            record["draft"]["path"] = target
+            path = folder / "handoff.json"
+            path.write_text(json.dumps(record))
+            with self.subTest(target=target), self.assertRaises(ValueError):
+                handoff.inspect_record(path)
+
+    def test_bounded_unicode_chunks_cover_the_source_and_detect_revision_changes(self):
+        path = self.tmp / "writing.md"
+        path.write_text("A reader: café.\n" * 600)
+        offset, chunks = 0, []
+        while offset is not None:
+            part = reader.chunk("writing.md", offset, 1000, self.tmp)
+            chunks.append(part)
+            self.assertLessEqual(len(part["text"]), 1000)
+            offset = part["next_offset"]
+        self.assertEqual("".join(c["text"] for c in chunks), path.read_text())
+        path.write_text("changed")
+        self.assertNotEqual(chunks[0]["source_sha256"], reader.chunk("writing.md", root=self.tmp)["source_sha256"])
+
+    def test_reference_reader_rejects_escape_and_unbounded_or_invalid_ranges(self):
+        (self.tmp / "writing.md").write_text("source")
+        for name, offset, limit in (("../outside.md", 0, 5), ("writing.md", 0, 3501),
+                                    ("writing.md", -1, 5), ("writing.md", 20, 5)):
+            with self.subTest(name=name, offset=offset, limit=limit), self.assertRaises(ValueError):
+                reader.chunk(name, offset, limit, self.tmp)

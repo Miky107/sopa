@@ -11,7 +11,7 @@ unchanged? Keep argument, outlook, and conclusion as firm as the author made
 them, however polished balance would sound. Without voice samples, use a
 provisional plain style. Edit at the requested depth (developmental: purpose and
 structure; substantive: reasoning and emphasis; line: expression; copyediting:
-correctness). State the level you are working at, and report a deeper problem
+correctness). State the level only when needed to clarify scope, and report a deeper problem
 found at a lower level as a note rather than writing a new argument into a
 local edit.
 
@@ -25,6 +25,13 @@ personal, or surprising. Cut throat-clearing that postpones the point but keep
 needed background, pay the opening off in the body, and draw curiosity from a
 relevant unknown or consequence, not manufactured suspense. Factual writing uses
 only anecdotes, hardships, discoveries, and motives the author supplied.
+
+For applications, compare the opening with the rest of the author's available
+evidence. Does it reveal a particular judgment, contribution or direction, or
+merely announce work under an unfamiliar name? Explain a necessary project's
+function before relying on it, and keep the strongest supported reason to care
+visible before a list of tools. A specialist knows their field, not the author's
+private history. Preserve technical names when they carry useful precision.
 
 ## Give each paragraph and section a job
 

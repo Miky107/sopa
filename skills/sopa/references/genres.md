@@ -33,7 +33,8 @@ expected outcomes. Give operational messages no anecdotal hook.
 ## Creative and narrative writing
 
 Establish whether the user wants invention, critique, continuation, or editing;
-retain the agreed voice, point of view, timeline, world, and canon. Invention follows the "Only supported facts" commitment in SKILL.md; treat attributed
+retain the agreed voice, point of view, timeline, world, and canon. Invention
+follows the creative scope in SKILL.md; treat attributed
 quotations and representations of existing sources as factual claims. Read an
 unreliable narrator or purposeful ambiguity as craft, not authorial error.
 

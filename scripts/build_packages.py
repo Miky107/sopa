@@ -58,14 +58,19 @@ def _standalone_files(root, name):
     """One skill with the shared references beside it, links rewritten to match."""
     entries = _skill_entries(root)
     shared = sorted(_linked_files(root, entries).difference(entries))
-    base = Path(os.path.commonpath(shared))
-    prefix = os.path.relpath(base, SKILLS / name) + "/"
+    owners = {path.parts[1] for path in shared}
+    if len(owners) != 1:
+        raise ValueError("Shared resources must belong to one core skill")
+    base = SKILLS / owners.pop()
     entry = (root / SKILLS / name / "SKILL.md").read_text(encoding="utf-8")
+    for folder in ("references", "scripts"):
+        prefix = os.path.relpath(base / folder, SKILLS / name) + "/"
+        entry = entry.replace(prefix, folder + "/")
 
     return {
-        "SKILL.md": entry.replace(prefix, "references/").encode(),
+        "SKILL.md": entry.encode(),
         **{
-            f"references/{path.relative_to(base)}": (root / path).read_bytes()
+            str(path.relative_to(base)): (root / path).read_bytes()
             for path in shared
         },
     }

@@ -91,11 +91,10 @@ short and within reuse limits.
 
 ## Sections as functions
 
-For an author writing in English from a Spanish-language background, check that
-the introduction states a gap and why it matters and that the discussion
-evaluates prior work; field reports suggest those moves are often omitted. Ask
-before adding either, since a missing move may be a field norm (from search
-summaries; the journal pages were not accessible).
+Check whether the introduction establishes the problem and its significance and
+whether the discussion evaluates prior work, when those functions fit the genre.
+Diagnose the actual passage; do not infer a rhetorical deficit from the author's
+language background or add a conventional move the field does not need.
 
 - Title and abstract: problem, approach, principal result, scope, takeaway, no
   stronger than the body.
