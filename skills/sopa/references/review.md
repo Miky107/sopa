@@ -1,158 +1,166 @@
 # Review protocol
 
-Review the work's purpose and genre, not an imagined ideal author. Separate
-formal compliance, factual support, interpretation, and editorial preference.
-Use [genres.md](genres.md) for the relevant profile. Do not impose an application
-rubric on a paper, an academic rubric on fiction, or a hook on every document.
+Contents: depth and sequence; fresh-reader exercises; findings, feedback, and
+disposition; revision and readiness.
+
+Review against the work's purpose and genre, not an imagined ideal author, and
+keep formal compliance, factual support, interpretation, and preference apart.
+Criteria come from the profile in [genres.md](genres.md): a paper gets no
+application rubric, fiction no academic one, and only some genres want a hook.
 
 ## Depth and sequence
 
-- Local edit: changed meaning, support when factual, and expression.
-- Standard draft: continuous reading, purpose/structure, and evidence/reasoning;
-  check reading ease and voice throughout revision.
-- Final document or packet: add consistency, formal requirements, and export checks.
-- Requested deep review: focused independent readers where supported and permitted.
+- Local edit: changed meaning, factual support, expression.
+- Standard draft: continuous reading, purpose and structure, evidence and
+  reasoning; reading ease and voice throughout revision.
+- Final document or packet: add consistency, formal requirements, export checks.
+- Requested deep review: focused independent readers ([delegation.md](delegation.md)).
 
-Prioritize missing purpose, invalid reasoning, material inaccuracies, or policy
-failures before lexical polish. Do not demand that every pass find a fault.
+Address missing purpose, invalid reasoning, material inaccuracy, and policy
+failure before polish; a pass may find nothing wrong.
 
-For a substantive review, read the supplied text continuously before annotating
-individual sentences. Note its line of thought, where following it requires extra
-work, and wording worth preserving. Use that baseline to choose edits, then
-compare the revised sequence with it. Scale the reading to the requested scope;
-this is self-review unless an independent reader actually performs it. A checklist
-can guide diagnosis without turning every sentence into a revision target.
+For a substantive review, first read the text straight through, noting its line
+of thought, where following it costs effort, and wording worth keeping; choose
+edits from that baseline and compare the revision against it. A checklist guides
+diagnosis without making every sentence a target.
 
-Name what an important judgment evaluates and on which dimension: for example,
-clarity of a method description, suitability of the method for the question, or
-evidence that execution occurred. An unclear explanation can warrant a description
-repair without establishing unsound underlying work. Conversely, a fluent account
-can reveal a substantive flaw. Choose the repair for the demonstrated problem;
-do not substitute more polished wording for missing evidence or valid reasoning.
+Name what each important judgment evaluates: how clearly a method is described,
+whether it suits the question, or whether the work was done. An unclear
+description may need only rewording; a fluent one can still reveal a real flaw.
+Where evidence or reasoning is missing, ask for it rather than polish around it.
 
-For an excerpt, distinguish what is absent from the visible passage from what is
-missing from the complete document. Evaluate the supplied brief and source facts
-as provided, recording their provenance; an inline brief is not absent merely
-because it is not an attached official page. Independent verification can remain
-pending without erasing the supplied context.
+For an excerpt, separate what the passage lacks from what the document lacks.
+Take a supplied brief and source facts as given, noting provenance: an inline
+brief counts, and pending verification leaves it standing.
 
-| Lens | Questions |
-| --- | --- |
-| Purpose and reader | What is the author trying to achieve, and can the reader follow it? |
-| Structure | What does each paragraph/section contribute? Which bridges or payoffs are missing? |
-| Support | Are factual claims supported at their stated scope, with agency and uncertainty intact? |
-| Reasoning | Does the conclusion follow? Are alternative explanations or relevant objections addressed? |
-| Requirements | Does it meet the actual brief, prompt, venue, limits, and assistance policy? |
-| Voice and meaning | Is the author's position preserved? Do expressions suit this author and genre? |
-| Reader effort | Where must the intended reader reread or supply unavailable context? Does polish obscure a clear thought or flatten this author's voice? |
-| Interest and movement | Even if easy to understand, does the passage develop something useful for this reader? Where does it stall, repeat abstractions, or postpone its purpose without benefit? |
-| Whole document | Do sections and related documents agree and avoid redundant work? |
-| Artifact | Did the final export actually pass the necessary format checks? |
+Lenses, as they apply:
 
-For research, add contribution, literature support, methods, results, limitations,
-and reproducibility using [academic-writing.md](academic-writing.md). For an
-application add specific fit and personal contribution. For fiction add continuity,
-agency, viewpoint, and intentional reader effects. Some lenses do not apply.
+- Purpose and reader: what is the author after, and can the reader follow?
+- Structure: what does each part contribute; which bridges or payoffs are missing?
+- Support: are claims backed at their stated scope, with agency and uncertainty intact?
+- Reasoning: does the conclusion follow; are alternatives and objections met?
+- Requirements: does it meet the actual brief, venue, limits, and assistance policy?
+- Voice and meaning: is the author's position kept, in fitting expressions?
+- Reader effort: where must the reader reread or supply missing context; does
+  polish obscure the thought or flatten the voice?
+- Interest and movement: does an easy passage still develop something useful,
+  or stall, repeat abstractions, or postpone its purpose?
+- Whole document: do sections and related documents agree without redundancy?
+- Artifact: did the final export pass the necessary format checks?
 
-For research-degree applications and supervisor enquiries, apply the relevant
-route and research-judgment checks in
-[doctoral-applications.md](doctoral-applications.md). Review preparation through
-attributed choices and supported outcomes, and assess future direction at the
-specificity actually requested. Do not turn a professional-degree statement
-into a research proposal or equate PI interest with admission or funding.
+For research, add contribution, literature, methods, results, limitations, and
+reproducibility ([academic-writing.md](academic-writing.md)); for applications,
+specific fit and personal contribution; for fiction, continuity, agency,
+viewpoint, and intended reader effects.
 
-Use qualitative anchors when helpful: absent, asserted, demonstrated, convincingly
-connected. Do not average away a factual or formal blocker. Use official scoring
-criteria where available; never invent admission, acceptance, or funding odds.
+For research-degree applications and supervisor enquiries, use
+[doctoral-applications.md](doctoral-applications.md): judge preparation by
+attributed choices and supported outcomes, and future direction at the
+specificity requested. A professional-degree statement is no research proposal,
+and a PI's interest is neither admission nor funding.
+
+Anchors (absent, asserted, demonstrated, convincingly connected) can help, but a
+factual or formal blocker stands alone rather than being averaged away. Use
+official scoring criteria where they exist. Never state admission, acceptance,
+or funding odds: any figure would be invented.
 
 ## Fresh-reader exercises
 
-Use [audience.md](audience.md) for knowledge dependencies and bounded handoffs.
-On the first reading, do not rescue unclear references through browsing, author
-history, or background sources the intended reader would not have. Diagnose the
-missing link before an informed repair pass consults authorized evidence.
+The first reading uses only what the intended reader has
+([audience.md](audience.md)): leave unclear references unresolved rather than
+rescue them through browsing, author history, or background sources; diagnose
+the missing link, then consult authorized evidence in a repair pass.
 
-Give a reader only the current document, brief/prompt, and audience context on the
-first pass; withhold writer rationale and previous scores. Ask for the main point,
-most convincing evidence or memorable moment, intended next step/implication, and
-remaining confusion. A brief 30–60 second pass can test an opening, abstract, or
-summary; it is not sufficient to evaluate a proof or full paper. Disclose whether
-a real timing or an independent reader was used. Never claim to have simulated a
-large committee or actual reviewer population.
+Give a first-pass reader only the document, brief, and audience context, without
+writer rationale or earlier scores. Ask for the main point, the most convincing
+evidence or memorable moment, the intended next step, and remaining confusion. A
+30–60 second pass can test an opening, abstract, or summary, but cannot judge a
+proof or full paper. Disclose whether real timing or an independent reader was used. Never
+claim to have simulated a committee or reviewer population: a model's pass
+measures neither.
 
-Use a replace-the-names exercise only when specificity matters: which passages
-could describe almost anyone or any target? Conventional factual wording, methods,
-legal terms, and repeated definitions can be appropriate. Uniqueness is not a
-universal objective for every sentence.
+Use replace-the-names only when specificity matters: which passages could
+describe anyone or any target? Conventional factual wording, methods, legal
+terms, and repeated definitions may rightly be generic.
 
 ## Findings, feedback, and disposition
 
-Each actionable finding contains location/excerpt, criterion/source, reader
-impact, severity, confidence, and a specific fix or question. Treat ambiguous
-feedback through [feedback.md](feedback.md). Distinguish a demonstrated problem
-from a possible reader interpretation and a preference. Preserve valid disagreement.
+Each actionable finding gives the location or excerpt, criterion or source,
+reader impact, and a specific fix or question; add severity or confidence when
+it helps the author prioritize (see the skill's delivery rules). Distinguish a
+demonstrated problem from a possible interpretation and a preference, and
+preserve valid disagreement. Ambiguous feedback goes through
+[feedback.md](feedback.md). Write a finding as a located problem, its consequence
+for the reader, and a concrete request or question; hedged or generic comments
+are seldom acted on ([Ferris 1997](https://eric.ed.gov/?id=EJ547559), abstract
+seen). Give the verdict before the strengths, and praise only what is specific to
+the text. A confident author, a draft others admired, or pushback does not
+change the verdict without new evidence.
 
-Separate the inspected feature from the predicted response. Word count, repeated
-wording, or an unresolved reference is visible; increased effort, boredom, and an
-audience's preferred register are not measured by that inspection. Give reasoned
-editorial judgments without presenting them as observed human responses or reading
-times. Attribute actual reader feedback and keep its context and scope. State the
-evidence basis once when sufficient; keep the critique direct.
+If a request can be settled by one defensible repair, make it; query the author
+only about meaning, intent, or fact you cannot settle. Phrase a query as the
+passage, the specific doubt, a proposed fix, and a choice, never as fault
+([Editors Canada standards](https://editors.ca/publications/professional-editorial-standards/fundamentals-editing/)).
 
-- Blocker: material factual, logical, policy, or mandatory-check failure preventing
-  the declared readiness; for fiction, judge invented content within its brief.
+Inspection shows features (word count, repetition, an unresolved reference);
+effort, boredom, and an audience's preferred register are predictions, offered
+as editorial judgment rather than observed responses or reading times. Attribute real reader feedback with its context and scope. State
+the evidence basis once; keep the critique direct.
+
+Severity levels, when stated:
+
+- Blocker: a material factual, logical, policy, or mandatory-check failure that
+  prevents the declared readiness; in fiction, judge invention within its brief.
 - Major: the central purpose, argument, contribution, or narrative is weakened.
-- Minor: localized comprehension, correctness, or presentation issue.
-- Suggestion: optional alternative with no established defect.
+- Minor: a localized comprehension, correctness, or presentation issue.
+- Suggestion: an optional alternative with no established defect.
 
-For a proposed blocker, identify the affected decision or next step, the condition
-it requires, when that condition must hold, and the evidence that it is unmet.
-Pending access, approval, or verification can be a material dependency without
-being a failed submission requirement. If stage or deadline is unknown, state
-what cannot yet be assessed rather than inventing an immediate gate. Distinguish
-“unmet now” from “cannot be resolved by the deadline”; the latter needs additional
-evidence. A false claim that permission is secured is a separate factual defect,
-even when the underlying permission might later be obtained. Review the risk
-without promising an exception, extension, or successful alternative.
+A proposed blocker names the affected decision or step, the condition required,
+when it must hold, and evidence that it is unmet. Pending access, approval, or
+verification can be a material dependency without failing a submission
+requirement; with stage or deadline unknown, say what cannot yet be assessed
+rather than invent a gate. "Unmet now" is weaker than "unmeetable by the
+deadline", which needs more evidence. Falsely claiming permission is secured is
+its own factual defect, even if permission may follow. Describe the risk without
+promising an exception, extension, or alternative.
 
-Calibrate severity to a demonstrated effect on this task. Confidence that a
-detail is absent is not confidence that its absence is a defect. More metrics,
-methods, background, or target detail could improve many passages, but that alone
-does not establish a major weakness or revision requirement. Identify what the
-reader cannot understand or assess from the available evidence; otherwise frame
-the addition as optional. Do not demand a full evaluation plan in a short learning
-goal or count institutional specificity only by how many resources are named.
+Tie severity to a demonstrated effect on this task: an absent detail is a
+defect only if the reader cannot understand or assess the passage without it;
+otherwise offer more metrics, methods, background, or target detail as optional.
+A one-sentence learning goal with no metric warrants at most "Optional: say how
+you would judge success", not "Major: no evaluation plan". Judge institutional
+specificity by fit, not by resources named.
 
-The coordinator resolves findings from evidence and purpose, not votes. Do not
-silently add a reviewer request that changes the author's position or invents data.
-Check whether a proposed repair supplies the missing information rather than
-merely acknowledging the comment. Separate explanation, new evidence, claim
-restriction, corrected positioning, and presentation changes. For comparative
-examples use [revision-evidence.md](revision-evidence.md); success alone does not
-establish why a document worked or make every construction a model to imitate.
+Resolve findings by evidence and purpose, not votes. A reviewer request that
+would change the author's position goes to the author to decide; never meet one
+with invented data. A repair must supply the missing information, beyond
+acknowledging the comment: [revision-evidence.md](revision-evidence.md) gives
+the gap types and explains why a document's success does not make its
+constructions models.
 
-Check the proposed wording as well as the diagnosis. Read each repair in its
-sentence: does it preserve the referent and relationship, remain grammatical,
-and actually reduce the reader's effort? A stack of accurate descriptive glosses
-can still be awkward. Compare the continuous passage as well as isolated repairs:
-extra explanation or uniformly emphatic wording can make a revision harder to
-follow. Do not attach a nominally optional tightening unless the change has an
-identifiable benefit; leave effective wording unchanged.
+Check each proposed repair in its sentence: same referent and relationship,
+grammatical, and less effort for the reader. Accurate glosses can stack
+awkwardly, and added explanation or uniform emphasis can make the whole passage
+harder to follow. Offer an optional tightening only for an identifiable benefit.
 
 ## Revision and readiness
 
-Use draft / revision-needed / ready-for-author-review. Readiness requires the
-relevant mandatory checks and no known material blockers; unperformed checks
-remain pending. A reviewed manuscript is not a scientifically validated study.
-An export is not verified from word count alone, and a polished application is
-not guaranteed competitive.
+Use draft / revision-needed / ready-for-author-review. Ready means the relevant
+mandatory checks passed and no material blocker is known; unperformed checks
+stay pending. A status claims only what was checked: a reviewed manuscript is
+not a validated study, a word count does not verify an export, and polish does
+not guarantee a competitive application.
+
+Before sentence-level fixes, ask whether the repair is a deletion, addition, or
+reordering at paragraph or section level, and report consequential structural
+repairs first. [Sommers's case study](https://psychology.yale.edu/sites/default/files/sommers_onrevisionstrategies.pdf)
+observed broader, recursive revision among its experienced writers; it does not
+establish a universal novice/expert distinction or a rigid sequence of stages.
 
 Apply targeted changes, then recheck affected claims, requirements, and meaning.
-For capped feedback, keep the most consequential findings within the budget;
-routine qualifications should not displace them. Preserve the required text and
-its meaning while cutting, and recheck the limit after the last change.
+Under a cap, consequential findings outrank routine qualifications (Deliver).
 
-Stop when requested scope is met and material defects are addressed. After two
-broad rounds without new evidence, expose remaining tradeoffs before expanding
-review. New information can justify further work. Never optimize indefinitely
-against the model's own changing preferences.
+Stop when the requested scope is met and material defects are addressed. After
+two broad rounds without new evidence, set out the remaining tradeoffs for the
+author instead of optimizing against your own shifting preferences; new
+information can justify another round.

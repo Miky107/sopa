@@ -1,14 +1,11 @@
 # Writing case state and provenance
 
-Work in the author's existing workspace. Conversation-only operation is valid.
-If persistence is useful, keep a small `.sopa/` case record alongside the user's
-existing drafts and exports. Do not move files merely to enforce a layout.
-All cases, annotations, private examples, and evidence stay outside this plugin.
-
-Keep references rather than unnecessary copies of sources. Use the host's privacy
-and memory controls. No global author profile, hidden cross-case memory, telemetry,
-embedding service, or hosted account is part of sopa. Local source files may still
-be processed by the selected host/model; do not advertise local-only AI.
+Work in the author's workspace; conversation-only work is valid. When
+persistence helps, keep a small `.sopa/` case record beside the author's drafts,
+moving nothing and storing references rather than copies. Sopa has no global
+profile, cross-case memory, telemetry, embeddings, or hosted service, yet the
+host model still reads local files, so never call it local-only AI. Case data
+stays outside the plugin (the skill's Authorization commitment).
 
 ## Logical records, only as needed
 
@@ -23,10 +20,11 @@ be processed by the selected host/model; do not advertise local-only AI.
 | Feedback F | Source/reviewer, revision, anchored passage, comment/interpretation, issue, severity, confidence, disposition, repair |
 | Export | Revision, path, format, checks actually performed, check time, pending checks, readiness |
 
-Use Markdown tables or structured data; no graph service is necessary. A local
-copyedit rarely needs all these records. Never mix identities or private sources
-across cases. On resume identify the current brief and files instead of trusting
-stale conversation state. The author can correct or delete persisted case records.
+Use Markdown tables or structured data; a copyedit rarely needs any. Never mix
+identities or private sources across cases, which would leak one author's
+material into another's. On resume, re-identify the current brief and files
+rather than trusting stale conversation. The author can correct or delete any
+record.
 
 ## Change and invalidation
 
@@ -36,15 +34,13 @@ the new revision. Changed export → repeat affected layout/limit checks. Reorde
 paragraphs do not prove a comment is resolved. Preserve original intent for
 semantic comparison; explicit author changes can legitimately update it.
 
-Use an actual revision/hash when available; otherwise an explicit document version.
-Never invent a computed hash or an inspection timestamp. Keep a compact handoff
-when storage is unavailable. A portable handoff contains the brief, current
-version, source status, open findings, and next step, not a copied biography.
+Record an actual revision or hash, else an explicit version. Never invent a hash
+or timestamp: it would attest a check that never happened. Without storage, hand
+off the brief, version, source status, open findings, and next step.
 
 ## Synthetic example
 
-A project log says a team surveyed six sites and the author designed the sampling
-sheet. Claim C-01 says the author designed that sheet; it is directly supported.
-Claim C-02 says they independently ran the whole survey; it is unsupported. A
-passage can use C-01 to explain a methodological choice without borrowing C-02's
-scope. If the log changes, that passage's support check becomes stale.
+A log says a team surveyed six sites and the author designed the sampling sheet.
+C-01 (the author designed the sheet) is supported; C-02 (the author ran the
+survey alone) is not. A passage may use C-01 without borrowing C-02's scope, and
+goes stale if the log changes.

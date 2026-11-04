@@ -1,80 +1,73 @@
 # Evidence and claims
 
-For factual writing, evidence can include observations, data, code, proofs,
-primary literature, records, and first-person testimony. Match support to the
-claim type. For fiction, invented events belong to the creative brief and canon;
-do not demand real-world proof of them. Verify real attributed sources and
-factual representations where they matter.
+Evidence for factual writing includes observations, data, code, proofs, primary
+literature, records, and testimony. In fiction, invented events answer to the
+brief and canon, but real attributed sources and facts still need checking.
+Reused or closely paraphrased text is covered in
+[sources-and-formats.md](sources-and-formats.md).
 
 ## Inventory with boundaries
 
-Inspect user-designated folders, supplied files, and relevant authorized connected
-sources. Ask for missing access only when needed. Use targeted discovery; do not
-scan unrelated personal folders. Memory is a lead whose provenance must be made
-explicit, not automatic proof. Avoid persisting private content outside the case.
+Inspect designated folders, supplied files, and authorized connected sources,
+leaving unrelated personal folders unread. Memory is a lead until its
+provenance is stated.
 
-For each relevant experience, identify context, dates, the author's role,
-individual actions, collaborators, outcomes, limitations, and learning in the
-author's own account. When a story lacks a turning point, ask what decision
-they made and why. Do not invent a dramatic motivation.
+From the author's own account, establish each experience's context, dates, role,
+individual actions, collaborators, outcomes, limits, and learning. When a story
+lacks a turning point, ask what the author decided and why rather than supplying
+a dramatic motive.
 
-An evidence record contains:
+An evidence record holds:
 
-- Stable ID and source locator: file + section/page/lines, URL + section, or dated
-  author statement. Add a version/hash when available and helpful.
-- What the source actually supports, its author, event date, and access date.
-- Attribution, scope, limitations, and sensitivity restrictions.
-- Status: artifact-supported / author-attested / memory-lead / contradicted /
-  unverified. Author testimony can support personal reflection without a certificate.
+- A stable ID and locator (file and section, page, or lines; URL and section; or
+  dated author statement), with version or hash when useful.
+- What the source supports, its author, event date, and access date.
+- Attribution, scope, limitations, and sensitivity.
+- Status: artifact-supported, author-attested, memory-lead, contradicted, or
+  unverified. Author testimony can support personal reflection.
 
-An old CV is a source of assertions, not independent corroboration. Two documents
-copied from the same CV do not constitute two independent sources. Do not require
-public proof for every personal experience or penalize authors without formal
-credentials. Match evidence strength to the kind and stakes of the assertion.
+An old CV holds assertions, not corroboration, and documents copied from it are
+one source. Scale evidence to the claim's stakes: personal experience needs no
+public proof, and authors without formal credentials lose nothing by it.
 
 ## Map evidence to requirements
 
-Use a compact matrix: requirement → claim → evidence → reasoning → document and
-passage → gap. Evaluate relevance, directness, specificity, ownership, recency
-when relevant, and overlap with other documents. Do not sum these into an
-admissions probability. A small, well-explained contribution can be stronger than
-an impressive project whose author contribution is unclear.
+Use a compact matrix: requirement → claim → evidence → reasoning → passage →
+gap. Judge relevance, directness, specificity, ownership, recency, and overlap
+between documents separately, rather than as an admissions probability. A small,
+clearly owned contribution can beat an impressive project where the author's
+part is unclear.
 
-Distinguish completed results, preliminary observations, team achievements,
-individual work, intentions, and interpretation. Preserve these distinctions
-through every rewrite and translation. “Contributed to” must not become “led.”
-Do not turn a local benchmark into production impact or a manuscript into a
-publication. Keep uncertainty, denominators, baselines, and relevant conditions
-when reporting numbers. Never manufacture metrics because a CV guide recommends
-quantification. Describe a concrete outcome when no defensible number exists.
+Keep completed and preliminary results, team and individual work, intentions,
+and interpretation distinct through every rewrite and translation: "contributed
+to" stays "contributed to", a local benchmark is not production impact, a
+manuscript is not a publication. Give numbers with uncertainty, denominators,
+baselines, and conditions. Never manufacture a metric because CV advice favors
+quantification; one indefensible number discredits the rest, so describe a
+concrete outcome.
 
-Conflicting dates, titles, metrics, or roles become an explicit issue with both
-locators. Use confirmed facts, omit the disputed detail, or ask the author.
-Do not select the most flattering version. Reusing evidence across documents is
-allowed when each use serves a different question; copying the same narrative
-everywhere wastes space.
+Treat conflicting dates, titles, metrics, or roles as an explicit issue citing
+both locators: use the confirmed fact, omit the detail, or ask, rather than
+choosing the most flattering version. Evidence can serve several documents when
+each use answers a different question.
 
 ## Claim ledger
 
-Track material factual claims with their supporting evidence IDs and draft
-locations. Mark support as direct / qualified / unsupported / disputed. Mark
-aspirations as future, not unsupported historical achievements. Keep the ledger
-outside the submission text. Re-open affected sources when a material claim is
-changed. An author must be able to explain their account in a follow-up
-interview, including limits and personal contribution.
+Track material factual claims with evidence IDs, draft locations, and support
+(direct, qualified, unsupported, disputed), marking aspirations as future.
+Reopen the sources when a material claim changes. The author should be able to
+defend the account in an interview, including its limits and their own part.
 
 ## Scholarly support
 
-For quoted or transcribed evidence, retain what was said and the conventions
-needed for analysis: disfluencies, pauses, overlaps, line IDs, or original
-spelling may be data. Keep verbatim excerpts intact during prose editing.
-If a cleaned rendering, translation, or transcription correction is explicitly
-requested, label its status, preserve the relevant locator, and distinguish
-it from the source. Correct surrounding prose without silently rewriting
-the record.
+Quoted or transcribed evidence is data: keep what was said and the conventions
+analysis needs (disfluencies, pauses, overlaps, line IDs, original spelling),
+and leave verbatim excerpts intact while editing the prose around them. A
+cleaned rendering, translation, or correction, made only on request, is labeled,
+keeps its locator, and stays distinct from the source record.
 
-Record source identity/version, inspected passage, access limits, and exactly
-which claim it supports. Separate direct findings from interpretation, preprints
-from reviewed work, association from causation, and reported results from
-independently reproduced results. Verify citation relevance, not merely existence.
-Use [academic-writing.md](academic-writing.md) for manuscript-specific checks.
+Record source identity and version, the passage inspected, access limits, and
+the claim supported. Separate findings from interpretation, preprints from
+reviewed work, association from causation, and reported from reproduced results.
+Check that a citation is relevant, not merely real. For manuscripts, see
+[academic-writing.md](academic-writing.md).
