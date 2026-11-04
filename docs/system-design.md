@@ -1,6 +1,7 @@
 # sopa system design
 
-Version 0.4.33. Design and source review updated 3 November 2026.
+The architecture below describes the maintained runtime. See
+[validation](validation.md) for versioned observations and current limits.
 
 ## Architecture
 

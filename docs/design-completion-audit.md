@@ -5,7 +5,7 @@ Earlier validation is evidence for its recorded scope, not blanket acceptance.
 
 | Requirement | Current evidence | Remaining verification |
 | --- | --- | --- |
-| Portable Claude and Codex installation | 0.4.37 installed; 307 tracked files matched; release CI 41775858331 passed | Revalidate after the next runtime release |
+| Portable Claude and Codex installation | 0.4.38 installed; 311 tracked files matched; release CI 41776514920 passed | Revalidate after the next runtime release |
 | Actual reference exposure and reviewers | Native Claude calls and full source matches; desktop Codex child traces | Child lifecycle parser and returning-reader distinctions implemented; live desktop evidence remains separate from CLI omissions |
 | Reader context and worthwhile openings | Real application review found a clear but interchangeable opening; 0.4.35 adds evidence selection and positive-interest criteria | 0.4.37 synthetic complete-letter review moved the evidence forward, but retained unnecessary closing deficits; real application rerun still unobserved |
 | Factual and authorial fidelity | Unit checks and native audits; earlier invented-repair failures retained | Review remaining failures; test changes against unseen facts and genres |
@@ -75,6 +75,18 @@ an author-unattested lesson. The auditor correction and its new-case observation
 are documented in [0.4.38 validation](validation.md); preserve both failures when
 assessing subsequent complete drafts. The observer now distinguishes
 asynchronous launch from completion; 99 unit tests pass after that change.
+
+The [0.4.38 complete-flow observations](../evals/results/application-reader-0438.json)
+retain two subject tasks and a separately identified scope clarification. The
+imaging letter no longer invents a personal lesson and both reviewers finish,
+but its observation/result wording is inconsistent. The initial literature
+request did not explicitly request a final draft: it used self-review, skipped
+reference files and repeated unnecessary limits. The clarified final request
+loaded references and completed both reviewers; the auditor identified unsupported
+attributions, which the coordinator removed. The final revision was self-reviewed
+and contains 158 words, below 190. Its author-supplied enjoyment was preserved.
+This supports the specific repair without proving dependable reference loading,
+uniform prose quality or causal improvement from one instruction change.
 
 ## Closure criteria
 
