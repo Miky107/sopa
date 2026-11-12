@@ -27,6 +27,24 @@ of two after. In three of nine first-round runs the model drafted from SKILL.md 
 the two required references; none of nine did after the loading sentence was made
 directive. These are small single-model samples, not a native client run.
 
+A third pass the same day adds guidance on holding a reader's attention (one line
+through the text, an opening the reader already cares about, the order of what the
+reader learns, surprise selected from the author's material), an evidence label R6
+and patterns P34 and P35, and reader-review questions on where the reader would stop;
+sources and limits are in [the research record](attention-and-narrative-research.md).
+Local suite: 167 tests, 125 subtests pass on the final text. Desk-simulated haiku
+runs with delegation unavailable, three rounds, guidance edited between rounds: a
+motivation letter from notes kept the author's stated order, the mentor episode and
+the unmeasured result in 4 of 4 runs and invented no fact, but omitted who the
+applicant is in 2 of 3 runs before a sentence requiring it was added and in none of
+one after; a pilot report put the recommendation first and kept the weak primary
+result and the open question in 3 of 3 runs, one of which closed by restating the
+decision; a status update, a landlord email, a congratulation and a post from notes
+added no hook, request or feeling in 9 runs. Two red-team readings found conflicts
+with chronology and procedure, author-stated order, wording-only edits and evidence
+scope, which were repaired before the last round. No reader study or native client
+run supports the new guidance.
+
 ## 0.4.64 current verification scope
 
 Codex reports 0.4.64 installed and enabled. All 547 tracked files match signed

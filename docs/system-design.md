@@ -148,7 +148,7 @@ findings using support and purpose rather than votes. Name self-review when the 
 ## Pattern review and research
 
 [Research](research.md) distinguishes empirical papers, institutional guides,
-community anecdotes, and design proposals. The [33-pattern taxonomy](../skills/sopa/references/patterns.md)
+community anecdotes, and design proposals. The [35-pattern taxonomy](../skills/sopa/references/patterns.md)
 checks semantic drift, empty reasoning, processing load, repetitive rhetoric, and
 narrative overdetermination. Each row says when a form is appropriate.
 

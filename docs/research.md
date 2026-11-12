@@ -56,7 +56,7 @@ model behavior. An accessible page is not proof that all its links were inspecte
 | How do Korean forms and lab expectations differ? | [Korean application follow-up](korean-application-research.md) | Bilingual instructions, reference versus submitted forms, distinct deadlines, bundled guides, and role-specific preparation |
 | How do Chinese routes and actual templates differ? | [Chinese application follow-up](chinese-application-research.md) | Combined versus separate writing tasks, source-language units, later supervisor choice, packet exceptions, declarations, and dated referee rules |
 | What do Canadian teaching examples and local rubrics add? | [Canadian writing follow-up](canadian-writing-research.md) | Argument-led organization, proposal milestone criteria, severity consequences, and artifact-specific course expectations |
-| How can writing invite continued reading? | [Craft/courses/writers](writing-craft-research.md), [reader expectations and instructional revisions](reader-expectations-talks.md), [literary/scientific structure](literary-and-scientific-structure.md) | Reader value, information flow, rhythm, openings, voice, and conditional techniques |
+| How can writing invite continued reading? | [Craft/courses/writers](writing-craft-research.md), [attention and narrative control](attention-and-narrative-research.md), [reader expectations and instructional revisions](reader-expectations-talks.md), [literary/scientific structure](literary-and-scientific-structure.md) | Reader value, information flow, rhythm, openings, voice, and conditional techniques |
 | What can annotated essays, writer habits, and lexical diagnostics establish? | [ANU and Sword follow-up](academic-writing-practices-research.md) | Retrieved annotation content, teaching functions, selected/self-reported practices, and diagnostic limits |
 | What context can the reader reasonably have? | [Audience research](audience-research.md), [reading ease evidence](reading-ease-evidence.md) | Domain, local knowledge, jargon, experienced effort, and distinct reader outcomes |
 | What do actual reading experiments measure? | [Headline selection](reading-ease-evidence.md#headline-selection-and-phrase-recognition), [AI simplification](reading-ease-evidence.md#ai-simplification-and-comprehension-assessment), [expert readers](reading-ease-evidence.md#expert-readers-and-formal-language) | Clicks, recognition, assessed comprehension, professional judgments, and limits on transfer |
@@ -317,7 +317,7 @@ or causal claims about acceptance.
 
 There is no complete or permanent list of AI-writing patterns, no validated rule
 that one phrase proves authorship, and no evidence here that removing tics alone
-creates good writing. The 33-family catalog mixes clearly labeled research,
+creates good writing. The 35-family catalog mixes clearly labeled research,
 practice advice, anecdotes, and proposed diagnostics. Profiles, reverse outlines,
 feedback triage, and brief-reader exercises are design choices requiring behavior
 evaluation. No live web installation, cross-host editorial benchmark, or research
