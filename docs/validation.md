@@ -36,11 +36,12 @@ Local suite: 167 tests, 125 subtests pass on the final text. Desk-simulated haik
 runs with delegation unavailable, three rounds, guidance edited between rounds: a
 motivation letter from notes kept the author's stated order, the mentor episode and
 the unmeasured result in 4 of 4 runs and invented no fact, but omitted who the
-applicant is in 2 of 3 runs before a sentence requiring it was added and in none of
-one after; a pilot report put the recommendation first and kept the weak primary
+applicant is in the one run before a sentence requiring it was added and in 1 of 3
+after; a pilot report put the recommendation first and kept the weak primary
 result and the open question in 3 of 3 runs, one of which closed by restating the
 decision; a status update, a landlord email, a congratulation and a post from notes
-added no hook, request or feeling in 9 runs. Two red-team readings found conflicts
+added no hook, request or feeling in 8 runs, and a wording edit of a cover-letter
+paragraph was not restructured in its one run. Two red-team readings found conflicts
 with chronology and procedure, author-stated order, wording-only edits and evidence
 scope, which were repaired before the last round. No reader study or native client
 run supports the new guidance.
