@@ -171,9 +171,10 @@ The author owns the final position, voice, and decision to publish or submit.
 
 ## Distribution and implementation status
 
-The default branch contains native marketplace catalogs for Claude and Codex,
-both resolving to the root plugin. Source installation needs no generated branch
-or build. The same checkout contains both skill folders and all shared resources.
+Clients install a generated `marketplace` branch that CI rebuilds when the
+manifest version changes; it contains both skill folders, all shared resources,
+the native agents and the catalogs for Claude and Codex. The default branch is
+the development source and carries only the catalog that points at that branch.
 See [marketplace setup](marketplaces.md).
 
 Shared skill source supports Claude and Codex. Web builds make each skill

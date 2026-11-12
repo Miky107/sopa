@@ -7,13 +7,43 @@ historical snapshots, not blanket claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 earlier review areas, observations and acceptance concerns.
 
-## 12 November 2026 revision (unreleased)
+## 0.4.65 release branch and automated publication (12 November 2026)
+
+The three revisions recorded in the next section are versioned as 0.4.65.
+Distribution changed with it: clients install a generated `marketplace` branch,
+and a [release workflow](../.github/workflows/release.yml) publishes that
+branch, the tag and the archives when the manifest version has no tag. See
+[marketplace setup](marketplaces.md#release-process).
+
+Checked on the working tree before the first release:
+
+- Local suite: 177 tests, 128 subtests pass; the package validator, the release
+  decision (`tag=v0.4.65`, `release=true`) and all three archive builds pass.
+- `claude plugin validate` passes on the checkout and on the built release tree
+  (Claude Code 2.1.319). Its directory-only notes (no license, no PNG icon)
+  concern submission to a vendor directory, not repository installation.
+- A headless Claude session loaded with `--plugin-dir` on the built release
+  tree exposed the writing skill and the three specialist agents. Its reference
+  read was denied by a local permission rule on the build directory, so
+  reference loading from the tree was not observed in a session; the test suite
+  checks that the tree's files are the source files.
+- Oh My Pi 18.16.0 accepted the built tree as a local marketplace and resolved
+  `sopa@sopa` in a dry-run install; nothing was installed and the temporary
+  marketplace was removed.
+- The `skills` CLI found both skills in the built tree (`--list`); no
+  installation into another agent was made.
+
+Not checked before release: the workflow itself, installation from the
+published branch in any client, a GitHub source with a ref against this private
+repository, and Cursor, which is not installed on the test machine.
+
+## 12 November 2026 revision (released as 0.4.65)
 
 Skill text changed after 0.4.64: review is mandatory for every text, short email and
 message guidance was added, language guidance was made generic, and the AI-pattern
 evidence labels were re-audited. Local suite: 167 tests, 125 subtests pass. Desk-simulated
-haiku red-team rounds ran on the final text; no native client run, release build or
-version bump has been made, so the 0.4.64 records below describe the previous text.
+haiku red-team rounds ran on the final text; no native client run was made, so the
+0.4.64 records below describe the previous text.
 
 A later pass the same day keeps an author's inconsistent date and stated emotion and
 asks instead of correcting, removes review labels from deliverables, and adds a check

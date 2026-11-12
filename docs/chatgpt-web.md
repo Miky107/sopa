@@ -63,8 +63,9 @@ entrypoint has an explicit complete read in this trace.
 describes shared ChatGPT/Codex plugin distribution. Public directory distribution
 involves its supported submission/review process;
 workspace creation is a separate route. A GitHub repository is not automatically
-an installed web plugin. The default branch provides a repository marketplace
-for native Claude/Codex installation; this does not mean the plugin has a universal public directory
+an installed web plugin. The repository provides a marketplace for native
+Claude/Codex installation, and each GitHub release attaches the portable
+archives; this does not mean the plugin has a universal public directory
 listing. See [marketplace setup](marketplaces.md).
 
 The [plugin quickstart](https://developers.openai.com/plugins/quickstart) shows a

@@ -13,7 +13,7 @@ server, credential, telemetry, or external dependency declared by this package.
 
 | Capability | Claude Code | Codex |
 | --- | --- | --- |
-| Marketplace catalog | `.claude-plugin/marketplace.json` | `.agents/plugins/marketplace.json` |
+| Marketplace catalog | `.claude-plugin/marketplace.json` on the default branch | `.agents/plugins/marketplace.json` on the `marketplace` branch |
 | Shared instructions | `skills/` | `skills/` through plugin or skill installation |
 | Host manifest | `.claude-plugin/plugin.json` | Root `plugin.json`, compatibility `.codex-plugin/plugin.json` |
 | Native specialists | Root `agents/*.md` | Optional standalone TOML templates under `adapters/codex/agents/` |
@@ -21,10 +21,12 @@ server, credential, telemetry, or external dependency declared by this package.
 | Without delegation | Separate sequential passes | Separate sequential passes |
 | Hooks in this version | None registered | None registered |
 
-Both repository catalogs point to `./`, the complete plugin at the repository
-root. Installing `sopa@sopa` brings both skills and their references together. No
-Python, build step, MCP server, or separate marketplace branch is needed to use
-the installed workflows. See [marketplace setup](marketplaces.md).
+Both catalogs resolve to the generated `marketplace` branch, which CI rebuilds
+for each released version. Installing `sopa@sopa` brings both skills and their
+references together. No Python, local build or MCP server is needed to use the
+installed workflows. Oh My Pi reads the Claude catalog; agents that only read
+the Agent Skills layout install the two skill folders from the same branch.
+See [marketplace setup](marketplaces.md).
 
 Standalone archives contain their own copies of the shared reference library;
 see [ChatGPT web](chatgpt-web.md) for host-dependent import support. Archive
