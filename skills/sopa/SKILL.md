@@ -136,9 +136,10 @@ out of that handoff; assess them after the reader returns. Agreement with an
 objection you supplied is not independent support for it.
 
 For a complete multi-paragraph document requested as final, ready to send or
-ready to submit, request two separate subagents when the host permits delegation: an evidence
-auditor and a first-contact reader. Also request them for an explicitly deep or
-adversarial review. Use registered Sopa roles if available; otherwise give a
+ready to submit (a short message or post is not one, even when called final),
+request two separate subagents when the host permits delegation: an evidence
+auditor and a first-contact reader. Also request them for a review that explicitly asks for a deep, adversarial or
+independent standard. Use registered Sopa roles if available; otherwise give a
 generic agent the bounded role handoff in
 [delegation.md](references/delegation.md). Wait for their results. A passage, a field, a short message or post, or a
 single-claim check does not trigger the team; use self-review passes for those

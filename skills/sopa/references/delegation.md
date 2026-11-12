@@ -5,7 +5,7 @@ they need not be separate agents. Never change model settings, permissions, or
 multi-agent configuration to make the workflow work. A web skill does not install
 Claude or Codex native agent definitions.
 
-For complete multi-paragraph final-document requests and reviews that name a deep or adversarial standard,
+For complete multi-paragraph final-document requests and reviews that name a deep, adversarial or independent standard,
 spawn an evidence/consistency reviewer and a first-contact reader if the host
 permits it; wait for both. This is an explicit skill request for delegation,
 subject to higher-priority rules and the user's opt-out. A registered custom
