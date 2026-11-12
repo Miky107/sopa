@@ -142,17 +142,16 @@ forwarded, and collaborators' prose distinct from the author's own. Borrow style
 choices, never an old sample's facts, identities, or commitments; the current
 brief governs what the new text says.
 
-Edit each language by its own norms. English plain-language advice (active
-voice, short sentences, first person) does not transfer automatically: Spanish
-academic prose commonly uses the impersonal *se*, and French, German, or
-Portuguese venues have their own conventions. Correct clear errors such as
-Spanish *dequeísmo* or *queísmo*, unidiomatic calques from English, and
-inconsistent person within a section. Treat a long sentence or a passive
-construction as a candidate for review only when agreement or reference becomes
-unclear. Keep the author's national variety of the language; do not normalize
-toward one country's vocabulary or spelling. In Spanish, keep connectives that mark information structure (*sin embargo*,
-*es decir*, *por tanto*) rather than stripping or adding them mechanically.
-A worked Spanish example is in [examples.md](examples.md).
+Edit each language by its own norms and in the author's language and national
+variety. Advice written for English (active voice, short sentences, first
+person) does not transfer automatically: academic conventions differ by
+language and venue, so infer them from the author's text and the target.
+Correct clear grammatical errors, unidiomatic calques from another language and
+inconsistent person within a section; keep connectives that mark information
+structure rather than stripping or adding them mechanically. Treat a long
+sentence or a passive construction as a candidate for review only when
+agreement or reference becomes unclear. Do not normalize regional vocabulary or
+spelling toward one variety.
 
 ### Check meaning after editing
 

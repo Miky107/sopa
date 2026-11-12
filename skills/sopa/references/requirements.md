@@ -55,7 +55,9 @@ Distinguish words, characters, and bytes, and record whether spaces, line breaks
 citations, and labels count. Each stated limit is its own measure: a word
 equivalent replaces neither a character nor a byte cap, and ambiguity about how
 limits relate is recorded. Each field must meet its own cap; spare capacity in
-another field cannot offset an overrun. For bytes, name the encoding and newline assumptions; visible characters,
+another field cannot offset an overrun. If mandatory content cannot fit a cap,
+do not drop an item silently: deliver the compliant version, name the omitted
+items in a note outside the copy, and ask which rule the requester prefers. For bytes, name the encoding and newline assumptions; visible characters,
 code points, and UTF-16 units can differ, so use the portal's convention when
 known. A count covers only the text measured, so an unknown portal counter or
 unseen full entry stays unverified; recheck the pasted entry when possible.

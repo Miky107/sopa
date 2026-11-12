@@ -88,17 +88,3 @@ Request: improve readability without touching the source structure.
 Why: the citation command, key, `~`, and label are unchanged. The edit does not
 invent who uses the method. The reply notes "markup unchanged".
 
-## Spanish: correct the error, keep the register
-
-Request: corrección de estilo para un artículo académico.
-
-> Before: Se considera de que los resultados obtenidos son consistentes, y se
-> realizó la medición de las variables en tres momentos.
-
-> After: Se considera que los resultados son consistentes; las variables se
-> midieron en tres momentos.
-
-Why: "de que" after "se considera" is dequeísmo, a clear error. The impersonal
-*se* preserves this author's academic register, so it stays; the nominalized "se realizó
-la medición de" becomes a direct verb. The author's regional vocabulary would
-stay too.

@@ -25,6 +25,11 @@ individual actions, collaborators, outcomes, limits, and learning. When a story
 lacks a turning point, ask what the author decided and why rather than supplying
 a dramatic motive.
 
+When a personal or memorial text names a third party's private matter (health,
+family conflict, a secret), do not add it from inference; use only what the
+author supplied, and flag it as the author's decision to include in a public or
+spoken piece.
+
 An evidence record holds:
 
 - A stable ID and locator (file and section, page, or lines; URL and section; or
