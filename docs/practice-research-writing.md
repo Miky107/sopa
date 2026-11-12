@@ -105,3 +105,5 @@ regulation or recover the inaccessible central admissions checklist.
 Coverage of practice research, institutions, disciplines, and languages remains
 incomplete. No actual examiner report, applicant revision chain, portfolio
 quality judgment, reader trial, or causal selection effect was established.
+
+See also: [Practice-research preparation in two native clients](practice-research-behavior-2026-11-03.md).

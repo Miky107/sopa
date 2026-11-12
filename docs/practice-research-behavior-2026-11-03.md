@@ -74,3 +74,5 @@ establish a reliability rate, causal instruction effect, creative-research merit
 admission/degree outcome, or complete scenario coverage. Native `sopa-review`,
 long-document/export, live portal, ChatGPT web, and human ease/interest remain
 untested here. Broader institutional and disciplinary research remains open.
+
+See also: [Practice research: portfolios, arguments, and doctoral stages](practice-research-writing.md).

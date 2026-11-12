@@ -36,3 +36,5 @@ have easy contrasts and explicit briefs, and were assessed by the coordinating
 model. There is no randomized baseline, independent human reader, real reading
 time, specialist-agent invocation, rendered export, or acceptance outcome.
 The observation cannot isolate the effect of the new guidance.
+
+See also: [Reading ease, interest, and evidence](reading-ease-evidence.md).

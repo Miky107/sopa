@@ -71,3 +71,5 @@ exposure remains unresolved despite the locally appropriate outputs. No native
 `sopa-review`, long-document/export, live-call policy, ChatGPT web, independent
 editor, or human-reader evaluation occurred. The broader research and reader
 assessment remain open.
+
+See also: [Narrative and team CVs: evidence, contribution, and actual formats](narrative-cv-research.md).

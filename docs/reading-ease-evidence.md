@@ -200,3 +200,5 @@ design aid, not an instrument validated by the cited studies or a completed
 Sopa human evaluation.
 
 See also the [qualification follow-up](qualification-and-reader-evidence.md).
+
+See also: [Native reading-ease and interest observations](reading-ease-behavior-2026-11-03.md).

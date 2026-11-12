@@ -1,6 +1,6 @@
 # Research basis and limits
 
-Updated 4 November 2026 UTC. This is a focused review of writing research and tooling,
+Updated 12 November 2026 UTC (index of dated records added; research sources last read 4 November). This is a focused review of writing research and tooling,
 not a systematic review, detector benchmark, or study of publication/admission
 outcomes. Public sources are recorded here; private documents are not part of the
 repository's evidence corpus. No study was reproduced in this work.
@@ -237,6 +237,74 @@ limits; this is separate from native client activation and human evaluation.
 - [ChatGPT skill upload example](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide) and [Build skills](https://learn.chatgpt.com/docs/build-skills?product=breeze): documented upload/invocation routes; account availability still needs checking.
 - [OpenAI plugin quickstart](https://developers.openai.com/plugins/quickstart): demonstrates a remote MCP plugin used in ChatGPT Work on the web. It is not evidence that local scripts or folders are available there.
 - [Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents), [Claude manifests](https://code.claude.com/docs/en/plugins-reference), [Claude subagents](https://code.claude.com/docs/en/sub-agents), and [Claude hooks](https://code.claude.com/docs/en/hooks): distinct host mechanisms; inspect current versions before release.
+
+## Everyday writing records (provisional)
+
+Provisional records for the general-purpose scope; each lists what was actually opened
+and what is not established. None is a measured writing outcome.
+
+| Record | Topic |
+| --- | --- |
+| [Short messages and emails](short-message-research.md) | action-first structure, informational vs relational messages, tone, length |
+| [Plain language and accessibility](plain-language-research.md) | plain-language standards, WCAG and COGA, readability-score limits |
+| [Business and professional writing](business-writing-research.md) | reports, memos, summaries, talks, professional posts |
+
+## Dated behavior and review records
+
+These records predate the mandatory review gate and the email/message guidance
+added in the 12 November 2026 revision; their runs did not test either, so read
+them as evidence about the behavior they name, not about current review policy.
+
+| Record | Topic |
+| --- | --- |
+| [Native audience and readability pilot](audience-behavior-2026-11-03.md) | audience behavior |
+| [Audience adaptation and the limits of polish](audience-ease-behavior-2026-11-03.md) | audience ease behavior |
+| [Codex writing-sample activation and adaptation](codex-sample-behavior-2026-11-03.md) | codex sample behavior |
+| [Installed compound-limit checks: exact files and a page inventory](compound-limits-behavior-2026-11-03.md) | compound limits behavior |
+| [Creative-doctoral application and prose observations](creative-doctoral-behavior-2026-11-03.md) | creative doctoral behavior |
+| [Installed Codex: scoped source comparison](department-scope-behavior-2026-11-03.md) | department scope behavior |
+| [Supplied assistance records and unavailable history in two clients](disclosure-record-behavior-2026-11-03.md) | disclosure record behavior |
+| [Installed Codex document-boundary observations](document-boundaries-behavior-2026-11-03.md) | document boundaries behavior |
+| [Drafting flow: observed routing and imperfect restraint](drafting-flow-behavior-2026-11-03.md) | drafting flow behavior |
+| [Complete passage delivery: two clients and both entry points](edited-passage-behavior-2026-11-03.md) | edited passage behavior |
+| [Source folder to editable document and PDF](export-workspace-behavior-2026-11-03.md) | export workspace behavior |
+| [Native fiction drafting, preservation, and viewpoint observation](fiction-craft-behavior-2026-11-03.md) | fiction craft behavior |
+| [Inference history in a scientific writing packet](inference-history-behavior-2026-11-03.md) | inference history behavior |
+| [Instruction force and self-identified drift: mixed native follow-up](instruction-force-followup-2026-11-03.md) | instruction force followup |
+| [Native bilingual guide-page observation](korean-form-behavior-2026-11-03.md) | korean form behavior |
+| [Multi-file manuscript drafting: outcomes and denominators](manuscript-writing-behavior-2026-11-03.md) | manuscript writing behavior |
+| [Mathematical copyediting: compression and preserved scope](mathematical-edit-behavior-2026-11-03.md) | mathematical edit behavior |
+| [Installed multi-file writing: supported claims and separate review notes](multifile-writing-behavior-2026-11-03.md) | multifile writing behavior |
+| [Narrative CV drafting and critique in two clients](narrative-cv-behavior-2026-11-03.md) | narrative cv behavior |
+| [Native client behavior check](native-behavior-2026-11-03.md) | native behavior |
+| [Native exposure: parsed command, instruction body, and missed reads](native-exposure-behavior-2026-11-03.md) | native exposure behavior |
+| [Output budgets, selection, and preservation in two native clients](output-budget-behavior-2026-11-03.md) | output budget behavior |
+| [Practice-research preparation in two native clients](practice-research-behavior-2026-11-03.md) | practice research behavior |
+| [Program boundaries and teaching repairs in two native clients](program-boundary-behavior-2026-11-03.md) | program boundary behavior |
+| [Native proposal review pilot](proposal-behavior-2026-11-03.md) | proposal behavior |
+| [Installed Codex live-web requirements observation](public-requirements-behavior-2026-11-03.md) | public requirements behavior |
+| [Necessary qualifications and deliberate fictional formality](qualification-selection-behavior-2026-11-03.md) | qualification selection behavior |
+| [Reader judgments and assistance scope: native observations](reader-and-assistance-behavior-2026-11-03.md) | reader and assistance behavior |
+| [Reading ease as a core revision criterion](reader-first-behavior-2026-11-03.md) | reader first behavior |
+| [Contextual readiness: follow-up observation](readiness-behavior-2026-11-03.md) | readiness behavior |
+| [Native reading-ease and interest observations](reading-ease-behavior-2026-11-03.md) | reading ease behavior |
+| [Review closure ledger — November 3, 2026](review-closure-2026-11-03.md) | review closure |
+| [Objects of review: native observation and remaining failures](review-object-behavior-2026-11-03.md) | review object behavior |
+| [Native observations on source-based interpretation](source-interpretation-behavior-2026-11-03.md) | source interpretation behavior |
+| [Source records and authorized cleaning in two clients](source-record-behavior-2026-11-03.md) | source record behavior |
+| [Delivery, evaluation, and role: two native observations](staged-evaluation-behavior-2026-11-03.md) | staged evaluation behavior |
+| [Native theory-argument review and preservation control](theory-argument-behavior-2026-11-03.md) | theory argument behavior |
+| [Repairs from the trajectory findings](trajectory-repair-2026-11-09.md) | trajectory repair |
+| [Trajectory review and revision diagnostics](trajectory-review-2026-11-09.md) | trajectory review |
+| [Installed Codex text, figure, and source consistency pilot](visual-claims-behavior-2026-11-03.md) | visual claims behavior |
+| [Whole-passage ease and restraint: native observations](whole-passage-ease-behavior-2026-11-03.md) | whole passage ease behavior |
+| [Factual clarification follow-up: two candidate snapshots](whole-passage-followup-2026-11-03.md) | whole passage followup |
+| [Native selection and adaptation of a complete short writing sample](writing-sample-behavior-2026-11-03.md) | writing sample behavior |
+| [Compatibility, installation and hooks](compatibility.md) | host install and delegation contract |
+| [Harness and editorial workflow review](harness-review.md) | host workflow sources |
+| [Deterministic checks and host hooks](hook-feasibility.md) | hook feasibility |
+| [Writing skill source review (JSON)](writing-skill-source-review.json) | machine-readable data behind [peer writing skills](peer-writing-skills-review.md) |
+
 
 ## What this evidence does not establish
 

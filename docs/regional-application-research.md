@@ -6,6 +6,17 @@ units and document formats. Spanish and Portuguese instructions were inspected
 in their original languages and summarized in English. Examples are not a
 ranking, a census, current vacancy advice, or evidence of acceptance effects.
 
+## Regional record hub
+
+Country and region records, by scope: [Brazil](brazilian-writing-research.md) ·
+[Canada](canadian-writing-research.md) · [China](chinese-application-research.md) ·
+[Francophone](francophone-writing-research.md) · [France](french-application-research.md) ·
+[Germany](german-writing-mentors.md) · [India](india-application-research.md) ·
+[Japan](japanese-application-research.md) · [Korea](korean-application-research.md) ·
+[Middle East](middle-east-writing-research.md) · [Nordic](nordic-doctoral-research.md) ·
+[Singapore and Hong Kong](singapore-hong-kong-writing-research.md) ·
+[Taiwan](taiwan-writing-research.md) · [international doctoral map](international-doctoral-research.md).
+
 ## Latin American source examples
 
 | Source and scope | Inspected content and access | Writing implication and limit |

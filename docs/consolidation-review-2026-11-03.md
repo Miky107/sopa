@@ -132,3 +132,5 @@ installation succeeded. The existing soup SVG remains the repository icon.
 Human participants, an authenticated web acceptance session and the owner's
 license/publication choices remain external prerequisites. No admission-success,
 AI-detector-evasion or human-readability claim is made.
+
+See also: [Review closure ledger — November 3, 2026](review-closure-2026-11-03.md).

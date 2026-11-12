@@ -34,3 +34,5 @@ admissions advantage. Neither selecting the original nor reducing repetition
 establishes that people prefer the result. These observations extend the earlier
 [reading-ease pilot](reading-ease-behavior-2026-11-03.md), with the new unsupported
 interpretation retained as a failure of semantic restraint, not counted as a gain.
+
+See also: [Factual clarification follow-up: two candidate snapshots](whole-passage-followup-2026-11-03.md).

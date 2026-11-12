@@ -144,3 +144,5 @@ future content.
 | Auckland scholarship-linked DOCX | `d42b6a2d0d7ac62c27e37a127519ef1753a8b0363b05e17b1472b5c02f7b54b8` |
 | Jenner 2016 conference PDF | `580b144d40e77738fb8470ef54870e9cc017c4510c9f0c360c7d334a074c09bf` |
 | Edinburgh pre-application HTML | `a222a40f2c2d6871f3dc0e76a83d948de63f537c5efccae8111597ddecc3e487` |
+
+See also: [Creative-doctoral application and prose observations](creative-doctoral-behavior-2026-11-03.md).
