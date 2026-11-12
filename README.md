@@ -86,9 +86,11 @@ to the capability it asks you to demonstrate.
 
 ## Getting started
 
-### Claude Code
+Every route installs the same released files: both skills, their shared
+references and the specialist agents. Releases are built by CI on the
+`marketplace` branch; the default branch is the development source.
 
-Add the marketplace and install Sopa:
+### Claude Code
 
 ```sh
 claude plugin marketplace add Miky107/sopa
@@ -96,36 +98,51 @@ claude plugin install sopa@sopa
 ```
 
 Start a new session in your writing folder. Invoke `/sopa:sopa` or
-`/sopa:sopa-review`. The installation includes both skills, their references, and
-Claude's three specialist agents, used for the mandatory review when delegation is permitted.
+`/sopa:sopa-review`. Claude's three specialist agents are used for the mandatory
+review when delegation is permitted.
 
 ### Codex
 
 ```sh
-codex plugin marketplace add Miky107/sopa
+codex plugin marketplace add Miky107/sopa --ref marketplace
 codex plugin add sopa@sopa
 ```
 
-Start a new chat and invoke `$sopa` or `$sopa-review`. Both skills and their shared
-references install together; no manual copying or local build is needed.
+Start a new chat and invoke `$sopa` or `$sopa-review`.
 
-The marketplace lives on the default branch. There is no separate release branch
-to select. Sopa uses your client's existing tools and needs no additional service,
-API key, Python runtime, or server to run its writing workflows.
-
-**Repository access:** this repository is currently private, so installers need
-read access. If your GitHub access uses SSH, replace the first command for your
-client with the corresponding command below:
+### Oh My Pi
 
 ```sh
-claude plugin marketplace add git@github.com:Miky107/sopa.git
-codex plugin marketplace add git@github.com:Miky107/sopa.git
+omp plugin marketplace add Miky107/sopa
+omp plugin install sopa@sopa
 ```
 
-Then run that client's install command above. On clients with a marketplace UI,
-add `Miky107/sopa` as a repository marketplace and choose **Sopa** where supported.
-See [marketplace setup](docs/marketplaces.md) for local development and
-[update and version checks](docs/marketplaces.md#updates-and-maintenance).
+### Cursor and other agents
+
+Agents that read the Agent Skills layout can install the two skills with the
+[`skills` CLI](https://github.com/vercel-labs/skills). Install both: the review
+skill reads the references of the writing skill.
+
+```sh
+npx skills add https://github.com/Miky107/sopa/tree/marketplace --skill sopa sopa-review
+```
+
+Add `-a cursor`, `-a opencode` or another agent name to choose the target, and
+`-g` to install for every project. Cursor can also load the released tree as a
+local plugin from `~/.cursor/plugins/local/sopa`; that route has not been
+tested with a Cursor installation.
+
+### Access and updates
+
+Sopa uses your client's existing tools and needs no additional service, API key,
+Python runtime, or server to run its writing workflows.
+
+This repository is currently private, so installers need read access. If your
+GitHub access uses SSH, use `git@github.com:Miky107/sopa.git` in place of
+`Miky107/sopa` in the first command for your client.
+
+See [marketplace setup](docs/marketplaces.md) for the release process, local
+development and [update and version checks](docs/marketplaces.md#updates-and-maintenance).
 After updating, start a new chat; an earlier conversation may have loaded an
 older version.
 
@@ -137,8 +154,9 @@ skill ZIP upload is not a universal web installation route.
 
 Sopa's GitHub marketplace installs into the native clients above. It does not
 publish Sopa to ChatGPT's plugin directory or automatically install it on the web.
-See [ChatGPT web setup](docs/chatgpt-web.md) for the documented Plugin Creator
-route, portable archives, and a manual fallback. Import and execution of this
+Each [GitHub release](https://github.com/Miky107/sopa/releases) carries the
+portable archives. See [ChatGPT web setup](docs/chatgpt-web.md) for the
+documented Plugin Creator route and a manual fallback. Import and execution of this
 checkout in an authenticated web account remain unverified.
 
 The host supplies browsing, file access, and document tools. Sopa identifies
@@ -163,16 +181,22 @@ Python 3.11 or later is needed for the package tools:
 
 ```sh
 python3 scripts/validate_package.py
+python3 scripts/check_release.py
 python3 -m unittest discover -s tests -v
 python3 scripts/build_packages.py
 ```
+
+To release, change the version in the three plugin manifests and the catalog,
+then push to the default branch. CI publishes the `marketplace` branch, the tag
+and the archives; see [marketplace setup](docs/marketplaces.md#release-process).
 
 If Claude Code is installed, validate its plugin manifest with `claude plugin validate .`.
 
 Source landmarks:
 
 - [`skills`](skills) — writing workflows and shared references.
-- [`.claude-plugin`](.claude-plugin) and [`.agents/plugins`](.agents/plugins) — native marketplace catalogs.
+- [`.claude-plugin`](.claude-plugin) — Claude manifest and the catalog that points clients at the `marketplace` branch.
+- [`.github/workflows`](.github/workflows) — validation and the release that builds that branch.
 - [`agents`](agents) — optional Claude Code specialists.
 - [`adapters/codex`](adapters/codex) — optional Codex agent templates.
 - [`scripts`](scripts) — offline validation and reproducible distribution builds.

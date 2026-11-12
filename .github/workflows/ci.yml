@@ -1,4 +1,4 @@
-name: Validate plugin marketplaces
+name: Validate plugin
 
 on:
   push:
@@ -13,12 +13,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          fetch-tags: true
       - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
-      - name: Validate manifests, catalogs, and shared resources
+      - name: Validate manifests, catalogs, release tree, and shared resources
         run: python scripts/validate_package.py
-      - name: Test distribution and marketplace boundaries
+      - name: Reject runtime changes under a released version
+        run: python scripts/check_release.py
+      - name: Test distribution and release boundaries
         run: python -m unittest discover -s tests -v
-      - name: Build standalone upload archives
+      - name: Build upload archives and the release tree
         run: python scripts/build_packages.py

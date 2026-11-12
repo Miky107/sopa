@@ -1,0 +1,66 @@
+name: Release plugin
+
+# A release is a version that has no tag yet. Bumping the version in the plugin
+# manifests on the default branch publishes it; other commits change nothing.
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Decide whether this version is unreleased
+        id: plan
+        run: python scripts/check_release.py >> "$GITHUB_OUTPUT"
+      - name: Validate and test
+        if: steps.plan.outputs.release == 'true'
+        run: |
+          python scripts/validate_package.py
+          python -m unittest discover -s tests
+      - name: Build archives and the release tree
+        if: steps.plan.outputs.release == 'true'
+        run: python scripts/build_packages.py
+      # Installed clients read this branch, never the default one.
+      - name: Publish the marketplace branch
+        if: steps.plan.outputs.release == 'true'
+        working-directory: dist/marketplace
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.plan.outputs.tag }}
+        run: |
+          git init --quiet
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all
+          git commit --quiet --message "release: Sopa ${TAG}"
+          git branch --move --force marketplace
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" marketplace
+      - name: Tag the release and attach the archives
+        if: steps.plan.outputs.release == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.plan.outputs.tag }}
+        run: >
+          gh release create "$TAG" dist/*.zip
+          --target "$GITHUB_SHA"
+          --title "Sopa $TAG"
+          --generate-notes

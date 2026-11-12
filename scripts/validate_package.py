@@ -3,21 +3,27 @@
 
 import re
 import sys
+import tempfile
 from pathlib import Path
 
 import tomllib
 from lib.common import ROOT, read_json, split_frontmatter
 from lib.markdown import local_links
-from build_packages import PLUGIN_MANIFESTS, plugin_paths
+from build_packages import (
+    CLAUDE_CATALOG,
+    CLAUDE_MANIFEST,
+    CODEX_CATALOG,
+    CODEX_POLICY,
+    PLUGIN_MANIFESTS,
+    RELEASE_BRANCH,
+    build_release_tree,
+    plugin_paths,
+)
 
-CLAUDE_MANIFEST = ".claude-plugin/plugin.json"
 MANIFESTS = (*PLUGIN_MANIFESTS, CLAUDE_MANIFEST)
 MANIFEST_FIELDS = ("name", "version", "description", "author", "repository")
-MARKETPLACES = (
-    (".claude-plugin/marketplace.json", "claude"),
-    (".agents/plugins/marketplace.json", "codex"),
-)
-CODEX_POLICY = {"installation": "AVAILABLE", "authentication": "ON_INSTALL"}
+MARKETPLACES = ((CLAUDE_CATALOG, "claude"), (CODEX_CATALOG, "codex"))
+GITHUB = "https://github.com/"
 AGENT_FIELDS = ("name", "description", "developer_instructions")
 
 _FIELD = re.compile(r"^(\w+): (.*)$", re.M)
@@ -86,7 +92,7 @@ def _marketplace_errors(root, relative, host, manifest):
 
 
 def validate_marketplaces(root, manifest):
-    """Check that both host catalogs install the complete plugin from this repo."""
+    """Check that both catalogs of a release tree install the complete plugin."""
     errors = []
 
     for relative, host in MARKETPLACES:
@@ -96,6 +102,51 @@ def validate_marketplaces(root, manifest):
             errors.append(f"{relative}: {exc}")
 
     return errors
+
+
+def validate_source_catalog(root, manifest):
+    """The default branch only points at the release branch; it installs nothing itself."""
+    errors = []
+
+    if (root / CODEX_CATALOG).exists():
+        errors.append(f"Generated catalog must not be committed: {CODEX_CATALOG}")
+
+    try:
+        catalog = read_json(root / CLAUDE_CATALOG)
+    except (OSError, ValueError) as exc:
+        return [*errors, f"{CLAUDE_CATALOG}: {exc}"]
+
+    entries = catalog.get("plugins", [])
+    released = {
+        "source": "github",
+        "repo": manifest["repository"].removeprefix(GITHUB),
+        "ref": RELEASE_BRANCH,
+    }
+
+    if catalog.get("name") != manifest["name"]:
+        errors.append(f"Marketplace name differs: {CLAUDE_CATALOG}")
+    if catalog.get("owner") != manifest["author"]:
+        errors.append(f"Marketplace publisher differs: {CLAUDE_CATALOG}")
+    if len(entries) != 1 or entries[0].get("name") != manifest["name"]:
+        errors.append(f"Expected one matching plugin entry: {CLAUDE_CATALOG}")
+    elif entries[0].get("source") != released:
+        errors.append(
+            f"Catalog must install the {RELEASE_BRANCH} branch: {CLAUDE_CATALOG}"
+        )
+    elif entries[0].get("version") != manifest["version"]:
+        errors.append(f"Catalog version differs from the manifests: {CLAUDE_CATALOG}")
+
+    return errors
+
+
+def _validate_release_tree(manifest):
+    with tempfile.TemporaryDirectory() as output:
+        try:
+            tree = build_release_tree(ROOT, output)
+        except (OSError, ValueError, KeyError) as exc:
+            return [f"Release tree: {exc}"]
+
+        return validate_marketplaces(tree, manifest)
 
 
 # -- Manifests --------------------------------------------------------------
@@ -124,7 +175,11 @@ def _validate_manifests():
     if manifests[PLUGIN_MANIFESTS[1]].get("skills") != "./skills/":
         errors.append("Codex manifest must point to shared skills")
 
-    return [*errors, *validate_marketplaces(ROOT, first)]
+    return [
+        *errors,
+        *validate_source_catalog(ROOT, first),
+        *_validate_release_tree(first),
+    ]
 
 
 # -- Skills and links -------------------------------------------------------
@@ -230,4 +285,4 @@ if __name__ == "__main__":
         print("\n".join(findings), file=sys.stderr)
         sys.exit(1)
 
-    print("Package structure OK: both marketplaces, manifests, skills, links, agents.")
+    print("Package structure OK: catalogs, release tree, manifests, skills, links, agents.")
