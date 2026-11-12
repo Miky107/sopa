@@ -1,7 +1,7 @@
 # Complete-document workflow
 
 Use this for substantial drafts and final-document requests, including short
-complete statements or form responses. A passage edit needs no full workflow.
+complete statements or form responses. A passage edit needs no full workflow, but still passes the review gate.
 Keep the author's material in their authorized workspace, never in the plugin.
 
 ## Establish direction and select evidence
@@ -49,8 +49,8 @@ becoming the identity or full scope of the work.
 
 ## Review the actual draft
 
-For a final-document or explicitly deep/adversarial request, the main skill asks
-for an evidence auditor and first-contact reader when delegation is permitted.
+For every text, the main skill asks for an evidence auditor and first-contact
+reader when delegation is permitted; depth scales, the gate does not.
 Follow [delegation.md](delegation.md), wait for both results, and assess each
 finding against the brief. Registered role names are optional; a generic agent
 with the same bounded handoff is sufficient. A host prohibition remains binding.

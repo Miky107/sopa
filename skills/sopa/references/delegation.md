@@ -9,8 +9,9 @@ This file is the single owner of the trigger, roles and handoffs; SKILL.md and
 sopa-review summarize and link here. The first-contact reader is registered as
 `sopa-skeptical-reader`; the evidence auditor as `sopa-evidence-auditor`.
 
-For complete multi-paragraph final-document requests and reviews that name a deep, adversarial or independent standard,
-spawn an evidence/consistency reviewer and a first-contact reader if the host
+Every text sopa drafts or revises passes review before delivery, whatever its
+length or genre; a deep, adversarial or independent request raises the depth, not
+the need. Spawn an evidence/consistency reviewer and a first-contact reader if the host
 permits it; wait for both. This is an explicit skill request for delegation,
 subject to higher-priority rules and the user's opt-out. A registered custom
 agent is convenient, not required: use a generic agent with the role handoff

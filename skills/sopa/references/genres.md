@@ -15,7 +15,8 @@ review criteria; infer it rather than running a questionnaire.
 | Professional report / technical explanation | Correct, comprehensible information for the reader's decision or task | Below; [writing.md](writing.md) |
 | Argumentative / personal nonfiction | A clear position or inquiry, evidence fit for its claims, identifiable author perspective | [writing.md](writing.md); [evidence.md](evidence.md) |
 | Fiction / narrative / creative work | Intended reader experience, coherent viewpoint and world, consequential choices; invention within scope | Below; [writing.md](writing.md) |
-| Letter, speech or short-form post (cover letter, legal or complaint letter, eulogy, social post) | Occasion, audience and requested action served in the medium; dates, deadlines, terms and memories attested by the author; no legal conclusion presented as advice | [writing.md](writing.md); [evidence.md](evidence.md); for a job cover letter, the application guidance without assuming a research direction |
+| Email, chat or direct message | The requested action or answer in the first line; one ask per message; the recipient's next step clear; relational messages carry only author-owned specifics; a complaint or demand email follows the letter row's evidence and no-legal-advice rules | [writing.md](writing.md), section on short messages |
+| Letter, speech or short-form post (cover letter, legal or complaint letter, eulogy, social post) | Occasion, audience and requested action served in the medium; dates, deadlines, terms and memories attested by the author; no legal conclusion presented as advice | [writing.md](writing.md); [evidence.md](evidence.md); for a job cover letter, the application guidance only where it fits, without assuming a research direction |
 | Other or hybrid | Criteria from the actual brief, examples, and audience | Relevant lenses only; ask if materially ambiguous |
 
 The shared core serves other genres without claiming specialist mastery. Venue

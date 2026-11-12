@@ -1,7 +1,7 @@
 # Purpose, argument, reader, and voice
 
-Contents: intent · openings · paragraph jobs · reading effort · conclusions ·
-voice · meaning checks.
+Contents: intent · openings · paragraph jobs · reading effort · short messages ·
+conclusions · voice · meaning checks.
 
 ## Establish intent before polishing
 
@@ -119,6 +119,18 @@ serves the author's purpose, or the brief requires it. The working record's abse
 results, pending approvals, and later steps belong in review notes unless the
 reader needs them; a claim already prospective or bounded needs no status
 disclaimer. Retain limitations and contrary evidence that affect the claim.
+
+## Short messages and emails
+
+A message is read to act on, so put the ask or answer first (because the reader
+needs it to act, not because of a cited speed statistic), keep one ask per
+message, and make the recipient's next step and any deadline explicit. First
+classify it: informational (schedule, status, request) or relational (thanks,
+congratulations, apology, feedback). Relational messages use only specifics the
+author supplied; invented warmth reads as insincere. If none were supplied, ask for one true detail or keep the thanks brief. A closing line stays only if
+it names a real next step. Hook, reading-effort and application-opening guidance
+above does not apply; keep the author's register, and do not add a "written with
+AI" note as a trust fix. The review gate still applies, scaled to the message.
 
 ## Conclude proportionately
 

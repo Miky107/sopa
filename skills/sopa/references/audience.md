@@ -68,9 +68,9 @@ passage's purpose requires it.
 
 ## Optional bounded reader pass
 
-The main skill requests a reader subagent for complete final documents and
-explicitly deep reviews when delegation is permitted. For other tasks, use a
-fresh-reader pass when complexity, accumulated private context, mixed
+The review gate in the main skill requests a first-contact reader for every
+drafted or revised text when delegation is permitted. Beyond that gate, add a
+further fresh-reader pass when complexity, accumulated private context, mixed
 readership, requested depth, or stakes justify it. The reader may be a human, a
 permitted subagent, or an honestly labeled self-review; none stands for
 representative readers.
