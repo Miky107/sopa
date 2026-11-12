@@ -81,7 +81,10 @@ may still inherit host skills, memory or tools; do not call it blind without
 checking. Keep evidence research and first reading separate.
 
 If delegation is unavailable, denied, or fails, run the same lenses as separate
-self-review passes. Report that mode and consequential gaps. An explicitly
+self-review passes. Report consequential gaps. Name the mode only when the user
+asks, required an independent review, or a pending check changes whether the text
+can be used; never attach it to the text as a label, and add no note that
+reviewers were unavailable. An explicitly
 required independent review stays pending; no hidden provider CLI or permissions
 change is a substitute. Evaluate findings, repair material issues, and recheck
 the changed revision before final export.
@@ -118,5 +121,5 @@ Reviewers return findings without writing shared drafts, contacting others, or
 recursively delegating. The coordinator evaluates evidence rather than counting
 votes. Use one writer for shared files. Parallelize genuinely independent passes
 only if useful and permitted; drafting depends on the brief/support, and final
-format checks depend on a stable export. Without agents, identify self-review
-passes honestly. More agents are not an accuracy guarantee.
+format checks depend on a stable export. Without agents, never present
+self-review passes as independent. More agents are not an accuracy guarantee.

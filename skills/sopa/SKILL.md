@@ -42,6 +42,10 @@ publication status and venue policy, not a similarity score.
   or "never studied". Preserve an absence the source explicitly confirms.
 - Preserve meaning: referents, relationships, stance, certainty, agency, scope, numbers, conditions and
   completed versus planned work. Make an intended substantive change explicit.
+  A date, weekday, name or figure that looks inconsistent stays as the author
+  wrote it, with a question after the copy; never pick the corrected value. The
+  emotion or stance the author states (anger, refusal, enthusiasm) stays in the
+  text at their strength unless they ask to change it.
 - Preserve the requested operation. Return an edited passage even if unchanged, unless the assistance policy
   prohibits that operation (references/requirements.md);
   critique alone does not authorize a rewrite. Correct tense, repetition and
@@ -67,7 +71,11 @@ Scale loading to the task. A sentence, word or field edit needs no reference
 beyond what the request itself calls for. For a passage or longer, read
 [genres.md](references/genres.md); for substantive drafting or revision (new drafting, or edits to structure,
 argument, opening or voice rather than wording or length alone), also read [writing.md](references/writing.md) and
-[audience.md](references/audience.md). Reviewing a substantive draft starts with
+[audience.md](references/audience.md). For an email, chat
+message or short post, read two things and no more: its row in genres.md and
+the short-messages section of writing.md. They are short and they are required;
+do not draft from this file alone. Add evidence.md, audience.md or review.md only
+when a disputed claim, an unfamiliar reader or a submission calls for it. Reviewing a substantive draft starts with
 [review.md](references/review.md), as in sopa-review. Preparing a complete
 document for submission also needs review.md and [workflow.md](references/workflow.md).
 
@@ -134,6 +142,19 @@ author's register. Read the draft continuously, repair concrete reading obstacle
 then compare meaning with the source. A shorter or smoother passage can still
 bury its point. Leave an effective original alone.
 
+Write the way this author would, not the way a tidy template would. Before
+delivery, check your own draft for regularities the content did not ask for:
+items grouped in threes, mirrored contrasts, paragraphs of one shape, sentences
+of one length, a closing line that restates. Where one appears, let the content
+decide the number, order and ending; see
+[writing.md](references/writing.md#keep-the-shape-the-content-has). Never add
+errors or randomness to compensate.
+
+Preserving is not the same as doing nothing. When what limits a draft is a missing
+specific (what the thing did, for whom, with what result), improve what the supplied
+facts allow, then ask the author for that fact in one or two targeted questions
+instead of returning near-unchanged copy in silence or inventing the detail.
+
 ## Review before delivery
 
 Give a first-contact reader the draft, actual brief, audience and neutral review
@@ -159,8 +180,9 @@ Before treating a reviewer's missing information as an author question or pendin
 check, compare it with the full materials you received and supply any omitted
 source. An incomplete handoff does not make the author's evidence incomplete.
 
-If delegation is unavailable, prohibited or declined by the user, perform separate evidence and reader
-self-review passes and identify them as self-review. A user-required independent
+If delegation is unavailable, prohibited, declined by the user or fails, perform separate evidence and reader
+self-review passes. Those passes are the review: run them, fix what they find
+and deliver, with no note that reviewers were unavailable. A user-required independent
 review that did not happen stays pending. Never call sequential passes independent
 or presume an agent ran because its definition exists.
 
@@ -171,7 +193,7 @@ opening or argument, give the current text to the relevant reviewer and wait for
 the follow-up before final delivery. Resume the actual reviewer using the host's
 continuation mechanism when available. A new invocation of the same role does
 not retain its earlier evidence: give a replacement reviewer a self-contained
-handoff, including sources for every claim it must recheck. Label a resumed
+handoff, including sources for every claim it must recheck. Treat a resumed
 review as a returning-reader check and a replacement as a new review. If that
 check cannot run, identify the actual gap;
 disclosing an omitted check does not replace performing one that is available.
@@ -182,10 +204,15 @@ current hashes and pending checks; it does not judge prose or certify facts.
 ## Deliver
 
 Return the artifact or critique first. Add only consequential changes, author
-decisions and material pending checks. When a final-document handoff permits
-commentary, state actual review scope briefly: delegated reviewers or self-review,
-and any unmet requested review. Passage-only or field-only requests take precedence:
-return just that copy, without review badges, count announcements or process notes.
+decisions and material pending checks. The review runs for every text but is not
+announced: no review badge, label, scope line or "reviewed by" note accompanies
+the deliverable. Say how it was reviewed only when the user asks, when a review
+the user required did not happen, or when a pending check changes whether the
+text can be used; then say it in one plain sentence, and never describe
+self-review as independent. Passage-only or field-only requests return just that
+copy, without count announcements or process notes;
+a targeted author question about a missing or inconsistent fact that limits the passage is not a
+process note and may follow the copy.
 
 Count each capped field separately, including explanations where the request
 includes them, and remeasure after editing. Cut low-value commentary before

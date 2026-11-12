@@ -1,6 +1,6 @@
 # Purpose, argument, reader, and voice
 
-Contents: intent · openings · paragraph jobs · reading effort · short messages ·
+Contents: intent · openings · paragraph jobs · reading effort · content-shaped form · short messages ·
 conclusions · voice · meaning checks.
 
 ## Establish intent before polishing
@@ -114,6 +114,35 @@ make a less inviting passage. Compare original and revision for effort,
 movement, and voice; keep the original wherever a change brings this reader no
 identifiable benefit.
 
+### Keep the shape the content has
+
+Polishing tends toward regularity: reported effects of LLM revision include lower
+lexical diversity, recurring constructions and less variation between texts
+([patterns.md](patterns.md), evidence and limits). A reader meets that as prose
+in which every part has the same weight. Inspect your own draft, and a revision
+against its original, for form the content did not require:
+
+- a list or series of three where the material holds two items or five;
+- a contrast set up only to be knocked down, or one sentence mirroring the last;
+- every paragraph running claim, elaboration, summing-up line;
+- sentences of similar length and build throughout, or each one fully rounded;
+- one fact per line in the order of the author's notes, each a separate
+  paragraph, when some belong together and one matters most;
+- every implication spelled out, every hedge balanced by a reassurance;
+- a final line that restates, moralizes or offers further help.
+
+This checks what drafting or polishing added, not the author's choices: a
+tricolon, a refrain or a closing restatement the author wrote on purpose stays,
+as does the order of their notes when it is the order of the events.
+
+Repair from the content: count the real items, keep the one distinction that
+matters, let a paragraph stop when its job is done, state a plain fact plainly,
+and keep the author's uneven but accurate phrasing where it carries their voice.
+A minor asymmetry in the author's draft is not a defect to level. Do not
+manufacture variety: random sentence lengths, inserted errors, fragments or slang
+are a second template and fabricate a voice. A structure the content does require
+(three real steps, a true contrast, a recap in a long report) stays.
+
 Put a qualification in clean copy when it changes a relevant interpretation,
 serves the author's purpose, or the brief requires it. The working record's absent
 results, pending approvals, and later steps belong in review notes unless the
@@ -122,12 +151,18 @@ disclaimer. Retain limitations and contrary evidence that affect the claim.
 
 ## Short messages and emails
 
-A message is read to act on, so put the ask or answer first (because the reader
+This section covers emails, chat messages and short posts. A message is read to act on, so put the ask or answer first (because the reader
 needs it to act, not because of a cited speed statistic), keep one ask per
-message, and make the recipient's next step and any deadline explicit. First
+message, and make the recipient's next step and any deadline explicit, including the reply or
+confirmation the author needs back. First
 classify it: informational (schedule, status, request) or relational (thanks,
 congratulations, apology, feedback). Relational messages use only specifics the
-author supplied; invented warmth reads as insincere. If none were supplied, ask for one true detail or keep the thanks brief. A closing line stays only if
+author supplied; invented warmth reads as insincere, and that includes feelings,
+wishes and praise the author did not state ("I'm so glad", "well deserved", "can't
+wait to hear more"). Keep the feeling the author
+stated (anger, disappointment, delight) in their words at their strength; make it
+civil only if asked. A date or weekday that looks wrong stays as written, with a
+question after the message. If none were supplied, ask for one true detail or keep the thanks brief. A closing line stays only if
 it names a real next step. Hook, reading-effort and application-opening guidance
 above does not apply; keep the author's register, and do not add a "written with
 AI" note as a trust fix. The review gate still applies, scaled to the message.

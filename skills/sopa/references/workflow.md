@@ -61,8 +61,9 @@ the sources and claims necessary for that check. Record whether a fresh context
 was possible; inherited history or tools do not become blindness by instruction.
 Neither model role represents a population of admissions reviewers.
 
-Without delegation, do distinct evidence and reader self-review passes. Disclose
-that mode in a final-document handoff. If the user specifically required an
+Without delegation, do distinct evidence and reader self-review passes. State
+that mode when the user asks how the text was reviewed, without attaching a
+review label to the deliverable. If the user specifically required an
 independent reviewer, that requirement stays pending until actually performed.
 Do not enable agent features or edit personal configuration as a workaround.
 

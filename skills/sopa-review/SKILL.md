@@ -104,8 +104,9 @@ until it fits, then deliver that measured text unchanged. Any subsequent edit,
 including a smoother paraphrase, invalidates the count: measure the new version
 before sending it. Keep counting work out of the critique. Without an execution
 tool, check the count directly.
-Do not force every lens into a section. For a final-document review, state actual
-review scope and consequential pending checks, including unmet independence.
+Do not force every lens into a section. For a final-document review, report
+consequential pending checks, including unmet independence; add no review badge
+or scope label otherwise, and never describe self-review as independent.
 Tie findings to the inspected revision; material edits reopen affected checks.
 The optional [handoff checker](../sopa/references/handoff-record.md) detects stale
 recorded checks, not semantic truth. Save notes only in an authorized case space.
