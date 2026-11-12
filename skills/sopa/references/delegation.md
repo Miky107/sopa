@@ -59,7 +59,11 @@ A role label or definition on disk is not an execution record.
   invented repair. Do not rewrite, send, or recursively delegate.
 - First-contact reader: use only the draft, brief and audience profile. Explain
   its apparent purpose, what the opening makes you care about, and any unfamiliar
-  project/method/person whose function is needed.
+  project/method/person whose function is needed. Ask also for the sentence
+  where this reader would stop or start skimming, what they would repeat to a
+  colleague afterwards, which passages could sit unchanged in another author's
+  text, and whether they would do what the text asks; that last answer is
+  separate from whether the text is accurate and clear.
   For applications, identify the applicant-specific judgment or contribution
   worth considering and the passage supporting it; distinguish clear direction
   from a reason to consider this person. Do not treat technical density as

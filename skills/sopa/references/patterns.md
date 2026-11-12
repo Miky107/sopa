@@ -1,6 +1,6 @@
 # Contextual pattern review
 
-Contents: evidence labels · P01–P33 by family · applying the taxonomy ·
+Contents: evidence labels · P01–P35 by family · applying the taxonomy ·
 community sources.
 
 This living taxonomy names editing risks that human writers share; it is not an
@@ -35,6 +35,19 @@ evasion: none is evidence, and each misleads the author or damages the text.
   lower syntactic and lexical diversity than older ones in English news
   ([Gude et al.](https://arxiv.org/abs/2605.06030)). No study read here measures
   reader distrust of uniform prose.
+- **R6:** narrative-level comparisons with professional fiction and film
+  synopses, all English.
+  Ten expert judges passed New Yorker stories on 84.7% of 14 craft tests and
+  2023 model stories on 8.7–30.0%, with the widest gaps in subtext and endings
+  ([Chakrabarty et al., CHI 2024](https://arxiv.org/abs/2309.14556), 48 stories).
+  GPT-4 film synopses held fewer setbacks, more positive affect and an earlier
+  climax than human ones ([Tian et al., EMNLP 2024](https://arxiv.org/abs/2407.13248)).
+  Endings of stories from ten 2026 models were far easier to forecast late in
+  the story than New Yorker endings
+  ([Sui et al., COLM 2026](https://arxiv.org/abs/2604.09854); model-based
+  measure, six stories checked with human raters). Results sections read. None
+  studies letters, reports or messages, and lay readers in other studies
+  preferred or could not tell apart model text.
 - **G:** institutional practice guide (connector lists, uniform sentences); PDF
   body not fully verified, not detector validation:
   [Westcliff Writing Center](https://writingcenter.westcliff.edu/wp-content/uploads/2025/11/Avoiding-AI-Like-Writing.pdf).
@@ -89,10 +102,12 @@ essays. Read only relevant rows.
 
 | ID | Inspect | Repair | Keep when | Basis |
 | --- | --- | --- | --- | --- |
-| P21 | Themes or emotions are explained after a scene conveys them | Let a consequential action carry the implication | Explicit reflection suits this voice and task | R4 (themes only); C |
-| P22 | A resolution bypasses established motives, constraints, or consequences | Revisit motives, constraints, consequences, and the creative brief | Linearity and closure are intentional genre choices | R4; procedure D |
+| P21 | Themes or emotions are explained after a scene conveys them | Let a consequential action carry the implication | Explicit reflection suits this voice and task | R4, R6 (fiction); C |
+| P22 | A resolution bypasses established motives, constraints, or consequences | Revisit motives, constraints, consequences, and the creative brief | Linearity and closure are intentional genre choices | R4, R6 (fiction); procedure D |
 | P23 | Sensory details, similes, or emotional signals recur without function | Keep details that locate, distinguish, or change the scene | The repetition is artistically purposeful | C, D |
 | P24 | Surface polish hides continuity gaps, generic setting, or inconsequential choices | Check what characters know and do, and what changes | Abstraction or disorientation is deliberate and coherent | C; D |
+| P34 | Setbacks, costs, doubts or an unresolved state in the source are softened, dropped or resolved in the draft | Restore what the author reported at its strength; end where their facts end | The author asked for a more positive framing and no fact is lost | R6 (fiction and synopses); D for factual text |
+| P35 | Parts follow only in sequence; every step is predictable from the opening and nothing turns | Keep an order the author stated; otherwise order by consequence and obstacle using supplied relations; give the turn room ([writing.md](writing.md#hold-the-readers-attention)) | Procedure, reference or chronology is what the reader needs | R6 (fiction); D |
 
 ## Context, attribution, and production residue
 

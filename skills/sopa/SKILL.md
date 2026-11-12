@@ -124,6 +124,17 @@ with their function when needed. Domain expertise does not imply knowledge of
 the author's own projects, collaborators or local acronyms. Omit an unhelpful
 name instead of making the reader learn it.
 
+Clear and correct is not yet worth reading. When drafting or revising the
+substance of any text longer than a message, settle four things before
+polishing and recheck them before delivery: the one
+line the text follows to its last sentence, an opening this reader already has
+a reason to care about, the order in which the reader learns things, and the
+least predictable true thing in the author's material. All four come from
+selection and order, never invention, and they scale to the genre: a report
+opens on its finding, a procedure keeps its order. In a wording-only edit,
+raise them as a note instead of restructuring; see
+[writing.md](references/writing.md#hold-the-readers-attention).
+
 An application opening should give this reader a reason to continue: a supported
 problem, consequential decision, result or question that reveals the applicant's
 direction. A project name, prestige list or broad enthusiasm is insufficient on

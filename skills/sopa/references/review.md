@@ -44,7 +44,12 @@ Lenses, as they apply:
 - Reader effort: where must the reader reread or supply missing context; does
   polish obscure the thought or flatten the voice?
 - Interest and movement: does an easy passage still develop something useful,
-  or stall, repeat abstractions, or postpone its purpose?
+  or stall, repeat abstractions, or postpone its purpose? Where would this
+  reader stop; do the parts follow as consequence or obstacle or only in
+  sequence; what could the reader not have predicted from the opening
+  ([writing.md](writing.md#hold-the-readers-attention))? Judge this by genre:
+  a procedure should be predictable, and fiction may withhold on purpose. Passing the evidence
+  and clarity lenses does not answer this one.
 - Whole document: do sections and related documents agree without redundancy?
 - Artifact: did the final export pass the necessary format checks?
 

@@ -1,6 +1,6 @@
 # Purpose, argument, reader, and voice
 
-Contents: intent · openings · paragraph jobs · reading effort · content-shaped form · short messages ·
+Contents: intent · openings · attention · paragraph jobs · reading effort · content-shaped form · short messages ·
 conclusions · voice · meaning checks.
 
 ## Establish intent before polishing
@@ -35,6 +35,75 @@ Explain a necessary project's
 function before relying on it, and keep the strongest supported reason to care
 visible before a list of tools. A specialist knows their field, not the author's
 private history. Preserve technical names when they carry useful precision.
+
+## Hold the reader's attention
+
+Language comes first: nothing here rescues sentences the reader cannot follow.
+But a text can be accurate and clear and still go unread, because correctness
+and ease give no reason to continue. That reason comes from four choices, made
+before polishing sentences and checked again on the reread. They apply to every
+text at its own scale, and none permits a fact, feeling, stake or urgency the
+author did not supply.
+
+**One line through the text.** Before drafting, state in one sentence what the
+text asks, argues or shows, and what its last sentence must leave the reader
+with. Each paragraph advances that line or goes. When the author gave an order
+for the parts, keep it. Then test the joins: consecutive paragraphs should be
+related as consequence or obstacle, not only as the next item. In an argument,
+statement or story, parts joined only by sequence make an inventory; a
+procedure, reference text or chronology the reader needs keeps its sequence. What turns a sequence into a line is usually already
+in the material: what the author wanted, what stood in the way, what they chose,
+what it cost. If the material does not say, ask; an invented "because" is a claim.
+
+**An opening this reader already cares about.** Begin where the reader's
+interest is, which is rarely where the author's history starts. The dependable
+form is a problem, gap, cost or question the reader recognizes without knowing
+the author's work, put so they can picture it, followed at once by the author's
+part in it. Check the opening four ways:
+
+- Could many other authors sign it unchanged (credentials, the field's
+  importance, enthusiasm)?
+- Does seeing why it matters need knowledge this reader lacks?
+- Is it one narrow case that cannot carry the whole text?
+- Would the text lose anything if it were deleted?
+
+Then list what the opening promises (topic, scale, tone) and confirm the body
+pays each one. These checks decide what comes first, not what is included: who
+is writing, their stage or role and anything else the reader needs to assess
+the request still appears, briefly, where it serves.
+
+**Control of what the reader knows, and when.** Where the author set no order,
+choose it on purpose. A text read to act on gives the outcome first; interest then comes from how, why
+and what follows, since a reader who knows the stakes attends to the detail. A
+statement or narrative may follow events, but its turn (a decision, a setback, a
+result against expectation) gets room and more space than the routine around
+it. Tell one case fully instead of five in a row. Omit what the reader does not
+need, never what they need to act, and never something the author could not
+supply if asked. Whatever the text raises (a name, a number, a question) is
+used later or cut.
+
+**Surprise by selection, never invention.** The unexpected thing must already be
+in the author's material: the result that went against the plan, the limit they
+found, the feedback that changed their approach, the detail only they would
+know. Ask what the reader could not have predicted from the first sentence. If
+the answer is nothing, put the question to the author after the copy and leave
+the text plain; a predictable text is better than a decorated one. Keep the
+setbacks, costs and doubts the author reported, at their strength, and add
+none: in studies of fiction, model drafts drift toward the positive and the
+resolved ([patterns.md](patterns.md), R6). Where the material
+already shows the point, do not also state it. End on the consequence or the
+next step, and leave open what is open.
+
+Within the sentence, put what the reader already has first and the new,
+important item where the language places emphasis, in many languages the end; prefer the exact word the author would
+use to the impressive one.
+
+Scale these down, not away. A message's hook is its ask and the one supplied
+reason it matters to this recipient; a report's is the finding and what it changes; a
+post's is the specific thing that happened. Applied mechanically each choice has
+a failure: key information withheld from someone who must act, an opening
+stronger than the content, a forced causal link, inflated stakes, a twist.
+Instructions, methods and reference text need only a clear order.
 
 ## Give each paragraph and section a job
 
@@ -153,7 +222,7 @@ disclaimer. Retain limitations and contrary evidence that affect the claim.
 
 This section covers emails, chat messages and short posts. A message is read to act on, so put the ask or answer first (because the reader
 needs it to act, not because of a cited speed statistic), keep one ask per
-message, and make the recipient's next step and any deadline explicit, including the reply or
+message, and where it asks for something make the recipient's next step and any deadline explicit, including the reply or
 confirmation the author needs back. First
 classify it: informational (schedule, status, request) or relational (thanks,
 congratulations, apology, feedback). Relational messages use only specifics the
@@ -163,8 +232,11 @@ wait to hear more"). Keep the feeling the author
 stated (anger, disappointment, delight) in their words at their strength; make it
 civil only if asked. A date or weekday that looks wrong stays as written, with a
 question after the message. If none were supplied, ask for one true detail or keep the thanks brief. A closing line stays only if
-it names a real next step. Hook, reading-effort and application-opening guidance
-above does not apply; keep the author's register, and do not add a "written with
+it names a real next step. Application-opening and reading-effort guidance above
+does not apply, and attention means only this: the ask or the point first, then
+the one supplied reason it matters to this recipient; a message with no request
+gets none added. A post may open on the specific
+thing that happened. Keep the author's register, and do not add a "written with
 AI" note as a trust fix. The review gate still applies, scaled to the message.
 
 ## Conclude proportionately
