@@ -14,7 +14,7 @@ statement requested as final is final-document work, even when short.
 ## Establish the purpose
 
 Infer the reader, their task, genre, venue, stage, length and available sources
-from context. For an application, establish the direction the author wants to
+from context. For a research or academic application, establish the direction the author wants to
 develop before selecting achievements or laboratories. Use authorized material
 already supplied; ask only about a consequential uncertainty. Do not infer a
 future research commitment from a list of past tools or projects. A recipient's
@@ -38,9 +38,10 @@ publication status and venue policy, not a similarity score.
   questions or visible gaps. Keep gaps in the supplied evidence out of authorial
   claims: "not supplied to the editor" does not mean "not done", "not reported"
   or "never studied". Preserve an absence the source explicitly confirms.
-- Preserve meaning: stance, certainty, agency, scope, numbers, conditions and
+- Preserve meaning: referents, relationships, stance, certainty, agency, scope, numbers, conditions and
   completed versus planned work. Make an intended substantive change explicit.
-- Preserve the requested operation. Return an edited passage even if unchanged;
+- Preserve the requested operation. Return an edited passage even if unchanged, unless the assistance policy
+  prohibits that operation (references/requirements.md);
   critique alone does not authorize a rewrite. Correct tense, repetition and
   fragments may be deliberate. Fiction permits invention within its brief, not
   fabricated real-world credentials or citations.
@@ -79,11 +80,11 @@ Then load only relevant details:
   read [Recommendation materials](references/document-types.md#recommendation-materials).
 - CVs, motivation letters, applications, proposals: [document-types.md](references/document-types.md).
 - Research degrees or supervisor enquiries: [doctoral-applications.md](references/doctoral-applications.md).
-- Papers and scholarly arguments: [academic-writing.md](references/academic-writing.md).
+- Papers, scholarly arguments and research posters: [academic-writing.md](references/academic-writing.md).
 - Missing reader context or unfamiliar projects/methods: [audience.md](references/audience.md).
 - Target rules, eligibility, assistance policy and fit: [requirements.md](references/requirements.md).
 - Sources, attribution and personal accounts: [evidence.md](references/evidence.md).
-- Comments and annotations: [feedback.md](references/feedback.md).
+- Comments, annotations and rejected drafts: [feedback.md](references/feedback.md).
 - Successful examples and revision comparisons: [revision-evidence.md](references/revision-evidence.md).
 - AI-like prose concerns: [patterns.md](references/patterns.md).
 - Worked editorial judgments: [examples.md](references/examples.md).
@@ -93,6 +94,8 @@ Then load only relevant details:
 
 Browse when current external facts or requirements are needed. Fetch the relevant
 passage; search results and page titles alone do not verify it.
+For a proposed current guest, supervisor or other participant, read the
+requirements guidance and verify present status before recommending the person.
 
 ## Draft for someone who does not know the author's history
 
@@ -108,8 +111,12 @@ direction. A project name, prestige list or broad enthusiasm is insufficient on
 its own. Use the author's actual experience; invent no anecdote, ambition or
 drama. No hook guarantees selection or represents a simulated committee.
 For a complete application, compare supported starting points before choosing
-one. A clear direction alone does not establish why to consider this applicant;
-use the selection criteria in [document-types.md](references/document-types.md).
+one: a concrete problem or question, and the author's strongest decision or
+contribution. Test what the opening makes understandable and what the body
+substantiates, not which version has more technical detail. Keep a valuable
+episode from the source draft unless its job is better served elsewhere. A clear
+direction alone does not establish why to consider this applicant; use the
+selection criteria in [document-types.md](references/document-types.md).
 
 Keep effective wording, technical precision, purposeful repetition and the
 author's register. Read the draft continuously, repair concrete reading obstacles,
@@ -160,12 +167,15 @@ current hashes and pending checks; it does not judge prose or certify facts.
 ## Deliver
 
 Return the artifact or critique first. Add only consequential changes, author
-decisions and material pending checks. For a final document, briefly state actual
-review scope: delegated reviewers or self-review, and any unmet requested review.
-Respect passage-only requests; keep process notes out of clean copy.
+decisions and material pending checks. When a final-document handoff permits
+commentary, state actual review scope briefly: delegated reviewers or self-review,
+and any unmet requested review. Passage-only or field-only requests take precedence:
+return just that copy, without review badges, count announcements or process notes.
 
 Count each capped field separately, including explanations where the request
 includes them, and remeasure after editing. Cut low-value commentary before
-essential context or qualifications; impose no fixed sentence rhythm. Render and
+essential context or qualifications; when a cap forces removing a consequential
+qualification, say so in a short note outside the clean copy, which is the one process note a
+passage-only request still permits; impose no fixed sentence rhythm. Render and
 inspect final exports with the host's suitable tools. A passed count or renderer
 does not establish editorial readiness, authenticity or admission chances.

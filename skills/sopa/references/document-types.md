@@ -8,6 +8,7 @@ the task needs, and give each document its own genre's structure.
 
 ## CV and resume
 
+Never invent metrics; mark a missing number as a gap such as `[N, confirm]`.
 Establish the kind (academic CV, role-targeted resume, narrative or contribution
 CV), individual or team scope, audience, required sections, and length, taken
 from the target rather than ATS scores or a one-page rule. Order experience by
@@ -39,6 +40,13 @@ and give the strongest evidence the most space. Read a motivation letter's promp
 not its title. For research degrees, doctoral vacancies, or supervisor enquiries,
 use [doctoral-applications.md](doctoral-applications.md); a professional degree
 needs a PI list or dissertation plan only if its prompt asks.
+
+For a school, workshop or short placement, answer its immediate attendance and
+preparation questions. A longer-term aim can explain that choice without turning
+the answer into a doctoral proposal. In a motivation-and-poster packet, the
+motivation establishes why this person should attend; the poster explains work
+worth discussing. They may share a direction without repeating the same technical
+example or making the whole application about it.
 
 For a complete statement, select the organizing evidence before polishing the
 opening. Compare plausible starting points from the supplied material: a

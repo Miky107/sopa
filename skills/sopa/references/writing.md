@@ -61,13 +61,19 @@ comparisons, and unfamiliar word combinations, even at the cost of a few words.
 Keep terms of art, equations, useful passives, and precision, and set length by
 the reader rather than a universal cap.
 
+When unpacking a technical term, explain its supported function and preserve its
+referent. Do not guess a familiar physical form, actor or mechanism just to make
+the wording concrete. Compare these newly explicit details against the source.
+
 When a sentence is hard to follow, check whether its opening refers back to
 something already said; if the reader must infer the bridge, state the link or
-reorder so given information comes before new
+reorder so given information comes before new; when the author has not
+supplied the relation between two facts, leave it unstated or ask, because an
+invented bridge is a causal claim
 ([Haviland and Clark 1974](https://web.stanford.edu/~clark/1970s/Haviland,%20S.E.%20_%20Clark,%20H.H.%20_What's%20new_%20Acquiring%20new%20information%20as%20a%20process%20in%20comprehension_%201974.pdf),
 summary seen).
 
-A transition should carry a relation (cause, contrast, consequence, extension,
+A transition should carry a supplied relation (cause, contrast, consequence, extension,
 qualification, chronology), which a connector alone does not create. A list
 needs distinct items and a reason to be one. Read aloud or use a fresh reader to
 catch rhythm problems, and vary sentences with the thought, not at random.
@@ -152,7 +158,8 @@ A worked Spanish example is in [examples.md](examples.md).
 
 To apply the meaning commitment in SKILL.md, check thesis, causal strength,
 numbers, qualifiers, agency, completion status, and concluding implications
-against the original; smooth reading does not show that meaning survived. When
+against the original, including that each date or condition stays attached to the
+action it modified after any reordering; smooth reading does not show that meaning survived. When
 adjusting tone, keep the force of instructions and commitments: track what is
 required, permitted, recommended, intended, or merely possible, including
 conditions and negation. Read modal verbs in context,

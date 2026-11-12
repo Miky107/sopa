@@ -6,7 +6,7 @@ review criteria; infer it rather than running a questionnaire.
 
 | Profile | Success criteria | Reference |
 | --- | --- | --- |
-| Research manuscript | Defensible contribution, correct source/result relationships, transparent methods and limits | [academic-writing.md](academic-writing.md) |
+| Research manuscript / research poster / abstract | Defensible contribution, correct source/result relationships, transparent methods and limits at the work's stage and in its medium | [academic-writing.md](academic-writing.md) |
 | Literature review / conceptual essay | Faithful synthesis, explicit reasoning, fair handling of disagreement and scope | [academic-writing.md](academic-writing.md) |
 | Application / recommendation / proposal | Preparation or a feasible plan matched to actual criteria; accurate personal contribution | [document-types.md](document-types.md) |
 | CV / resume / narrative or team contribution account | Relevant, attributed evidence of capability in the requested format, separating individual from collective work | CV section of [document-types.md](document-types.md) |
@@ -15,6 +15,7 @@ review criteria; infer it rather than running a questionnaire.
 | Professional report / technical explanation | Correct, comprehensible information for the reader's decision or task | Below; [writing.md](writing.md) |
 | Argumentative / personal nonfiction | A clear position or inquiry, evidence fit for its claims, identifiable author perspective | [writing.md](writing.md); [evidence.md](evidence.md) |
 | Fiction / narrative / creative work | Intended reader experience, coherent viewpoint and world, consequential choices; invention within scope | Below; [writing.md](writing.md) |
+| Letter, speech or short-form post (cover letter, legal or complaint letter, eulogy, social post) | Occasion, audience and requested action served in the medium; dates, deadlines, terms and memories attested by the author; no legal conclusion presented as advice | [writing.md](writing.md); [evidence.md](evidence.md); for a job cover letter, the application guidance without assuming a research direction |
 | Other or hybrid | Criteria from the actual brief, examples, and audience | Relevant lenses only; ask if materially ambiguous |
 
 The shared core serves other genres without claiming specialist mastery. Venue
@@ -34,7 +35,7 @@ expected outcomes. Give operational messages no anecdotal hook.
 
 Establish whether the user wants invention, critique, continuation, or editing;
 retain the agreed voice, point of view, timeline, world, and canon. Invention
-follows the creative scope in SKILL.md; treat attributed
+follows the fiction and invention rules in SKILL.md; treat attributed
 quotations and representations of existing sources as factual claims. Read an
 unreliable narrator or purposeful ambiguity as craft, not authorial error.
 
