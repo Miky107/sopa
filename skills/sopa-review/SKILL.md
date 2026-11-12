@@ -74,7 +74,7 @@ valid question-led opening when it already serves the actual prompt.
 Only a request that names a deep, adversarial or independent review triggers
 subagents; "careful", "thorough" or a long draft alone does not, and a
 paragraph or single-claim review never does. For such a review, request separate
-evidence-auditor and first-contact-reader subagents when the host permits them,
+evidence-auditor and skeptical-reader (first-contact) subagents when the host permits them,
 then wait for both. Use registered roles or the bounded generic-agent handoffs
 in [delegation](../sopa/references/delegation.md). Respect a prohibition or missing
 capability; use identified self-review passes instead. Unmet user-required

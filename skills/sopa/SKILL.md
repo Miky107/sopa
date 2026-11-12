@@ -63,9 +63,9 @@ Scale loading to the task. A sentence, word or field edit needs no reference
 beyond what the request itself calls for. For a passage or longer, read
 [genres.md](references/genres.md); for substantive drafting or revision (new drafting, or edits to structure,
 argument, opening or voice rather than wording or length alone), also read [writing.md](references/writing.md) and
-[audience.md](references/audience.md). When preparing a complete document
-for submission or reviewing a substantive draft, read
-[workflow.md](references/workflow.md) and [review.md](references/review.md).
+[audience.md](references/audience.md). Reviewing a substantive draft starts with
+[review.md](references/review.md), as in sopa-review. Preparing a complete
+document for submission also needs review.md and [workflow.md](references/workflow.md).
 
 Do not re-read a reference already read in this task or conversation unless it
 changed, was truncated, or a new need falls in an unread range; a delegated
@@ -138,7 +138,7 @@ objection you supplied is not independent support for it.
 For a complete multi-paragraph document requested as final, ready to send or
 ready to submit (a short message or post is not one, even when called final),
 request two separate subagents when the host permits delegation: an evidence
-auditor and a first-contact reader. Also request them for a review that explicitly asks for a deep, adversarial or
+auditor and a first-contact reader (`sopa-skeptical-reader`). Also request them for a review that explicitly asks for a deep, adversarial or
 independent standard. Use registered Sopa roles if available; otherwise give a
 generic agent the bounded role handoff in
 [delegation.md](references/delegation.md). Wait for their results. A passage, a field, a short message or post, or a

@@ -5,6 +5,10 @@ they need not be separate agents. Never change model settings, permissions, or
 multi-agent configuration to make the workflow work. A web skill does not install
 Claude or Codex native agent definitions.
 
+This file is the single owner of the trigger, roles and handoffs; SKILL.md and
+sopa-review summarize and link here. The first-contact reader is registered as
+`sopa-skeptical-reader`; the evidence auditor as `sopa-evidence-auditor`.
+
 For complete multi-paragraph final-document requests and reviews that name a deep, adversarial or independent standard,
 spawn an evidence/consistency reviewer and a first-contact reader if the host
 permits it; wait for both. This is an explicit skill request for delegation,
@@ -96,7 +100,8 @@ needed to verify the repair and detect regressions. A summary of the objection
 is not a substitute for the sources supporting the changed passage. If the
 reviewer reports missing evidence, apply the source-reconciliation step in the
 main skill before treating it as an author question.
-A successful resume does not establish that the reviewer can use its history. Supplying
+A resumed reviewer is a returning reader (informed recheck); a replacement is a
+new first reading only if it receives no prior findings. A successful resume does not establish that the reviewer can use its history. Supplying
 prior findings makes this an informed recheck, not a fresh first reading.
 
 For the skeptical reader, distinguish domain/subdomain knowledge from local
