@@ -133,3 +133,20 @@ to the study. A resolving identifier alone is insufficient.
 | Detector article XML | `0f4d1cf28aa78a7567d73885ae17b0df07f02d8870382827ac0be0e7e8c322f3` |
 | Creativity article XML | `b2c224cffef57e1e045f3112700d4899c4bd778925cfe4a31a74da46fa1a8437` |
 | Creativity supplement PDF | `8470328004a9e01d6d5a8cf021765840c39d0b2e3616f776abb63420b1d8ee3d` |
+
+## Re-audit (2026-11-12)
+
+Citation audit and literature refresh. Findings applied to `patterns.md`:
+
+- R1 is a preprint with later versions; R2 and R4 are preprints; R3 is peer-reviewed
+  and fiction-only. R2 does not cover conversions (P09) or novel combinations (P10);
+  R4 does not cover sensory or emotion repetition (P23). Those rows now cite D or C.
+- Added detector and human-judgment calibration:
+  [arXiv 2608.26710](https://arxiv.org/abs/2608.26710) (false positives 0–100% across
+  13 detectors; editing moves scores) and
+  [arXiv 2505.01877](https://arxiv.org/abs/2505.01877) (confident untrained judges err most).
+- Short messages: Cardon and Coman 2025 (IJBC, read via ScienceDaily) found sincerity
+  judgments depend on message type; disclosure as a fix was not tested.
+- Not verified: Reddit sources, the Westcliff PDF body, publisher pages for Kobak and
+  Liang (read earlier through Europe PMC), a BLUF/HBR "30% faster replies" figure,
+  and blog claims of marker decay.

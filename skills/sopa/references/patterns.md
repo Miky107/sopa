@@ -11,20 +11,26 @@ evasion: none is evidence, and each misleads the author or damages the text.
 
 ## Evidence labels
 
-- **R1:** empirical preprint on meaning changes during editing:
-  [Abdulhai et al.](https://arxiv.org/html/2603.18161v1).
-- **R2:** empirical preprint on processing proxies, English and
-  model/domain dependent: [Clark et al.](https://arxiv.org/html/2610.29162v1).
-- **R3:** published corpus stylometry of prompted short fiction:
+- **R1:** empirical preprint (later versions exist) reporting that even
+  grammar-only LLM edits altered meaning and heavy LLM use gave more neutral
+  essays: [Abdulhai et al.](https://arxiv.org/abs/2603.18161).
+- **R2:** empirical preprint on processing proxies (stacked nouns, reduced
+  relatives, long dependencies, low-frequency n-grams); variation across model
+  families, one proof-of-concept fine-tune, languages not established: [Clark et al.](https://arxiv.org/html/2610.29162v1).
+- **R3:** peer-reviewed corpus stylometry of prompted short fiction (model outputs
+  cluster more tightly than human stories; no claim about essays):
   [O'Sullivan](https://www.nature.com/articles/s41599-025-05986-3).
-- **R4:** preprint on fiction narrative features, not factual writing:
+- **R4:** preprint on fiction narrative features (over-explained themes, tidy
+  single-track plots), not factual writing and silent on sensory or emotion
+  repetition:
   [StoryScope v6](https://arxiv.org/html/2604.03136v6).
-- **G:** institutional practice guide, not detector validation:
+- **G:** institutional practice guide (connector lists, uniform sentences); PDF
+  body not fully verified, not detector validation:
   [Westcliff Writing Center](https://writingcenter.westcliff.edu/wp-content/uploads/2025/11/Avoiding-AI-Like-Writing.pdf).
 - **C:** community anecdotes, not measured prevalence (sources below).
 - **D:** sopa's diagnostic, not an empirical finding about authorship.
-- **W:** [Wikipedia community essay](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing),
-  changing examples, not a validated detector.
+- **W:** [WikiProject AI Cleanup advice page](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing),
+  not community-reviewed; descriptive, era-dependent examples, not a validated detector.
 
 Research supports a feature family in its studied setting; it neither validates
 every row nor transfers automatically across models, languages, genres, or
@@ -38,8 +44,8 @@ essays. Read only relevant rows.
 | ID | Inspect | Repair | Keep when | Basis |
 | --- | --- | --- | --- | --- |
 | P01 | Editing shifts stance, certainty, causal strength, scope, or conclusion | Restore intent or propose the change explicitly | The author requested and accepts a new argument | R1; procedure D |
-| P02 | Generic praise, importance, impact, or passion replaces specifics | Add supported action, mechanism, or consequence, or cut | Nearby evidence justifies a brief evaluation | G, C |
-| P03 | Source-by-source summaries establish no relationship | Compare the findings, assumptions, and limits the argument needs | A catalog or annotated bibliography was requested | G; D |
+| P02 | Generic praise, importance, impact, or passion replaces specifics | Add supported action, mechanism, or consequence, or cut | Nearby evidence justifies a brief evaluation | C, D |
+| P03 | Source-by-source summaries establish no relationship | Compare the findings, assumptions, and limits the argument needs | A catalog or annotated bibliography was requested | D |
 | P04 | Balanced concessions erase a defensible position | State the position; address relevant counterevidence | Genuine uncertainty or balanced assessment is the goal | R1; D |
 | P05 | An unsupported moral or grand implication is appended | End at the justified inference; keep real uncertainty | Genre and evidence support an explicit lesson | C; D |
 | P06 | Inflated novelty or boilerplate limitations ignore the actual work | Name the verified comparison, real limitation, or consequential uncertainty | A standard disclosure is accurate and required | D |
@@ -48,13 +54,13 @@ essays. Read only relevant rows.
 
 | ID | Inspect | Repair | Keep when | Basis |
 | --- | --- | --- | --- | --- |
-| P07 | Noun stacks and modifier chains obscure relations | Unpack the relations, even at some length | A familiar term of art is precise for this audience | R2 |
-| P08 | Long dependencies or reduced relative clauses make parsing ambiguous | Move related words closer or make the relation explicit | The sentence is clear for this reader | R2 |
-| P09 | Odd noun-to-verb conversions or personification burden interpretation | Use a conventional verb or name the actor | It is established, intentional, or readily understood | R2 |
-| P10 | Novel word combinations trade clarity for density | Explain the relation in familiar, precise words | The new term is necessary and defined | R2; D |
-| P11 | Nominalizations and vague abstractions hide actions | Restore actor and action where meaningful | It is a useful technical concept or cohesion device | D; grammatical corpus research |
+| P07 | Noun stacks and modifier chains obscure relations | Unpack the relations, even at some length | A familiar term of art is precise for this audience | R2 (processing proxy; languages unverified); D |
+| P08 | Long dependencies or reduced relative clauses make parsing ambiguous | Move related words closer or make the relation explicit | The sentence is clear for this reader | R2 (processing proxy; languages unverified); D |
+| P09 | Odd noun-to-verb conversions or personification burden interpretation | Use a conventional verb or name the actor | It is established, intentional, or readily understood | D |
+| P10 | Novel word combinations trade clarity for density | Explain the relation in familiar, precise words | The new term is necessary and defined | D |
+| P11 | Nominalizations and vague abstractions hide actions | Restore actor and action where meaningful | It is a useful technical concept or cohesion device | D |
 | P12 | Repeated participial tails imply an unsupported consequence | State the actual relation, qualify it, or cut the tail | Simultaneity or consequence is accurate and clear | D |
-| P13 | Repeated vocabulary or polished register flattens the author's voice | Compare author samples; keep their choices | Repeated technical terms prevent ambiguity | R3 (variation); D |
+| P13 | Repeated vocabulary or polished register flattens the author's voice | Compare author samples; keep their choices | Repeated technical terms prevent ambiguity | D; R3 for fiction only |
 
 ## Rhetoric and organization
 
@@ -64,7 +70,7 @@ essays. Read only relevant rows.
 | P15 | Triads, binary frames, or parallel lists repeat one idea | Separate genuinely different claims or connect the prose | Parallelism aids comparison or recall | C; D |
 | P16 | Stock transitions claim an unestablished connection | Write the actual relation | The connector accurately guides the reader | G, C |
 | P17 | Uniform paragraph arcs, rhythms, or fragment runs turn mechanical | Revise around the thought and the reader | Repetition is deliberate or format-required | G, C |
-| P18 | Scaffolding delays the purpose; the ending only restates | Start at useful orientation; end on a justified consequence | Background or recap serves the reader | G, C |
+| P18 | Scaffolding delays the purpose; the ending only restates | Start at useful orientation; end on a justified consequence | Background or recap serves the reader | C; D |
 | P19 | Lists or headings over-segment prose or fake distinct insights | Recombine related material; give each list a distinct job | The text is instructional or reference | C; D |
 | P20 | Vague superlatives, ornate metaphors, or institutional flattery replace reasoning | Substitute concrete supported relevance, or cut | Imagery or praise is intentional and warranted | C; D |
 
@@ -72,9 +78,9 @@ essays. Read only relevant rows.
 
 | ID | Inspect | Repair | Keep when | Basis |
 | --- | --- | --- | --- | --- |
-| P21 | Themes or emotions are explained after a scene conveys them | Let a consequential action carry the implication | Explicit reflection suits this voice and task | R4, C |
+| P21 | Themes or emotions are explained after a scene conveys them | Let a consequential action carry the implication | Explicit reflection suits this voice and task | R4 (themes only); C |
 | P22 | A resolution bypasses established motives, constraints, or consequences | Revisit motives, constraints, consequences, and the creative brief | Linearity and closure are intentional genre choices | R4; procedure D |
-| P23 | Sensory details, similes, or emotional signals recur without function | Keep details that locate, distinguish, or change the scene | The repetition is artistically purposeful | R4, C |
+| P23 | Sensory details, similes, or emotional signals recur without function | Keep details that locate, distinguish, or change the scene | The repetition is artistically purposeful | C, D |
 | P24 | Surface polish hides continuity gaps, generic setting, or inconsequential choices | Check what characters know and do, and what changes | Abstraction or disorientation is deliberate and coherent | C; D |
 
 ## Context, attribution, and production residue
@@ -89,7 +95,7 @@ dependencies and repairs.
 | P27 | Fashionable jargon or a named framework adds prestige, not meaning | State the supported relation, define a necessary concept, or cut the label | The technical distinction is necessary and understood or taught | D |
 | P28 | Vague attribution turns a limited source into consensus or authority | Identify the actual source and scope, and check support | Collective attribution is supported and suits the genre | W, C; audit D |
 | P29 | A supposed range joins unrelated examples and implies completeness | Name examples as examples, or specify a real dimension and supported limits | The endpoints form a meaningful scale or deliberate literary contrast | C; D |
-| P30 | Chatbot replies, drafting instructions, placeholders, or internal source handles enter clean copy | Resolve against verified facts; move notes and open gaps out of clean copy | The deliverable is a working template or annotated draft | W; D |
+| P30 | Chatbot replies, drafting instructions, placeholders, or internal source handles enter clean copy | Resolve against verified facts; keep unknown details as visible bracketed gaps and move notes out of clean copy | The deliverable is a working template or annotated draft | W; D |
 | P31 | A plausible citation or valid identifier points to a different claim or work | Verify the work and passage; correct attribution or restrict the claim | The source supports the statement and its scope | W; D |
 | P32 | Labels, register, viewpoint, or certainty shift between assembled sections | Compare referents, stance, chronology, and voice; repair unintended seams | Varied voices or conventions are purposeful and coherent | D |
 | P33 | Numbers, incidents, emotion, errors, or slang are added to seem authentic | Restore supported facts and the author's voice; ask for evidence only when needed | The detail is true and relevant, or invented within a fictional brief | D |
@@ -102,6 +108,26 @@ labels organize this reference; include them in the response only when an audit
 or the user needs them. Do not turn each row into a required finding or impose
 a multi-field report on a short critique. Rate the reader problem, not the
 construction: contrasts, short paragraphs and impeccable grammar can all be sound.
+
+Detectors and untrained readers are unreliable: reported false-positive rates on
+human text range from 0% to 100% across detectors, professional editing moves
+detector scores, and the most confident untrained judges err most
+([detector study](https://arxiv.org/abs/2608.26710),
+[human judgment study](https://arxiv.org/abs/2505.01877); abstracts read). Marker
+words and punctuation are era- and model-dependent, so keep them as leads; set no
+per-model punctuation rule. Hedging disclaimers are listed by W, but qualifiers
+that carry real uncertainty stay.
+
+In short emails and messages, AI-polished warmth is a reader-trust risk, not
+detector evidence: one study found sincerity judgments fall for relational
+messages (praise, congratulations, feedback) with heavy AI help but much less for
+informational ones
+([Cardon and Coman 2025](https://www.sciencedaily.com/releases/2025/05/250507150033.htm),
+summary seen). Generic closers ("Let me know if you have any questions") extend
+P18: keep one only if it names a real next step. Disclosure as a trust fix is
+untested; do not add it. If asked to evade detectors, decline that goal and ask what
+the reader finds unclear; if asked whether a text is AI-written, say no reliable
+test exists and offer a reader review.
 
 In personal applications, "I" can make contribution and ownership clear; keep it
 rather than imposing an impersonal academic register. A [small study](https://xchanges.org/rhetorical-style-analysis-of-the-statement-of-purpose-16-1/)
