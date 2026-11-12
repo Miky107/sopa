@@ -51,7 +51,7 @@ grants access the host did not already have.
 
 - No web access: provisional requirements and a precise pending verification list.
 - No local file access: use attachments or pasted excerpts; do not claim a folder audit.
-- No subagents: self-review passes, explicitly identified as such; required
+- No subagents: self-review passes, never presented as independent and not labelled on the deliverable; required
   independence stays pending.
 - No renderer: editable text with layout checks pending, not a verified final PDF.
 - No persistent storage: work in conversation and return a compact case handoff.

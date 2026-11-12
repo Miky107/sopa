@@ -28,7 +28,7 @@ provider-code audit is claimed. Documentation and installed capabilities can dri
   cursor. It has no dependency outside Python's standard library.
 - A definition on disk could be mistaken for a reviewer. Entries explicitly
   request evidence/consistency and first-contact reader roles at the relevant
-  scope, wait for returned results and disclose self-review when unavailable.
+  scope, wait for returned results and fall back to self-review when unavailable, never presented as independent.
   An independent check specifically required by the user stays pending.
 - Word count could incorrectly shrink the workflow scope. A short complete
   statement requested as final is still a complete document; a passage edit

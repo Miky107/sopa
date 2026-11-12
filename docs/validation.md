@@ -15,6 +15,18 @@ evidence labels were re-audited. Local suite: 167 tests, 125 subtests pass. Desk
 haiku red-team rounds ran on the final text; no native client run, release build or
 version bump has been made, so the 0.4.64 records below describe the previous text.
 
+A later pass the same day keeps an author's inconsistent date and stated emotion and
+asks instead of correcting, removes review labels from deliverables, and adds a check
+on form the content did not require. Desk-simulated haiku runs with delegation
+unavailable, on the final text: a landlord email kept "Friday Nov 14" and "furious"
+in 5 of 5 runs and asked about the date in 4 (the earlier text changed the date and dropped the
+stance in its single run); no run among 18 carried a review label; a deliberate
+wedding toast and a neighbourhood post were returned unchanged. One of two
+congratulation runs added unstated feelings before the wording was tightened, none
+of two after. In three of nine first-round runs the model drafted from SKILL.md without
+the two required references; none of nine did after the loading sentence was made
+directive. These are small single-model samples, not a native client run.
+
 ## 0.4.64 current verification scope
 
 Codex reports 0.4.64 installed and enabled. All 547 tracked files match signed

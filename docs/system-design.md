@@ -7,7 +7,7 @@ The architecture below describes the maintained runtime. See
 
 `sopa` is a portable writing workflow packaged as skills. A coordinator maintains
 the author's brief, drafts or edits at the requested depth, and resolves feedback.
-Review is mandatory: evidence and first-contact readers run as bounded subagents when the host allows, else as labelled self-review. Genre profiles change the criteria;
+Review is mandatory: evidence and first-contact readers run as bounded subagents when the host allows, else as separate self-review passes, without a review label on the deliverable. Genre profiles change the criteria;
 host adapters change the available mechanisms. Hooks are optional mechanical
 helpers, not the source of editorial judgment.
 
@@ -143,7 +143,7 @@ additional agents or model calls. Use one writer for shared files.
 A fresh reader receives current draft, brief, and audience context without writer
 rationale or prior scores where possible. Return observed comprehension and
 passage-grounded objections. Shared models and training can share biases; resolve
-findings using support and purpose rather than votes. Disclose self-review.
+findings using support and purpose rather than votes. Name self-review when the author asks or required independence; attach no review label to the text.
 
 ## Pattern review and research
 
