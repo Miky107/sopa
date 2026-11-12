@@ -31,7 +31,8 @@ For substantive opening or comprehension questions, read
 [workflow](../sopa/references/workflow.md). A narrow inference check does not
 require a full-document audit; load further guidance only for the task at hand.
 
-Read one reference per tool result, with bounded ranges if needed. Recover
+Do not re-read a reference already read in this task or conversation unless it
+changed or was truncated. Read one reference per tool result, with bounded ranges if needed. Recover
 truncated or missing portions before relying on them; a successful read command
 is not proof of full exposure. The optional
 [reference reader](../sopa/scripts/read_reference.py) provides bounded chunks
@@ -70,7 +71,9 @@ reader can take away about the applicant. If the text supplies only an interest
 or an inventory, locate that problem even when every fact is accurate. Keep a
 valid question-led opening when it already serves the actual prompt.
 
-For an explicitly deep, adversarial or independent review, request separate
+Only a request that names a deep, adversarial or independent review triggers
+subagents; "careful", "thorough" or a long draft alone does not, and a
+paragraph or single-claim review never does. For such a review, request separate
 evidence-auditor and first-contact-reader subagents when the host permits them,
 then wait for both. Use registered roles or the bounded generic-agent handoffs
 in [delegation](../sopa/references/delegation.md). Respect a prohibition or missing

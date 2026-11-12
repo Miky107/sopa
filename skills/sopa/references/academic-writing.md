@@ -1,6 +1,6 @@
 # Research manuscripts and scholarly writing
 
-Contents: contribution · support map · citations · sections · orientation ·
+Contents: contribution · support map · citations · posters · sections · orientation ·
 visuals · review.
 
 For LaTeX or BibTeX sources, thesis text reused in an article, and thesis-length
@@ -88,6 +88,31 @@ corrections, and represent conflicting or negative evidence fairly. Reserve
 "systematic" and "exhaustive" for a documented search protocol and coverage, and
 "no prior work" for a search that supports it. Verify quotations; keep excerpts
 short and within reuse limits.
+
+## Posters and contribution scope
+
+Choose the work's bounded question before choosing its most striking example.
+An implementation inventory may lack a contribution; one diagnostic case may
+be too narrow to represent the work. Explain the class of problem and what the
+implementation lets readers examine, using the case as support at its actual
+scope. A limitation in the author's current implementation does not establish
+a general limitation of existing approaches. Before claiming a research gap,
+compare the nearest relevant work and a straightforward alternative explanation
+or repair. An implementation or work-in-progress contribution needs no invented
+novelty when the venue accepts it.
+
+When advising which scope to propose, compare plausible framings against the
+venue, available evidence and author's intended direction. If research position
+or novelty affects that choice, inspect the closest prior approaches early
+enough to change the recommendation. A tested local case is not automatically
+the strongest topic; explain what it lets this audience examine beyond the
+implementation detail, without inflating its reach.
+
+Match the abstract's promises to its medium. For a static poster, essential
+reasoning, comparisons and qualifications must be visible on the poster; a live
+demo, spoken explanation or linked notebook cannot supply them. Identify the
+available figures, excerpts or observations that would carry each central claim
+before recommending that scope. Keep optional supporting material complementary.
 
 ## Sections as functions
 

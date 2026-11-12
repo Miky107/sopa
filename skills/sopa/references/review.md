@@ -144,6 +144,11 @@ A one-sentence learning goal with no metric warrants at most "Optional: say how
 you would judge success", not "Major: no evaluation plan". Judge institutional
 specificity by fit, not by resources named.
 
+For a narrow check, stop at findings that affect the requested decision. When
+an established fact already settles it, omit extra source gaps that cannot
+change the repair. An author's stated interest or aim needs no independent
+corroboration merely to serve as context for that decision.
+
 Resolve findings by evidence and purpose, not votes. A reviewer request that
 would change the author's position goes to the author to decide; never meet one
 with invented data. A repair must supply the missing information, beyond

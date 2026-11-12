@@ -48,6 +48,15 @@ where it accidentally implies a lack of commitment.
 
 ## Revise and check
 
+When the author rejects successive drafts, recover the accepted direction,
+prompt and constraints before trying another opening. Name what the last
+revision failed to solve: difficult wording, weak evidence selection, missing
+reader value, or a topic narrowed to one example. Change that decision rather
+than paraphrase the rejected structure. Preserve settled choices unless new
+evidence reopens them; new facts or newly expressed preferences are legitimate
+development, not proof of an earlier failure. Review badges do not answer the
+author's objection. Return the authorized revision, not another offer to revise.
+
 Fix purpose and reasoning before surface; a private comment-to-change table
 helps when comments are many or a formal response is due. Close each comment
 with evidence or an explicit decision rather than letting it vanish, confirm the

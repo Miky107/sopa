@@ -1,6 +1,6 @@
 ---
 name: sopa
-description: Draft and revise substantive writing for a particular reader, with supported claims, preserved authorial intent, and genre-specific review. Use for applications, CVs, papers, proposals, reports, essays, and narratives; use sopa-review for critique without edits.
+description: Draft and revise substantive writing (also letters, abstracts, posters, speeches) for a particular reader, with supported claims, preserved authorial intent, and genre-specific review. Use for applications, CVs, papers, proposals, reports, essays, and narratives; use sopa-review for critique without edits.
 ---
 
 # Sopa
@@ -59,13 +59,18 @@ plausible connection between two supplied facts does not establish that memory.
 
 ## Load the guidance that applies
 
-Read [genres.md](references/genres.md). For substantive drafting or revision,
-also read [writing.md](references/writing.md) and
+Scale loading to the task. A sentence, word or field edit needs no reference
+beyond what the request itself calls for. For a passage or longer, read
+[genres.md](references/genres.md); for substantive drafting or revision (new drafting, or edits to structure,
+argument, opening or voice rather than wording or length alone), also read [writing.md](references/writing.md) and
 [audience.md](references/audience.md). When preparing a complete document
 for submission or reviewing a substantive draft, read
 [workflow.md](references/workflow.md) and [review.md](references/review.md).
 
-Read one reference per tool result. Use bounded ranges where needed. Do not
+Do not re-read a reference already read in this task or conversation unless it
+changed, was truncated, or a new need falls in an unread range; a delegated
+reviewer inherits nothing, so pass it only the passages it needs. Read one
+reference per tool result. Use bounded ranges where needed. Do not
 combine a library of files with large searches or connector responses in one
 output. Check for truncation or missing ranges and recover them before relying
 on the guidance. A successful command proves execution, not complete exposure.
@@ -130,12 +135,14 @@ questions. Keep your suspected defects, preferred opening and suggested answers
 out of that handoff; assess them after the reader returns. Agreement with an
 objection you supplied is not independent support for it.
 
-For a complete document requested as final, ready to send or ready to submit,
-request two separate subagents when the host permits delegation: an evidence
+For a complete multi-paragraph document requested as final, ready to send or
+ready to submit, request two separate subagents when the host permits delegation: an evidence
 auditor and a first-contact reader. Also request them for an explicitly deep or
 adversarial review. Use registered Sopa roles if available; otherwise give a
 generic agent the bounded role handoff in
-[delegation.md](references/delegation.md). Wait for their results. Do not change
+[delegation.md](references/delegation.md). Wait for their results. A passage, a field, a short message or post, or a
+single-claim check does not trigger the team; use self-review passes for those
+unless the user asks for independent review. Do not change
 host configuration, permissions or model settings to make delegation possible.
 
 Give the auditor the actual brief, current draft, relevant author statements and
