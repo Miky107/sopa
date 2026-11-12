@@ -24,6 +24,17 @@ evasion: none is evidence, and each misleads the author or damages the text.
   single-track plots), not factual writing and silent on sensory or emotion
   repetition:
   [StoryScope v6](https://arxiv.org/html/2604.03136v6).
+- **R5:** preprints on reduced variation, abstracts read. LLM-revised scientific
+  passages (about 3,000 pairs) showed lower lexical diversity, longer words and
+  recurring syntactic constructions, while 20 experts rated them more
+  understandable yet voiced negative attitudes
+  ([Miletić and Falk](https://arxiv.org/abs/2605.19936)); 80 generated novels
+  from two models varied far less in sentence structure than human novels,
+  measured across a collection, not for one text
+  ([Payam and Quinn](https://arxiv.org/abs/2608.12630)); newer models showed
+  lower syntactic and lexical diversity than older ones in English news
+  ([Gude et al.](https://arxiv.org/abs/2605.06030)). No study read here measures
+  reader distrust of uniform prose.
 - **G:** institutional practice guide (connector lists, uniform sentences); PDF
   body not fully verified, not detector validation:
   [Westcliff Writing Center](https://writingcenter.westcliff.edu/wp-content/uploads/2025/11/Avoiding-AI-Like-Writing.pdf).
@@ -66,10 +77,10 @@ essays. Read only relevant rows.
 
 | ID | Inspect | Repair | Keep when | Basis |
 | --- | --- | --- | --- | --- |
-| P14 | Recurrent 'not X but Y' parallelism supplies empty contrast | State the useful distinction, or cut it | The alternatives matter to the argument | C; D, no validated authorship rule |
-| P15 | Triads, binary frames, or parallel lists repeat one idea | Separate genuinely different claims or connect the prose | Parallelism aids comparison or recall | C; D |
+| P14 | Recurrent 'not X but Y' parallelism supplies empty contrast | State the useful distinction, or cut it | The alternatives matter to the argument | W, C; D, no validated authorship rule |
+| P15 | Triads, binary frames, or parallel lists repeat one idea | Separate genuinely different claims or connect the prose | Parallelism aids comparison or recall | W, C; D |
 | P16 | Stock transitions claim an unestablished connection | Write the actual relation | The connector accurately guides the reader | G, C |
-| P17 | Uniform paragraph arcs, rhythms, or fragment runs turn mechanical | Revise around the thought and the reader | Repetition is deliberate or format-required | G, C |
+| P17 | Uniform paragraph arcs, rhythms, or fragment runs turn mechanical | Revise around the thought and the reader | Repetition is deliberate or format-required | R5 (aggregate, mostly fiction and science); G, C |
 | P18 | Scaffolding delays the purpose; the ending only restates | Start at useful orientation; end on a justified consequence | Background or recap serves the reader | C; D |
 | P19 | Lists or headings over-segment prose or fake distinct insights | Recombine related material; give each list a distinct job | The text is instructional or reference | C; D |
 | P20 | Vague superlatives, ornate metaphors, or institutional flattery replace reasoning | Substitute concrete supported relevance, or cut | Imagery or praise is intentional and warranted | C; D |
@@ -117,6 +128,20 @@ detector scores, and the most confident untrained judges err most
 words and punctuation are era- and model-dependent, so keep them as leads; set no
 per-model punctuation rule. Hedging disclaimers are listed by W, but qualifiers
 that carry real uncertainty stay.
+
+Over-regular prose is a reading problem before it is anyone's signal. Polishing
+pushes text toward one shape (R5): threes, mirrored contrasts, equal paragraphs,
+even sentences, a summing-up line. The evidence is aggregate and partial, and the
+expert readers in one study rated revised passages easier to understand, so do
+not treat regularity as proof of anything or as always worse. The repair is in
+[writing.md](writing.md#keep-the-shape-the-content-has): form follows the
+content's real count, order and weight. W warns against treating its signs as the
+thing to fix, since that hides the deeper problem; apply the same caution here.
+AI polishing of human-written letters also raised detector flags from at most 3%
+to 75–85% and changed meaning in two to three sentences per letter in a
+ten-letter check ([Wang et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12276437/),
+one detector reported, read in full), which is a reason to polish less, not to
+write for the detector.
 
 In short emails and messages, AI-polished warmth is a reader-trust risk, not
 detector evidence: one study found sincerity judgments fall for relational

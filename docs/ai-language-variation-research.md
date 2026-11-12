@@ -150,3 +150,51 @@ Citation audit and literature refresh. Findings applied to `patterns.md`:
 - Not verified: Reddit sources, the Westcliff PDF body, publisher pages for Kobak and
   Liang (read earlier through Europe PMC), a BLUF/HBR "30% faster replies" figure,
   and blog claims of marker decay.
+
+## Over-regular prose (2026-11-12)
+
+Question: is there evidence that "too perfect", uniform prose is a property of
+model-revised text, and that readers respond badly to it? Abstracts were read
+unless stated; no analysis was reproduced.
+
+- [Miletić and Falk, arXiv 2605.19936](https://arxiv.org/abs/2605.19936): about
+  3,000 human scientific passages and LLM revisions. Revisions used certain
+  syntactic constructions more often, longer and more complex words, and lower
+  lexical diversity. In a pilot with 20 domain experts the revised texts were
+  generally rated more understandable and exciting, while the experts expressed
+  negative attitudes toward LLMs. Uniformity is therefore not shown to hurt
+  comprehension.
+- [Payam and Quinn, arXiv 2608.12630](https://arxiv.org/abs/2608.12630): 20 novels
+  per model and style from GPT-5.5 Thinking and Qwen3-14B against 205 and 65 human
+  novels. Generated novels vary far less from one another in sentence structure;
+  readability, punctuation and within-novel sentence-length variability are also
+  compressed. Two models, fiction, collection-level: one generated novel can
+  resemble human fiction.
+- [Gude et al., arXiv 2605.06030](https://arxiv.org/abs/2605.06030): newer models
+  show lower syntactic and especially lexical diversity than older ones in English
+  news. The abstract gives no sentence-length result.
+- [Wang et al., JAAD International 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12276437/)
+  (article read): published dermatology research letters were 97–100% classified
+  human by GPTZero; after ChatGPT polishing 75–85% were flagged AI-generated. In ten
+  letters checked by hand, meaning changed in two to three sentences each.
+  Originality.AI is reported as similar without figures. The texts were already
+  professionally edited.
+- [WikiProject AI Cleanup advice page](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
+  (first 130,000 of 244,000 characters read): lists the rule of three, negative
+  parallelism and rigid outline formulas, and states that the signs are
+  observations, appear in human text, and should not be treated as the problems
+  to fix.
+
+Rejected or unsupported: a search summary attributed burstiness findings to
+[arXiv 2608.28986](https://arxiv.org/abs/2608.28986) (Korean poetry) and
+[arXiv 2511.17575](https://arxiv.org/abs/2511.17575) (random text and Zipf's
+law); neither abstract mentions burstiness, so neither is cited for it. A
+Psychology Today essay on polished prose cites no study. A vendor figure that 78%
+of readers spot AI text in ten seconds has no source. No study read here measures
+reader distrust of uniform prose, and uniform 14–22-word sentence ranges from
+practitioner lists are unverified.
+
+Applied to Sopa: `writing.md` gains a check on form the content did not require,
+repaired from the content's real count, order and weight, with no manufactured
+variety; `patterns.md` adds label R5 and cites the Wikipedia page for P14 and P15.
+Review status is no longer attached to deliverables as a label.
