@@ -1,6 +1,6 @@
 # Validation record
 
-Current installed runtime: **0.4.64**, verified 4 November 2026. Use the
+Current installed runtime: **0.4.65**, verified 12 November 2026. Use the
 [design completion audit](design-completion-audit.md#current-evidence-and-open-decisions)
 for current observations and open decisions. The versioned records below are
 historical snapshots, not blanket claims about the current runtime. The
@@ -33,9 +33,26 @@ Checked on the working tree before the first release:
 - The `skills` CLI found both skills in the built tree (`--list`); no
   installation into another agent was made.
 
-Not checked before release: the workflow itself, installation from the
-published branch in any client, a GitHub source with a ref against this private
-repository, and Cursor, which is not installed on the test machine.
+After the first release (run `43245241760`, commit `dff9e7a`):
+
+- The workflow published the `marketplace` branch with only the runtime
+  directories and catalogs, created tag `v0.4.65` on that commit and attached
+  the three archives. The validation workflow passed on the same commit.
+- Claude Code 2.1.319: marketplace refresh and `plugin update` moved the user
+  installation from 0.4.64 to 0.4.65 through the GitHub source at ref
+  `marketplace` of this private repository. A new headless session without
+  `--plugin-dir` read `writing.md` from the 0.4.65 cache and listed the three
+  specialist agents.
+- Codex CLI 0.167.0-alpha.4.1: the earlier registration without a ref was
+  removed and added again with `--ref marketplace`; `plugin add` reports
+  0.4.65 installed and enabled, the installed `skills` directory equals the
+  source, and a new `codex exec` session read the skill from the 0.4.65 cache.
+- Oh My Pi 18.16.0: the marketplace was added over SSH, but installation
+  failed. It clones a GitHub plugin source over HTTPS, and the test machine has
+  SSH access only to this private repository. Not an observed installation.
+
+Still not checked: Cursor (not installed on the test machine), installation
+through the `skills` CLI from the published branch, and ChatGPT web import.
 
 ## 12 November 2026 revision (released as 0.4.65)
 

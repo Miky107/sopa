@@ -58,6 +58,11 @@ SSH credentials, use `git@github.com:Miky107/sopa.git` as the marketplace source
 instead of `Miky107/sopa`. The two forms resolve the same repository. Do not put
 access tokens in catalogs or installation commands committed to the repository.
 
+Oh My Pi clones the plugin source over HTTPS even when the marketplace was
+added over SSH, so while the repository is private it needs HTTPS credentials
+for GitHub in Git (for example a credential helper). Installation failed on a
+machine with SSH access only.
+
 A Codex marketplace registered before 0.4.65 without `--ref marketplace` reads
 the default branch, which no longer carries a Codex catalog. Remove it and add
 it again with the command above.
