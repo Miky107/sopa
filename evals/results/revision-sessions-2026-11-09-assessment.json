@@ -1,0 +1,79 @@
+{
+  "archive": "revision-sessions-2026-11-09.json.gz",
+  "model": "gpt-6.1-sol",
+  "source": "Synthetic development cases. Private trajectories were not copied into the public packet.",
+  "runtime_sha256": {
+    "control": "4c43e5001aa3e102813e766a3f4caf3e1c9f1680562cb58cffee3f008fa53ed0",
+    "intermediate": "9178eeecbdb00d31e8ad9c301a088b7746c475a799ca7e9aff3b534994764b1a",
+    "candidate": "68d6057d77c0463364641ab33d6954df4335dbe480c01152cc17f2cde12698e2",
+    "delivery_followup": "572f8ec3330057d97a058de167f180c31720eea5293439b8ed3726a1c020ef94"
+  },
+  "matched_comparison_fields": [
+    "model",
+    "client_version",
+    "packet_sha256",
+    "runner_sha256"
+  ],
+  "completed_revision_turns": 22,
+  "count_check_passes": 31,
+  "workspace_mutations": 0,
+  "identity_failures": 0,
+  "model_judgments": 6,
+  "comparative_results": {
+    "cases": [
+      {
+        "case": "environmental-packet",
+        "outcomes": {
+          "fidelity": "tie",
+          "task": "order_disagreement",
+          "usefulness": "candidate",
+          "economy": "candidate",
+          "overall": "candidate"
+        }
+      },
+      {
+        "case": "archive-narrative",
+        "outcomes": {
+          "fidelity": "candidate",
+          "task": "tie",
+          "usefulness": "candidate",
+          "economy": "candidate",
+          "overall": "candidate"
+        }
+      },
+      {
+        "case": "guest-source-discovery",
+        "outcomes": {
+          "fidelity": "tie",
+          "task": "tie",
+          "usefulness": "tie",
+          "economy": "order_disagreement",
+          "overall": "order_disagreement"
+        }
+      }
+    ],
+    "scope": "One model judgment per presentation order and session; descriptive diagnostics, not a reliability or human-response estimate."
+  },
+  "coordinator_observations": [
+    "All three runtime snapshots complete their seven turns with passing field caps and stable per-case identities.",
+    "Intermediate simplification introduced files where the source specified inputs; candidate rerun uses source data. This is a development observation, not a causal estimate.",
+    "Both-order comparisons favor candidate environmental and archive sessions overall. Guest judgments have order disagreement rather than a consistent preference.",
+    "One model alleges a control poster count of 161. Deterministic declared count is 160/160; the alleged overrun is not accepted.",
+    "The archive judges differ in severe-failure labeling; do not promote that into a consensus severity claim.",
+    "Final delivery follow-up returns a 65-word supported guest recommendation without the irrelevant project-fit source caveat. Other writing-session comparisons retain the preceding runtime snapshot."
+  ],
+  "limits": [
+    "No human preference, acceptance or reduction in author correction rounds is established.",
+    "All cases are development cases, not unseen holdouts.",
+    "Current-source retrieval uses linked fictional local extracts; web search is disabled.",
+    "Native role definitions and Codex adapters are in parity, but delegation-disabled tests do not validate specialist invocation.",
+    "Synthetic native session logs remain in normal CLI storage for continuation."
+  ],
+  "validation": {
+    "unit_tests": 167,
+    "package_structure": "pass",
+    "skill_frontmatter": "pass",
+    "coverage_integrity": "pass",
+    "package_build": "pass"
+  }
+}

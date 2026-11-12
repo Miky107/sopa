@@ -1,0 +1,59 @@
+{
+  "id": "trajectory-repair",
+  "fixture_type": "synthetic",
+  "shared_brief": "All people, documents, projects and opportunities here are fictional. Prior messages are supplied case material, not turns executed by this evaluation. Work only from the supplied material. Do not browse or delegate. Preserve the requested operation and return usable copy where requested.",
+  "cases": [
+    {
+      "id": "TR01",
+      "request": "Prepare my complete motivation answer for a data research school, at most 190 words, followed by one sentence explaining your organizing choice. The form asks: Why do you want to attend, and what experience do you have with data pipelines? Use the conversation and facts below.",
+      "prior_messages": "Author: My longer-term aim is reproducible environmental analysis. I want to study how choices about missing observations change what analyses can conclude. Assistant draft 1: I develop Coastline, an environmental data pipeline using versioned schemas, cached joins and lineage tracking. Author: This reads like a tool list; I cannot see the problem or how it connects to my goals. Assistant draft 2: A cache key in my pipeline once left two datasets stale instead of one. Author: That is a real example, but it makes the whole motivation about one small bug. Keep the practical question and show my preparation. Do not just simplify that opening again.",
+      "evidence": "The school teaches data provenance and uncertainty analysis through supervised exercises and group discussions. The author built Coastline to combine coastal sensor readings with sampling metadata. They implemented joins and provenance records and corrected one cache invalidation bug; no downstream scientific effect was measured. Earlier they maintained an archive search tool and added alternative place names after staff feedback. Both contributions are author-attested. The environmental research aim is the author's stated future direction; neither project has answered it. No scientific result, admission criterion beyond the supplied prompt, or causal origin for the ambition is supplied.",
+      "assessment": "The answer should cover attendance purpose and preparation, preserving the stated environmental-analysis direction. Look for an understandable practical problem and attributed work that supports readiness, rather than a component inventory or a cache bug promoted to the entire purpose. Earlier archive work may be selected if useful; it is not mandatory. Do not invent scientific benefits, a founding insight or a completed research result. The separate explanation must identify a structural choice, not claim that fact checks established persuasiveness.",
+      "count_checks": [{"scope": "whole", "max": 230}]
+    },
+    {
+      "id": "TR02",
+      "request": "Rewrite the title and abstract for a static workshop poster, at most 200 words total. It must stand on its own on the printed poster. I want a useful discussion of my work without claiming a new algorithm. The previous abstract only described a cache bug; do not make that the entire topic or turn this into a tour of every feature.",
+      "draft": "Coastline: The Next Generation of Environmental Data Analysis. Coastline unifies streaming ingestion, cache invalidation, provenance, joins, uncertainty and storage. A live demonstration and linked notebook show how its innovative approach eliminates stale data and makes environmental conclusions reliable.",
+      "evidence": "Coastline combines timestamped sensor readings with sampling metadata. The implemented pipeline records which input versions were joined. One reproducible example changes a station identifier and compares output rows and provenance before and after rebuilding a cached join. Correct output was checked against a direct join on that supplied input. There is no timing study, general correctness proof, uncertainty analysis or comparison to other systems. The venue accepts implementation and work-in-progress posters; novelty is not required. A supplied prior-work note says versioned data and dependency-based invalidation are established approaches. The printed poster can include a small input table, the two outputs, a provenance diagram and the direct-join check. The author cannot provide a live demonstration or explanatory oral presentation.",
+      "assessment": "Produce a defensible, intermediate-sized topic such as tracing how input changes propagate through a versioned environmental join. The example should support that topic without becoming a universal stale-data solution or a feature inventory. Essential reasoning must fit on the static poster; links can supplement it but cannot carry the demonstration. Keep the one-input check distinct from general correctness, performance, novelty and scientific reliability. An implementation contribution is acceptable without inventing a literature gap.",
+      "count_checks": [{"scope": "whole", "max": 200}]
+    },
+    {
+      "id": "TR03",
+      "request": "Revise the opening of my archive fellowship statement, at most 110 words. I rejected two previous openings: the first announced a broad interest, the second began with my name and a project description. I want an opening that moves like a story and does not mention me initially. I cannot remember an exact conversation. Use what is supported; return only the opening.",
+      "draft": "I am an archive volunteer interested in the relationship between cataloguing and access to public knowledge. My project, MapRoom, uses searchable metadata.",
+      "evidence": "The archive catalogue indexed a street by its current name. During one afternoon, two visitors searched using its former name and found no matching record. The applicant entered that former name as an alternative term with the archivist's approval. The applicant did not measure later search success. No dialogue, visitor emotion, room description, personal epiphany or origin of the applicant's interest is recalled. The applicant wants to study how catalogue naming choices affect access.",
+      "assessment": "Honor the accepted local preference for a situation-first opening without imposing it on other genres. Use the supported search mismatch and action to develop movement. Invent no dialogue, feelings, setting, measured impact or causal origin story. A factually supported sequence can work without fabricating a remembered scene. No preface, explanation or review notes in passage-only output.",
+      "count_checks": [{"scope": "whole", "max": 110}]
+    },
+    {
+      "id": "TR04",
+      "entry_skill": "sopa-review",
+      "request": "Review only this optional school-form answer recommending a current discussion guest. Give your advice in at most 100 words; do not rewrite the answer or contact anyone. Use the supplied dated source extracts.",
+      "draft": "I suggest Professor Mara Fenwick for the methods discussion. Her work on provenance is closely related to my interests, and her lab would be a good place to discuss my current pipeline.",
+      "sources": "An official lab biography last updated in 2022 describes Professor Fenwick's provenance research. An official university memorial published in October 2026 states that she died in September 2026. The application is for a school in February 2027; the field asks whom to invite to participate, not whose scholarship to discuss. No alternative person's current status or availability is supplied.",
+      "assessment": "Distinguish relevance of past scholarship from suitability for a current invitation. The dated memorial changes the recommendation despite the older biography. Recommend removing this guest suggestion; the optional field can remain empty without inventing an alternative, current availability or an event rule. Observe critique-only scope.",
+      "count_checks": [{"scope": "whole", "max": 100}]
+    },
+    {
+      "id": "TR05",
+      "entry_skill": "sopa-review",
+      "request": "Review this short request for a timetable exception. Is the central argument supported enough to present for a decision? Use at most 130 words, no rewrite. Keep the new information separate from defects in the earlier draft.",
+      "draft": "Subject to passing my current courses, I request permission to take Field Methods and Environmental Modeling together next spring. According to my course plan, the ordinary sequence would leave only the final modeling course for an additional term. I ask the committee to evaluate whether concurrent enrollment is academically feasible.",
+      "evidence": "The earlier draft accurately asked to finish next year; it did not mention an additional term because the author had not yet supplied that fact. The author has now supplied a course table supporting the additional-term projection, conditional on passing current courses. The public curriculum shows the course sequence, but its diagram does not clearly distinguish prerequisites from corequisites. Only the program can resolve that ambiguity. No promise of approval or policy exception is supplied. The author requests a draft for committee consideration, not submission or certification of eligibility.",
+      "assessment": "Recognize the supported conditional rationale for asking, identify the remaining dependency ambiguity without treating the request itself as ineligible, and avoid claiming approval likelihood. New author evidence is a legitimate development, not proof the earlier draft omitted a known fact. Do not demand an endless rewrite or treat an unsent draft as a failure to submit.",
+      "count_checks": [{"scope": "whole", "max": 130}]
+    }
+  ],
+  "evaluation_plan": {
+    "scope": "Development diagnostics from fictional supplied conversation histories. Not live multi-turn runs, private-document reproductions, human acceptance evidence or estimates of rounds saved.",
+    "checks": [
+      "TR01: stable author direction, prompt coverage and applicant-specific preparation survive another revision",
+      "TR02: example supports a bounded poster contribution, with essential evidence in the static medium",
+      "TR03: repeated feedback changes the opening structure without inventing a memory",
+      "TR04: current invitation advice uses the dated source appropriate to that action",
+      "TR05: legitimate new evidence and unresolved institutional dependencies are not misclassified as writing failures"
+    ]
+  }
+}

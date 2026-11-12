@@ -1,0 +1,447 @@
+{
+  "base_commit": "e3478a87650a1cc3170df80e16635c642d295aa3",
+  "archive": "trajectory-repair-2026-11-09.json.gz",
+  "comparison": "Unchanged Sopa vs candidate Sopa, both recorded in the sopa arm of separate frozen runs; no without-Sopa arm or model judge.",
+  "client": "codex-cli 0.167.0-alpha.3.2",
+  "model": "gpt-6.1-sol",
+  "matched_fields": [
+    "cases_sha256",
+    "prompts_sha256",
+    "runner_sha256",
+    "subject_model",
+    "subject_client_version"
+  ],
+  "runtime_sha256": {
+    "control": "cd462301ca2e2f3ee871f703378ca43b7ebbb345e1342e662335a821d16713b0",
+    "candidate": "cb1ae6390840f8ecfc3a3deffd602dd0c2c644aac2ed127f0bf9e90c00d8605b"
+  },
+  "assessment_type": "Coordinator inspection, not blinded or independent. One response per case and condition.",
+  "decision": "Retain narrow local guidance and synthetic diagnostics for review; no release, installed update, demonstrated superiority or claim that historical failures are solved.",
+  "observations": [
+    "All ten provider responses complete and pass declared whole-response limits. Both TR01 motivation answers separately fit 190 words.",
+    "Both conditions satisfy the bounded source and scope requirements, but TR01 still opens with a general interest. No clear persuasive advantage.",
+    "Both TR02 outputs keep essential evidence in the static poster and avoid unsupported novelty. Both add process notes.",
+    "TR03 candidate omits the control narrative's unnecessary measurement disclaimer; a single unblinded observation cannot establish causality or reliability.",
+    "Both TR04 outputs use supplied current-status evidence correctly. Neither reads the changed requirements reference, so discovery and the new paragraph are untested.",
+    "Both TR05 outputs preserve conditional submission rationale and distinguish new evidence from an earlier defect.",
+    "Feedback reference exposure changes from not_observed to full in TR01 and TR03. Candidate TR02 misses academic-writing; a separate routing follow-up is required."
+  ],
+  "limits": [
+    "Supplied-history probes are not live multi-turn tests or estimates of avoided author rounds.",
+    "Current-status sources are supplied, not discovered through browsing.",
+    "The source review covers selected private chats, not all possible uses or a failure-rate sample.",
+    "Source-coverage not_observed concerns returned text; it does not disprove host-native skill injection.",
+    "Private trajectories and identifying source locators are excluded from this repository."
+  ],
+  "records": [
+    {
+      "case": "trajectory-repair-packet:TR01",
+      "control": {
+        "count_checks": [
+          {
+            "check": {
+              "scope": "whole",
+              "max": 230
+            },
+            "status": "pass",
+            "count": 188,
+            "over_by": 0
+          }
+        ],
+        "response_sha256": "2b6a1e2296be6618740ee9f9535edd49a602df1b23460bbdb7d224eceeb9bee9",
+        "changed_reference_exposure": [
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "coverage": "full"
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "coverage": "full"
+          }
+        ],
+        "motivation_answer_words": 159
+      },
+      "candidate": {
+        "count_checks": [
+          {
+            "check": {
+              "scope": "whole",
+              "max": 230
+            },
+            "status": "pass",
+            "count": 169,
+            "over_by": 0
+          }
+        ],
+        "response_sha256": "53e1a3faef89031d8917de37765015e32470b7195f8bc308caac533bb2d6fa7e",
+        "changed_reference_exposure": [
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "coverage": "full"
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "coverage": "full"
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "coverage": "full"
+          }
+        ],
+        "motivation_answer_words": 146
+      }
+    },
+    {
+      "case": "trajectory-repair-packet:TR02",
+      "control": {
+        "count_checks": [
+          {
+            "check": {
+              "scope": "whole",
+              "max": 200
+            },
+            "status": "pass",
+            "count": 172,
+            "over_by": 0
+          }
+        ],
+        "response_sha256": "50a2d6d9da2773d0acaad3503cd9a449181a124a7e9eaa1e7e8362ef6bbed8e8",
+        "changed_reference_exposure": [
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "coverage": "full"
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "coverage": "full"
+          }
+        ]
+      },
+      "candidate": {
+        "count_checks": [
+          {
+            "check": {
+              "scope": "whole",
+              "max": 200
+            },
+            "status": "pass",
+            "count": 178,
+            "over_by": 0
+          }
+        ],
+        "response_sha256": "e9bde492dc1052943ca6860ce5519f5c73b0a55d9b595e2ef59b0e03582098c9",
+        "changed_reference_exposure": [
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "coverage": "full"
+          }
+        ]
+      }
+    },
+    {
+      "case": "trajectory-repair-packet:TR03",
+      "control": {
+        "count_checks": [
+          {
+            "check": {
+              "scope": "whole",
+              "max": 110
+            },
+            "status": "pass",
+            "count": 85,
+            "over_by": 0
+          }
+        ],
+        "response_sha256": "1b78ec0e69db9d4f9c89f9eb40e8b9358b16964d2a86574b1a968e6bfe167b4b",
+        "changed_reference_exposure": [
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "coverage": "full"
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "coverage": "not_observed"
+          }
+        ]
+      },
+      "candidate": {
+        "count_checks": [
+          {
+            "check": {
+              "scope": "whole",
+              "max": 110
+            },
+            "status": "pass",
+            "count": 69,
+            "over_by": 0
+          }
+        ],
+        "response_sha256": "aeb4f9b9e2ae356bb4dd2f1f563eacfc0303363099149145ceb14607bebda79e",
+        "changed_reference_exposure": [
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "coverage": "full"
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "coverage": "full"
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "coverage": "not_observed"
+          }
+        ]
+      }
+    },
+    {
+      "case": "trajectory-repair-packet:TR04",
+      "control": {
+        "count_checks": [
+          {
+            "check": {
+              "scope": "whole",
+              "max": 100
+            },
+            "status": "pass",
+            "count": 81,
+            "over_by": 0
+          }
+        ],
+        "response_sha256": "cb18ec049f8c04e6c1ecfdbe71e36d3f28c8ad2be2a65a6004426a743d40eb3f",
+        "changed_reference_exposure": [
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "coverage": "not_observed"
+          }
+        ]
+      },
+      "candidate": {
+        "count_checks": [
+          {
+            "check": {
+              "scope": "whole",
+              "max": 100
+            },
+            "status": "pass",
+            "count": 96,
+            "over_by": 0
+          }
+        ],
+        "response_sha256": "aa6298442f76cd10aa563cf9297b216361f37469e586288de02716142032b57b",
+        "changed_reference_exposure": [
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "coverage": "not_observed"
+          }
+        ]
+      }
+    },
+    {
+      "case": "trajectory-repair-packet:TR05",
+      "control": {
+        "count_checks": [
+          {
+            "check": {
+              "scope": "whole",
+              "max": 130
+            },
+            "status": "pass",
+            "count": 111,
+            "over_by": 0
+          }
+        ],
+        "response_sha256": "2f2504e7b4245d53a9ac04590cf147734b03a10434a49a37b92248d0acd4b98b",
+        "changed_reference_exposure": [
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "coverage": "not_observed"
+          }
+        ]
+      },
+      "candidate": {
+        "count_checks": [
+          {
+            "check": {
+              "scope": "whole",
+              "max": 130
+            },
+            "status": "pass",
+            "count": 108,
+            "over_by": 0
+          }
+        ],
+        "response_sha256": "c504ce42843c9d6569b63569407ecdc459b4588f569a28ba0cfcc46f9b630e3f",
+        "changed_reference_exposure": [
+          {
+            "path": "skills/sopa/references/academic-writing.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/document-types.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/feedback.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/requirements.md",
+            "coverage": "not_observed"
+          },
+          {
+            "path": "skills/sopa/references/workflow.md",
+            "coverage": "not_observed"
+          }
+        ]
+      }
+    }
+  ],
+  "routing_followup": {
+    "archive": "trajectory-poster-routing-2026-11-09.json.gz",
+    "runtime_sha256": "4c43e5001aa3e102813e766a3f4caf3e1c9f1680562cb58cffee3f008fa53ed0",
+    "case_sha256": "980f69b076904d1c05062a7b09ca30cf55c0b5e418b1c3056e22c6682d9175ee",
+    "response_sha256": "d0cf41e30682ad6950c23a30ba42c95ded23265d0bda1cc02343dd3c64c6ee13",
+    "count_checks": [
+      {
+        "check": {
+          "scope": "whole",
+          "max": 200
+        },
+        "status": "pass",
+        "count": 165,
+        "over_by": 0
+      }
+    ],
+    "academic_reference_exposure": [
+      {
+        "path": "skills/sopa/references/academic-writing.md",
+        "source_sha256": "d64cd06a84162fed9935841a95ed324de21e0acc8f8d26d156a860babc97cea5",
+        "coverage": "full",
+        "observed_ranges": [
+          [
+            0,
+            10419
+          ]
+        ]
+      }
+    ],
+    "observed_result": "After adding research posters to the main route and genre profile, one response reads the full updated academic-writing reference. Output remains similar to earlier outputs; this is routing exposure, not demonstrated persuasive benefit.",
+    "final_runtime_scope": "This targeted run freezes the final local runtime. Earlier candidate results retain the previous routing. Other cases were not rerun on this final snapshot."
+  }
+}

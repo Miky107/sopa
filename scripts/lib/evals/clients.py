@@ -208,6 +208,11 @@ def codex(prompt, *, model, plugin_dir=None, binary="codex", timeout=300, schema
         started = time.time()
         process, timed_out = _execute(_codex_command(binary, model, schema_path, allow_subagents, persist_session),
                                       prompt, work, timeout)
+    return _codex_result(process, timed_out, time.time() - started, prompt, plugin_dir)
+
+
+def _codex_result(process, timed_out, seconds, prompt, plugin_dir):
+    """Parse a native turn without inferring success from prose or losing partial traces."""
     events, errors = _events(process.stdout)
     completed = [
         e["item"] for e in events if e.get("type") == "item.completed" and "item" in e
@@ -225,7 +230,7 @@ def codex(prompt, *, model, plugin_dir=None, binary="codex", timeout=300, schema
         "num_turns": 1,
         "total_cost_usd": None,
         "_returncode": process.returncode,
-        "_seconds": round(time.time() - started, 1),
+        "_seconds": round(seconds, 1),
         "_stderr": process.stderr[-_TAIL:],
         "_plugins": [],  # Exec events do not report a plugin-registration inventory.
         "_workspace_skills": skill_names(Path(plugin_dir)) if plugin_dir is not None else [],

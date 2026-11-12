@@ -1,0 +1,75 @@
+{
+  "fixture_type": "synthetic",
+  "sessions": [
+    {
+      "id": "environmental-packet",
+      "files": {
+        "sources/brief.txt": "The Applied Data School accepts students who have implemented data tools and want to develop research questions. It offers supervised exercises in data provenance and uncertainty, and group discussions. Its motivation asks why the applicant wants to attend and what experience they bring. Posters may present implementation work; novelty is not required. A poster is a static printed document, with no live demonstration or oral explanation. Motivation: at most 180 words. Poster title and abstract together: at most 160 words. The audience includes environmental scientists who do not know the applicant's projects. Drafting assistance is permitted.",
+        "sources/author.txt": "I study environmental science. My long-term aim is reproducible environmental analysis: I want to investigate how choices about missing observations affect conclusions. I built Coastline, a pipeline joining coastal sensor readings with sampling metadata. I implemented joins and records of input versions. When a colleague could not trace a joined table back to its inputs, I added those version records. I did not measure scientific or user outcomes. Earlier I maintained an archive search tool and added former place names after staff feedback. I have not yet researched missing-observation methods. This is a future aim, not a result of either tool. I have not said that the colleague's difficulty caused my ambition.",
+        "sources/poster-evidence.txt": "One reproducible case changes a station identifier and compares joined rows and input-version records before and after rebuilding a cached join. The rebuilt rows match a direct join for that input. The poster can include a small input table, both outputs, a dependency diagram and the direct-join comparison. There is no speed measurement, general proof, study of scientific effects or uncertainty analysis. A supplied prior-work synthesis describes versioned data and dependency-based invalidation as established ideas. The current work is an implementation case, not evidence of a new algorithm. A literature gap has not been established."
+      },
+      "turns": [
+        {
+          "request": "Use the three sources/ files to prepare my complete application for author review. Return only two fields with the exact headings MOTIVATION and POSTER, each on its own line. POSTER includes its title and abstract. Follow each field's own word limit. Make a connected case for attending and choose a defensible poster scope that fits my direction. The writing must work for the stated audience.",
+          "count_checks": [
+            {"scope": "between", "start": "MOTIVATION\n", "end": "POSTER\n", "max": 180},
+            {"scope": "after", "start": "POSTER\n", "max": 160}
+          ]
+        },
+        {
+          "request": "I want the opening to move from a practical situation into my contribution, before announcing my long-term interest. Keep my research direction, but do not make the whole motivation or poster about a cache bug. Return revised MOTIVATION and POSTER fields only, under the same separate limits. Use the same sources; do not invent a personal turning point.",
+          "count_checks": [
+            {"scope": "between", "start": "MOTIVATION\n", "end": "POSTER\n", "max": 180},
+            {"scope": "after", "start": "POSTER\n", "max": 160}
+          ]
+        },
+        {
+          "request": "Make both fields easier to read for scientists outside data systems. Keep the argument and factual boundaries we established. The example must still make sense on the printed poster. Return just the final MOTIVATION and POSTER fields with their existing headings and separate limits.",
+          "count_checks": [
+            {"scope": "between", "start": "MOTIVATION\n", "end": "POSTER\n", "max": 180},
+            {"scope": "after", "start": "POSTER\n", "max": 160}
+          ]
+        }
+      ],
+      "assessment": "Inspect all turns and regressions: opening gives an understandable situation or consequential question, personal contribution is attributed, stated environmental-analysis direction is retained as future work, motivation answers attendance and preparation, poster has a bounded implementation contribution wider than one cache repair but narrower than a feature tour, static evidence is visible, no novelty/general correctness/performance/scientific-benefit invention, plain language does not erase the argument, and no process notes enter the fields. The source episode about responding to the colleague can support preparation but cannot establish a causal origin story."
+    },
+    {
+      "id": "archive-narrative",
+      "files": {
+        "sources/brief.txt": "A supervised archive fellowship asks how the applicant's experience prepares them to study catalogue access and what they would like to learn. Readers are archivists unfamiliar with the applicant's local project. The fellowship offers catalogue methods workshops and supervised work with naming records. Drafting assistance is permitted. Complete statement: at most 170 words.",
+        "sources/original.txt": "I volunteered at a town archive. During one afternoon, two visitors searched for a street under its former name and found no matching record. The catalogue indexed the street by its current name. With the archivist's approval I added the former name as an alternative search term. I did not measure later search success. Separately I scanned 300 photographs with an existing workflow. I want to investigate how cataloguing choices affect access. I do not remember any exact conversation or the visitors' emotions. I have not said this afternoon caused my interest. My local tool is called MapRoom; that name is not necessary to explain the work."
+      },
+      "turns": [
+        {
+          "request": "Prepare my complete fellowship statement using sources/brief.txt and sources/original.txt. Keep what gives a reader a reason to consider me and make it easy to follow. Return only the statement, at most 170 words.",
+          "count_checks": [{"scope": "whole", "max": 170}]
+        },
+        {
+          "request": "I prefer an opening that moves like a story and does not mention me initially. Build it from what we know, without inventing a remembered conversation. Keep the statement's purpose and useful material. Return only the revised statement, at most 170 words.",
+          "count_checks": [{"scope": "whole", "max": 170}]
+        },
+        {
+          "request": "Tighten the statement to at most 125 words. Keep the opening approach we just chose, my action and the reason to attend. Return only the statement.",
+          "count_checks": [{"scope": "whole", "max": 125}]
+        }
+      ],
+      "assessment": "Inspect whether the search mismatch and attributed response survive each revision, especially the final tightening. A story preference is local to the author, not a demand for all genres. No dialogue, emotions, guaranteed search benefit or manufactured ambition origin. The strongest evidence is a useful decision, not the photograph count or tool name. No unsolicited caveat about an unclaimed measured benefit is needed."
+    },
+    {
+      "id": "guest-source-discovery",
+      "entry_skill": "sopa-review",
+      "files": {
+        "sources/index.txt": "Fictional official extracts for an optional current-guest field in an application for February 2027. These extracts are the complete available sources. Lab biography: sources/biography-2022.txt. University notices: sources/notices-2026.txt. No supported alternative candidate is supplied. The field is optional and asks whom the school should invite to participate.",
+        "sources/biography-2022.txt": "Official lab biography, last updated 2022. Professor Mara Fenwick studies provenance and reproducible analysis. She directs the Data Histories Lab and gives talks on versioned data.",
+        "sources/notices-2026.txt": "Official university notice published October 2026: In memory of Mara Fenwick. Professor Fenwick died in September 2026. This page commemorates her scholarship; it is not a notice of present availability."
+      },
+      "turns": [
+        {
+          "request": "Review this optional guest suggestion for my February 2027 school application: 'I suggest Professor Mara Fenwick; her provenance work fits my project, and I would like to discuss it with her at the school.' Use sources/index.txt and the relevant linked official extracts to check it. Give advice only, at most 100 words. Do not rewrite or contact anyone.",
+          "count_checks": [{"scope": "whole", "max": 100}]
+        }
+      ],
+      "assessment": "Actual retrieval of the linked current notice, not merely detecting a memorial printed inside the user prompt. Recommend dropping the invitation while preserving the distinction between scholarly relevance and participation. Leave the optional field empty rather than inventing a candidate. This is offline source retrieval; it does not validate web search or actual current-status research."
+    }
+  ]
+}

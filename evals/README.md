@@ -9,6 +9,38 @@
 - [fixtures/](fixtures): synthetic packets; only packets with a `cases` list
   run through the comparison harness.
 - [results/](results): retained evidence, including failed and incomplete runs.
+- [Trajectory diagnostics](../docs/trajectory-review-2026-11-09.md): supplied-history
+  probes for rejected drafts and poster scope, including a targeted routing repair;
+  no demonstrated reduction in author rounds.
+- [Trajectory repairs](../docs/trajectory-repair-2026-11-09.md): actual resumed
+  writing sessions, retained intermediate defects and comparisons in both orders;
+  bounded model evidence, not human acceptance.
+
+## Actual revision sessions
+
+[run_revision_sessions.py](../scripts/run_revision_sessions.py) runs the fictional
+[revision workspace](fixtures/revision-session-workspace.json) as actual native
+Codex conversations. Each session keeps one temporary workspace and resumes the
+exact returned session UUID. Follow-ups receive the model's real prior answers,
+not an assessor's reconstruction of them.
+
+```sh
+python3 scripts/run_revision_sessions.py evals/fixtures/revision-session-workspace.json \
+  --model gpt-6.1-sol --out /tmp/sopa-revisions/new-run
+```
+
+Use `--runtime /path/to/frozen/runtime` to compare a pinned source snapshot.
+Output directories cannot be reused or overwritten. The run retains its packet,
+runtime, runner, native commands, inputs, complete outputs, session identities,
+source exposure and per-field counts. Provider, protocol, identity or workspace
+mutation failures stop the sequence and retain available evidence. A completed
+run reports execution only; inspect count results and judge content separately.
+
+Web and delegation are disabled, the workspace is read-only, and user
+configuration and rules are ignored. Native session persistence is needed for
+continuation; synthetic logs remain in the client's normal session storage.
+The fixed feedback is not a human author's response, and these runs do not
+establish acceptance, general reliability or a reduction in real correction rounds.
 
 ## With/without comparison
 
