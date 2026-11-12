@@ -7,6 +7,14 @@ historical snapshots, not blanket claims about the current runtime. The
 [consolidation review](consolidation-review-2026-11-03.md) separates the seven
 earlier review areas, observations and acceptance concerns.
 
+## 12 November 2026 revision (unreleased)
+
+Skill text changed after 0.4.64: review is mandatory for every text, short email and
+message guidance was added, language guidance was made generic, and the AI-pattern
+evidence labels were re-audited. Local suite: 167 tests, 125 subtests pass. Desk-simulated
+haiku red-team rounds ran on the final text; no native client run, release build or
+version bump has been made, so the 0.4.64 records below describe the previous text.
+
 ## 0.4.64 current verification scope
 
 Codex reports 0.4.64 installed and enabled. All 547 tracked files match signed

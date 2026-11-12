@@ -7,7 +7,7 @@ The architecture below describes the maintained runtime. See
 
 `sopa` is a portable writing workflow packaged as skills. A coordinator maintains
 the author's brief, drafts or edits at the requested depth, and resolves feedback.
-Optional readers provide bounded critiques. Genre profiles change the criteria;
+Review is mandatory: evidence and first-contact readers run as bounded subagents when the host allows, else as labelled self-review. Genre profiles change the criteria;
 host adapters change the available mechanisms. Hooks are optional mechanical
 helpers, not the source of editorial judgment.
 
@@ -44,7 +44,7 @@ absent, and with sequential self-review when native subagents are unavailable.
 | `sopa-review` | Critique existing writing without automatic full rewriting |
 
 Profiles cover applications/proposals, scholarly manuscripts and synthesis,
-professional/explanatory prose, argumentative/personal nonfiction, and narrative.
+professional/explanatory prose, emails and short messages, argumentative/personal nonfiction, and narrative.
 Other genres use a brief-derived profile. Profiles are references, not separate
 mandatory agents. Selecting a genre must not force unrelated research or amplify
 a sentence-level task into a lengthy process.
@@ -99,7 +99,7 @@ and brevity are not substitutes for meaning preservation or comprehensibility.
    purpose. Map paragraphs/sections to their functions and support.
 4. Draft or edit at the authorized depth. Preserve gaps instead of filling them
    with plausible facts. Keep strong original passages.
-5. Review relevant dimensions, resolve material findings, and recheck meaning.
+5. Review every text (evidence and first-contact reader, scaled to the text), resolve material findings, and recheck meaning.
 6. Prepare the requested format; inspect it where tools permit and report pending
    checks. Return clean copy separately from internal editorial notes.
 
@@ -134,7 +134,7 @@ reader reception, style preference, or ambiguity. Adopt, adapt, decline with a
 reason, clarify, or leave pending. Do not turn one reviewer's advice into a global
 writing law. See [feedback protocol](../skills/sopa/references/feedback.md).
 
-Optional native roles: requirements researcher, evidence auditor, skeptical reader.
+Native roles (used for the mandatory review when permitted): requirements researcher, evidence auditor, skeptical reader.
 Developmental editing, whole-document consistency, and format checks remain
 coordinator passes or tools. For manuscripts, add scholarly review lenses; for
 fiction, use continuity and narrative lenses. Separate roles need not imply

@@ -35,8 +35,8 @@ The generated skills-only plugin excludes native agents, hooks, and developer do
 The root Claude agents are not automatically imported as Codex custom agents.
 If desired, copy the Codex templates to a supported personal `~/.codex/agents/`
 or project `.codex/agents/` location after inspecting existing names. This is an
-optional manual setup step; sopa never overwrites settings or agents. For a
-complete final document or explicitly deep review, the skill explicitly requests
+optional manual setup step; sopa never overwrites settings or agents. For every
+drafted or revised text (the handoff scales with its length), the skill explicitly requests
 two bounded reviewers when the host permits delegation. A generic agent can
 perform either handoff without registering custom roles. Higher-priority host
 rules and a user opt-out still apply. The coordinator provides the installed

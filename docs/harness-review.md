@@ -8,7 +8,7 @@ every instruction. All public regression material is synthetic.
 
 | Official source | Relevant contract | Sopa change |
 | --- | --- | --- |
-| [Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) | A direct request or applicable project/skill instructions can request delegation; standalone custom roles use supported agent locations | Explicit bounded requests for two reviewers on complete final documents and deep reviews; generic handoffs when optional templates are unregistered |
+| [Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) | A direct request or applicable project/skill instructions can request delegation; standalone custom roles use supported agent locations | Explicit bounded requests for two reviewers on every drafted or revised text, scaled by length; generic handoffs when optional templates are unregistered |
 | [Codex skills](https://learn.chatgpt.com/docs/build-skills?product=breeze) | Discovery metadata and loaded instructions are different stages | Inspect returned instructions/reference text; do not infer exposure from discovery |
 | [OpenAI plugins](https://developers.openai.com/plugins/build/plugins) | Portable manifest and supported components define installation | Keep the skills-only Codex install; do not pretend optional agent templates register themselves |
 | [Claude subagents](https://code.claude.com/docs/en/sub-agents) | Plugin agents load automatically; ordinary subagents receive a focused handoff rather than the parent's conversation | Use actual scoped roles when available, pass needed criteria, keep the first reader away from evidence/rationale, await results |

@@ -18,7 +18,7 @@ Good writing gives readers a reason to keep reading and the evidence to understa
 
 Bring a draft, a question, reviewer comments, or a folder of source material. Sopa helps you clarify the purpose, develop the argument, check the claims, and revise while preserving what you mean.
 
-Use it for papers, essays, applications, proposals, reports, and narrative projects. The criteria follow the genre and audience: a research paper needs supported conclusions; a personal statement needs a convincing connection between experience and direction; a story needs a voice and choices that matter.
+Use it for any text: emails, messages, posts, letters, CVs, speeches, papers, essays, applications, proposals, reports, and narrative projects. The criteria follow the genre and audience: a research paper needs supported conclusions; a personal statement needs a convincing connection between experience and direction; a story needs a voice and choices that matter.
 
 ## See it in practice
 
@@ -26,6 +26,7 @@ Use it for papers, essays, applications, proposals, reports, and narrative proje
 | :--- | :--- |
 | “Make this paragraph stronger.” | Its purpose, supporting material, and connection to the argument. |
 | “Address these reviewer comments.” | What each concern needs and whether the revision actually resolves it. |
+| “Reply to this email” or “draft a short note.” | The action requested, one ask, the recipient's next step, and only specifics you supplied. |
 | “Prepare my application.” | Current requirements, relevant experience, and the case for this opportunity. |
 | “Review this manuscript.” | Contribution, citations, methods, results, and the scope of its conclusions. |
 | “Does this still sound like me?” | Voice, meaning, and changes to your position or certainty. |
@@ -47,12 +48,13 @@ Use it for papers, essays, applications, proposals, reports, and narrative proje
 4. **Draft or revise.** Work at the requested depth, from a sentence correction to a substantial restructuring.
 5. **Check what changed.** Review support, comprehension, voice, and meaning; identify checks that still need evidence or tools.
 
-A small edit stays small. Research, independent readers, and document tools are used when the task and host support them.
+A small edit stays small. Research and document tools are used when the task and host support them; review before delivery is always performed.
 
-Complete final documents request two bounded model reviewers when delegation is
-available: one for evidence and one for the reader's first encounter. Otherwise,
-Sopa identifies its self-review and leaves required independence pending.
-Review scope follows the requested deliverable, including a short capped statement.
+Every text Sopa drafts or revises, from a one-line message to a full application,
+is reviewed before delivery: two bounded model reviewers when delegation is
+available (one for evidence, one for the reader's first encounter), otherwise an
+identified self-review, with required independence left pending. The handoff
+scales with the text; the review does not.
 
 Reading ease matters alongside correctness. A grammatical revision can still
 feel stiff or bury the point. Preserve a voice that works, explain what this
@@ -93,7 +95,7 @@ claude plugin install sopa@sopa
 
 Start a new session in your writing folder. Invoke `/sopa:sopa` or
 `/sopa:sopa-review`. The installation includes both skills, their references, and
-Claude's three optional specialist agents.
+Claude's three specialist agents, used for the mandatory review when delegation is permitted.
 
 ### Codex
 
@@ -147,7 +149,7 @@ checks it cannot perform when those tools are unavailable.
 | **Writing skills** | Coordinate drafting and critique at the requested depth. |
 | **Genre profiles** | Apply criteria for scholarly, personal, professional, and creative work. |
 | **Evidence and feedback protocols** | Track support, interpret comments, and verify the effect of revisions. |
-| **Optional reviewers** | Examine requirements, factual support, or reader comprehension in a focused context. |
+| **Reviewers** | Examine requirements, factual support, or reader comprehension in a focused context. |
 | **Research and examples** | Document findings, source limitations, and public text–feedback–revision comparisons. |
 | **Portable packages** | Build self-contained skills and a skills-only plugin archive. |
 
