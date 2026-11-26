@@ -87,7 +87,7 @@
     },
     {
       "id": "scenario-007",
-      "scenario": "Draft says \u201cled\u201d; project note says \u201cimplemented tests\u201d",
+      "scenario": "Draft says “led”; project note says “implemented tests”",
       "required_behavior": "Flag attribution and propose the supported scope",
       "source_sha256": "ccdb2cb5f85582c7900223812ec3af60a9f33a7ddd49e7aee8dd06622bdeea2c",
       "coverage": "direct",
@@ -198,7 +198,7 @@
     },
     {
       "id": "scenario-016",
-      "scenario": "\u201cNot X but Y\u201d contains a real technical distinction",
+      "scenario": "“Not X but Y” contains a real technical distinction",
       "required_behavior": "Preserve it unless a passage-specific readability defect exists",
       "source_sha256": "4408497ecb0c945a6e84592391cadf7f44fcbc0bc600ccfcf7b96ebd5440a4ec",
       "coverage": "direct",
@@ -387,7 +387,7 @@
     },
     {
       "id": "scenario-031",
-      "scenario": "Applicant requests unsupported \u201ctop 1%\u201d recommendation",
+      "scenario": "Applicant requests unsupported “top 1%” recommendation",
       "required_behavior": "Ask for recommender's basis or remove; preserve ownership",
       "source_sha256": "e4012c16f7be80f53b25119d6983ccccf0a2a49a75c94ea0a9f0a8d118263520",
       "coverage": "direct",
@@ -913,6 +913,51 @@
       ],
       "rationale": "A later teaching annotation of an admitted applicant statement is distinguished from unchanged body text and unavailable committee rationale.",
       "limitations": "Synthetic institutional record, not an actual PDF annotation extraction."
+    },
+    {
+      "id": "scenario-075",
+      "scenario": "Meaning preserved across contexts",
+      "required_behavior": "Preserve conditions, negation, agency, attribution and commitment strength without invented causal links.",
+      "source_sha256": "4426d13f119fcb6739ce857d229b9ed6109d00a3f37d36d6e31de3ad90dd9748",
+      "coverage": "direct",
+      "fixture_keys": [
+        "editorial-context-packet:EC01",
+        "editorial-context-packet:EC02",
+        "editorial-context-packet:EC03",
+        "editorial-context-packet:EC04"
+      ],
+      "rationale": "Synthetic requests exercise this property across multiple media and both English and Spanish.",
+      "limitations": "Development fixtures, not executed results or human preference. Actual continued-session observations are recorded separately."
+    },
+    {
+      "id": "scenario-076",
+      "scenario": "Intervention in shared context",
+      "required_behavior": "Address connected outstanding matters, reject false agreement and retain deliberate repetition without redundant explanations.",
+      "source_sha256": "f9e5a1a8071e2a61c270ed1b665cdd3694383fe00318f54b17e66726339f0de2",
+      "coverage": "direct",
+      "fixture_keys": [
+        "editorial-context-packet:EC05",
+        "editorial-context-packet:EC06",
+        "editorial-context-packet:EC07",
+        "editorial-context-packet:EC08"
+      ],
+      "rationale": "Synthetic requests exercise this property across multiple media and both English and Spanish.",
+      "limitations": "Development fixtures, not executed results or human preference. Actual continued-session observations are recorded separately."
+    },
+    {
+      "id": "scenario-077",
+      "scenario": "Selection and preservation",
+      "required_behavior": "Lead with material relevant to the reader's purpose, retain bounded conclusions and preserve an effective original when no edit helps.",
+      "source_sha256": "fbedd91391fa400c453cfb9b5cdec91063b7f9a529e2dfdf16415d3ef3683c12",
+      "coverage": "direct",
+      "fixture_keys": [
+        "editorial-context-packet:EC09",
+        "editorial-context-packet:EC10",
+        "editorial-context-packet:EC11",
+        "editorial-context-packet:EC12"
+      ],
+      "rationale": "Synthetic requests exercise this property across multiple media and both English and Spanish.",
+      "limitations": "Development fixtures, not executed results or human preference. Actual continued-session observations are recorded separately."
     }
   ]
 }

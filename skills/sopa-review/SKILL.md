@@ -23,7 +23,12 @@ by improving that reviewer's own draft.
 ## Establish scope and read the relevant guidance
 
 Identify the current revision, reader, purpose, genre, venue and available sources.
-Start with [review](../sopa/references/review.md). Consult the relevant
+Start with [review](../sopa/references/review.md) and
+[editorial context](../sopa/references/editorial-context.md). Establish the author's
+intervention, shared reader context and relevant interpretations before selecting
+conventions. Keep this internal and proportional to the task; a narrow check
+needs no dossier. The optional [editorial CLI](../sopa/references/editorial-tools.md)
+can locate differences and anchors or check declarations, not certify meaning. Consult the relevant
 [genre profile](../sopa/references/genres.md) when deciding which standards apply.
 For substantive opening or comprehension questions, read
 [audience](../sopa/references/audience.md) and

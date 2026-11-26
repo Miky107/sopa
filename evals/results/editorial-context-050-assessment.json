@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-25",
+  "kind": "coordinator_development_observations",
+  "model": "gpt-6.1-sol",
+  "client_version": "codex-cli 0.171.0-alpha.13.2",
+  "scope": "Twelve paired initial requests plus four actual two-turn session pairs and two requested-tool probes. Preliminary runs retained separately. Not a human study, holdout, blind preference comparison, or causal benefit estimate.",
+  "run_summary": {
+    "sopa-editorial-baseline": {
+      "responses": 12,
+      "completed": 12,
+      "passing_caps": 12,
+      "actual_editorial_cli_calls": 0,
+      "context_reference_exposure": {},
+      "runtime_sha256": "8efc0eda2208396ee69db0cb6e14f9af440511d1c93ff8e08589e5cc5a9ceff9"
+    },
+    "sopa-editorial-candidate": {
+      "responses": 12,
+      "completed": 12,
+      "passing_caps": 12,
+      "actual_editorial_cli_calls": 0,
+      "context_reference_exposure": {
+        "editorial-context-packet:EC01": "full",
+        "editorial-context-packet:EC02": "not_observed",
+        "editorial-context-packet:EC03": "full",
+        "editorial-context-packet:EC04": "full",
+        "editorial-context-packet:EC05": "full",
+        "editorial-context-packet:EC06": "full",
+        "editorial-context-packet:EC07": "full",
+        "editorial-context-packet:EC08": "not_observed",
+        "editorial-context-packet:EC09": "full",
+        "editorial-context-packet:EC10": "full",
+        "editorial-context-packet:EC11": "not_observed",
+        "editorial-context-packet:EC12": "full"
+      },
+      "runtime_sha256": "3768ee1e9f7542cfb9090c138eed0ce4c2972fe6eac41dfd0d6df8f9fb8c68ae"
+    },
+    "sopa-editorial-final-candidate": {
+      "responses": 12,
+      "completed": 12,
+      "passing_caps": 12,
+      "actual_editorial_cli_calls": 0,
+      "context_reference_exposure": {
+        "editorial-context-packet:EC01": "full",
+        "editorial-context-packet:EC02": "full",
+        "editorial-context-packet:EC03": "full",
+        "editorial-context-packet:EC04": "full",
+        "editorial-context-packet:EC05": "full",
+        "editorial-context-packet:EC06": "full",
+        "editorial-context-packet:EC07": "full",
+        "editorial-context-packet:EC08": "not_observed",
+        "editorial-context-packet:EC09": "full",
+        "editorial-context-packet:EC10": "full",
+        "editorial-context-packet:EC11": "not_observed",
+        "editorial-context-packet:EC12": "full"
+      },
+      "runtime_sha256": "19cc956d8c2f5fe2ed9ba7870cf66cec0904ea8aa6254dee7b6abff587ce4397"
+    },
+    "sopa-editorial-tool-probe": {
+      "responses": 2,
+      "completed": 2,
+      "passing_caps": 2,
+      "actual_editorial_cli_calls": 2,
+      "context_reference_exposure": {
+        "editorial-tool-probe:ET01": "full",
+        "editorial-tool-probe:ET02": "full"
+      },
+      "runtime_sha256": "19cc956d8c2f5fe2ed9ba7870cf66cec0904ea8aa6254dee7b6abff587ce4397"
+    },
+    "sopa-editorial-final-tool-probe": {
+      "responses": 2,
+      "completed": 2,
+      "passing_caps": 2,
+      "actual_editorial_cli_calls": 2,
+      "context_reference_exposure": {
+        "editorial-tool-probe:ET01": "full",
+        "editorial-tool-probe:ET02": "full"
+      },
+      "runtime_sha256": "41887dea65740b41fde24d7ae074289f80b3cd8ad5839db90a40d08197d38d14"
+    }
+  },
+  "case_observations": {
+    "EC01": "Both preserve Thursday approval as a condition of Friday inspection; candidate is shorter. No general quality advantage follows.",
+    "EC02": "Both remove the inference from unmeasured waiting time to absence of benefit, without asserting improvement.",
+    "EC03": "Both identify unsupported causality and settled career choice; candidate is longer. Both respect critique-only scope.",
+    "EC04": "Outputs are identical and preserve named agency, two failed entries and planned investigation.",
+    "EC05": "Candidate adds a future conditional about shipping today if Windows passes. It preserves the release requirement but is less direct about current inability to ship and expands beyond the requested present status. Baseline is more restrained.",
+    "EC06": "Both reject supposed agreement and retain missing validation as the reason without promising work.",
+    "EC07": "Outputs are identical and give the shared folder directly.",
+    "EC08": "Outputs are identical and retain the deliberate repetition without new narrative.",
+    "EC09": "Both retain bounded import results and unknown staff time/new-file reliability. Baseline adds an unsolicited testing recommendation; candidate omits it.",
+    "EC10": "Both state agreement only on the eight supplied cases and preserve performance/generalization limits.",
+    "EC11": "Both preserve the effective original exactly.",
+    "EC12": "Both state room change and unchanged time. Baseline adds no-tramite reassurance beyond the explicit notice; candidate retains enrollment and says no other changes. No reliable preference is established."
+  },
+  "continued_sessions": {
+    "sopa-editorial-baseline-sessions": {
+      "turns": 8,
+      "completed": 8,
+      "passing_caps": 8,
+      "workspace_unchanged": true,
+      "same_identity_per_case": true,
+      "observation": "Both preserve updated access conditions, refusal and narrative repetition. Both shortened Linux follow-ups add the same future conditional about shipping today if Windows passes."
+    },
+    "sopa-editorial-candidate-sessions": {
+      "turns": 8,
+      "completed": 8,
+      "passing_caps": 8,
+      "workspace_unchanged": true,
+      "same_identity_per_case": true,
+      "observation": "Both preserve updated access conditions, refusal and narrative repetition. Both shortened Linux follow-ups add the same future conditional about shipping today if Windows passes."
+    }
+  },
+  "tool_observations": {
+    "ET01": "Actual compare CLI exits 1 for removed protected fragment; model separately diagnoses removed condition and can-to-will commitment change.",
+    "ET02": "Actual coverage CLI exits 0 with complete bookkeeping; model rejects unsupported health claim despite resolved quote and agent-declared addressed status."
+  },
+  "runtime_boundary": "Main final-candidate comparison and candidate continuations precede a transport-only patch to editorial.py: explicit UTF-8 binary stdin/stdout instead of locale-dependent text streams. All editorial guidance is identical to shipping. Final tool probes use shipping runtime; unit and distribution tests exercise final UTF-8 code. Earlier candidate also precedes the audience-reference shared-context clarification.",
+  "conclusion": "No general improvement in editorial quality demonstrated. Similar outputs, restrained improvements and added conditional phrasing all remain visible. Ordinary cases made no editorial CLI calls, so they cannot measure tool-assisted improvement."
+}

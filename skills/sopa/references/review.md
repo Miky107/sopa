@@ -3,9 +3,11 @@
 Contents: depth and sequence; fresh-reader exercises; findings, feedback, and
 disposition; revision and readiness.
 
-Review against the work's purpose and genre, not an imagined ideal author, and
-keep formal compliance, factual support, interpretation, and preference apart.
-Criteria come from the profile in [genres.md](genres.md): a paper gets no
+Review against the intended intervention and reader context in
+[editorial-context.md](editorial-context.md), not an imagined ideal author.
+Keep located observations, interpretations and preferences apart. Check implied
+commitments, presuppositions and changed relationships as well as explicit claims.
+Genre conventions in [genres.md](genres.md) apply only where relevant: a paper gets no
 application rubric, fiction no academic one, and only some genres want a hook.
 
 ## Depth and sequence
@@ -76,7 +78,8 @@ The first reading uses only what the intended reader has
 rescue them through browsing, author history, or background sources; diagnose
 the missing link, then consult authorized evidence in a repair pass.
 
-Give a first-pass reader only the document, brief, and audience context, without
+Give a first-pass reader only the document, brief, audience context and relevant
+shared conversation the recipient would have, clearly separated from the draft, without
 writer rationale or earlier scores. Ask for the main point, the most convincing
 evidence or memorable moment, the intended next step, and remaining confusion. A
 30–60 second pass can test an opening, abstract, or summary, but cannot judge a

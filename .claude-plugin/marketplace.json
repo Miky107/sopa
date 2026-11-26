@@ -1,6 +1,6 @@
 {
   "name": "sopa",
-  "description": "Develop and review substantive writing with traceable evidence, preserved authorial intent, and genre-specific criteria.",
+  "description": "Develop and review writing through purpose, reader context, grounded meaning, and local editorial tools.",
   "owner": {
     "name": "Miky107",
     "url": "https://github.com/Miky107"
@@ -13,8 +13,8 @@
         "repo": "Miky107/sopa",
         "ref": "marketplace"
       },
-      "version": "0.4.65",
-      "description": "Develop and review substantive writing with traceable evidence, preserved authorial intent, and genre-specific criteria.",
+      "version": "0.5.0",
+      "description": "Develop and review writing through purpose, reader context, grounded meaning, and local editorial tools.",
       "category": "productivity"
     }
   ]

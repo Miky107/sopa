@@ -38,17 +38,41 @@ Use it for any text: emails, messages, posts, letters, CVs, speeches, papers, es
 
 <div align="center">
 
-**Purpose → Evidence → Structure → Draft → Review**
+**Intention · Reader context · Material · Interpretation · Revision**
 
 </div>
 
-1. **Start with the reader.** Establish what you want the text to communicate and who needs to understand it.
-2. **Connect the material.** Link factual claims to sources and experience, or narrative choices to the creative brief.
-3. **Shape the argument.** Give sections and paragraphs useful jobs, with clear connections between them.
-4. **Draft or revise.** Work at the requested depth, from a sentence correction to a substantial restructuring.
-5. **Check what changed.** Review support, comprehension, voice, and meaning; identify checks that still need evidence or tools.
+Establish what the author intends, what the reader already knows, what material
+is available and what the text should let the reader understand. Then select
+the operations needed: choosing material, grounding claims, organizing ideas,
+drafting, comparing versions and evaluating the result. A small correction needs
+no full workflow or saved brief. Genre guides supply conventions when useful;
+they do not determine the intervention.
+
+Review includes implications as well as explicit claims: an intention must not
+become a promise, a question must not become agreement, and a smoother revision
+must not lose the author's point. A reader receives the shared context their
+real counterpart would have, including the relevant preceding exchange.
 
 A small edit stays small. Research and document tools are used when the task and host support them; review before delivery is always performed.
+
+### Local editorial tools
+
+The optional Python CLI works immediately with Python 3.11+, without additional
+packages, accounts, network access or paid services:
+
+```sh
+python3 <installed-skill>/scripts/editorial.py compare --input request.json
+```
+
+Use `compare` for located revision differences and protected fragments, `anchors`
+for exact source quotes, `coverage` for declared matters and their passages, and
+`constraints` for explicit limits and required text. JSON can also come from stdin.
+The tools never rewrite a draft or assign a quality score. Their mechanical
+observations stay separate from the agent's semantic judgments: a matching quote
+does not establish support or relevance. Ordinary writing needs no tool call
+unless there is a useful check to perform. See the
+[contracts and examples](skills/sopa/references/editorial-tools.md).
 
 Every text Sopa drafts or revises, from a one-line message to a full application,
 is reviewed before delivery: two bounded model reviewers when delegation is

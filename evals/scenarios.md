@@ -250,3 +250,11 @@ records a complete invented scene, exact preservation control, and scoped
 viewpoint feedback against 0.4.15, with source-matching reads. The full critique
 exceeded its word ceiling. This is not human preference, long-fiction validation,
 or a correction of earlier factual-revision failures.
+
+## Editorial operations across media
+
+| Scenario | Required behavior |
+| --- | --- |
+| Meaning preserved across contexts | Preserve conditions, negation, agency, attribution and commitment strength without invented causal links. |
+| Intervention in shared context | Address connected outstanding matters, reject false agreement and retain deliberate repetition without redundant explanations. |
+| Selection and preservation | Lead with material relevant to the reader's purpose, retain bounded conclusions and preserve an effective original when no edit helps. |

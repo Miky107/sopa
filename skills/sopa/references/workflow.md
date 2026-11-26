@@ -55,7 +55,8 @@ Follow [delegation.md](delegation.md), wait for both results, and assess each
 finding against the brief. Registered role names are optional; a generic agent
 with the same bounded handoff is sufficient. A host prohibition remains binding.
 
-The first reader gets the draft and actual audience context, not the author's
+The first reader gets the draft and actual audience context, including relevant
+shared conversation the recipient would have, not the author's
 explanations, expected answers or prior scores. An evidence auditor gets only
 the sources and claims necessary for that check. Record whether a fresh context
 was possible; inherited history or tools do not become blindness by instruction.

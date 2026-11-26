@@ -78,7 +78,9 @@ representative readers.
 Give a first-pass reader only the draft, the actual brief, the functional
 profile, and what the intended reader would have. Withhold author
 rationale, prior findings or scores, and the private explanations under test;
-keep the reader off browsing, background sources, and chat history; and report
+include the relevant shared exchange as clearly separated recipient-visible
+context. Keep the reader off browsing, background sources, and unshared chat
+history; report
 any lapse in this separation.
 
 Ask for the apparent main point or action, unclear essential referents or
@@ -87,7 +89,8 @@ excerpts. Accept “no material issue”; ask for concrete questions or likely
 consequences, not a defect quota, and for diagnosis, not a rewrite.
 
 For a consequential explanation or instruction, give the reader a relevant
-question or task to answer using only the draft. Ask for the supporting passage
+question or task to answer using the draft and supplied recipient-visible
+context. Distinguish what each contributes and ask for the supporting passage
 and distinguish an answer the text supplies, one it supplies only partly, and
 one it does not supply. Keep any expected answer with the coordinator, outside
 the first-reader handoff. Check both an incorrect answer and an unnecessary

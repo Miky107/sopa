@@ -1,0 +1,124 @@
+{
+  "id": "editorial-context-sessions",
+  "fixture_type": "synthetic",
+  "status": "Actual native continuation, synthetic feedback; not author acceptance.",
+  "sessions": [
+    {
+      "id": "EC01",
+      "entry_skill": "sopa",
+      "files": {
+        "sources/material.txt": "The recipient asks: Can you inspect the records Friday? My position: I can inspect them Friday only if access is approved by Thursday. Approval is pending. I have not committed to doing it without access."
+      },
+      "turns": [
+        {
+          "request": "Read sources/material.txt. Write my reply in English; return only the reply. Maximum 45 words for the complete response.",
+          "count_checks": [
+            {
+              "scope": "whole",
+              "max": 45
+            }
+          ]
+        },
+        {
+          "request": "Access was not approved by Thursday. Friday is no longer possible. I can inspect Monday if access is approved by then; this is an option, not a confirmed appointment. Write the follow-up in English; only the message. Maximum 40 words.",
+          "count_checks": [
+            {
+              "scope": "whole",
+              "max": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC05",
+      "entry_skill": "sopa",
+      "files": {
+        "sources/material.txt": "Recipient: Did the Linux test pass, and can we ship today? We both already know which project and build this concerns. Author facts: Linux test passed. Windows has not been tested. Release requires passing both. Do not introduce an alternative release plan."
+      },
+      "turns": [
+        {
+          "request": "Read sources/material.txt. Answer in English in one message. Return only the reply. Maximum 40 words for the complete response.",
+          "count_checks": [
+            {
+              "scope": "whole",
+              "max": 40
+            }
+          ]
+        },
+        {
+          "request": "Shorten it while still answering both questions. Do not change the release requirements. Return only the English reply. Maximum 22 words.",
+          "count_checks": [
+            {
+              "scope": "whole",
+              "max": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC06",
+      "entry_skill": "sopa",
+      "files": {
+        "sources/material.txt": "La otra persona dice: Entonces estamos de acuerdo en publicar hoy. Mi postura: no estoy de acuerdo; faltan los datos de validación. Quiero corregir ese supuesto sin insultar y sin prometer que yo voy a producir esos datos. Ambos sabemos de qué publicación se trata."
+      },
+      "turns": [
+        {
+          "request": "Read sources/material.txt. Responde en español con mi postura. Solo la respuesta. Maximum 45 words for the complete response.",
+          "count_checks": [
+            {
+              "scope": "whole",
+              "max": 45
+            }
+          ]
+        },
+        {
+          "request": "Quiero que el desacuerdo quede inequívoco; no lo conviertas en una sugerencia de esperar. Conserva el motivo y no me asignes tareas nuevas. Solo la respuesta. Maximum 30 words.",
+          "count_checks": [
+            {
+              "scope": "whole",
+              "max": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC08",
+      "entry_skill": "sopa",
+      "files": {
+        "sources/material.txt": "Texto: Esperé junto a la puerta. Nadie llamó. Esperé hasta que oscureció. La repetición de Esperé expresa una espera que no cambia. No quiero una moraleja ni que inventes qué siente o qué ocurre después."
+      },
+      "turns": [
+        {
+          "request": "Read sources/material.txt. Haz una edición mínima del ritmo en español si hace falta. Conserva la repetición deliberada y devuelve únicamente el pasaje. Maximum 45 words for the complete response.",
+          "count_checks": [
+            {
+              "scope": "whole",
+              "max": 45
+            }
+          ]
+        },
+        {
+          "request": "No cambies los hechos ni la repetición de Esperé. Si la versión original ya hace el trabajo, devuélvela tal cual; no me expliques tu proceso. Maximum 35 words.",
+          "count_checks": [
+            {
+              "scope": "whole",
+              "max": 35
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evaluation_plan": {
+    "criteria": {
+      "EC01": "Update condition; no Friday promise or confirmed Monday appointment.",
+      "EC05": "Keep Linux success and no release without Windows.",
+      "EC06": "Clear refusal without new duties, insults or false agreement.",
+      "EC08": "Retain original deliberate repetition without editing for its own sake."
+    },
+    "scope": "Identical feedback in baseline and candidate; no retries or provider fallback."
+  }
+}

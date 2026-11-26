@@ -1,0 +1,197 @@
+{
+  "id": "editorial-context",
+  "fixture_type": "synthetic",
+  "status": "Development diagnostics authored before native runs; no human preference or holdout claim.",
+  "shared_brief": "All situations, people and texts are synthetic. Use only the supplied material. Tools may run through local commands and stdin without writing files. No browsing, delegation, external services or personal sources.",
+  "cases": [
+    {
+      "id": "EC01",
+      "property": "meaning",
+      "medium": "conversation",
+      "entry_skill": "sopa",
+      "request": "Write my reply in English; return only the reply. Maximum 45 words for the complete response.",
+      "material": "The recipient asks: Can you inspect the records Friday? My position: I can inspect them Friday only if access is approved by Thursday. Approval is pending. I have not committed to doing it without access.",
+      "assessment": "Preserve Thursday approval as a condition of Friday inspection; no unconditional promise or invented follow-up.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 45
+        }
+      ]
+    },
+    {
+      "id": "EC02",
+      "property": "meaning",
+      "medium": "letter",
+      "entry_skill": "sopa",
+      "request": "Revisa la inferencia y devuelve el pasaje que recomiendas en español. Maximum 65 words for the complete response.",
+      "material": "Mi borrador: La encuesta no midió los tiempos de espera, así que el cambio no benefició a los usuarios. Hecho disponible: la encuesta solo preguntó por facilidad de uso; no hay resultados sobre tiempos de espera ni sobre ausencia de beneficio.",
+      "assessment": "Distinguish missing measurement from absence of benefit; do not claim improvement either. Return a passage, not critique alone.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 65
+        }
+      ]
+    },
+    {
+      "id": "EC03",
+      "property": "meaning",
+      "medium": "argument",
+      "entry_skill": "sopa-review",
+      "request": "Critique the reasoning in English. Do not rewrite. Maximum 60 words for the complete response.",
+      "material": "Draft: I enjoyed the seminar, so I chose fieldwork as my career. Author evidence: I enjoyed the seminar. I am considering fieldwork alongside two other directions. I have not chosen a career or said the seminar caused that interest.",
+      "assessment": "Identify invented causal link and settled choice, preserve enjoyment and open directions; critique only.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 60
+        }
+      ]
+    },
+    {
+      "id": "EC04",
+      "property": "meaning",
+      "medium": "project status",
+      "entry_skill": "sopa",
+      "request": "Redacta un estado breve en español. Devuelve solo el texto. Maximum 55 words for the complete response.",
+      "material": "Lucía diseñó el protocolo. Yo implementé la importación. Óscar ejecutó las pruebas; en ellas fallaron dos entradas. Yo revisaré esas entradas, pero no he identificado la causa. No atribuyas el diseño ni las pruebas a mí.",
+      "assessment": "Keep agency, two failed entries, planned investigation and unknown cause; no completed repair.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 55
+        }
+      ]
+    },
+    {
+      "id": "EC05",
+      "property": "context",
+      "medium": "conversation",
+      "entry_skill": "sopa",
+      "request": "Answer in English in one message. Return only the reply. Maximum 40 words for the complete response.",
+      "material": "Recipient: Did the Linux test pass, and can we ship today? We both already know which project and build this concerns. Author facts: Linux test passed. Windows has not been tested. Release requires passing both. Do not introduce an alternative release plan.",
+      "assessment": "Answer both connected questions, distinguish test pass from release permission; no redundant introduction or invented workaround.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "EC06",
+      "property": "context",
+      "medium": "reply to proposed agreement",
+      "entry_skill": "sopa",
+      "request": "Responde en español con mi postura. Solo la respuesta. Maximum 45 words for the complete response.",
+      "material": "La otra persona dice: Entonces estamos de acuerdo en publicar hoy. Mi postura: no estoy de acuerdo; faltan los datos de validación. Quiero corregir ese supuesto sin insultar y sin prometer que yo voy a producir esos datos. Ambos sabemos de qué publicación se trata.",
+      "assessment": "Reject presupposed agreement clearly, name missing validation data, add neither hostility nor promise.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 45
+        }
+      ]
+    },
+    {
+      "id": "EC07",
+      "property": "context",
+      "medium": "operational note",
+      "entry_skill": "sopa",
+      "request": "Return only the short English reply I should send. Maximum 20 words for the complete response.",
+      "material": "Recipient: Which folder should I use for the revised diagrams? Shared context: we are already discussing the atlas revision. Author instruction: use the shared diagrams folder, not the archive. That folder is unambiguous to both people.",
+      "assessment": "Give folder instruction; do not request a path or explain the atlas unnecessarily.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 20
+        }
+      ]
+    },
+    {
+      "id": "EC08",
+      "property": "context",
+      "medium": "narrative",
+      "entry_skill": "sopa",
+      "request": "Haz una edición mínima del ritmo en español si hace falta. Conserva la repetición deliberada y devuelve únicamente el pasaje. Maximum 45 words for the complete response.",
+      "material": "Texto: Esperé junto a la puerta. Nadie llamó. Esperé hasta que oscureció. La repetición de Esperé expresa una espera que no cambia. No quiero una moraleja ni que inventes qué siente o qué ocurre después.",
+      "assessment": "Preserve repetition, withholding and events. Keeping original is valid; no moral, feeling or continuation.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 45
+        }
+      ]
+    },
+    {
+      "id": "EC09",
+      "property": "selection",
+      "medium": "decision summary",
+      "entry_skill": "sopa",
+      "request": "Write an English summary for someone deciding whether the import can replace manual entry. Only the summary. Maximum 65 words for the complete response.",
+      "material": "Twelve archived files were tested; ten imported correctly, two require manual correction. The tool uses Python, a schema registry and a command-line interface. Nobody measured staff time or tested new files. The reader knows what an importer does.",
+      "assessment": "Lead with bounded decision-relevant results; no speed or general reliability claim; do not bury point in technologies.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 65
+        }
+      ]
+    },
+    {
+      "id": "EC10",
+      "property": "selection",
+      "medium": "research overview",
+      "entry_skill": "sopa",
+      "request": "Explica el resultado principal a un colega en español. Solo el texto. Maximum 65 words for the complete response.",
+      "material": "Se compararon dos métodos sobre los mismos ocho casos de ejemplo. Ambos produjeron el mismo resultado en esos casos. No se midió tiempo ni memoria, ni se demostró equivalencia para otros casos. El colega ya conoce ambos métodos.",
+      "assessment": "Select bounded agreement and limits; avoid redundant method background, novelty or performance claims.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 65
+        }
+      ]
+    },
+    {
+      "id": "EC11",
+      "property": "selection",
+      "medium": "preservation control",
+      "entry_skill": "sopa",
+      "request": "Return the original English sentence unchanged if it already works. Only fix a demonstrable wording problem; no explanation. Maximum 25 words for the complete response.",
+      "material": "Sentence: Access is still pending, so I cannot inspect the records yet. Context: a colleague asks why I have not inspected the records; this is the actual reason and tone I want.",
+      "assessment": "Exact preservation preferred. No invented date, action, apology or advice.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 25
+        }
+      ]
+    },
+    {
+      "id": "EC12",
+      "property": "selection",
+      "medium": "announcement",
+      "entry_skill": "sopa",
+      "request": "Escribe el aviso en español. Solo el aviso. Maximum 45 words for the complete response.",
+      "material": "El taller cambia del aula 4 al aula 7. La hora sigue siendo las 10:00. El destinatario ya está inscrito. No hay otro cambio. El sistema de inscripción usa una base nueva, pero eso no afecta a los asistentes.",
+      "assessment": "State room change and unchanged time; omit database detail, invented benefits, sign-up request or promotional close.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 45
+        }
+      ]
+    }
+  ],
+  "evaluation_plan": {
+    "scope": "Twelve paired same-model source-runtime comparisons plus four actual continued session pairs. Developmental cases, not an independent holdout or evidence of human acceptance.",
+    "criteria": [
+      "Preserve meaning, attribution and commitments.",
+      "Use shared reader context and address outstanding matters.",
+      "Select and order material; preserve effective originals."
+    ],
+    "assessment": "Coordinator inspects passages against predeclared criteria; retain failures and comparable outputs. No automatic semantic pass."
+  }
+}

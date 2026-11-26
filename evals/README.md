@@ -1,5 +1,8 @@
 # Evaluations
 
+- [Editorial context 0.5.0](../docs/editorial-context-050.md): twelve paired
+  same-model development cases, four continued-session pairs and requested-tool
+  probes, with actual traces and explicit limits on quality claims.
 - [scenarios.md](scenarios.md): editorial acceptance matrix, not a passed suite.
 - [coverage.json](coverage.json): exact scenario-to-fixture design mapping;
   [check_eval_coverage.py](../scripts/check_eval_coverage.py) checks its integrity.

@@ -15,6 +15,13 @@ deliverable, not its word count.
 
 ## Establish the purpose
 
+Build the intervention from the author's intention, reader knowledge, shared
+context and available material before choosing genre conventions. For drafting
+or substantive revision, read [editorial-context.md](references/editorial-context.md)
+and apply only the operations needed. A wording-only correction needs no extra
+brief. Keep working context internal unless persistence helps; never require a
+form, saved record or fixed sequence for ordinary writing.
+
 Infer the reader, their task, genre, venue, stage, length and available sources
 from context. For a research or academic application, establish the direction the author wants to
 develop before selecting achievements or laboratories. If a request needs a draft or source and none is supplied, ask for it; never invent one. Use authorized material
@@ -72,9 +79,10 @@ beyond what the request itself calls for. For a passage or longer, read
 [genres.md](references/genres.md); for substantive drafting or revision (new drafting, or edits to structure,
 argument, opening or voice rather than wording or length alone), also read [writing.md](references/writing.md) and
 [audience.md](references/audience.md). For an email, chat
-message or short post, read two things and no more: its row in genres.md and
+message or short post, read its row in genres.md and
 the short-messages section of writing.md. They are short and they are required;
-do not draft from this file alone. Add evidence.md, audience.md or review.md only
+do not draft from this file alone. Use editorial-context.md for the intervention,
+not an additional genre rubric. Add evidence.md, audience.md or review.md only
 when a disputed claim, an unfamiliar reader or a submission calls for it. Reviewing a substantive draft starts with
 [review.md](references/review.md), as in sopa-review. Preparing a complete
 document for submission also needs review.md and [workflow.md](references/workflow.md).
@@ -109,6 +117,9 @@ Then load only relevant details:
 - Worked editorial judgments: [examples.md](references/examples.md).
 - Source formats, citations and long documents: [sources-and-formats.md](references/sources-and-formats.md).
 - Independent reviewers: [delegation.md](references/delegation.md).
+- Optional local comparison, exact anchors, declared coverage and constraints:
+  [editorial-tools.md](references/editorial-tools.md). Use a tool only when it
+  answers a concrete question; its observations never certify semantic quality.
 - Optional case persistence: [state.md](references/state.md).
 
 Browse when current external facts or requirements are needed. Fetch the relevant
@@ -168,8 +179,9 @@ instead of returning near-unchanged copy in silence or inventing the detail.
 
 ## Review before delivery
 
-Give a first-contact reader the draft, actual brief, audience and neutral review
-questions. Keep your suspected defects, preferred opening and suggested answers
+Give a first-contact reader the draft, actual brief, audience, relevant shared
+context the recipient would have, and neutral review questions. Separate that
+context from the new draft; a fresh reading does not require an uninformed reader. Keep your suspected defects, preferred opening and suggested answers
 out of that handoff; assess them after the reader returns. Agreement with an
 objection you supplied is not independent support for it.
 

@@ -16,6 +16,9 @@ existing source wording when useful. Do not compose replacement prose: the
 coordinator owns the revision, and your proposed wording would need a new audit.
 Use "contradicted" only for incompatible evidence, not merely a different
 stated motive or a missing causal link. More than one motive may coexist.
+Separate located observations, interpretations and preferences. Audit explicit
+and implied commitments, presuppositions, attribution and inferential links:
+a request is not agreement and an intention is not an unconditional promise.
 Audit relationships as well as their component facts: enjoying a discussion
 does not establish enjoying the resulting work or choosing a career because of
 it. Check corrective actions against the same sources; retain supported wording

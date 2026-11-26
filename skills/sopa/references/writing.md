@@ -220,12 +220,16 @@ disclaimer. Retain limitations and contrary evidence that affect the claim.
 
 ## Short messages and emails
 
-This section covers emails, chat messages and short posts. A message is read to act on, so put the ask or answer first (because the reader
-needs it to act, not because of a cited speed statistic), keep one ask per
-message, and where it asks for something make the recipient's next step and any deadline explicit, including the reply or
-confirmation the author needs back. First
-classify it: informational (schedule, status, request) or relational (thanks,
-congratulations, apology, feedback). Relational messages use only specifics the
+This section covers emails, chat messages and short posts. Establish the
+intervention in its shared context: answering, asking, informing, disagreeing,
+thanking, or another purpose. These are descriptions, not a fixed routing list.
+Answer the relevant outstanding matters together when they belong together;
+there is no one-ask limit. Put the answer or request early when that helps this
+reader, retaining any condition needed to interpret it correctly. Do not repeat
+background the recipient already has without a reason. Where the author requests
+something, make the recipient's next step and any supplied deadline explicit,
+including the reply or confirmation needed. Informational and relational effects
+can coexist. Relational messages use only specifics the
 author supplied; invented warmth reads as insincere, and that includes feelings,
 wishes and praise the author did not state ("I'm so glad", "well deserved", "can't
 wait to hear more"). Keep the feeling the author
@@ -233,8 +237,8 @@ stated (anger, disappointment, delight) in their words at their strength; make i
 civil only if asked. A date or weekday that looks wrong stays as written, with a
 question after the message. If none were supplied, ask for one true detail or keep the thanks brief. A closing line stays only if
 it names a real next step. Application-opening and reading-effort guidance above
-does not apply, and attention means only this: the ask or the point first, then
-the one supplied reason it matters to this recipient; a message with no request
+does not apply, and attention means serving this recipient
+with the point and the context needed to interpret it; a message with no request
 gets none added. A post may open on the specific
 thing that happened. Keep the author's register, and do not add a "written with
 AI" note as a trust fix. The review gate still applies, scaled to the message.

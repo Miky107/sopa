@@ -4,6 +4,7 @@ import json
 import posixpath
 import subprocess
 import shutil
+import sys
 import unittest
 import zipfile
 from pathlib import PurePosixPath
@@ -59,6 +60,37 @@ class DistributionTests(TempDirTestCase):
                      for path in (ROOT / "skills").rglob("*.md") if path.name != "private.md"}
         self.assertLessEqual(expected, set(files))
         self.assertFalse(any(name.startswith(("agents/", "adapters/", "hooks/", "docs/")) for name in files))
+
+    def test_editorial_cli_runs_from_every_distribution_without_dependencies(self):
+        requests = {
+            "constraints": {"text": "Approval pending.", "limits": [{"unit": "words", "max": 2}]},
+            "compare": {"original": "Pending.", "revision": "Pending."},
+            "anchors": {"texts": {"draft": "Pending."},
+                        "anchors": [{"id": "a", "text": "draft", "quote": "Pending."}]},
+            "coverage": {"texts": {"draft": "Pending."},
+                         "anchors": [{"id": "a", "text": "draft", "quote": "Pending."}],
+                         "subjects": [{"id": "s", "description": "State status"}],
+                         "assessments": [{"subject": "s", "status": "addressed",
+                                          "reason": "Names status", "anchor_ids": ["a"]}]},
+        }
+        distributions = []
+        for archive in (*self.skills, self.plugin):
+            destination = self.tmp / (archive.stem + "-editorial")
+            with zipfile.ZipFile(archive) as bundle:
+                bundle.extractall(destination)
+            distributions.extend(destination.rglob("editorial.py"))
+        distributions.extend(build_packages.build_release_tree(ROOT, self.output).rglob("editorial.py"))
+        self.assertEqual(len(distributions), 4)
+        for script in distributions:
+            before = {str(p): p.read_bytes() for p in script.parent.rglob("*") if p.is_file()}
+            for command, request in requests.items():
+                process = subprocess.run([sys.executable, "-S", "-B", str(script), command],
+                                         input=json.dumps(request), capture_output=True,
+                                         text=True, cwd=self.tmp)
+                with self.subTest(script=script, command=command):
+                    self.assertEqual(process.returncode, 0, process.stderr)
+                    self.assertEqual(json.loads(process.stdout)["status"], "complete")
+                    self.assertEqual(before, {str(p): p.read_bytes() for p in script.parent.rglob("*") if p.is_file()})
 
     def test_archives_are_reproducible(self):
         first = {path.name: path.read_bytes() for path in (*self.skills, self.plugin)}

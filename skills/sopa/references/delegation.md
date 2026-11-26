@@ -44,7 +44,9 @@ record of the observed invocation, completion or failure, and returned findings.
 A role label or definition on disk is not an execution record.
 
 - Evidence/consistency reviewer: compare material claims, agency, numbers,
-  uncertainty, source support and requirements with the supplied evidence. A
+  uncertainty, source support and requirements with the supplied evidence.
+  Include commitments, presuppositions and inferred relationships. Separate
+  located observations, interpretations and preferences. A
   limiting claim needs support too: unperformed tests establish neither
   inability nor absence of benefit. Preserve author-attested uncertainty; remove
   unsupported inferences or ask, without inventing what was not investigated. A
@@ -57,7 +59,9 @@ A role label or definition on disk is not an execution record.
   fiction, check canon and constraints. Return located consequential findings or
   no material issue. Use questions/placeholders for missing facts, never an
   invented repair. Do not rewrite, send, or recursively delegate.
-- First-contact reader: use only the draft, brief and audience profile. Explain
+- First-contact reader: use only the draft, brief and audience profile, including
+  clearly separated shared context the recipient would have. First contact with
+  this draft does not erase an existing conversation. Explain
   its apparent purpose, what the opening makes you care about, and any unfamiliar
   project/method/person whose function is needed. Ask also for the sentence
   where this reader would stop or start skimming, what they would repeat to a
@@ -114,7 +118,8 @@ prior findings makes this an informed recheck, not a fresh first reading.
 
 For the skeptical reader, distinguish domain/subdomain knowledge from local
 project/person knowledge using [audience.md](audience.md). Put the reader-facing
-text in the handoff itself, or name only the draft file: the Claude wrapper can
+text and relevant recipient-shared context in the handoff itself, or explicitly
+name the draft and recipient-visible context files: the Claude wrapper can
 read but not search, and the Codex wrapper is restricted by instruction only, so
 never point it at `.sopa/` or a folder that holds notes. No browsing or source
 rescue until the coordinator evaluates the reported dependency. Ask where
