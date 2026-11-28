@@ -1,0 +1,17 @@
+{
+  "name": "sopa",
+  "version": "0.5.1",
+  "description": "Develop and review writing through purpose, reader context, grounded meaning, and local editorial tools.",
+  "author": {
+    "name": "Miky107",
+    "url": "https://github.com/Miky107"
+  },
+  "repository": "https://github.com/Miky107/sopa",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Sopa",
+    "shortDescription": "Write with purpose. Revise with evidence.",
+    "composerIcon": "./assets/sopa.svg",
+    "logo": "./assets/sopa.svg"
+  }
+}

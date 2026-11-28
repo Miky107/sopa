@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Sopa</title>
+  <desc id="desc">A warm bowl of golden soup with herbs and rising steam.</desc>
+  <g stroke="#A7674B" stroke-width="9" stroke-linecap="round">
+    <path d="M90 91c-17-16 16-24 0-42"/>
+    <path d="M128 80c-18-18 18-28 0-48"/>
+    <path d="M166 91c-17-16 16-24 0-42"/>
+  </g>
+  <path d="M48 126c5 49 31 78 80 78s75-29 80-78" fill="#F6E8D2" stroke="#344C4E" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M82 174c10 11 25 17 45 17" stroke="#DBC8AD" stroke-width="7" stroke-linecap="round"/>
+  <path d="M98 204v9c0 5 13 9 30 9s30-4 30-9v-9" fill="#F6E8D2" stroke="#344C4E" stroke-width="8" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="126" rx="82" ry="28" fill="#F6E8D2" stroke="#344C4E" stroke-width="8"/>
+  <ellipse cx="128" cy="126" rx="66" ry="17" fill="#E6A34F"/>
+  <path d="M81 126c7-6 19-10 32-11" stroke="#F8D18A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M137 127c-8-13-19-15-25-9 1 8 10 14 25 9Z" fill="#527A57"/>
+  <path d="M137 127c0-14 10-20 18-16 2 9-4 16-18 16Z" fill="#6D9669"/>
+  <path d="m130 124 12 8" stroke="#344C4E" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="101" cy="135" rx="6" ry="3" fill="#C66543"/>
+  <ellipse cx="164" cy="130" rx="6" ry="3" fill="#C66543"/>
+</svg>

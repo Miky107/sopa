@@ -1,0 +1,17 @@
+{
+  "name": "sopa",
+  "description": "Develop and review writing through purpose, reader context, grounded meaning, and local editorial tools.",
+  "owner": {
+    "name": "Miky107",
+    "url": "https://github.com/Miky107"
+  },
+  "plugins": [
+    {
+      "name": "sopa",
+      "source": "./",
+      "version": "0.5.1",
+      "description": "Develop and review writing through purpose, reader context, grounded meaning, and local editorial tools.",
+      "category": "productivity"
+    }
+  ]
+}
