@@ -5,6 +5,7 @@ import argparse
 import difflib
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -247,8 +248,133 @@ def constraints(data):
     return report
 
 
+# Leads, not verdicts: English surface forms reported by WikiProject AI Cleanup
+# (Wikipedia:Signs_of_AI_writing) and sopa's patterns.md. Each is a located
+# question for the agent; none establishes authorship or a defect.
+RESIDUE = {
+    "chatbot_reply": [
+        r"\b(?:Certainly|Of course|Absolutely|Great question)!",
+        r"\bI hope (?:this|that) helps\b",
+        r"\b(?:Let me know|Feel free to let me know) if you(?:'d| would)? (?:like|want|need)\b",
+        r"\bWould you like me to\b",
+        r"^\s*Here(?: is|'s) (?:a|an|the|your) (?:revised|updated|draft|polished|improved|rewritten|final)\b",
+        r"\bAs an AI(?: language model)?\b",
+        r"\bas of my (?:last )?knowledge (?:update|cutoff)\b",
+    ],
+    "placeholder": [
+        r"\[(?:Insert|Add|Your|Describe|Name of|Company|Date|Recipient)[^\]\n]{0,60}\]",
+        r"\((?:Add|Insert)[^)\n]{0,60}here\)",
+        r"\b(?:19|20)\d\d-XX-XX\b",
+        r"\bINSERT_[A-Z_]+\b",
+        r"\bPASTE_[A-Z_]*HERE\b",
+    ],
+    "tool_artifact": [
+        r"contentReference\[oaicite:\d+\]",
+        r"\boaicite\b",
+        r"\butm_source=(?:chatgpt\.com|openai|copilot\.com)\b",
+        r"\breferrer=grok\.com\b",
+    ],
+}
+MARKUP = {
+    "heading": r"^#{1,6} \S.*$",
+    "bold": r"\*\*[^*\n]+\*\*",
+    "link": r"\[[^\]\n]+\]\(https?://[^)\s]+\)",
+    "rule": r"^-{3,}\s*$",
+    "code_fence": r"^```",
+}
+FORMATTING = {
+    "bold_label_item": r"^[ \t]*(?:[-*+]|\d+\.)[ \t]+\*\*[^*\n]{1,60}:?\*\*:?",
+    "emoji_heading": r"^#{1,6}[ \t]*[\U0001F300-\U0001FAFF☀-➿]",
+}
+CONSTRUCTIONS = {
+    "copula_swap": r"\b(?:serves|stands|served|stood) as (?:a|an|the)\b|\bboasts\b",
+    "significance": r"\b(?:stands|serves) as a (?:testament|reminder)\b|\bis a testament to\b|"
+                    r"\b(?:pivotal|vital|key|crucial) (?:role|moment)\b|\bunderscor(?:es|ing) (?:its|the|their) "
+                    r"(?:importance|significance)\b|\b(?:enduring|lasting) legacy\b|\bindelible mark\b|"
+                    r"\bevolving landscape\b|\bsetting the stage for\b|\bdeeply rooted\b",
+    "significance_tail": r",\s(?:highlighting|underscoring|emphasizing|showcasing|reflecting|"
+                         r"symbolizing|fostering|ensuring)\b",
+    "vague_connection": r"\bassociated with\b|\b(?:is|are|was|were|has been|have been) (?:closely )?"
+                        r"connected (?:with|to)\b|\bin (?:connection|association) with\b",
+    "undocumented_claim": r"\bnot (?:widely|publicly|well) (?:documented|available|known|reported)\b|"
+                          r"\bmaintains? a low profile\b|\blimited (?:public )?information is available\b",
+    "corrective_framing": r"\bshould be (?:treated|read|understood|seen|viewed) as\b[^.\n]{0,80}\brather than\b|"
+                          r"\bshould not be confused with\b",
+    "negative_parallelism": r"\bnot only\b[^.\n]{0,80}\bbut also\b|\b(?:it|this)(?:'s| is) not (?:just|only|about)\b"
+                            r"[^.\n]{0,60}[,;—-]\s*(?:it|this)(?:'s| is)\b",
+    "challenges_formula": r"\bDespite (?:these|its|their|the) challenges\b|\bfuture (?:outlook|prospects) "
+                          r"(?:look|looks|remain|remains)\b",
+    "notability_list": r"\b(?:has been|was|were) (?:featured|profiled|cited) in\b|\bindependent coverage\b|"
+                       r"\b(?:active|strong) (?:online|digital|social media) presence\b",
+    "didactic_disclaimer": r"\bit(?:'s| is) (?:important|worth|crucial) (?:to note|noting|to remember)\b",
+}
+VOCABULARY = frozenset("""
+delve delves delving tapestry intricate intricacies meticulous meticulously
+pivotal showcase showcases showcasing foster fosters fostering underscore
+underscores underscoring testament multifaceted leverage leverages leveraging
+realm landscape vibrant nestled seamless seamlessly robust holistic synergy
+navigate navigating embark garner garnered bolster bolstered enduring
+interplay commendable noteworthy groundbreaking transformative
+""".split())
+CLUSTER = 3
+DESTINATIONS = ("markdown", "plain", "docx", "email")
+FLAGS = re.MULTILINE | re.IGNORECASE
+
+
+def _matches(text, pattern, flags=FLAGS):
+    for match in re.finditer(pattern, text, flags):
+        if match.end() > match.start():
+            yield match
+
+
+def leads(data):
+    fields(data, ("text",), ("destination", "schema_version"))
+    text = string(data["text"], "text", nonempty=False)
+    destination = data.get("destination")
+    if destination is not None and destination not in DESTINATIONS:
+        raise ValueError("destination must be one of " + ", ".join(DESTINATIONS))
+    report = envelope("leads", {"text": text})
+    found = report["observations"]
+
+    def add(kind, category, match, **extra):
+        found.append({"kind": kind, "category": category, "start": match.start(),
+                      "end": match.end(), "text": match.group(0), **extra})
+
+    for category, patterns in RESIDUE.items():
+        for pattern in patterns:
+            for match in _matches(text, pattern):
+                add("residue", category, match)
+    if destination not in (None, "markdown"):
+        for category, pattern in MARKUP.items():
+            for match in _matches(text, pattern, re.MULTILINE):
+                add("markup", category, match)
+    for category, pattern in FORMATTING.items():
+        for match in _matches(text, pattern, re.MULTILINE):
+            add("formatting", category, match)
+    for category, pattern in CONSTRUCTIONS.items():
+        for match in _matches(text, pattern):
+            add("construction", category, match)
+    for paragraph in re.finditer(r"(?:[^\n]|\n(?![ \t]*\n))+", text):
+        words = {m.group(0).lower() for m in re.finditer(r"[A-Za-z]+", paragraph.group(0))
+                 if m.group(0).lower() in VOCABULARY}
+        if len(words) >= CLUSTER:
+            add("vocabulary_cluster", "era_vocabulary", paragraph, words=sorted(words))
+    found.sort(key=lambda o: (o["start"], o["end"], o["kind"], o["category"]))
+    report["pending"] = [{"start": o["start"], "end": o["end"], "reason": o["kind"] + "_" + o["category"]}
+                         for o in found if o["kind"] in ("residue", "markup")]
+    if report["pending"]:
+        report["status"] = "pending"
+    report["limitations"] += [
+        "Leads are English surface forms; other languages need the agent's own reading.",
+        "A lead is a question about a passage, not evidence of AI authorship or of a defect; "
+        "many have legitimate uses that only the agent can judge.",
+        "Absence of leads does not establish that a text reads well or sounds like its author.",
+    ]
+    return report
+
+
 COMMANDS = {"compare": compare, "anchors": anchors, "coverage": coverage,
-            "constraints": constraints}
+            "constraints": constraints, "leads": leads}
 
 
 def evaluate(command, data):

@@ -172,6 +172,15 @@ decide the number, order and ending; see
 [writing.md](references/writing.md#keep-the-shape-the-content-has). Never add
 errors or randomness to compensate.
 
+In the same pass, check the draft and any note you send with it for stock
+phrasing the material did not supply: a claim of significance or legacy, "serves
+as" where "is" will do, "associated with" where you could name the relation, a
+guess that something is undocumented, a correction of a reading nobody proposed,
+several words like "pivotal", "leverage" or "foster" together, and formatting the
+destination will not render. Put the specific fact or the plain verb in its
+place, or cut it. [patterns.md](references/patterns.md) (P36–P45) has the cases
+where such wording is right; read it when one is unclear.
+
 Preserving is not the same as doing nothing. When what limits a draft is a missing
 specific (what the thing did, for whom, with what result), improve what the supplied
 facts allow, then ask the author for that fact in one or two targeted questions
@@ -227,7 +236,8 @@ current hashes and pending checks; it does not judge prose or certify facts.
 ## Deliver
 
 Return the artifact or critique first. Add only consequential changes, author
-decisions and material pending checks. The review runs for every text but is not
+decisions and material pending checks. Do not list what you kept, preserved,
+ensured or verified; the text shows that. The review runs for every text but is not
 announced: no review badge, label, scope line or "reviewed by" note accompanies
 the deliverable. Say how it was reviewed only when the user asks, when a review
 the user required did not happen, or when a pending check changes whether the

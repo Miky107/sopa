@@ -65,6 +65,7 @@ class DistributionTests(TempDirTestCase):
         requests = {
             "constraints": {"text": "Approval pending.", "limits": [{"unit": "words", "max": 2}]},
             "compare": {"original": "Pending.", "revision": "Pending."},
+            "leads": {"text": "Pending.", "destination": "plain"},
             "anchors": {"texts": {"draft": "Pending."},
                         "anchors": [{"id": "a", "text": "draft", "quote": "Pending."}]},
             "coverage": {"texts": {"draft": "Pending."},

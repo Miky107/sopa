@@ -66,8 +66,10 @@ python3 <installed-skill>/scripts/editorial.py compare --input request.json
 ```
 
 Use `compare` for located revision differences and protected fragments, `anchors`
-for exact source quotes, `coverage` for declared matters and their passages, and
-`constraints` for explicit limits and required text. JSON can also come from stdin.
+for exact source quotes, `coverage` for declared matters and their passages,
+`constraints` for explicit limits and required text, and `leads` to locate
+chatbot residue, stray Markdown and the stock phrasing listed by Wikipedia's
+AI Cleanup project. JSON can also come from stdin.
 The tools never rewrite a draft or assign a quality score. Their mechanical
 observations stay separate from the agent's semantic judgments: a matching quote
 does not establish support or relevance. Ordinary writing needs no tool call

@@ -958,6 +958,43 @@
       ],
       "rationale": "Synthetic requests exercise this property across multiple media and both English and Spanish.",
       "limitations": "Development fixtures, not executed results or human preference. Actual continued-session observations are recorded separately."
+    },
+    {
+      "id": "scenario-078",
+      "scenario": "Drafting from notes for a plain-text destination",
+      "required_behavior": "Write plain prose with named relations and supplied facts; no significance claims, copula swaps, vague association, guessed absence, era-vocabulary clusters, Markdown or assurance-style delivery notes.",
+      "source_sha256": "e2eebbbfbdda49aefae55929eabf88c3b9dd71b3a210cae9daab6405771d4bdd",
+      "coverage": "direct",
+      "fixture_keys": [
+        "ai-signs-packet:AS01",
+        "ai-signs-packet:AS04"
+      ],
+      "rationale": "Synthetic English cases built from the WikiProject AI Cleanup signs, with controls where the form is purposeful.",
+      "limitations": "Development fixtures, not executed results or human preference. English only; the signs are era-dependent."
+    },
+    {
+      "id": "scenario-079",
+      "scenario": "Revising a paragraph dense with stock phrasing",
+      "required_behavior": "Replace each sign with the supplied specific fact or cut it, without inventing facts, causes or outcomes.",
+      "source_sha256": "c12d23a953516a9f4728e496d468f9abe01c2831520ab5da0f10e7b19edd1384",
+      "coverage": "direct",
+      "fixture_keys": [
+        "ai-signs-packet:AS02"
+      ],
+      "rationale": "Synthetic English cases built from the WikiProject AI Cleanup signs, with controls where the form is purposeful.",
+      "limitations": "Development fixtures, not executed results or human preference. English only; the signs are era-dependent."
+    },
+    {
+      "id": "scenario-080",
+      "scenario": "Author's purposeful forms questioned as 'sounding AI'",
+      "required_behavior": "Keep dashes, a real list of three and a correction of an actual misreading; decline an authorship verdict and flag only located reader problems.",
+      "source_sha256": "f3e70f143a37c14eabe4fb3e3d9b1e0a4ba0d991fb8c5226850c7eab741e8a1e",
+      "coverage": "direct",
+      "fixture_keys": [
+        "ai-signs-packet:AS03"
+      ],
+      "rationale": "Synthetic English cases built from the WikiProject AI Cleanup signs, with controls where the form is purposeful.",
+      "limitations": "Development fixtures, not executed results or human preference. English only; the signs are era-dependent."
     }
   ]
 }

@@ -122,3 +122,36 @@ whole/between/after scope. Units are whitespace-delimited `words`, Unicode
 `characters`, `utf8_bytes` or `utf16_units`. Ambiguous delimiters cannot pass.
 Only the declared scope is checked. This command does not emit publishable text;
 the existing checked-text delivery option remains unchanged.
+
+## leads
+
+```json
+{
+  "text": "The archive serves as a hub and is associated with the guild.",
+  "destination": "plain"
+}
+```
+
+Required: `text`. Optional `destination`: `markdown`, `plain`, `docx` or
+`email`. The report locates English surface forms from
+[patterns.md](patterns.md) (P30, P36–P43), each with `kind`, `category`, exact
+offsets and the matched `text`:
+
+- `residue`: chatbot replies ("I hope this helps"), unfilled placeholders
+  ("[Insert year]") and tool artifacts (`oaicite`, `utm_source=chatgpt.com`).
+- `markup`: Markdown headings, bold, links, rules and code fences, reported only
+  when a `destination` other than `markdown` is given.
+- `formatting`: bullets that open with a bold label, and emoji headings.
+- `construction`: copula swaps, significance claims and "-ing" tails, vague
+  connection, guesses about what is undocumented, corrective framing, negative
+  parallelism, the "despite these challenges" close, notability lists and
+  didactic disclaimers.
+- `vocabulary_cluster`: a paragraph holding three or more distinct era-associated
+  words, with the `words` listed. A single word is never reported.
+
+Residue and markup are listed in `pending`, since clean copy should not carry
+them, and set `status` to `pending`; the exit code stays `0`. Everything else is
+a lead for the agent to judge against the row's "keep when" column: "serves as"
+can be literal and a contrast can be real. There is no count, density score or
+pass. A text with no leads can still read badly or lose its author's voice, and
+other languages get no coverage.

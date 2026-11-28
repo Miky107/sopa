@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "sopa",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Develop and review writing through purpose, reader context, grounded meaning, and local editorial tools.",
   "author": {
     "name": "Miky107",

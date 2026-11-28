@@ -148,9 +148,10 @@ findings using support and purpose rather than votes. Name self-review when the 
 ## Pattern review and research
 
 [Research](research.md) distinguishes empirical papers, institutional guides,
-community anecdotes, and design proposals. The [35-pattern taxonomy](../skills/sopa/references/patterns.md)
+community anecdotes, and design proposals. The [45-pattern taxonomy](../skills/sopa/references/patterns.md)
 checks semantic drift, empty reasoning, processing load, repetitive rhetoric, and
-narrative overdetermination. Each row says when a form is appropriate.
+narrative overdetermination, plus the stock phrasing, format and delivery-note
+signs that WikiProject AI Cleanup tracks. Each row says when a form is appropriate.
 
 A pattern is a diagnostic lead, never proof of AI authorship. Do not inject errors,
 random cadence, slang, fake experience, or irrelevant detail. Do not remove useful

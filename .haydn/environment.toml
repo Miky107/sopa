@@ -1,0 +1,8 @@
+files = []
+
+[resources]
+timeout_seconds = 900
+memory_mib = 2048
+processes = 512
+tmp_mib = 1024
+work_mib = 2048

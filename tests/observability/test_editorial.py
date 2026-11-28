@@ -211,3 +211,79 @@ class EditorialTests(TempDirTestCase):
         self.assertEqual(report["observations"], [])
         self.assertEqual(before, sorted(str(p) for p in self.tmp.rglob("*")))
 
+
+    def leads(self, text, **extra):
+        process, report = self.invoke("leads", {"text": text, **extra})
+        self.assertEqual(process.returncode, 0, process.stderr)
+        return report
+
+    def located(self, report, text, kind=None):
+        found = [o for o in report["observations"] if kind is None or o["kind"] == kind]
+        for o in found:
+            self.assertEqual(text[o["start"]:o["end"]], o["text"])
+        return found
+
+    def test_leads_locate_residue_and_tool_artifacts_as_pending(self):
+        text = ("Certainly! Here is the revised bio.\n\nShe joined in [Insert year]. "
+                "See https://x.org/a?utm_source=chatgpt.com and contentReference[oaicite:1].\n"
+                "I hope this helps!")
+        report = self.leads(text)
+        residue = self.located(report, text, "residue")
+        self.assertEqual({o["category"] for o in residue},
+                         {"chatbot_reply", "placeholder", "tool_artifact"})
+        self.assertEqual(report["status"], "pending")
+        self.assertEqual(len(report["pending"]), len(residue))
+        self.assertEqual(report["judgments"], [])
+        self.assertNotIn("score", json.dumps(report))
+
+    def test_leads_flag_markup_only_when_destination_does_not_render_it(self):
+        text = "## Summary\n\nWe met **twice**. See [notes](https://x.org).\n"
+        plain = self.leads(text, destination="plain")
+        markup = self.located(plain, text, "markup")
+        self.assertEqual({o["category"] for o in markup}, {"heading", "bold", "link"})
+        self.assertEqual(self.located(self.leads(text, destination="markdown"), text, "markup"), [])
+        self.assertEqual(self.located(self.leads(text), text, "markup"), [])
+
+    def test_leads_report_bold_label_bullets_and_emoji_headings(self):
+        text = "## 🚀 Results\n\n- **Speed:** faster\n- **Cost:** lower\n"
+        found = self.located(self.leads(text, destination="markdown"), text, "formatting")
+        self.assertEqual(sorted(o["category"] for o in found),
+                         ["bold_label_item", "bold_label_item", "emoji_heading"])
+
+    def test_leads_report_vocabulary_only_as_a_cluster_within_a_paragraph(self):
+        single = "The study will leverage two archives."
+        self.assertEqual(self.leads(single)["observations"], [])
+        spread = "We leverage data.\n\nThis is pivotal.\n\nIt will foster trust."
+        self.assertEqual(self.located(self.leads(spread), spread, "vocabulary_cluster"), [])
+        dense = "Intro.\n\nThis pivotal work will leverage a multifaceted tapestry of sources."
+        cluster = self.located(self.leads(dense), dense, "vocabulary_cluster")
+        self.assertEqual(len(cluster), 1)
+        self.assertEqual(sorted(cluster[0]["words"]), ["leverage", "multifaceted", "pivotal", "tapestry"])
+        self.assertEqual(dense[cluster[0]["start"]:cluster[0]["end"]], cluster[0]["text"])
+
+    def test_leads_locate_dated_constructions_without_judging_them(self):
+        text = ("The museum serves as a hub. It is associated with the guild. "
+                "Details are not widely documented. It stands as a testament to craft, "
+                "highlighting its enduring legacy. Despite these challenges, the future looks bright. "
+                "The result should be treated as a lead rather than proof.")
+        report = self.leads(text)
+        found = self.located(report, text, "construction")
+        self.assertLessEqual({"copula_swap", "vague_connection", "undocumented_claim",
+                              "significance", "challenges_formula", "corrective_framing"},
+                             {o["category"] for o in found})
+        self.assertEqual(report["status"], "complete")
+        self.assertEqual(report["pending"], [])
+        self.assertTrue(any("English" in item for item in report["limitations"]))
+        opening = "Associated with local partners, it grew."
+        self.assertEqual([o["category"] for o in self.leads(opening)["observations"]], ["vague_connection"])
+
+    def test_plain_text_yields_no_leads(self):
+        text = "The museum is a hub for local weavers. It opened in 1931 and has 40 looms."
+        report = self.leads(text, destination="plain")
+        self.assertEqual((report["status"], report["observations"]), ("complete", []))
+
+    def test_leads_reject_invalid_requests(self):
+        for request in ({"text": "x", "destination": "html"}, {"text": 3}, {"text": "x", "extra": 1}, {}):
+            process, report = self.invoke("leads", request)
+            self.assertEqual(process.returncode, 2, request)
+            self.assertIsNone(report)

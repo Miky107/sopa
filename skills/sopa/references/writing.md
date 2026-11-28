@@ -198,7 +198,12 @@ against its original, for form the content did not require:
 - one fact per line in the order of the author's notes, each a separate
   paragraph, when some belong together and one matters most;
 - every implication spelled out, every hedge balanced by a reassurance;
-- a final line that restates, moralizes or offers further help.
+- a final line that restates, moralizes or offers further help;
+- stock phrasing the material did not supply: significance or legacy claims,
+  "serves as" for "is", "associated with" for a relation you could name, a guess
+  that something is undocumented, a correction of a reading nobody made, or a
+  cluster of words like "pivotal" and "leverage" ([patterns.md](patterns.md),
+  P36–P45).
 
 This checks what drafting or polishing added, not the author's choices: a
 tricolon, a refrain or a closing restatement the author wrote on purpose stays,

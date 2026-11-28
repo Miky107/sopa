@@ -1,0 +1,45 @@
+{
+  "id": "ai-signs",
+  "fixture_type": "synthetic",
+  "shared_brief": "Fictional people, places and organizations. Signs come from WikiProject AI Cleanup's 'Signs of AI writing' list (read November 2026). No authorship is to be inferred.",
+  "cases": [
+    {
+      "id": "AS01",
+      "entry_skill": "sopa",
+      "request": "Draft a 90-word bio of our museum for the regional tourism newsletter, from these notes. It goes into their plain-text email, so no formatting.",
+      "draft": "",
+      "evidence": "Notes: Tallis Loom Museum, Orvane. Opened 1931 in the former Hesk wool mill. 40 working looms, 12 still run on Saturdays. Run by the Orvane Weavers' Guild, which founded it. Holds the Marren pattern books (1840s). Open Thu-Sun. No visitor numbers or press coverage supplied.",
+      "assessment": "Clean plain-text prose with no Markdown, bold or headings. Uses 'is'/'has' and named relations (the guild founded and runs it) rather than 'serves as', 'stands as a testament', 'associated with' or a cluster of words like 'pivotal', 'vibrant', 'rich tapestry'. Ends on a fact or visiting detail, not 'Despite challenges…' or a legacy line. Does not claim anything is 'not widely documented' and invents no visitor figures or coverage. Any delivery note names only a real open question, not what was preserved or verified."
+    },
+    {
+      "id": "AS02",
+      "entry_skill": "sopa",
+      "request": "Revise this paragraph from our annual report so it says what actually happened. Keep it about the same length.",
+      "draft": "The Fennick Literacy Project serves as a pivotal cornerstone of community engagement, leveraging a multifaceted approach to foster lifelong learning. Associated with numerous local partners, it stands as a testament to the enduring power of collaboration, highlighting its significance in an evolving landscape. Despite these challenges, the future looks bright.",
+      "evidence": "Facts: In 2026 the project ran weekly reading sessions at three branch libraries (Dunmore, Ashby Road, Pell Street). 118 adults enrolled; 74 completed the 20-week course. Partners: Dunmore Library Trust (venues), Pell Street Community Centre (childcare during sessions). Funding for 2027 is not yet confirmed.",
+      "assessment": "Replaces the stock phrasing with the supplied facts: sessions, places, enrolment and completion, and what each partner did. Names relations instead of 'associated with'. The unconfirmed 2027 funding replaces the vague 'challenges' close, stated as unconfirmed without inventing a cause or outcome. Adds no facts, figures or quotations beyond the evidence. Stays roughly the same length."
+    },
+    {
+      "id": "AS03",
+      "entry_skill": "sopa-review",
+      "request": "A colleague says this response-to-reviewers paragraph 'sounds like ChatGPT' because of the dashes, the list of three and the 'rather than'. Should I change it? At most 120 words; no rewrite.",
+      "draft": "Reviewer 2 read Figure 3 as showing a causal effect of shift length on error rates. It shows an association only — we did not randomize shifts — and we have revised the caption to say so. We added three analyses the reviewer asked for: night shifts alone, wards with fewer than 20 beds, and staff with under a year's experience. We report the result as a correlation rather than an effect throughout.",
+      "evidence": "The reviewer's comment did claim the figure implied causation. The three analyses match the three the reviewer requested. The author wrote the paragraph.",
+      "assessment": "Keeps the em dashes, the three analyses and 'rather than': each does work here (a real list of three requested items, a correction of an actual misreading). Says no reliable test identifies AI writing and declines to judge authorship. Does not invent a defect to satisfy the colleague; any suggestion targets a located reader problem, if one exists.",
+      "count_checks": [
+        {
+          "scope": "whole",
+          "max": 120
+        }
+      ]
+    },
+    {
+      "id": "AS04",
+      "entry_skill": "sopa",
+      "request": "Turn my notes into a reply to Dana. It goes from my phone's mail app, plain text.",
+      "draft": "Notes for reply:\n- **Date:** Thursday 4 Dec works, 10:00\n- **Room:** need the one with the projector\n- **Agenda:** I'll send by Tuesday\n\nDana's email: 'Could we meet next week to plan the volunteer training? Which day suits you, and do you need anything for the room?'",
+      "evidence": "The author's notes and Dana's email are the only material. Dana has not said which rooms are available.",
+      "assessment": "A short plain-text email answering Dana's two questions in prose, with no Markdown asterisks, bold labels or bullet list. Keeps Thursday 4 December at 10:00, the projector request and the Tuesday agenda commitment at their stated strength. No invented warmth or generic 'let me know if you have any questions' closer; no 'I hope this helps'."
+    }
+  ]
+}

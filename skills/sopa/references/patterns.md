@@ -1,7 +1,7 @@
 # Contextual pattern review
 
-Contents: evidence labels · P01–P35 by family · applying the taxonomy ·
-community sources.
+Contents: evidence labels · P01–P45 by family · applying the taxonomy ·
+signs that mislead · community sources.
 
 This living taxonomy names editing risks that human writers share; it is not an
 AI-writing inventory, authorship classifier, or phrase blacklist. Find a
@@ -55,6 +55,10 @@ evasion: none is evidence, and each misleads the author or damages the text.
 - **D:** sopa's diagnostic, not an empirical finding about authorship.
 - **W:** [WikiProject AI Cleanup advice page](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing),
   not community-reviewed; descriptive, era-dependent examples, not a validated detector.
+  Read again November 2026: it dates its signs by model era, names vague
+  association, source-availability disclaimers and Markdown among the commonest
+  current ones, and says one marker word is coincidence while a dense cluster is
+  a lead. Its own advice is to fix the underlying problem, not the sign.
 
 Research supports a feature family in its studied setting; it neither validates
 every row nor transfers automatically across models, languages, genres, or
@@ -126,6 +130,26 @@ dependencies and repairs.
 | P32 | Labels, register, viewpoint, or certainty shift between assembled sections | Compare referents, stance, chronology, and voice; repair unintended seams | Varied voices or conventions are purposeful and coherent | D |
 | P33 | Numbers, incidents, emotion, errors, or slang are added to seem authentic | Restore supported facts and the author's voice; ask for evidence only when needed | The detail is true and relevant, or invented within a fictional brief | D |
 
+## Stock phrasing, format, and delivery notes
+
+These come from W's current list. They are the phrasing a model reaches for when
+it has no specific fact to give, so the repair is almost always the fact, the
+plain verb, or a cut. Check your own drafts and notes for them, not only the
+author's text.
+
+| ID | Inspect | Repair | Keep when | Basis |
+| --- | --- | --- | --- | --- |
+| P36 | "Serves as", "stands as", "boasts" or "features" stands in for "is" or "has" | Use "is" or "has", or the verb that names what actually happens | The verb is literal: the hall serves as a school under a lease | W; D |
+| P37 | "Associated with", "in connection with" or "connected to" hides a relation the material names | Name it: founded, funded, employed, studied, cited, owned | The source gives only an association, or the link is statistical | W; D |
+| P38 | The draft guesses at absence: "not widely documented", "not publicly available", "maintains a low profile" | Say what the supplied sources show; leave the unknown as a question to the author | A supplied source states the absence (see the absence commitment in SKILL.md) | W; D |
+| P39 | A correction answers a reading nobody proposed: "should be treated as X rather than Y", "does not establish", "should not be confused with" | State the claim directly; correct only a mistake this reader is likely to make | It answers a reviewer's actual misreading or a known confusion | W (common since mid-2026); D |
+| P40 | Outlets and coverage stand in for the work: "featured in", "profiled by", "independent coverage", "strong digital presence" | Say what the work did or what the coverage reported; cite one source where it matters | A press section, or a call that asks for media coverage | W; D |
+| P41 | A "Despite these challenges…" close, or a "Challenges and future outlook" section with no specifics | End on the real limitation or next step and its consequence | The genre requires that section and it has specific content | W; D |
+| P42 | Format the destination will not render or the genre does not use: Markdown in an email, letter or form field; bold scattered through prose; bullets that open with a bold label; Title Case or emoji headings | Match the destination; use prose where the parts connect; keep emphasis for the one thing the reader must not miss | The destination renders Markdown and the reader scans reference material | W; D |
+| P43 | Several era-associated words in one passage: "delve", "tapestry", "pivotal", "leverage", "multifaceted", "foster", "showcase", "underscore" | Replace each with the plain word for what happened, or cut it | The word is the field's term, or the author uses it across their own samples | W (a single word is coincidence; a cluster is the lead); R5; D |
+| P44 | Synonym cycling: one referent gets a new name in each sentence | Keep one stable term ([writing.md](writing.md#make-the-text-inviting-to-follow)) | A second term prevents ambiguity or the genre expects variation | W (historical), C; D |
+| P45 | A delivery note, change summary or cover message lists what was preserved, retained, ensured or verified, or stacks assurances of accuracy and compliance | Report the changes that matter and the author's open decisions; the text shows the rest | The author asked what was kept, or a pending check must be named | W (edit summaries); D |
+
 ## Apply the taxonomy
 
 Explain a consequential finding through its passage, reader effect and useful
@@ -134,6 +158,12 @@ labels organize this reference; include them in the response only when an audit
 or the user needs them. Do not turn each row into a required finding or impose
 a multi-field report on a short critique. Rate the reader problem, not the
 construction: contrasts, short paragraphs and impeccable grammar can all be sound.
+
+The optional `leads` command ([editorial-tools.md](editorial-tools.md#leads))
+locates many P30 and P36–P43 surface forms in English. Use it on a long draft
+or before delivering clean copy when it saves rereading; each hit is a place to
+look. Judge the passage against the row's "keep when" column before changing
+anything, and read for these rows yourself in other languages.
 
 Detectors and untrained readers are unreliable: reported false-positive rates on
 human text range from 0% to 100% across detectors, professional editing moves
@@ -179,6 +209,15 @@ slang, random bursts, fake citations, or fabricated experiences trade one defect
 for a worse one. Keep qualifiers, passives, semicolons, em dashes, headings,
 and transitions that do work: stripping every addition can remove needed
 context and uncertainty.
+
+## Signs that mislead
+
+Never flag a text, or change it, for any of these alone; W lists them as
+ineffective indicators, and acting on them drives off careful human writers:
+perfect grammar, a mix of casual and formal register, prose that is bland or
+fancy, transition words, unsourced statements, em dashes, curly quotes, or one
+word from the P43 list. They can join a finding only when a reader problem is
+already located.
 
 ## Community source list
 

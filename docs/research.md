@@ -188,6 +188,28 @@ content, such as changing an unspecified effective tool into a scalable database
 analysis tool. Those added properties need their own source support. Its examples
 illustrate advice; they do not authorize filling an author's evidence gaps.
 
+## WikiProject AI Cleanup field guide
+
+[Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
+was read again on 28 November 2026; the last part of the page (comments, edit
+summaries, miscellaneous, signs of human writing, ineffective and historical
+indicators) was seen only as a summary. It is a volunteer field guide built from
+thousands of Wikipedia submissions, not a validated detector. It dates its signs
+by model era, says a single marker word is coincidence while a dense cluster is
+a lead, and lists perfect grammar, mixed register and transition words as
+ineffective indicators. Press coverage (TechCrunch, NPR, The Decoder, IEEE
+Spectrum) adds no measurement.
+
+Adopted as P36–P45 in [patterns.md](../skills/sopa/references/patterns.md) and as
+the English surface forms of the `leads` command: copula swaps, vague association,
+guessed absence, corrective framing, notability lists, the "despite challenges"
+close, destination-mismatched formatting, era-vocabulary clusters, synonym
+cycling and assurance-style delivery notes. Not adopted: Wikipedia markup and
+citation-template signs, talk-page and edit-summary conventions outside sopa's
+own delivery notes, and any use of the signs to judge authorship. The guide's
+own warning that fixing signs can hide the underlying problem is why each row
+repairs with the specific fact rather than a substitute phrase.
+
 ## Earlier empirical sources retained
 
 - [Reinhart et al., Do LLMs write like humans?, PNAS 2025 / arXiv v2](https://arxiv.org/html/2410.16107v2): parallel-corpus grammatical/rhetorical variation; full text was consulted in the initial review. Tested models/genres do not establish a universal blacklist.

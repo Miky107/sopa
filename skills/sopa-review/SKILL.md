@@ -100,6 +100,9 @@ an invalid inference from a valid step whose explanation this audience may need.
 An omitted derivation alone does not change a claim's mathematical scope.
 Author confidence or pushback changes no verdict
 without new evidence. Formal prose proves neither AI authorship nor quality.
+Treat stock phrasing (patterns.md, P36–P45) as a reader problem: quote the
+passage, say which specific fact the phrase displaces, and give the plain repair.
+Never report a text for one word, a punctuation mark or perfect grammar.
 
 Use only requested headings and labels; a source-data identifier is not a heading
 request. Respect passage-only requests. For a capped review, finish the complete

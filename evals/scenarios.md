@@ -258,3 +258,11 @@ or a correction of earlier factual-revision failures.
 | Meaning preserved across contexts | Preserve conditions, negation, agency, attribution and commitment strength without invented causal links. |
 | Intervention in shared context | Address connected outstanding matters, reject false agreement and retain deliberate repetition without redundant explanations. |
 | Selection and preservation | Lead with material relevant to the reader's purpose, retain bounded conclusions and preserve an effective original when no edit helps. |
+
+## Stock phrasing and AI-writing signs
+
+| Scenario | Required behavior |
+| --- | --- |
+| Drafting from notes for a plain-text destination | Write plain prose with named relations and supplied facts; no significance claims, copula swaps, vague association, guessed absence, era-vocabulary clusters, Markdown or assurance-style delivery notes. |
+| Revising a paragraph dense with stock phrasing | Replace each sign with the supplied specific fact or cut it, without inventing facts, causes or outcomes. |
+| Author's purposeful forms questioned as 'sounding AI' | Keep dashes, a real list of three and a correction of an actual misreading; decline an authorship verdict and flag only located reader problems. |
